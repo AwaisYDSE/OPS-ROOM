@@ -1,29 +1,37 @@
 {
- "updated": "2026-11-29T16:32:06.884516Z",
+ "updated": "2026-11-29T22:54:53.434900Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
   {
-   "id": "pakistan-sends-troops-to-saudi-arabia-for-defens",
+   "id": "pakistan-sends-troops-for-saudi-arabia-s-defence",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
+   "severity": "info",
    "category": "Pakistan",
-   "headline": "Le Pakistan envoie des troupes en Arabie Saoudite pour se défendre dans un contexte de guerre contre les Houthis",
-   "summary": "Le Pakistan envoie des troupes en Arabie Saoudite pour se défendre dans un contexte de guerre contre les Houthis",
+   "headline": "Le Pakistan envoie des troupes pour défendre l'Arabie saoudite face aux frappes des Houthis",
+   "summary": "Une cérémonie d'adieu a eu lieu pour les troupes de l'armée pakistanaise se dirigeant vers l'Arabie saoudite pour renforcer les capacités de défense du royaume, a annoncé dimanche l'Inter-Services Public Relations (ISPR).",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le Pakistan envoie des troupes en Arabie Saoudite pour se défendre dans un contexte de guerre contre les Houthis."
+     "text": "Le Pakistan envoie des troupes pour défendre l'Arabie saoudite face aux frappes des Houthis."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "D'accord, quoi d'autre ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Une cérémonie d'adieu a eu lieu pour les troupes de l'armée pakistanaise se dirigeant vers l'Arabie saoudite pour renforcer les capacités de défense du royaume, a annoncé dimanche l'Inter-Services Public Relations (ISPR)."
     }
    ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDBaN2djS0tOSjVORktKbFZVMm12TkRzNFNmOEdWR0NQdjZ2UXdfOHFaOGdkLUhiQmxoUzkza2dzR1dUbVVoNHgxUXlJQ0FCVVM3MjVDTEV2TkJrNkNFUHZ2NVVrblA0Y002eXVrajdRZjYwd1B3SklwTGdULXFMSmFRVXF0cGpYWXozTkVVaVgza0pTWVZ1U1JjTlQ?oc=5",
+   "source": "Euronews",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZElzblBrUkdNTEpQUzNhSGhYUS1IMmRVTDB3dTFXSHZlNVJPc3VfRmNXbXhBU0lSSUdLMkNhY0xVWG90S3pHblNSS05xUFdnaU45SFlPVnNLZFZFN1RlelZfUHAteXRVbE5ZeVBOZ2g0OHZxaFIzekh6NW5qbXpBbm9MaVdiMHJvaUNtNU43ZXI2UTREbHRmcUR6OUNpY3dZenUzdUFsYWNwUG1JbGlmTjRwWWh6M2M?oc=5",
    "type": null,
-   "time": "2026-11-29T12:02:03Z",
+   "time": "2026-11-29T11:34:50Z",
    "countries": [
     "Pakistan",
     "Saudi Arabia",
@@ -31,66 +39,66 @@
    ]
   },
   {
-   "id": "did-iran-use-musk-s-starlink-in-attacks-against-",
+   "id": "brent-crude-oil-falls-20-to-us-95-44",
    "country": "United States of America",
    "label": "ÉTATS-UNIS",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "L’Iran a-t-il utilisé Starlink de Musk lors d’attaques contre les forces américaines ?",
-   "summary": "Le Washington Post rapporte que l’Iran a utilisé le service Internet par satellite Starlink au début de la guerre.",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Le pétrole brut Brent chute de 20% à 95,44 dollars",
+   "summary": "Le pétrole brut Brent chute de 20% à 95,44 dollars",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L’Iran a-t-il utilisé Starlink de Musk lors d’attaques contre les forces américaines ?"
+     "text": "Le pétrole brut Brent chute de 20 % à 95,44 $ US."
+    }
+   ],
+   "source": "grafa.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlZMMFVCT1RCQUxXNGltZnB2dkEyYkZkRFdfQ1pnbkdYTTJJOGw2X19tNUR3MDRYWnZhSUN5OGZBeW1aQU9jQWVNdU95S2pVTVBkT2w5OS1tckg4X2hZVGRSdEtaSHhpZWloQkZTZ3otV2dVbjl1S0FwXzJRN2hqZEpoRVhINk1IdFNkdGNaMjlRMnJ0enpnbjFwSE1rZU8xTG1ZQ3J3YjRxUjV1OVlxeWlZQXl3eWswZlpzUGlnVlNkQnhJ?oc=5",
+   "type": null,
+   "time": "2026-11-29T22:40:03Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "-patently-false-spacex-denies-claims-that-iran-u",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "« Manifestement faux » : SpaceX nie les allégations selon lesquelles l’Iran aurait utilisé Starlink pour attaquer les États-Unis",
+   "summary": "L'entreprise aérospatiale a demandé une rétractation au Washington Post, affirmant que l'histoire qu'elle avait publiée était fausse.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "« Manifestement faux » : SpaceX nie les allégations selon lesquelles l’Iran aurait utilisé Starlink pour attaquer les États-Unis."
     },
     {
      "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
+     "text": "Est-ce confirmé ?"
     },
     {
      "role": "ANALYST",
-     "text": "Le Washington Post rapporte que l’Iran a utilisé le service Internet par satellite Starlink au début de la guerre."
+     "text": "L'entreprise aérospatiale a demandé une rétractation au Washington Post, affirmant que l'histoire qu'elle avait publiée était fausse."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
    "type": null,
-   "time": "2026-11-29T12:05:31Z",
+   "time": "2026-11-29T21:14:23Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "Iran",
+    "United States of America"
    ]
   },
   {
-   "id": "abu-dhabi-sailgp",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Abu Dhabi SailGP",
-   "summary": "Abu Dhabi SailGP",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "SailGP d'Abou Dhabi."
-    }
-   ],
-   "source": "WV News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNckVJSEFzckh4R2lpRzR4ME1jdTFoSmtjSVFWa29ONXdMTWUyVmpZWXlrTkpmSk8zb2FXRV9LZnBacXlCa1N5aG4yNndmODRycnZwNXAtQk5xOTBXVW1tZzl0ZHNTSnk3Ykx6ZHpWUEZ0Vkk4VnpxWEZmaGNoNTcwbm1YczFNOS1memQ1YUZDdjM2VWVsQm00TjlBVkliaFU?oc=5",
-   "type": null,
-   "time": "2026-11-29T13:03:40Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "bangladesh-pakistan-sign-g2g-deal-on-essential-c",
+   "id": "bangladesh-and-pakistan-sign-five-year-governmen",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -98,21 +106,182 @@
    "flag": "🇵🇰",
    "severity": "info",
    "category": "Pakistan",
-   "headline": "Le Bangladesh et le Pakistan signent un accord G2G sur les produits essentiels",
-   "summary": "Le Bangladesh et le Pakistan signent un accord G2G sur les produits essentiels",
+   "headline": "Le Bangladesh et le Pakistan signent un accord de gouvernement à gouvernement de cinq ans sur les produits essentiels",
+   "summary": "Le Bangladesh et le Pakistan signent un accord de gouvernement à gouvernement de cinq ans sur les produits essentiels",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le Bangladesh et le Pakistan signent un accord G2G sur les produits essentiels."
+     "text": "Le Bangladesh et le Pakistan signent un accord de gouvernement à gouvernement de cinq ans pour les produits essentiels."
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2t2QnAxSlNnT19Kb0VtbVkzaklIU3VoR0lScU9OdmxJUnI4M1cyU1cweWRUUjdFQ1dxbDhuMktUSmtTUTUtRWFSUDJiV1NxR2hBS3c5dEtCYlh4MUVRODB5RmZwZDNNUDV4VlF6MDdsdWhDQ3BhX2cydE1kQmpQUkdoaHNZOGlnV2xpcDdKY3JFY3JSRUhGZlp3YV9TeElHYUFxLVBWVQ?oc=5",
+   "source": "NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcU9uQ2lVdHZEak1jODdIekQtWU0xQzR5X2tzeF9ZM3dHamczRm5YZnZvTjJZRGp4SExSWTZYR19RZEs0ZlpDenAzaElfekFCWjYyc09VWjdFZGFORm5jQWd2amJ2ck1NSTItUGwxcmNkNk1GS19YV2JIR00tUUR4b0xOWjVfVENVb0tkYmZ2NWNfRXI5OGptbDRCc3VMQ1dfUng0RGFFR21TeWo0czBrXzJLWUgzb1VXTVJUemN0cWgyc2stbExQekVRY2pFZzFrVk85WHF1NzBBb0QxLU44SWl1bENqdFVNRFE?oc=5",
    "type": null,
-   "time": "2026-11-29T12:45:05Z",
+   "time": "2026-11-29T17:36:09Z",
    "countries": [
     "Pakistan",
     "Bangladesh"
+   ]
+  },
+  {
+   "id": "gunmen-kill-11-coal-miners-in-southwestern-pakis",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Des hommes armés tuent 11 mineurs de charbon dans le sud-ouest du Pakistan",
+   "summary": "Les meurtres dans la province du Baloutchistan surviennent au milieu d’une vague de violence contre les travailleurs de cette région riche en ressources.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Des hommes armés tuent 11 mineurs de charbon dans le sud-ouest du Pakistan."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "D'accord, quoi d'autre ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Les meurtres dans la province du Baloutchistan surviennent au milieu d’une vague de violence contre les travailleurs de cette région riche en ressources."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+   "type": null,
+   "time": "2026-11-29T20:17:47Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "france-win-nations-championship-after-thrilling-",
+   "country": "South Africa",
+   "label": "AFRIQUE DU SUD",
+   "lat": -30.6,
+   "lon": 22.9,
+   "flag": "🇿🇦",
+   "severity": "info",
+   "category": "World",
+   "headline": "La France remporte le Championnat des Nations après une victoire palpitante 40-34 contre l'Afrique du Sud - The Athletic",
+   "summary": "La France remporte le Championnat des Nations après une victoire palpitante 40-34 contre l'Afrique du Sud - The Athletic",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La France remporte le Championnat des Nations après une victoire palpitante 40-34 contre l'Afrique du Sud - The Athletic."
+    }
+   ],
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNTF5M3RReTVFTmVCSnFXejFUSmxDNnlnQW9QRlZBVVNGb2NMNUFqMU1lY1lKY1lHQzduQXdNQVF1MFdjcjhXSmFwTk1TY3FWUS1jY1ZoVFBlNDdNNGZZV19wcTJuRUVuV3laMUpHMUN4QUNWaUREeFJJY243VzF1ZnBzYmN4VDBRWGdOQTFEdkltYmZnUE5NaGpodkFOUQ?oc=5",
+   "type": null,
+   "time": "2026-11-29T19:47:11Z",
+   "countries": [
+    "South Africa",
+    "France"
+   ]
+  },
+  {
+   "id": "houthis-say-they-targeted-saudi-gas-facilities-a",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Les Houthis disent avoir ciblé les installations gazières saoudiennes et le port de Djeddah",
+   "summary": "L'attaque intervient alors que les forces de la coalition dirigée par l'Arabie saoudite affirment avoir ciblé le port yéménite de Ras Isa, contrôlé par les Houthis.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les Houthis affirment avoir ciblé les installations gazières saoudiennes et le port de Djeddah."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce confirmé ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "L'attaque intervient alors que les forces de la coalition dirigée par l'Arabie saoudite affirment avoir ciblé le port yéménite de Ras Isa, contrôlé par les Houthis."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-11-29T21:25:49Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "saudi-led-coalition-urges-houthis-to-return-to-n",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "La coalition dirigée par l'Arabie saoudite exhorte les Houthis à reprendre les négociations",
+   "summary": "Le porte-parole de la coalition dirigée par l'Arabie Saoudite, Turki al-Maliki, a déclaré que la guerre au Yémen pourrait prendre fin « demain » si les Houthis reprennent les pourparlers.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La coalition dirigée par l'Arabie saoudite exhorte les Houthis à reprendre les négociations."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qui est derrière tout ça ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le porte-parole de la coalition dirigée par l'Arabie Saoudite, Turki al-Maliki, a déclaré que la guerre au Yémen pourrait prendre fin « demain » si les Houthis reprennent les pourparlers."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+   "type": null,
+   "time": "2026-11-29T19:14:13Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "china-s-shenzhou-23-spacecraft-carrying-pakistan",
+   "country": "China",
+   "label": "CHINE",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "Le vaisseau spatial chinois Shenzhou-23 transportant un astronaute pakistanais commence son voyage de retour sur Terre",
+   "summary": "Le vaisseau spatial chinois Shenzhou-23, transportant trois astronautes, dont le Pakistanais Zeeshan Ali, s'est détaché de la station spatiale Tiangong dimanche à 23h42 heure de Pékin (20h42 PKT) et a commencé son voyage de retour vers la Terre, a rapporté l'agence de presse officielle chinoise Xinhua.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le vaisseau spatial chinois Shenzhou-23 transportant un astronaute pakistanais commence son voyage de retour sur Terre."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "D'accord, quoi d'autre ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le vaisseau spatial chinois Shenzhou-23, transportant trois astronautes, dont le Pakistanais Zeeshan Ali, s'est détaché de la station spatiale Tiangong dimanche à 23h42 heure de Pékin (20h42 PKT) et a commencé son voyage de retour vers la Terre, a rapporté l'agence de presse officielle chinoise Xinhua."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+   "type": null,
+   "time": "2026-11-29T16:25:43Z",
+   "countries": [
+    "China",
+    "Pakistan"
    ]
   },
   {
@@ -141,100 +310,7 @@
    ]
   },
   {
-   "id": "-war-can-end-tomorrow-saudi-led-coalition-urges-",
-   "country": "Saudi Arabia",
-   "label": "ARABIE SAOUDITE",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "« La guerre peut prendre fin demain » : la coalition dirigée par l’Arabie saoudite exhorte les Houthis à rejoindre le plan de l’ONU",
-   "summary": "Le porte-parole de la coalition dirigée par l'Arabie Saoudite, Turki al-Maliki, a déclaré que « la meilleure solution est la solution politique ».",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "« La guerre peut prendre fin demain » : la coalition dirigée par l’Arabie saoudite exhorte les Houthis à rejoindre le plan de l’ONU."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le porte-parole de la coalition dirigée par l'Arabie Saoudite, Turki al-Maliki, a déclaré que « la meilleure solution est la solution politique »."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-29T13:40:35Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "11-coal-miners-killed-by-armed-men-in-balochista",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "11 mineurs de charbon tués par des hommes armés à Kohlu, au Baloutchistan (police)",
-   "summary": "QUETTA : Onze mineurs de charbon ont été kidnappés puis tués dimanche par des hommes armés à Kohlu, au Baloutchistan, selon la police. Le surintendant principal de la police (SSP) de Kohlu, Tayyab Iqbal, a déclaré que le défunt travaillait dans les mines de charbon de Chamalang, dans la province.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "11 mineurs de charbon tués par des hommes armés à Kohlu, au Baloutchistan : police."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qui est derrière tout ça ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "QUETTA : Onze mineurs de charbon ont été kidnappés puis tués dimanche par des hommes armés à Kohlu, au Baloutchistan, selon la police. Le surintendant principal de la police (SSP) de Kohlu, Tayyab Iqbal, a déclaré que le défunt travaillait dans les mines de charbon de Chamalang, dans la province."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police",
-   "type": null,
-   "time": "2026-11-29T16:29:39Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "iran-used-elon-musk-s-starlink-to-strike-us-mili",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "L’Iran a utilisé Starlink d’Elon Musk pour frapper des bases militaires américaines au Moyen-Orient, rapporte WP",
-   "summary": "L’Iran a utilisé Starlink d’Elon Musk pour frapper des bases militaires américaines au Moyen-Orient, rapporte WP",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L’Iran a utilisé Starlink d’Elon Musk pour frapper des bases militaires américaines au Moyen-Orient, rapporte WP."
-    }
-   ],
-   "source": "UNITED24 Media",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFIwQUgxdzcwODRFb0loTFhRRXI2MHJDT2lFbW9xeVJiZHA0NmF0VlBOcHhTbkJ6LXNUTEFWWHVnVEhNcW9NRjlKMVlsLXM2X1Y5Q1ZVMll3bG9ZZVVHeXMxaU9CSmhaWTNIZ1FuRHhtSUFZcENWOWtEaXZpMmNQMlg4MVgwWVpndnJ5a3U5UEh1RXJkUm1QalBsTl9KaVNzXzcyY3p0TDh5eDNKdDZCS2pvVzk1QlcwMnU0NHdfNDIxQVE?oc=5",
-   "type": null,
-   "time": "2026-11-29T12:59:57Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "somali-pirates-briefly-seize-uae-owned-cargo-shi",
+   "id": "mohammed-bin-rashid-uae-martyrs-sacrifices-will-",
    "country": "United Arab Emirates",
    "label": "ÉMIRATS ARABES UNIS",
    "lat": 25.2,
@@ -242,264 +318,24 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "Des pirates somaliens s'emparent brièvement d'un cargo appartenant aux Émirats arabes unis dans le golfe d'Aden",
-   "summary": "Des pirates somaliens s'emparent brièvement d'un cargo appartenant aux Émirats arabes unis dans le golfe d'Aden",
+   "headline": "Mohammed ben Rashid : les sacrifices des martyrs des Émirats arabes unis perdureront pendant des générations",
+   "summary": "Mohammed ben Rashid : les sacrifices des martyrs des Émirats arabes unis perdureront pendant des générations",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Des pirates somaliens s'emparent brièvement d'un cargo appartenant aux Émirats arabes unis dans le golfe d'Aden."
+     "text": "Mohammed ben Rashid : Les sacrifices des martyrs des Émirats arabes unis perdureront pendant des générations."
     }
    ],
-   "source": "AzerNews",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TVjhRcFBkdGpNMi0yWnBfSTJaZU04V2ZBRlBvbGJCcW5BTGZQdldXVmZ5b1pxMC1VTGU0czlLc1RONWt2eXZ3RUpBeGhjQjZnMmlxNg?oc=5",
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVpfRk5tckVmQi1OWF84OWxWT1RRSnlZdktUa0gyQ1p3cHdRNkxlZWdnLXpWQl9qUTZmbktxRnRlZExjTjVHMGc3cDZlNVM4c3F5ZWozRFhpRVA2NUNwMXFPbE1CdWk1T1FjS1EwX2pRZDl5SGFMNzdrSFpzVGxDeTlSVEhyN1A2UTB0aE5COER4bnhkWV92Tmh0Y0xYMmp6RG1OUGRYUXVRam9B0gG8AUFVX3lxTE84MHFCLWl3SnlraHhMRjdyUmc2M0xzLUFRbzR0ODdnbzZURVZTZFVDcXV5SDUxV043SHRTakRGWTRObHVqN2tXY2lkcDdKdHlYRlg1bDlVMC05bTRncGJaNUxZa0kyVmpxdmk1d1RVazVCZ0tpVlNUN3piakZQQlRGT2g5bU5nVVQtcGJHY0RaSWdSbGxNT2VsX3FtMHV1VWZQMUdPdE02cDlqWnR4VmJlb0pheFhncWgzZkRQ?oc=5",
    "type": null,
-   "time": "2026-11-29T15:38:00Z",
+   "time": "2026-11-29T20:04:03Z",
    "countries": [
-    "United Arab Emirates",
-    "Yemen"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "argentina-loses-bid-to-stop-falklands-oil-projec",
-   "country": "United Kingdom",
-   "label": "ROYAUME-UNI",
-   "lat": 52.5,
-   "lon": -1.5,
-   "flag": "🇬🇧",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "L'Argentine perd sa tentative d'arrêter le projet pétrolier des Malouines",
-   "summary": "Une coentreprise entre des sociétés britanniques et israéliennes est sur le point de commencer à explorer du pétrole et du gaz, mais l’Argentine a cherché à la bloquer dans le cadre de sa revendication de souveraineté.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L'Argentine perd sa tentative d'arrêter le projet pétrolier des Malouines."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qu'est-ce que cela signifie pour les prix ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Une coentreprise entre des sociétés britanniques et israéliennes est sur le point de commencer à explorer du pétrole et du gaz, mais l’Argentine a cherché à la bloquer dans le cadre de sa revendication de souveraineté."
-    }
-   ],
-   "source": "DW.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdXZzZ205STlqMXlPMkRDYjM0TGdNb3FTeDA5TkxLR29tQllQcmsyMUJfSm5NLTYwX09OeEdiaEZDT1RCT0psVWc2cGhsekVQeGZhQm9KVWxrTHBONnpWZENHVEFDaDF5ckZqX0NWNG9BOHpKdWV5Q0M4Z0N3VWxKMkdpUmRvZG1fcGtzWHpsRWozbVgySDRvZW85aXVBd2JJ0gGgAUFVX3lxTFB2eVF4V0RBOWRtV3VOTEd5WTVfVnE5MnZ6Ulp5NGd5UVVqV3VUQmlqcll4S09qdllETk5vdm5CSkNSeHVsWFhLNjRJMlZJTW1VUzJkNmJLLW9pb250SzJOZlZyYXlrbjBkSllUdk5HWGZmckhqWHJNWkx6Q0NNeDZTeHdJM1I1VkRaUk9jQjVTQVRadkVNa2tNN1NOX25IV3A?oc=5",
-   "type": null,
-   "time": "2026-11-29T06:28:44Z",
-   "countries": [
-    "United Kingdom",
-    "Israel"
-   ]
-  },
-  {
-   "id": "-they-re-panicking-iran-s-currency-hits-historic",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "« Ils paniquent » : la monnaie iranienne atteint un plus bas historique alors que le blocus américain aggrave la crise économique",
-   "summary": "« Ils paniquent » : la monnaie iranienne atteint un plus bas historique alors que le blocus américain aggrave la crise économique",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "« Ils paniquent » : la monnaie iranienne atteint un plus bas historique alors que le blocus américain aggrave la crise économique."
-    }
-   ],
-   "source": "Ynetnews",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HaG9xZndWVEJxYkdVenVzWTZBb0lCR3hWMENRRk4tQ1NKYnBqdmVXaU1QenZMeE1sbzB3N3BobFYtZEdRd3pCYmhGaUNDZHZCLWNTU2V3?oc=5",
-   "type": null,
-   "time": "2026-11-29T12:55:51Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "two-killed-in-bangladesh-violence-amid-tensions-",
-   "country": "Bangladesh",
-   "label": "BANGLADESH",
-   "lat": 23.7,
-   "lon": 90.4,
-   "flag": "🇧🇩",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Deux morts dans les violences au Bangladesh sur fond de tensions autour du plan de retour d'Hasina",
-   "summary": "Les partisans du Premier ministre déchu Sheikh Hasina s'affrontent avec des membres du parti au pouvoir, le BNP.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Deux morts dans les violences au Bangladesh sur fond de tensions autour du plan de retour d’Hasina."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qui est derrière tout ça ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Les partisans du Premier ministre déchu Sheikh Hasina s'affrontent avec des membres du parti au pouvoir, le BNP."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-29T12:16:59Z",
-   "countries": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "the-media-line-pakistan-bolsters-saudi-defenses-",
-   "country": "Yemen",
-   "label": "YÉMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "high",
-   "category": "Middle East",
-   "headline": "La ligne médiatique : le Pakistan renforce les défenses saoudiennes contre la menace des Houthis dans le cadre d'un pacte de défense commune",
-   "summary": "La ligne médiatique : le Pakistan renforce les défenses saoudiennes contre la menace des Houthis dans le cadre d'un pacte de défense commune",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La ligne médiatique : le Pakistan renforce les défenses saoudiennes contre la menace houthie dans le cadre d'un pacte de défense commune."
-    }
-   ],
-   "source": "SRN News",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzNVYUs2Z1VMd2dHMUdsbThKV3l4bEo5LVhhSEgtRjd2MDZIM244VEZId29WYTlhUEtPWG80b25wMERXZXJMbmVtcG9DbjIwSGVDZUV3YlNXdE1YbVJtMDdqWnZFS1pFcDFJb1dnVTNubWJVejNkQ1hLVE5oNXdJOUtPdWlqdXVla0twdzdWVW5kUk1xU1lsTUVpbzhsVXlFTmdOMC1QZFZkZldiUGJHV012dkk4dw?oc=5",
-   "type": null,
-   "time": "2026-11-29T16:06:00Z",
-   "countries": [
-    "Yemen",
-    "Pakistan",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "opec-set-to-keep-oil-output-unchanged-as-iran-wa",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "L'OPEP+ s'apprête à maintenir sa production pétrolière inchangée malgré la guerre en Iran et les divisions en matière de capacité persistent",
-   "summary": "L'OPEP+ s'apprête à maintenir sa production pétrolière inchangée malgré la guerre en Iran et les divisions en matière de capacité persistent",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L’OPEP+ s’apprête à maintenir sa production pétrolière inchangée alors que la guerre contre l’Iran persiste et que les divisions en matière de capacité persistent."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-   "type": null,
-   "time": "2026-11-29T14:58:11Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "russian-strikes-on-ukraine-kill-three-as-moscow-",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Les frappes russes sur l'Ukraine font trois morts alors que Moscou prétend s'emparer du village",
-   "summary": "Une femme a été tuée lorsque des bombes aériennes russes ont frappé le centre-ville de Zaporizhzhia, a déclaré le gouverneur local.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les frappes russes sur l'Ukraine font trois morts alors que Moscou prétend s'emparer du village."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Une femme a été tuée lorsque des bombes aériennes russes ont frappé le centre-ville de Zaporizhzhia, a déclaré le gouverneur local."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-29T10:50:38Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "canadian-fm-we-re-entering-this-new-world-in-a-p",
-   "country": "Canada",
-   "label": "CANADA",
-   "lat": 56.1,
-   "lon": -106.3,
-   "flag": "🇨🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Canadian FM : Nous entrons dans ce nouveau monde en position de force",
-   "summary": "Le ministre canadien des Finances affirme que son pays construit des ponts avec l'étranger, alors que la guerre commerciale américaine se prolonge",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Canadian FM : Nous entrons dans ce nouveau monde en position de force."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le ministre canadien des Finances affirme que son pays construit des ponts avec l'étranger, alors que la guerre commerciale américaine se prolonge"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-29T16:04:53Z",
-   "countries": [
-    "Canada",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "attacks-kill-at-least-6-in-ukraine-and-russia-as",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Des attaques font au moins six morts en Ukraine et en Russie alors que Moscou affirme avoir abattu plus de 1 000 drones.",
-   "summary": "Des attaques font au moins six morts en Ukraine et en Russie alors que Moscou affirme avoir abattu plus de 1 000 drones.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les attaques font au moins six morts en Ukraine et en Russie, Moscou affirmant avoir abattu plus de 1 000 drones."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5",
-   "type": null,
-   "time": "2026-11-29T16:02:00Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "saudi-flight-suspensions-extended-by-uae-and-ind",
+   "id": "saudi-led-coalition-strikes-houthi-targets-as-th",
    "country": "Saudi Arabia",
    "label": "ARABIE SAOUDITE",
    "lat": 24.7,
@@ -507,23 +343,191 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Les suspensions des vols saoudiens prolongées par les transporteurs des Émirats arabes unis et de l'Inde alors que les tensions à Ormuz et les frappes de missiles Houthis persistent - Avi-Go",
-   "summary": "Les suspensions des vols saoudiens prolongées par les transporteurs des Émirats arabes unis et de l'Inde alors que les tensions à Ormuz et les frappes de missiles Houthis persistent - Avi-Go",
+   "headline": "La coalition dirigée par l'Arabie saoudite frappe des cibles houthis alors que le groupe soutenu par l'Iran promet de frapper des ports clés",
+   "summary": "La coalition dirigée par l'Arabie saoudite frappe des cibles houthis alors que le groupe soutenu par l'Iran promet de frapper des ports clés",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Les suspensions des vols saoudiens sont prolongées par les transporteurs des Émirats arabes unis et de l'Inde alors que les tensions à Ormuz et les frappes de missiles Houthis persistent - Avi-Go."
+     "text": "La coalition dirigée par l'Arabie saoudite frappe des cibles Houthis alors que le groupe soutenu par l'Iran promet de frapper des ports clés."
     }
    ],
-   "source": "Avi-Go",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UQW0xTGQtaXJiUGpVaUwtNEg1TEM5M2xnOGduSU1qaGEtUG1fQzhqLVhXb0JuWFd4a19wODZxSVIycTNMVUh0N2ZyUVFIR3RBR2FEck9WcW9MVXJSYkNIQ3c2RkJWT0ZXUElIcGF6OWhOOU0?oc=5",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeE9ETXhlQk53OWQ4ZUw1MmN1V3A4TGdraDBQZHlPcEZlQVFVcm05dFhfZFJ2eTZTWnJTa3plcGRBYkdTSm52WDRWVko3NDNLVEI5SFZ0ZElCeS1iLWpWRkNWeVNRckhtTDRDZlBtMnM3UmNibmNNSzhvSkJ6dHR1eFRyd3LSAYoBQVVfeXFMT0ZRdW5hU0dRdHJsWHNaN1FkOWY2UnY5akR6dW1mWFlYaUllNGF6VVNLdzIwaXhrRE1KZXBFNWJCUUdfWTZfQ3NXbmtaVFloMm8zeDdval9GY2ZIM3JqMDM3M0F4S3dsZ1h2WWJfVzMwdGo0NWdmT1R4NXltTTZYdGp4U216TEtqSW13?oc=5",
    "type": null,
-   "time": "2026-11-29T10:34:53Z",
+   "time": "2026-11-29T13:36:33Z",
    "countries": [
     "Saudi Arabia",
-    "United Arab Emirates",
-    "India",
-    "Yemen"
+    "Yemen",
+    "Iran"
+   ]
+  },
+  {
+   "id": "uae-fuel-prices-out-today-will-petrol-drop-below",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Les prix du carburant aux Émirats arabes unis sont publiés aujourd'hui : l'essence tombera-t-elle en dessous de 4 Dh en décembre ?",
+   "summary": "Les prix du carburant aux Émirats arabes unis sont publiés aujourd'hui : l'essence tombera-t-elle en dessous de 4 Dh en décembre ?",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les prix du carburant aux Émirats arabes unis sont publiés aujourd'hui : l'essence tombera-t-elle en dessous de 4 Dh en décembre ?."
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNam9wNWZaQ3pQZUM0RTVfMEw2S2RBV25KTFU2UHp5T2dUcm5xODR4aF9WdlRvN25HRXY2RTFUM3VTcFQxcXRYNkNES1hvb3hnUjhvUFNFay1TVkhNQVBZRGZlU1hQMFJxdzNIaDMyUEQxaEZ3UkthdnZkY1hRN3lCQVhSdlYwOG1OOXVWbVBVcVEybDJ5azRkamRrU3FFdFVkaVZLTWN2SWgtbDJ5NXppcjl6NA?oc=5",
+   "type": null,
+   "time": "2026-11-29T20:01:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "how-iran-reportedly-turned-starlink-against-us-f",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "Comment l’Iran aurait retourné Starlink contre les forces américaines",
+   "summary": "Comment l’Iran aurait retourné Starlink contre les forces américaines",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Comment l’Iran aurait retourné Starlink contre les forces américaines."
+    }
+   ],
+   "source": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd2wwN1FmdXo3VHNmZ09DWU9DbXoyTTNFYW5qUkx1SThPX1BhcXZ1MlhFMjJ1NThSYW53QWt6M2IzQlNndW9HNGVGcWsyOU13b1dTRHJQU21SZ2NRYnVzX1g4X3VLdm5rRk9SUlFnbThfMW85MG1DNzJ4TmZiMTlpWGFfRzFVSVdHWkdDRnVCd3RWY09P?oc=5",
+   "type": null,
+   "time": "2026-11-29T21:00:00Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "eisenkot-calls-off-talks-to-form-israeli-governm",
+   "country": "Israel",
+   "label": "ISRAËL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Eisenkot annule les négociations pour former un gouvernement israélien avec Netanyahu après leur rencontre",
+   "summary": "Gadi Eisenkot, chef du parti israélien de centre-droit Yashar, a semblé minimiser les perspectives de formation d’un gouvernement d’unité avec le Premier ministre israélien Benjamin Netanyahu après que les deux hommes ont eu des entretiens de deux heures dimanche à Tel Aviv.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Eisenkot annule les négociations pour former un gouvernement israélien avec Netanyahu après leur rencontre."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Des victimes ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Gadi Eisenkot, chef du parti israélien de centre-droit Yashar, a semblé minimiser les perspectives de formation d’un gouvernement d’unité avec le Premier ministre israélien Benjamin Netanyahu après que les deux hommes ont eu des entretiens de deux heures dimanche à Tel Aviv."
+    }
+   ],
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjBHUnhRZzNHSU5IMmcxMWpmMktGU3lhSXVpLVhNRDdYc21mS2VlUjdRU1JhTmdMYk1EMEZqNTBZV2ExOVJqYXM1YzdPWTBkLUk1LTBvVFRUMTRsT0gyRzltNmFOcFJCR2MyYkVyQzNYeHBOeDZEZ0haenNnWnBoSDJLaFljZkZ1OGo1cTZzYVVuWmxXX3RfRmhIb2I1VEFfQndOZW12RzhTUjlldHNDS080Wlo?oc=5",
+   "type": null,
+   "time": "2026-11-29T20:27:43Z",
+   "countries": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "japan-v-new-zealand-hsbc-svns-dubai-2026-women-s",
+   "country": "Japan",
+   "label": "JAPON",
+   "lat": 36.2,
+   "lon": 138.3,
+   "flag": "🇯🇵",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "Japon contre Nouvelle-Zélande | HSBC SVNS Dubaï 2026 | Faits saillants du match féminin",
+   "summary": "Japon contre Nouvelle-Zélande | HSBC SVNS Dubaï 2026 | Faits saillants du match féminin",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Japon contre Nouvelle-Zélande | HSBC SVNS Dubaï 2026 | Faits saillants du match féminin."
+    }
+   ],
+   "source": "HSBC SVNS Series",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPckhLejNVdjVLUjZ3RUNBWkhNZEpSbzBleFQxUG9fQ3FNaWlZMTZCWjlwM3M4M1JUVzV0cXdGeC1OVkFzaDRjRnNiRjZlVTFCNTVFakIxTGVLQmtycEdfU3NTQmJadWRtNFBId0pSXzFuNDlkRTJoMVRRaldpVUpsZUM3V19BU3JHOW1GREsxMWV5YkpOaVdZamRrVjFrYXdDMG5Zcg?oc=5",
+   "type": null,
+   "time": "2026-11-29T16:05:54Z",
+   "countries": [
+    "Japan",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iran-says-third-oil-tanker-caught-fire-after-hit",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "L'Iran affirme qu'un troisième pétrolier a pris feu après avoir heurté un mien dans le détroit d'Ormuz",
+   "summary": "L'Iran affirme qu'un troisième pétrolier a pris feu après avoir heurté un mien dans le détroit d'Ormuz",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Iran affirme qu'un troisième pétrolier a pris feu après avoir heurté un mien dans le détroit d'Ormuz."
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3pja2ZfSVVpTnowWXdXSjNFc0J6Y1JsRUxOT0R1TWNsNHBPTEV6RGpoLUNLTDc4U2lkdVpvMmZWbFcxTHBVR2otaUJBdVRUV2h5LUtmY2tXTWotZXpnZHVmOXV6ckhjZm1OWWIxTlFNWTNrNE1OcmFjbmUxbHpHRzNQcjdRYk5xdFNVUTNLdFY2OWhuLTdjQXJKLXE3VEZESkdaYVp2a2VyS0tQVTV3bTlBR3RoNjA5czZhRzhtRQ?oc=5",
+   "type": null,
+   "time": "2026-11-29T21:18:44Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "war-of-words-israel-s-jewish-terrorism-debate",
+   "country": "Israel",
+   "label": "ISRAËL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Guerre des mots : le débat israélien sur le « terrorisme juif »",
+   "summary": "Alors que Gaza disparaît des gros titres, la violence en Cisjordanie augmente – et les médias israéliens se débattent avec l’idée de « terrorisme juif ».",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Guerre des mots : le débat israélien sur le « terrorisme juif »."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Que savons-nous jusqu’à présent ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Alors que Gaza disparaît des gros titres, la violence en Cisjordanie augmente – et les médias israéliens se débattent avec l’idée de « terrorisme juif »."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+   "type": null,
+   "time": "2026-11-29T19:30:23Z",
+   "countries": [
+    "Israel",
+    "Palestine"
    ]
   }
  ]
