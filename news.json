@@ -1,32 +1,40 @@
 {
- "updated": "2026-11-30T04:17:49.379514Z",
+ "updated": "2026-11-30T16:15:50.501200Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "pakistan-confirms-saudi-arabia-troop-deployment-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "pakistan-sends-troops-to-saudi-arabia-to-help-de",
+   "country": "Yemen",
+   "label": "YEMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
    "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Pakistan confirms Saudi Arabia troop deployment amid ongoing Houthi attacks",
-   "summary": "Pakistan confirms Saudi Arabia troop deployment amid ongoing Houthi attacks",
+   "category": "Middle East",
+   "headline": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+   "summary": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan confirms Saudi Arabia troop deployment amid ongoing Houthi attacks."
+     "text": "Pakistan sends troops to Saudi Arabia to help defend against Houthis."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis."
     }
    ],
-   "source": "DW.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0dMUnozNl9TcW9iUTFBRGZhQ3dJcXZlMjBKMTZUcFc0N3dFWUFVUExoSUlYMjdfOTNUaHNmM0tIU0tPTmFtZUdRa1Vac1o5dmxDal9oZmxpeFMyWm84RGNkM2VFc1plNDdlelFuQWlxUHFTSE5wdUtjTjZVWi10UVlISncycUhJbXoxd1dVNkNmWHlRejlqLTRSNm1NQXg20gGgAUFVX3lxTFBLS2c4dTVFTUJ0M1pydFVPVTlXUkNhX28zVWs2SWZCdmRxUzhCOThGaFRSUGxBcVNQX09GbS1FSEk3MXFxZmctazRSWFFsSHhUV09LUWlxSS16dlgzbGtiaFBYU1JqVmtXWE42cHFHU013b1M1SVFETnFHa1Q2YmpjWDVPREt0ckFXOG00eWlSWm5CZlk5NFZUSVJYbnBSM0k?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
    "type": null,
-   "time": "2026-11-29T20:22:16Z",
+   "time": "2026-11-30T09:43:01Z",
    "countries": [
+    "Yemen",
     "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
+    "Saudi Arabia"
    ]
   },
   {
@@ -57,75 +65,14 @@
    "source": "bbc.co.uk",
    "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-11-30T03:37:32Z",
+   "time": "2026-11-30T09:53:36Z",
    "countries": [
     "North Korea",
     "China"
    ]
   },
   {
-   "id": "pakistan-sends-troops-to-saudi-arabia-for-defens",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-   "summary": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis."
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDBaN2djS0tOSjVORktKbFZVMm12TkRzNFNmOEdWR0NQdjZ2UXdfOHFaOGdkLUhiQmxoUzkza2dzR1dUbVVoNHgxUXlJQ0FCVVM3MjVDTEV2TkJrNkNFUHZ2NVVrblA0Y002eXVrajdRZjYwd1B3SklwTGdULXFMSmFRVXF0cGpYWXozTkVVaVgza0pTWVZ1U1JjTlQ?oc=5",
-   "type": null,
-   "time": "2026-11-29T12:02:03Z",
-   "countries": [
-    "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "-patently-false-spacex-denies-claims-that-iran-u",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-   "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-29T21:14:23Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "bangladesh-and-pakistan-sign-five-year-governmen",
+   "id": "pakistan-s-first-astronaut-in-orbit-returns-to-e",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -133,194 +80,95 @@
    "flag": "🇵🇰",
    "severity": "info",
    "category": "Pakistan",
-   "headline": "Bangladesh and Pakistan Sign Five-Year Government-to-Government Deal for Essential Commodities",
-   "summary": "Bangladesh and Pakistan Sign Five-Year Government-to-Government Deal for Essential Commodities",
+   "headline": "Pakistan’s first astronaut in orbit returns to Earth",
+   "summary": "Pakistan’s Zeeshan Ali has returned to Earth after a historic five-day mission aboard China’s Tiangong space station.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Bangladesh and Pakistan Sign Five-Year Government-to-Government Deal for Essential Commodities."
-    }
-   ],
-   "source": "NewsCord",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcU9uQ2lVdHZEak1jODdIekQtWU0xQzR5X2tzeF9ZM3dHamczRm5YZnZvTjJZRGp4SExSWTZYR19RZEs0ZlpDenAzaElfekFCWjYyc09VWjdFZGFORm5jQWd2amJ2ck1NSTItUGwxcmNkNk1GS19YV2JIR00tUUR4b0xOWjVfVENVb0tkYmZ2NWNfRXI5OGptbDRCc3VMQ1dfUng0RGFFR21TeWo0czBrXzJLWUgzb1VXTVJUemN0cWgyc2stbExQekVRY2pFZzFrVk85WHF1NzBBb0QxLU44SWl1bENqdFVNRFE?oc=5",
-   "type": null,
-   "time": "2026-11-29T17:36:09Z",
-   "countries": [
-    "Pakistan",
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "yemen-war-can-end-tomorrow-if-houthis-come-to-th",
-   "country": "Yemen",
-   "label": "YEMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-   "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
-   "type": null,
-   "time": "2026-11-29T19:00:29Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "sailgp-artemis-racing-wins-2million-grand-final-",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "SailGP: Artemis Racing wins $2million Grand Final in Abu Dhabi - Sail-World.com",
-   "summary": "SailGP: Artemis Racing wins $2million Grand Final in Abu Dhabi - Sail-World.com",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "SailGP: Artemis Racing wins $2million Grand Final in Abu Dhabi - Sail-World.com."
-    }
-   ],
-   "source": "Sail-World.com",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0NGRmZ2Yk0wZnV1RXJBclVjcW44dVJfR09NTlU4NlRzYnRLYjI5Nm1CWHZWUDhJUnJHOEdMVlFyWHBHZXo0dE45bGlnNXBFYzZsVnlzb3NSN3NEbkFOMm9xc2ZJY3ljZno1UjhZV3ItSUdyU2lWZThoNEFOS2Y4Z1JoYnlXWkxvMk1J?oc=5",
-   "type": null,
-   "time": "2026-11-30T00:11:00Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "houthis-say-they-targeted-saudi-gas-facilities-a",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Houthis say they targeted Saudi gas facilities and port of Jeddah."
+     "text": "Pakistan’s first astronaut in orbit returns to Earth."
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "Okay, what else?"
     },
     {
      "role": "ANALYST",
-     "text": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis."
+     "text": "Pakistan’s Zeeshan Ali has returned to Earth after a historic five-day mission aboard China’s Tiangong space station."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistans-first-astronaut-in-orbit-returns-to-earth?traffic_source=rss",
    "type": null,
-   "time": "2026-11-29T21:25:49Z",
+   "time": "2026-11-30T11:44:33Z",
    "countries": [
+    "Pakistan",
+    "China"
+   ]
+  },
+  {
+   "id": "pakistan-to-send-troops-to-saudi-arabia-as-riyad",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks",
+   "summary": "Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks."
+    }
+   ],
+   "source": "Breaking Defense",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNW5Kd2pfcGlUdWJNRlNNdU01cS1lSnpCOHNJOEc5NlhBMHV1Mm5vMmJGOHE2cDdrOWJKOVRWVU5BcVViZGx6OUxON1NzYWc0c3VRMGs3cGlvRGNYYUw5ZDBDc1laU05qNnVWRkJIeEZKQW9wZDItWHNWX0ZpejBOcmdMdDgzTEMzaDhfbl9ia0F6Ukl0dG5sNDFwdGQxTTVBYVlBTzlrOVBreVpkZ3dj?oc=5",
+   "type": null,
+   "time": "2026-11-30T16:07:17Z",
+   "countries": [
+    "Pakistan",
     "Saudi Arabia",
     "Yemen"
    ]
   },
   {
-   "id": "uae-eases-rules-for-financial-free-zones-to-do-b",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "UAE eases rules for financial free zones to do business on mainland",
-   "summary": "UAE eases rules for financial free zones to do business on mainland",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE eases rules for financial free zones to do business on mainland."
-    }
-   ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb20yMHNiaVN3dmU1MW96RHJtaVFjaDR2eF9yMGpFcDhCNmJ4dDhtNFhnZmRXc2p4TUR3YVdPelVEZU1KLTRQMVRZTG9wdEZocGZTN2VtVUxMbW8yRFlUWXhhSkZabDc5eTZaUkgtV1NkTjZLTUQxeEV4MlR3bzdMMVVyY0R2ZnRCU3AwVFd1R2Jtbi14UnozMC1sNWczV1AxOG55R1JmcS1ZYVA5MmZLX3ZFQ3owenYxS3BkaFZaTWNYVHk3X3hz?oc=5",
-   "type": null,
-   "time": "2026-11-29T13:48:44Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "opec-delays-2027-oil-quota-decision-amid-iran-wa",
+   "id": "iran-threatens-to-inflict-greatest-economic-cris",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "OPEC+ delays 2027 oil quota decision amid Iran war",
-   "summary": "OPEC+ delays 2027 oil quota decision amid Iran war",
+   "category": "Tech",
+   "headline": "Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war",
+   "summary": "A MEASURED approach seems to be a tall order for today’s India.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "OPEC+ delays 2027 oil quota decision amid Iran war."
-    }
-   ],
-   "source": "Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJTmVwd1RRdjVTYWhyTmpRVElGalVfbmVyc3JHSDdSQ0dGVUpTMUg0MExEVUlQM19NOEJtbVIxUnZjUTdOclVfcnB6UUZuOVJrOEE?oc=5",
-   "type": null,
-   "time": "2026-11-30T01:52:15Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-s-two-day-proposal-to-open-strait-of-hormuz",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-   "summary": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says."
+     "text": "Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war."
     },
     {
      "role": "COMMANDER",
-     "text": "Who is behind it?"
+     "text": "Any casualties?"
     },
     {
      "role": "ANALYST",
-     "text": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US."
+     "text": "A MEASURED approach seems to be a tall order for today’s India."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-30T03:57:40Z",
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
+   "type": "LIVE",
+   "time": "2026-11-30T15:53:00Z",
    "countries": [
     "Iran",
-    "United States of America"
+    "United States of America",
+    "India"
    ]
   },
   {
-   "id": "us-forces-strike-iran-drone-trying-to-lay-sea-mi",
+   "id": "us-destroys-iranian-unmanned-vessel-attempting-t",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
@@ -328,98 +176,175 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "US forces strike Iran drone trying to lay sea mines in Strait of Hormuz",
-   "summary": "US forces strike Iran drone trying to lay sea mines in Strait of Hormuz",
+   "headline": "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
+   "summary": "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "US forces strike Iran drone trying to lay sea mines in Strait of Hormuz."
+     "text": "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says."
     }
    ],
-   "source": "NewsNation",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQzZid2lPRndpek5qWk9DSU9uUWgyRm14aWk5eVBLUVVTZGlickdYazZpS3FrVXMyWjdIdGRVMHJFa2RVU1kyaFg3UHBaTWdhSzM2SXI4a0RvNkszMnpfdGlXLVd1ZDMtX1QzM3dBOElSTk1NMTNZQUIwWDc1RU9tNlhCbUV4QdIBiwFBVV95cUxPTUN6dEE2eUlsUGZqMEsySGpNTnl5aUpiQ1J4TVZUSEFvTTRhUXZ1S21hc2ExNHlGQTZRUjZtSzhlVjRSTjk1VGNHQTg4V3dodzJTYXV6YlBENjIwLTNDZUJGY0dWMU82d2xTQjNMaGJTdzFRLV9udGNERVFtYnV6LWVzOGhLN0RTdmYw?oc=5",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BbnhRSXNKbVlfUzVvUTh5RmQzSzlyUEpoRC1keS1OME52cmtZSTJ0OGktSnZmZ1c0UWxBd01IWnAxRzZ5N182X242NHVXSTEwMlIzSFJ0dTd1UHBTRHZmblRTSWJlMTc3OUE?oc=5",
    "type": null,
-   "time": "2026-11-30T03:00:51Z",
+   "time": "2026-11-30T06:02:23Z",
    "countries": [
     "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "questions-remain-as-people-s-party-claims-victor",
-   "country": "Spain",
-   "label": "SPAIN",
-   "lat": 40.5,
-   "lon": -3.7,
-   "flag": "🇪🇸",
-   "severity": "watch",
-   "category": "World",
-   "headline": "Questions remain as People's Party claims victory in Spain's election",
-   "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+   "id": "japan-and-the-uae-agreed-to-triple-adnoc-s-crude",
+   "country": "Japan",
+   "label": "JAPAN",
+   "lat": 36.2,
+   "lon": 138.3,
+   "flag": "🇯🇵",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Japan and the UAE agreed to triple ADNOC's crude oil storage capacity in Japan",
+   "summary": "Japan and the UAE agreed to triple ADNOC's crude oil storage capacity in Japan",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Questions remain as People's Party claims victory in Spain's election."
+     "text": "Japan and the UAE agreed to triple ADNOC's crude oil storage capacity in Japan."
+    }
+   ],
+   "source": "Quartz",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16UmM5YTl2UjNNMlFJWDVXYWdNQ212U3lpUlRweGRzUUV6OUZrUklqVkxmVzhQYXhHcUJXazRHaUtKWnV6VFIwcFpYelZEX3U1SFhldXo3RlJ6cWFrakNNeVBjMW5UREw5RHRnNzRVdldSODZz?oc=5",
+   "type": null,
+   "time": "2026-11-30T13:58:54Z",
+   "countries": [
+    "Japan",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "pm-shehbaz-arrives-in-russia-on-4-day-official-v",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "PM Shehbaz arrives in Russia on 4-day official visit, scheduled to meet Putin",
+   "summary": "Prime Minister Shehbaz Sharif arrived in Russia on Monday for a four-day official visit, with a meeting with President Vladimir Putin scheduled in Moscow. Russian news agency Sputnik said that the premier had arrived in Moscow.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "PM Shehbaz arrives in Russia on 4-day official visit, scheduled to meet Putin."
     },
     {
      "role": "COMMANDER",
-     "text": "What's the impact?"
+     "text": "Why the move?"
     },
     {
      "role": "ANALYST",
-     "text": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition."
+     "text": "Prime Minister Shehbaz Sharif arrived in Russia on Monday for a four-day official visit, with a meeting with President Vladimir Putin scheduled in Moscow. Russian news agency Sputnik said that the premier had arrived in Moscow."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-   "type": "VIDEO",
-   "time": "2026-11-30T02:40:09Z",
-   "countries": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "houthis-claim-5-strikes-on-saudi-arabia-offer-ce",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Houthis Claim 5 Strikes on Saudi Arabia, Offer Ceasefire Terms via Oman",
-   "summary": "Houthis Claim 5 Strikes on Saudi Arabia, Offer Ceasefire Terms via Oman",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Houthis Claim 5 Strikes on Saudi Arabia, Offer Ceasefire Terms via Oman."
-    }
-   ],
-   "source": "https://houseofsaud.com/",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rMWUwenZjRm9TalpwZDJtMmFQdFFTZmVwV2d1azhJQkc2ZUZUSkV6c2tkSWY4M3BUR3NrYWphMWpXajVyS3BkZ25jZU93SjBNRGJuWXRFMUNLc19CdjVqdXY0dDZLNXdoZzdTOE9HMA?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2048113/pm-shehbaz-arrives-in-russia-on-4-day-official-visit-scheduled-to-meet-putin",
    "type": null,
-   "time": "2026-11-30T01:44:20Z",
+   "time": "2026-11-30T16:13:01Z",
    "countries": [
-    "Saudi Arabia",
-    "Yemen",
-    "Oman"
+    "Russia"
    ]
   },
   {
-   "id": "no-dynasty-is-above-justice",
-   "country": "Bangladesh",
-   "label": "BANGLADESH",
-   "lat": 23.7,
-   "lon": 90.4,
-   "flag": "🇧🇩",
+   "id": "trump-to-axios-israel-shouldn-t-attack-iran-befo",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Sports",
-   "headline": "No dynasty is above justice",
-   "summary": "THE question is not whether Bangladesh can afford to hold Sheikh Hasina accountable. It is whether the country can afford another settlement that places the powerful beyond the reach of justice.",
+   "category": "World",
+   "headline": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
+   "summary": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "No dynasty is above justice."
+     "text": "Trump to Axios: Israel shouldn't attack Iran before new government is formed."
+    }
+   ],
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGlpT3ZzTGZ6T0JXd284aElCdkNFb0RzaVBwRUhmZWV0R1M1NWRJdWV0aGtjOGViMjlScnhzU1ZjYW1KRURSVmRSbWRZVGUyeHQ0ekFoaTZ6NEo5RGpjX1pCc0lDRmpPU3RNTm15NzJnbTUwYWM2OFhPSXluMnVuMEV3?oc=5",
+   "type": null,
+   "time": "2026-11-30T15:15:47Z",
+   "countries": [
+    "United States of America",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "pakistan-asks-netflix-to-bar-indian-content-in-r",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Pakistan Asks Netflix to Bar Indian Content in Retaliatory Move",
+   "summary": "Pakistan Asks Netflix to Bar Indian Content in Retaliatory Move",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan Asks Netflix to Bar Indian Content in Retaliatory Move."
+    }
+   ],
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkVlN0dyY1M3aGN1MkJUM1Z4SFFLUnphTXNpMlEzbzhnVkhvRHZHYmQwOUJhMHgtZ0xsUnJLbF9YakFaN0VCUFFsUFJuaC1iRWFNWWZyTEJiT0F6TF9IYlJpY2lmWVJCSXlCNEFINU9Sdy1nc0hqbjZMNlZIRGxmR3VyZjh4WmZQZnUwYUhPbHlqaUFfdnhjQnhjTEtUTGYxVW5BcFFka3A4N2RtMzNrRXlZYUQ?oc=5",
+   "type": null,
+   "time": "2026-11-30T14:46:16Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "uae-delays-plans-to-charge-businesses-fees-for-p",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "UAE delays plans to charge businesses fees for playing copyrighted music",
+   "summary": "UAE delays plans to charge businesses fees for playing copyrighted music",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE delays plans to charge businesses fees for playing copyrighted music."
+    }
+   ],
+   "source": "The National",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ29CbVRqQ0JxNTNNb3JYOUJoZHdkZFVHQW5jdjZxS2ozeEZTdFhjbG03bG1NeFQ2cnpmRlY1ejZVQlpIamI2eURtSEZMSHRSdGlNaUdVYlowLWJ2X3JFVExXd0ZzWHNRenY5R0JiXzJpVEl2NmI3bVlod2RoRmRZdUZZbnlicVBUVmN0S2QtcjVhbDFvU0M4SlRGQmdaZHNBYlV2Tk5LUTJGY3pNaWIxR3p3LXBOSGRJQ3RnRkVrRkE0LXc?oc=5",
+   "type": null,
+   "time": "2026-11-30T13:28:32Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "hippo-kills-tourist-as-she-walked-back-to-lodge-",
+   "country": "South Africa",
+   "label": "SOUTH AFRICA",
+   "lat": -30.6,
+   "lon": 22.9,
+   "flag": "🇿🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Hippo kills tourist as she walked back to lodge with husband in South Africa",
+   "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Hippo kills tourist as she walked back to lodge with husband in South Africa."
     },
     {
      "role": "COMMANDER",
@@ -427,45 +352,174 @@
     },
     {
      "role": "ANALYST",
-     "text": "THE question is not whether Bangladesh can afford to hold Sheikh Hasina accountable. It is whether the country can afford another settlement that places the powerful beyond the reach of justice."
+     "text": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2048052/no-dynasty-is-above-justice",
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGlUZHFaT2JFY3BldUJjWEY3OEhDTC1WRExpMnZZQjVGcVVzRkFKQ010amk5NmZqTE9hcFoyNDVJa0xIN2w0a2w2XzNyZTZLR1VUb1B4ZWJHSS1hOHBmckZUWDdFMUNTN3NKb09jNFI3eC1mdGo0WmJXOHRMS0l3dWtmZnB4WTctclE3M1NpZFBPOXpHdkZWcFlB?oc=5",
    "type": null,
-   "time": "2026-11-30T01:15:10Z",
+   "time": "2026-11-30T15:43:38Z",
    "countries": [
-    "Bangladesh"
+    "South Africa"
    ]
   },
   {
-   "id": "japan-v-new-zealand-hsbc-svns-dubai-2026-women-s",
-   "country": "Japan",
-   "label": "JAPAN",
-   "lat": 36.2,
-   "lon": 138.3,
-   "flag": "🇯🇵",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "Japan v New Zealand | HSBC SVNS Dubai 2026 | Women's Match Highlights",
-   "summary": "Japan v New Zealand | HSBC SVNS Dubai 2026 | Women's Match Highlights",
+   "id": "is-iran-carrying-out-double-tap-attacks-on-ships",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+   "summary": "Experts say repeated strikes are part of Iran's strategy to maximise damage and deter ships from transiting the strait.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Japan v New Zealand | HSBC SVNS Dubai 2026 | Women's Match Highlights."
+     "text": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Experts say repeated strikes are part of Iran's strategy to maximise damage and deter ships from transiting the strait."
     }
    ],
-   "source": "HSBC SVNS Series",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPckhLejNVdjVLUjZ3RUNBWkhNZEpSbzBleFQxUG9fQ3FNaWlZMTZCWjlwM3M4M1JUVzV0cXdGeC1OVkFzaDRjRnNiRjZlVTFCNTVFakIxTGVLQmtycEdfU3NTQmJadWRtNFBId0pSXzFuNDlkRTJoMVRRaldpVUpsZUM3V19BU3JHOW1GREsxMWV5YkpOaVdZamRrVjFrYXdDMG5Zcg?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
    "type": null,
-   "time": "2026-11-29T16:05:54Z",
+   "time": "2026-11-30T10:53:11Z",
    "countries": [
-    "Japan",
-    "United Arab Emirates"
+    "Iran"
    ]
   },
   {
-   "id": "uae-fuel-prices-out-today-will-petrol-drop-below",
+   "id": "houthis-say-peace-proposal-sent-to-oman-for-medi",
+   "country": "Yemen",
+   "label": "YEMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+   "summary": "The proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Give me the details."
+    },
+    {
+     "role": "ANALYST",
+     "text": "The proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
+   "type": null,
+   "time": "2026-11-30T11:07:01Z",
+   "countries": [
+    "Yemen",
+    "Oman",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "are-yemen-s-warring-parties-any-closer-to-peace-",
+   "country": "Yemen",
+   "label": "YEMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+   "summary": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Are Yemen’s warring parties any closer to peace as they trade attacks?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+   "type": null,
+   "time": "2026-11-30T15:20:40Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "u-s-forces-destroy-irgc-sea-drone-to-disrupt-min",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+   "summary": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz."
+    }
+   ],
+   "source": "U.S. Central Command (.mil)",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc2JSdVZhVXUwOXNzckV2THdLeEd5UjJvUHlxVTM1a3R4RWRGSFJIN0hQMmFkdHY0ZU5jY1NTVDM3SHNFeDQyZGVldUliNkRJUDhDb1pOblhPQlEteFFqZnRCSFFTZVV4bUNQZEVpMHFXaGJRM0Y3ZVY2SnoxankxbVVpMFZmejEtTWUwckFPbUdIZlJFeXZCZlE0OFNUWEZITGl6emhUM1M5ZlBaRHdqMG9xbW9uYlZpdXFGYnhMV3NWckpvSlFwUGd2SkpvT0FYSEc5b1M1WWRnZw?oc=5",
+   "type": null,
+   "time": "2026-11-30T02:28:37Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "did-uae-drones-operating-from-the-same-base-as-u",
+   "country": "Somalia",
+   "label": "SOMALIA",
+   "lat": 5.2,
+   "lon": 46.2,
+   "flag": "🇸🇴",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Did UAE drones operating from the same base as US forces strike civilians in Somalia?",
+   "summary": "Did UAE drones operating from the same base as US forces strike civilians in Somalia?",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Did UAE drones operating from the same base as US forces strike civilians in Somalia?."
+    }
+   ],
+   "source": "TodayPress.tv",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM08zODhvQllzcGZNV0Fyd0I2UzhBdF96NUV1YUh1cVQxSm05ckk4eThjNGNzWmg1bnZGcjVYUkhqcTAxX1p6WXQwVFZmVUE0NEhzdmFpTm1uY3B5NkJlRm5NR0NTcjk5aVNKalBQVms4OGpuOVZvNXNfM2xlNllSQzFXUGZLSmNGeDFzdHZjYi1iZUEzODlCekNfWTdTRzNaaWZPTk5QZUxKczFZZWl4Zkl5RFhFUQ?oc=5",
+   "type": null,
+   "time": "2026-11-30T14:17:39Z",
+   "countries": [
+    "Somalia",
+    "United Arab Emirates",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "uae-agrees-to-help-japan-replenish-its-depleted-",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
@@ -473,53 +527,21 @@
    "flag": "🇦🇪",
    "severity": "markets",
    "category": "Markets",
-   "headline": "UAE fuel prices out today: Will petrol drop below Dh4 in December?",
-   "summary": "UAE fuel prices out today: Will petrol drop below Dh4 in December?",
+   "headline": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
+   "summary": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "UAE fuel prices out today: Will petrol drop below Dh4 in December?."
+     "text": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles."
     }
    ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNam9wNWZaQ3pQZUM0RTVfMEw2S2RBV25KTFU2UHp5T2dUcm5xODR4aF9WdlRvN25HRXY2RTFUM3VTcFQxcXRYNkNES1hvb3hnUjhvUFNFay1TVkhNQVBZRGZlU1hQMFJxdzNIaDMyUEQxaEZ3UkthdnZkY1hRN3lCQVhSdlYwOG1OOXVWbVBVcVEybDJ5azRkamRrU3FFdFVkaVZLTWN2SWgtbDJ5NXppcjl6NA?oc=5",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjJmUGR5MG1HMWVIUU9CWXdZU216RXVERnlQZ3hwSEVmbzZnQWY5R2phNHJRaEtxdVBVV0hrWVhoMlN6LU0yem9RZGhQbmtRd3ItXzJtNDZZeXEydnpNRjQxY09kX1BhbmIyNEdRRGxPYm9BX0VHYmpDa0oyLUxLeS1VbUNNVVJSYkh2a0JwNzFNRkFaNERXVnByeTNmSU5mSDZyc2Y3M1k4dkRTcGVoZUJISWNsQQ?oc=5",
    "type": null,
-   "time": "2026-11-29T20:01:00Z",
+   "time": "2026-11-30T10:15:10Z",
    "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "indonesians-demand-justice-after-teen-dies-in-al",
-   "country": "Indonesia",
-   "label": "INDONESIA",
-   "lat": -0.8,
-   "lon": 113.9,
-   "flag": "🇮🇩",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Indonesians demand justice after teen dies in alleged bullying attack",
-   "summary": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Indonesians demand justice after teen dies in alleged bullying attack."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-30T03:56:57Z",
-   "countries": [
-    "Indonesia"
+    "United Arab Emirates",
+    "Japan"
    ]
   }
  ]
