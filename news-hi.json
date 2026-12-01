@@ -1,45 +1,10 @@
 {
- "updated": "2026-11-30T16:15:50.501200Z",
+ "updated": "2026-12-01T07:03:55.832234Z",
  "generator": "rss",
  "lang": "hi",
  "stories": [
   {
-   "id": "pakistan-sends-troops-to-saudi-arabia-to-help-de",
-   "country": "Yemen",
-   "label": "यमन",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "पाकिस्तान ने हौथियों से बचाव में मदद के लिए सऊदी अरब में सेना भेजी",
-   "summary": "पाकिस्तान की सेना का कहना है कि वह सऊदी अरब का समर्थन करने के लिए सेना भेज रही है क्योंकि उस पर यमन के हौथिस द्वारा हमला जारी है।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पाकिस्तान ने हौथियों से बचाव में मदद के लिए सऊदी अरब में सेना भेजी।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "कोई हताहत?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "पाकिस्तान की सेना का कहना है कि वह सऊदी अरब का समर्थन करने के लिए सेना भेज रही है क्योंकि उस पर यमन के हौथिस द्वारा हमला जारी है।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-30T09:43:01Z",
-   "countries": [
-    "Yemen",
-    "Pakistan",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "kim-jong-un-to-visit-china-says-state-media",
+   "id": "north-korea-s-kim-jong-un-heads-to-china-for-fir",
    "country": "North Korea",
    "label": "उत्तर कोरिया",
    "lat": 40.0,
@@ -47,46 +12,12 @@
    "flag": "🇰🇵",
    "severity": "info",
    "category": "World",
-   "headline": "किम जोंग उन चीन का दौरा करेंगे, सरकारी मीडिया का कहना है",
-   "summary": "जून में शी की प्योंगयांग यात्रा के बाद यह यात्रा इस साल शी के साथ किम की दूसरी मुलाकात होगी।",
+   "headline": "उत्तर कोरिया के किम जोंग उन पहली राजकीय यात्रा के लिए चीन रवाना",
+   "summary": "चीन संवाददाता लॉरा बिकर किम की चीन यात्रा पर नज़र डाल रही हैं और यह भी देख रही हैं कि इसका अमेरिका-उत्तर कोरियाई संबंधों पर क्या असर हो सकता है।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "किम जोंग उन चीन का दौरा करेंगे, सरकारी मीडिया का कहना है।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "समझा। जारी रखें।"
-    },
-    {
-     "role": "ANALYST",
-     "text": "जून में शी की प्योंगयांग यात्रा के बाद यह यात्रा इस साल शी के साथ किम की दूसरी मुलाकात होगी।"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-11-30T09:53:36Z",
-   "countries": [
-    "North Korea",
-    "China"
-   ]
-  },
-  {
-   "id": "pakistan-s-first-astronaut-in-orbit-returns-to-e",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "कक्षा में गए पाकिस्तान के पहले अंतरिक्ष यात्री पृथ्वी पर लौटे",
-   "summary": "पाकिस्तान के जीशान अली चीन के तियांगोंग अंतरिक्ष स्टेशन से ऐतिहासिक पांच दिवसीय मिशन के बाद पृथ्वी पर लौट आए हैं।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "कक्षा में गए पाकिस्तान के पहले अंतरिक्ष यात्री पृथ्वी पर लौटे।"
+     "text": "उत्तर कोरिया के किम जोंग उन पहली राजकीय यात्रा के लिए चीन रवाना।"
     },
     {
      "role": "COMMANDER",
@@ -94,163 +25,430 @@
     },
     {
      "role": "ANALYST",
-     "text": "पाकिस्तान के जीशान अली चीन के तियांगोंग अंतरिक्ष स्टेशन से ऐतिहासिक पांच दिवसीय मिशन के बाद पृथ्वी पर लौट आए हैं।"
+     "text": "चीन संवाददाता लॉरा बिकर किम की चीन यात्रा पर नज़र डाल रही हैं और यह भी देख रही हैं कि इसका अमेरिका-उत्तर कोरियाई संबंधों पर क्या असर हो सकता है।"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistans-first-astronaut-in-orbit-returns-to-earth?traffic_source=rss",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
    "type": null,
-   "time": "2026-11-30T11:44:33Z",
+   "time": "2026-12-01T01:47:24Z",
+   "countries": [
+    "North Korea",
+    "China",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-to-send-troops-to-saudi-arabia-as-riyad",
+   "country": "Yemen",
+   "label": "यमन",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "रियाद द्वारा हौथी हमलों को रोकने के लिए पाकिस्तान सऊदी अरब में सेना भेजेगा",
+   "summary": "रियाद द्वारा हौथी हमलों को रोकने के लिए पाकिस्तान सऊदी अरब में सेना भेजेगा",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "रियाद द्वारा हौथी हमलों को रोकने के लिए पाकिस्तान सऊदी अरब में सेना भेजेगा।"
+    }
+   ],
+   "source": "Breaking Defense",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNW5Kd2pfcGlUdWJNRlNNdU01cS1lSnpCOHNJOEc5NlhBMHV1Mm5vMmJGOHE2cDdrOWJKOVRWVU5BcVViZGx6OUxON1NzYWc0c3VRMGs3cGlvRGNYYUw5ZDBDc1laU05qNnVWRkJIeEZKQW9wZDItWHNWX0ZpejBOcmdMdDgzTEMzaDhfbl9ia0F6Ukl0dG5sNDFwdGQxTTVBYVlBTzlrOVBreVpkZ3dj?oc=5",
+   "type": null,
+   "time": "2026-11-30T16:06:55Z",
+   "countries": [
+    "Yemen",
+    "Pakistan",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "uae-to-help-refill-japan-s-oil-reserves",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "यूएई जापान के तेल भंडार को फिर से भरने में मदद करेगा",
+   "summary": "यूएई जापान के तेल भंडार को फिर से भरने में मदद करेगा",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "यूएई जापान के तेल भंडार को फिर से भरने में मदद करेगा।"
+    }
+   ],
+   "source": "Briefs Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXNBTjdoTnM3ZTNuVm5VSXRqM2Y1eFF6d2tXWVlkM25CX3VGcmFuSDY5d082Z05qSE5Jal9xN2RtMnRuLTFyekFXbDllSVpyQUhNbmhpdWVISEdHWWFlWVNudXA0anVvYzBVdTZwdVpZWXQ5VkJGQ192Q1d3R3Q4SWwzaURCZnU0Y1BNX0NIV19OZw?oc=5",
+   "type": null,
+   "time": "2026-11-30T20:30:00Z",
+   "countries": [
+    "United Arab Emirates",
+    "Japan"
+   ]
+  },
+  {
+   "id": "dw-news-muhammad-zeeshan-ali-has-become-the-firs",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "watch",
+   "category": "Pakistan",
+   "headline": "डीडब्ल्यू न्यूज। . मुहम्मद जीशान अली शेनझोउ 24 अंतरिक्ष यान पर सवार होकर चीन के तियांगोंग अंतरिक्ष स्टेशन के लिए एक मिशन पूरा करके कक्षा में यात्रा करने वाले पहले पाकिस्तानी बन गए हैं। चीनी अंतरिक्ष यात्रियों के साथ स्टेशन पर समय बिताने के बाद, अली अब सुरक्षित रूप से पृथ्वी पर लौट आए हैं। #dwnews",
+   "summary": "डीडब्ल्यू न्यूज। . मुहम्मद जीशान अली शेनझोउ 24 अंतरिक्ष यान पर सवार होकर चीन के तियांगोंग अंतरिक्ष स्टेशन के लिए एक मिशन पूरा करके कक्षा में यात्रा करने वाले पहले पाकिस्तानी बन गए हैं। चीनी अंतरिक्ष यात्रियों के साथ स्टेशन पर समय बिताने के बाद, अली अब सुरक्षित रूप से पृथ्वी पर लौट आए हैं। #dwnews",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "डीडब्ल्यू न्यूज। . मुहम्मद जीशान अली शेनझोउ 24 अंतरिक्ष यान पर सवार होकर चीन के तियांगोंग अंतरिक्ष स्टेशन के लिए एक मिशन पूरा करके कक्षा में यात्रा करने वाले पहले पाकिस्तानी बन गए हैं। चीनी अंतरिक्ष यात्रियों के साथ स्टेशन पर समय बिताने के बाद, अली अब सुरक्षित रूप से पृथ्वी पर लौट आए हैं। #dwnews."
+    }
+   ],
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTl5R05lODlWLXFkVExoa0lvVXA1ZUdIOUFDWnhSZkNHcFFZS2JZcTBBWF9ib1Q1ZFVjWkpMa2hpMkJhamlKRExfNlRrYy1YWDg3Y25rc0dqRWp2OWxwTmhRY3B2NXdyLTZvbGhFb1k1Y0c1d1FSTlZXNFVDVnhTWk5mel9rbFQ0WDlSd1dFSHFuSnd6dmRGTTNzM0UxWERPTnFpSy1teWhVUk5uSjZ2Tm1FZWVoMXZEMUQ5LUE0aldYemZxNnhv?oc=5",
+   "type": null,
+   "time": "2026-12-01T00:07:06Z",
    "countries": [
     "Pakistan",
     "China"
    ]
   },
   {
-   "id": "pakistan-to-send-troops-to-saudi-arabia-as-riyad",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "पाकिस्तान सऊदी अरब में सेना भेजेगा क्योंकि रियाद हौथी हमलों से बच रहा है",
-   "summary": "पाकिस्तान सऊदी अरब में सेना भेजेगा क्योंकि रियाद हौथी हमलों से बच रहा है",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पाकिस्तान सऊदी अरब में सेना भेजेगा क्योंकि रियाद हौथी हमलों से बच रहा है।"
-    }
-   ],
-   "source": "Breaking Defense",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNW5Kd2pfcGlUdWJNRlNNdU01cS1lSnpCOHNJOEc5NlhBMHV1Mm5vMmJGOHE2cDdrOWJKOVRWVU5BcVViZGx6OUxON1NzYWc0c3VRMGs3cGlvRGNYYUw5ZDBDc1laU05qNnVWRkJIeEZKQW9wZDItWHNWX0ZpejBOcmdMdDgzTEMzaDhfbl9ia0F6Ukl0dG5sNDFwdGQxTTVBYVlBTzlrOVBreVpkZ3dj?oc=5",
-   "type": null,
-   "time": "2026-11-30T16:07:17Z",
-   "countries": [
-    "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "iran-threatens-to-inflict-greatest-economic-cris",
+   "id": "iran-backed-houthis-fire-cruise-missiles-toward-",
    "country": "Iran",
    "label": "ईरान",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
    "severity": "critical",
-   "category": "Tech",
-   "headline": "अगर अमेरिका ने फिर से युद्ध शुरू किया तो ईरान ने \"सदी का सबसे बड़ा आर्थिक संकट\" पैदा करने की धमकी दी",
-   "summary": "आज के भारत के लिए एक नपा-तुला दृष्टिकोण एक बड़ी चुनौती प्रतीत होता है।",
+   "category": "Middle East",
+   "headline": "सऊदी नेतृत्व वाले गठबंधन का कहना है कि लड़ाई बढ़ने पर ईरान समर्थित हौथिस ने रियाद की ओर क्रूज मिसाइलें दागीं",
+   "summary": "सऊदी नेतृत्व वाले गठबंधन का कहना है कि लड़ाई बढ़ने पर ईरान समर्थित हौथिस ने रियाद की ओर क्रूज मिसाइलें दागीं",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "अगर अमेरिका ने फिर से युद्ध शुरू किया तो ईरान ने \"सदी का सबसे बड़ा आर्थिक संकट\" पैदा करने की धमकी दी।"
+     "text": "सऊदी नेतृत्व वाले गठबंधन का कहना है कि लड़ाई बढ़ने पर ईरान समर्थित हौथिस ने रियाद की ओर क्रूज मिसाइलें दागीं।"
+    }
+   ],
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZk5lTmdCa1UtNEVwQUFnSWYtSDB6TC1KZ2lsTkRWal9QZ2NzYXNvRFBNUE9NeVhmRS1nMmYwWlZUTHJNTXo0LTZsNXJaVjVjQXBVQjk4eTc0X1N0YjJXdDFESDJoSTN0NWN5U3U4cTXSAXZBVV95cUxPUk9MX243N1A2alJHQWlvMGsxRHN6THQ2M2JnMjZCeXJfSUFJeWljUldKTnhIbHhjVXJPQjhEdFY4d09JSzVOODJfaGlYWk5wV2VYN0NRenhZa3h5OTVCaF95TTlNYzlhTTVBVnBDUG5IZS1UNzl3?oc=5",
+   "type": null,
+   "time": "2026-12-01T04:06:00Z",
+   "countries": [
+    "Iran",
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "houthis-attack-saudi-gas-station-as-fighting-in-",
+   "country": "Yemen",
+   "label": "यमन",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "यमन में लड़ाई के दौरान हौथियों ने सऊदी गैस स्टेशन पर हमला किया, जिससे 370,000 लोग विस्थापित हुए",
+   "summary": "खामिस मुशैत पर ड्रोन हमला ऐसे समय हुआ है जब यमन के ताइज़ में विस्थापित परिवारों को भोजन की कमी का सामना करना पड़ रहा है।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "यमन में लड़ाई के दौरान हौथियों ने सऊदी गैस स्टेशन पर हमला किया, जिससे 370,000 लोग विस्थापित हुए।"
     },
     {
      "role": "COMMANDER",
-     "text": "कोई हताहत?"
+     "text": "हम अब तक क्या जानते हैं?"
     },
     {
      "role": "ANALYST",
-     "text": "आज के भारत के लिए एक नपा-तुला दृष्टिकोण एक बड़ी चुनौती प्रतीत होता है।"
+     "text": "खामिस मुशैत पर ड्रोन हमला ऐसे समय हुआ है जब यमन के ताइज़ में विस्थापित परिवारों को भोजन की कमी का सामना करना पड़ रहा है।"
     }
    ],
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
-   "type": "LIVE",
-   "time": "2026-11-30T15:53:00Z",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-01T03:47:08Z",
    "countries": [
-    "Iran",
-    "United States of America",
-    "India"
+    "Yemen",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "us-destroys-iranian-unmanned-vessel-attempting-t",
-   "country": "United States of America",
-   "label": "संयुक्त राज्य अमेरिका",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
+   "id": "pakistan-asks-netflix-to-block-indian-content-ci",
+   "country": "India",
+   "label": "भारत",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "info",
    "category": "World",
-   "headline": "सेंटकॉम का कहना है कि अमेरिका ने होर्मुज जलडमरूमध्य में बारूदी सुरंगें बिछाने की कोशिश कर रहे ईरानी मानव रहित जहाज को नष्ट कर दिया",
-   "summary": "सेंटकॉम का कहना है कि अमेरिका ने होर्मुज जलडमरूमध्य में बारूदी सुरंगें बिछाने की कोशिश कर रहे ईरानी मानव रहित जहाज को नष्ट कर दिया",
+   "headline": "पाकिस्तान ने भारत में पाकिस्तानी शो पर प्रतिबंध का हवाला देते हुए नेटफ्लिक्स से भारतीय सामग्री को ब्लॉक करने को कहा",
+   "summary": "पाकिस्तान ने भारत में पाकिस्तानी शो पर प्रतिबंध का हवाला देते हुए नेटफ्लिक्स से भारतीय सामग्री को ब्लॉक करने को कहा",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "सेंटकॉम का कहना है कि अमेरिका ने होर्मुज जलडमरूमध्य में बारूदी सुरंगें बिछाने की कोशिश कर रहे ईरानी मानव रहित जहाज को नष्ट कर दिया।"
+     "text": "पाकिस्तान ने भारत में पाकिस्तानी शो पर प्रतिबंध का हवाला देते हुए नेटफ्लिक्स से भारतीय सामग्री को ब्लॉक करने को कहा।"
     }
    ],
-   "source": "The Jerusalem Post",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BbnhRSXNKbVlfUzVvUTh5RmQzSzlyUEpoRC1keS1OME52cmtZSTJ0OGktSnZmZ1c0UWxBd01IWnAxRzZ5N182X242NHVXSTEwMlIzSFJ0dTd1UHBTRHZmblRTSWJlMTc3OUE?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORTFRVkZ0ekhZbGJEMFFhbW5YVjdUbkkwYzBqUVU1eVZBMFNuUG1GRXUxT2tKNHo4Z2oxUEU5Vm4tUVY2bTQzaU5HN2NKcW5tWlEtenVMZnliUndBbVhaV21zVmktdm42RGVRY2VHT1Zzc1RvQ1B4YlQ3dWRpSVVjOGs0U01sOHdaWkxVQnR6NGw3RmtEVDNLajE3SXpKdGxwNHl4dUNGU1ZXNGhIdHVyZVl1Q2gxcWpBQ3pybGNkUHVBdnc?oc=5",
    "type": null,
-   "time": "2026-11-30T06:02:23Z",
+   "time": "2026-11-30T16:10:57Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "India",
+    "Pakistan"
    ]
   },
   {
-   "id": "japan-and-the-uae-agreed-to-triple-adnoc-s-crude",
-   "country": "Japan",
-   "label": "जापान",
-   "lat": 36.2,
-   "lon": 138.3,
-   "flag": "🇯🇵",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "जापान और यूएई जापान में एडीएनओसी की कच्चे तेल भंडारण क्षमता को तीन गुना करने पर सहमत हुए",
-   "summary": "जापान और यूएई जापान में एडीएनओसी की कच्चे तेल भंडारण क्षमता को तीन गुना करने पर सहमत हुए",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "जापान और यूएई जापान में एडीएनओसी की कच्चे तेल भंडारण क्षमता को तीन गुना करने पर सहमत हुए।"
-    }
-   ],
-   "source": "Quartz",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16UmM5YTl2UjNNMlFJWDVXYWdNQ212U3lpUlRweGRzUUV6OUZrUklqVkxmVzhQYXhHcUJXazRHaUtKWnV6VFIwcFpYelZEX3U1SFhldXo3RlJ6cWFrakNNeVBjMW5UREw5RHRnNzRVdldSODZz?oc=5",
-   "type": null,
-   "time": "2026-11-30T13:58:54Z",
-   "countries": [
-    "Japan",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "pm-shehbaz-arrives-in-russia-on-4-day-official-v",
+   "id": "estonia-shuts-border-with-russia-over-alleged-ru",
    "country": "Russia",
    "label": "रूस",
    "lat": 55.75,
    "lon": 37.6,
    "flag": "🇷🇺",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "पीएम शहबाज़ 4 दिवसीय आधिकारिक यात्रा पर रूस पहुंचे, पुतिन से मुलाकात का कार्यक्रम",
-   "summary": "प्रधान मंत्री शहबाज़ शरीफ चार दिवसीय आधिकारिक यात्रा के लिए सोमवार को रूस पहुंचे, जिसमें राष्ट्रपति व्लादिमीर पुतिन के साथ मास्को में बैठक होनी थी। रूसी समाचार एजेंसी स्पुतनिक ने कहा कि प्रधानमंत्री मॉस्को पहुंचे हैं।",
+   "severity": "info",
+   "category": "World",
+   "headline": "कथित रूसी तोड़फोड़ की साजिश के चलते एस्टोनिया ने रूस के साथ सीमा बंद कर दी",
+   "summary": "एस्टोनिया ने रूस के साथ सभी पांच सीमा क्रॉसिंग को बंद कर दिया है, जिससे रूसियों के लिए बचे हुए कुछ भूमि मार्गों में से एक कट गया है",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "पीएम शहबाज़ 4 दिवसीय आधिकारिक यात्रा पर रूस पहुंचे, पुतिन से मुलाकात का कार्यक्रम।"
+     "text": "कथित रूसी तोड़फोड़ की साजिश के चलते एस्टोनिया ने रूस के साथ सीमा बंद कर दी।"
     },
     {
      "role": "COMMANDER",
-     "text": "यह कदम क्यों?"
+     "text": "ठीक है, और क्या?"
     },
     {
      "role": "ANALYST",
-     "text": "प्रधान मंत्री शहबाज़ शरीफ चार दिवसीय आधिकारिक यात्रा के लिए सोमवार को रूस पहुंचे, जिसमें राष्ट्रपति व्लादिमीर पुतिन के साथ मास्को में बैठक होनी थी। रूसी समाचार एजेंसी स्पुतनिक ने कहा कि प्रधानमंत्री मॉस्को पहुंचे हैं।"
+     "text": "एस्टोनिया ने रूस के साथ सभी पांच सीमा क्रॉसिंग को बंद कर दिया है, जिससे रूसियों के लिए बचे हुए कुछ भूमि मार्गों में से एक कट गया है"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2048113/pm-shehbaz-arrives-in-russia-on-4-day-official-visit-scheduled-to-meet-putin",
+   "source": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2tPSEExY1o2Q25QMEs4Q25xT0J1OGNUYlpRLWRidmk5S1A1UHczUnpaaENuZGpiVkNjN3NKRjVYTDJ1MDZTVklBUkpzdTNzTnhZSDFTOWRtZkpIazItTDFjczFZOHhwMUlWaVVBU1REZ0pPSVBkc3QzQXBPZm1XMktUQW9rRE9VTmhwel9pcXh6OWtCdk5wTk1sRklBTzFOT2fSAaIBQVVfeXFMT21qbEQtSVh5VGNNREhKeUVJZUljdWF1ZDRENXlwZ185QVBNS2V6VGFSS2Ziby0wRkE2SHNMTE1WTGlFdWRMT1dwRUtBSE9IUUt1U0dsbGxqYUQySmxUMlpIUkRTamplU1V3NzRNY2E3X3NMT0VlYzNKVXFqdWZRcmtmdm1tTE8xekpmQTVIeGhHU3NxQkxXazJja2YtZUVVQUxB?oc=5",
    "type": null,
-   "time": "2026-11-30T16:13:01Z",
+   "time": "2026-12-01T01:40:31Z",
    "countries": [
     "Russia"
+   ]
+  },
+  {
+   "id": "uae-postpones-music-licensing-fees-for-businesse",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "यूएई ने व्यवसायों के लिए संगीत लाइसेंस शुल्क स्थगित कर दिया है",
+   "summary": "यूएई ने व्यवसायों के लिए संगीत लाइसेंस शुल्क स्थगित कर दिया है",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "यूएई ने व्यवसायों के लिए संगीत लाइसेंस शुल्क स्थगित कर दिया है।"
+    }
+   ],
+   "source": "The Filipino Times",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUFxTzZ2YnZWUU5YYlEzOGh2NlF0UU1Tc042STgwZl9OT2dfc3NKX0ZuLWdQalpZbFBkVkJvOUNqQTBZdURRX0RvajhBRUlnaFRqUDRHS1IwZm1VN3p0LWVBeHYzOGd4ZkhKMVZwQWZqUkl6UUlBdGJZX0REWW4xaG82R014OXpyeEVtU2NxMEZZWm1kRmF1ZEFrSnNmWTdo?oc=5",
+   "type": null,
+   "time": "2026-12-01T05:35:37Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iran-war-live-tehran-says-new-steps-to-counter-u",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "ईरान युद्ध लाइव: तेहरान का कहना है कि अमेरिकी नौसैनिक नाकेबंदी का मुकाबला करने के लिए नए कदम 'जल्द' आएंगे",
+   "summary": "ईरानी नौसेना के कमांडर शाहराम ईरानी का कहना है कि अमेरिकी नौसैनिक नाकाबंदी का मुकाबला करने के लिए तेहरान \"जल्द ही\" समुद्र में नई कार्रवाई करेगा।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ईरान युद्ध लाइव: तेहरान का कहना है कि अमेरिकी नौसैनिक नाकाबंदी का मुकाबला करने के लिए नए कदम 'जल्द ही' उठाए जाएंगे।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "क्या इसकी पुष्टि हो गई है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ईरानी नौसेना के कमांडर शाहराम ईरानी का कहना है कि अमेरिकी नौसैनिक नाकाबंदी का मुकाबला करने के लिए तेहरान \"जल्द ही\" समुद्र में नई कार्रवाई करेगा।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-01T00:00:00Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "trump-administration-warns-of-new-significant-ri",
+   "country": "China",
+   "label": "चीन",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "World",
+   "headline": "ट्रम्प प्रशासन ने चीन में अमेरिकी व्यवसायों के लिए नए 'महत्वपूर्ण' जोखिमों की चेतावनी दी है",
+   "summary": "अमेरिकी सरकार की सलाह में बीजिंग द्वारा जारी हालिया आदेशों का हवाला देते हुए चीन में संचालित व्यवसायों के लिए बढ़ते जोखिमों की चेतावनी दी गई है",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ट्रम्प प्रशासन ने चीन में अमेरिकी व्यवसायों के लिए नए 'महत्वपूर्ण' जोखिमों की चेतावनी दी है।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "समझा। जारी रखें।"
+    },
+    {
+     "role": "ANALYST",
+     "text": "अमेरिकी सरकार की सलाह में बीजिंग द्वारा जारी हालिया आदेशों का हवाला देते हुए चीन में संचालित व्यवसायों के लिए बढ़ते जोखिमों की चेतावनी दी गई है"
+    }
+   ],
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
+   "type": null,
+   "time": "2026-11-30T23:56:00Z",
+   "countries": [
+    "China",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "uae-cuts-december-fuel-prices-as-saudi-flight-di",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "अमेरिका-ईरान तनाव के बीच सऊदी उड़ान में व्यवधान जारी रहने के कारण यूएई ने दिसंबर में ईंधन की कीमतों में कटौती की - एवी-गो",
+   "summary": "अमेरिका-ईरान तनाव के बीच सऊदी उड़ान में व्यवधान जारी रहने के कारण यूएई ने दिसंबर में ईंधन की कीमतों में कटौती की - एवी-गो",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "अमेरिका-ईरान तनाव के बीच सऊदी उड़ान में व्यवधान जारी रहने के कारण यूएई ने दिसंबर में ईंधन की कीमतों में कटौती की - एवी-गो।"
+    }
+   ],
+   "source": "Avi-Go",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVcDRSSWd1bnJpUmU0MFJxVVdOWEpzZUp4SFRSNW1mNURRTU0yZ3dqLU5oY002aWdUTE9mTlpFY2xQZFZYQ0pXZnZsQnpXaUQwVmVwTlMwcWhNeXdIUjlzcklsSnJSYl9QZ0tjaVZYSGpsaEk?oc=5",
+   "type": null,
+   "time": "2026-12-01T04:36:52Z",
+   "countries": [
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "pakistan-russia-set-for-new-cooperation-deals-as",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "शरीफ की पुतिन से मुलाकात के बीच पाकिस्तान, रूस नए सहयोग समझौते के लिए तैयार",
+   "summary": "शरीफ की पुतिन से मुलाकात के बीच पाकिस्तान, रूस नए सहयोग समझौते के लिए तैयार",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "शरीफ की पुतिन से मुलाकात के बीच पाकिस्तान, रूस नए सहयोग समझौते के लिए तैयार"
+    }
+   ],
+   "source": "Arab News PK",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVk5NajBvS2ZROXB2Rld1UTJpbkVkQmhFT1IzTGdIWkRpek84TjdVaXdud3RVdEVaQ3pmd3dUcUZ3RmI4X3VvT0E2dzdqRHU5QjN5Y2phZXlZRWVmck5JYWd4am5nNVpDdENUSmU0VmdlT0s4VC02bXMtUXBkUFU4MWtlZDdaQXdLT1pjWUVpM1FtaHFaakxsSUwySHEyaHFVVlV6YVo0eFY2VlQ5?oc=5",
+   "type": null,
+   "time": "2026-12-01T06:45:56Z",
+   "countries": [
+    "Pakistan",
+    "Russia"
+   ]
+  },
+  {
+   "id": "canada-says-some-websites-may-go-offline-after-a",
+   "country": "Canada",
+   "label": "कनाडा",
+   "lat": 56.1,
+   "lon": -106.3,
+   "flag": "🇨🇦",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "कनाडा का कहना है कि 'एआई-सक्षम' साइबर हमलों के बाद कुछ वेबसाइटें ऑफ़लाइन हो सकती हैं",
+   "summary": "विदेश मंत्री का कहना है कि सुरक्षा उल्लंघन के बाद कनाडा के व्यापार पोर्टल को अस्थायी रूप से निलंबित कर दिया गया था।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "कनाडा का कहना है कि 'एआई-सक्षम' साइबर हमलों के बाद कुछ वेबसाइटें ऑफ़लाइन हो सकती हैं।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "कीमतों के लिए इसका क्या मतलब है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "विदेश मंत्री का कहना है कि सुरक्षा उल्लंघन के बाद कनाडा के व्यापार पोर्टल को अस्थायी रूप से निलंबित कर दिया गया था।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-01T04:01:01Z",
+   "countries": [
+    "Canada"
+   ]
+  },
+  {
+   "id": "an-iran-us-deal-is-still-possible",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Business",
+   "headline": "ईरान-अमेरिका डील अभी भी संभव है",
+   "summary": "लेकिन इसे साकार करने के लिए ठोस अंतरराष्ट्रीय प्रयास और अनुनय की जरूरत है।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ईरान-अमेरिका डील अभी भी संभव है."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "समझा। जारी रखें।"
+    },
+    {
+     "role": "ANALYST",
+     "text": "लेकिन इसे साकार करने के लिए ठोस अंतरराष्ट्रीय प्रयास और अनुनय की जरूरत है।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-01T06:44:31Z",
+   "countries": [
+    "Iran",
+    "United States of America"
    ]
   },
   {
@@ -273,7 +471,7 @@
    "source": "Axios",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGlpT3ZzTGZ6T0JXd284aElCdkNFb0RzaVBwRUhmZWV0R1M1NWRJdWV0aGtjOGViMjlScnhzU1ZjYW1KRURSVmRSbWRZVGUyeHQ0ekFoaTZ6NEo5RGpjX1pCc0lDRmpPU3RNTm15NzJnbTUwYWM2OFhPSXluMnVuMEV3?oc=5",
    "type": null,
-   "time": "2026-11-30T15:15:47Z",
+   "time": "2026-11-30T12:58:54Z",
    "countries": [
     "United States of America",
     "Israel",
@@ -281,268 +479,55 @@
    ]
   },
   {
-   "id": "pakistan-asks-netflix-to-bar-indian-content-in-r",
+   "id": "coalition-intercepts-two-houthi-cruise-missiles-",
+   "country": "Saudi Arabia",
+   "label": "सऊदी अरब",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "गठबंधन ने सऊदी अरब को निशाना बनाने वाली दो हौथी क्रूज़ मिसाइलों और छह ड्रोनों को रोका",
+   "summary": "गठबंधन ने सऊदी अरब को निशाना बनाने वाली दो हौथी क्रूज़ मिसाइलों और छह ड्रोनों को रोका",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "गठबंधन ने सऊदी अरब को निशाना बनाने वाली दो हौथी क्रूज़ मिसाइलों और छह ड्रोनों को रोका।"
+    }
+   ],
+   "source": "Jordan News",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY1JmelQ2aDVEY1NIVjd4MlNUX0RDWS1KRU1MZ2JNaWFpZWFxMEhpWWRaS24wZExhYzFaNkptUld2MUFzS3QzcERkbUtSYzFib25UR1V0RXFyckR3Y1BhOWtiUktVXzlfS29odW5XRVl6X1ZKaHBxeVhNR1R3VmdzdHdRRnRGY09kODlEb3E0ZTRfZ25sOUdvbUpTbDhkUm1RUUxrXzd3bVFLeUVxdjEtSzQ3V1JLbDlORDRRV0NDVEJOUENOQVgwVF9UcFJUdi1PVGV5NVdSdw?oc=5",
+   "type": null,
+   "time": "2026-12-01T04:53:19Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "seven-afghans-among-11-coal-miners-killed-in-pak",
    "country": "Pakistan",
    "label": "पाकिस्तान",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "info",
+   "severity": "critical",
    "category": "Pakistan",
-   "headline": "पाकिस्तान ने जवाबी कार्रवाई में नेटफ्लिक्स से भारतीय सामग्री पर रोक लगाने को कहा",
-   "summary": "पाकिस्तान ने जवाबी कार्रवाई में नेटफ्लिक्स से भारतीय सामग्री पर रोक लगाने को कहा",
+   "headline": "पाकिस्तान के बलूचिस्तान में मारे गए 11 कोयला खनिकों में सात अफगानी",
+   "summary": "पाकिस्तान के बलूचिस्तान में मारे गए 11 कोयला खनिकों में सात अफगानी",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "पाकिस्तान ने जवाबी कार्रवाई में नेटफ्लिक्स से भारतीय सामग्री पर रोक लगाने को कहा।"
+     "text": "पाकिस्तान के बलूचिस्तान में मारे गए 11 कोयला खनिकों में सात अफगानी।"
     }
    ],
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkVlN0dyY1M3aGN1MkJUM1Z4SFFLUnphTXNpMlEzbzhnVkhvRHZHYmQwOUJhMHgtZ0xsUnJLbF9YakFaN0VCUFFsUFJuaC1iRWFNWWZyTEJiT0F6TF9IYlJpY2lmWVJCSXlCNEFINU9Sdy1nc0hqbjZMNlZIRGxmR3VyZjh4WmZQZnUwYUhPbHlqaUFfdnhjQnhjTEtUTGYxVW5BcFFka3A4N2RtMzNrRXlZYUQ?oc=5",
+   "source": "Khaama Press",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nTXRtSHllSm0zSkVXdk9GVlBxUm9KaUtvbzJiZnRvWm4zMGhZVUd6aDZ6LTN3Nmo3M2lQQ05jbDBhcXVpVlFuYUNnZjFiMzFPZzFDeTNBU0JSNkxnaG1JR3JsSWI2TmNnTDNSd0dhQzIwLWVVYkRJ?oc=5",
    "type": null,
-   "time": "2026-11-30T14:46:16Z",
+   "time": "2026-12-01T05:35:40Z",
    "countries": [
     "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "uae-delays-plans-to-charge-businesses-fees-for-p",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "यूएई ने कॉपीराइट संगीत बजाने के लिए व्यवसायों से शुल्क वसूलने की योजना में देरी की",
-   "summary": "यूएई ने कॉपीराइट संगीत बजाने के लिए व्यवसायों से शुल्क वसूलने की योजना में देरी की",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "यूएई ने कॉपीराइट संगीत बजाने के लिए व्यवसायों से शुल्क वसूलने की योजना में देरी की।"
-    }
-   ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ29CbVRqQ0JxNTNNb3JYOUJoZHdkZFVHQW5jdjZxS2ozeEZTdFhjbG03bG1NeFQ2cnpmRlY1ejZVQlpIamI2eURtSEZMSHRSdGlNaUdVYlowLWJ2X3JFVExXd0ZzWHNRenY5R0JiXzJpVEl2NmI3bVlod2RoRmRZdUZZbnlicVBUVmN0S2QtcjVhbDFvU0M4SlRGQmdaZHNBYlV2Tk5LUTJGY3pNaWIxR3p3LXBOSGRJQ3RnRkVrRkE0LXc?oc=5",
-   "type": null,
-   "time": "2026-11-30T13:28:32Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "hippo-kills-tourist-as-she-walked-back-to-lodge-",
-   "country": "South Africa",
-   "label": "दक्षिण अफ़्रीका",
-   "lat": -30.6,
-   "lon": 22.9,
-   "flag": "🇿🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "हिप्पो ने उस पर्यटक को मार डाला जब वह दक्षिण अफ्रीका में अपने पति के साथ रहने के लिए वापस जा रही थी",
-   "summary": "एक अधिकारी ने बीबीसी को बताया कि महिला के पति ने हमला देखा लेकिन उसे कोई नुकसान नहीं हुआ।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "हिप्पो ने उस पर्यटक को मार डाला जब वह दक्षिण अफ्रीका में अपने पति के साथ रहने के लिए वापस जा रही थी।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "क्या इसकी पुष्टि हो गई है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "एक अधिकारी ने बीबीसी को बताया कि महिला के पति ने हमला देखा लेकिन उसे कोई नुकसान नहीं हुआ।"
-    }
-   ],
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGlUZHFaT2JFY3BldUJjWEY3OEhDTC1WRExpMnZZQjVGcVVzRkFKQ010amk5NmZqTE9hcFoyNDVJa0xIN2w0a2w2XzNyZTZLR1VUb1B4ZWJHSS1hOHBmckZUWDdFMUNTN3NKb09jNFI3eC1mdGo0WmJXOHRMS0l3dWtmZnB4WTctclE3M1NpZFBPOXpHdkZWcFlB?oc=5",
-   "type": null,
-   "time": "2026-11-30T15:43:38Z",
-   "countries": [
-    "South Africa"
-   ]
-  },
-  {
-   "id": "is-iran-carrying-out-double-tap-attacks-on-ships",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "क्या ईरान होर्मुज़ से गुजरने वाले जहाजों पर डबल-टैप हमले कर रहा है?",
-   "summary": "विशेषज्ञों का कहना है कि बार-बार हमले नुकसान को अधिकतम करने और जहाजों को जलडमरूमध्य से गुजरने से रोकने की ईरान की रणनीति का हिस्सा हैं।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "क्या ईरान होर्मुज से गुजरने वाले जहाजों पर डबल-टैप हमले कर रहा है?"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "इसके पीछे कौन है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "विशेषज्ञों का कहना है कि बार-बार हमले नुकसान को अधिकतम करने और जहाजों को जलडमरूमध्य से गुजरने से रोकने की ईरान की रणनीति का हिस्सा हैं।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-30T10:53:11Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "houthis-say-peace-proposal-sent-to-oman-for-medi",
-   "country": "Yemen",
-   "label": "यमन",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "high",
-   "category": "Middle East",
-   "headline": "हौथिस का कहना है कि सउदी के साथ मध्यस्थता के लिए ओमान को 'शांति' प्रस्ताव भेजा गया है",
-   "summary": "प्रस्ताव में पूर्ण युद्धविराम शामिल है, यह सुनिश्चित करते हुए कि हवाई अड्डे और बंदरगाह खुले और नाकाबंदी से मुक्त रहें।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "हौथिस का कहना है कि सउदी के साथ मध्यस्थता के लिए ओमान को 'शांति' प्रस्ताव भेजा गया है।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "मुझे विवरण दीजिए."
-    },
-    {
-     "role": "ANALYST",
-     "text": "प्रस्ताव में पूर्ण युद्धविराम शामिल है, यह सुनिश्चित करते हुए कि हवाई अड्डे और बंदरगाह खुले और नाकाबंदी से मुक्त रहें।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-30T11:07:01Z",
-   "countries": [
-    "Yemen",
-    "Oman",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "are-yemen-s-warring-parties-any-closer-to-peace-",
-   "country": "Yemen",
-   "label": "यमन",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "क्या यमन की युद्धरत पार्टियाँ शांति के करीब हैं क्योंकि वे व्यापारिक हमले कर रही हैं?",
-   "summary": "सऊदी अरब के साथ युद्धविराम के हौथी प्रस्ताव के बावजूद, विश्लेषकों को क्षितिज पर शांति नहीं दिख रही है।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "क्या यमन के युद्धरत दल शांति के करीब हैं क्योंकि वे व्यापार पर हमले कर रहे हैं?"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "कोई हताहत?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "सऊदी अरब के साथ युद्धविराम के हौथी प्रस्ताव के बावजूद, विश्लेषकों को क्षितिज पर शांति नहीं दिख रही है।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-30T15:20:40Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "u-s-forces-destroy-irgc-sea-drone-to-disrupt-min",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "अमेरिकी सेना ने होर्मुज जलडमरूमध्य में बारूदी सुरंग बिछाने के प्रयास को बाधित करने के लिए आईआरजीसी समुद्री ड्रोन को नष्ट कर दिया",
-   "summary": "अमेरिकी सेना ने होर्मुज जलडमरूमध्य में बारूदी सुरंग बिछाने के प्रयास को बाधित करने के लिए आईआरजीसी समुद्री ड्रोन को नष्ट कर दिया",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "अमेरिकी सेना ने होर्मुज जलडमरूमध्य में सुरंग बिछाने के प्रयास को बाधित करने के लिए आईआरजीसी समुद्री ड्रोन को नष्ट कर दिया।"
-    }
-   ],
-   "source": "U.S. Central Command (.mil)",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc2JSdVZhVXUwOXNzckV2THdLeEd5UjJvUHlxVTM1a3R4RWRGSFJIN0hQMmFkdHY0ZU5jY1NTVDM3SHNFeDQyZGVldUliNkRJUDhDb1pOblhPQlEteFFqZnRCSFFTZVV4bUNQZEVpMHFXaGJRM0Y3ZVY2SnoxankxbVVpMFZmejEtTWUwckFPbUdIZlJFeXZCZlE0OFNUWEZITGl6emhUM1M5ZlBaRHdqMG9xbW9uYlZpdXFGYnhMV3NWckpvSlFwUGd2SkpvT0FYSEc5b1M1WWRnZw?oc=5",
-   "type": null,
-   "time": "2026-11-30T02:28:37Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "did-uae-drones-operating-from-the-same-base-as-u",
-   "country": "Somalia",
-   "label": "सोमालिया",
-   "lat": 5.2,
-   "lon": 46.2,
-   "flag": "🇸🇴",
-   "severity": "critical",
-   "category": "World",
-   "headline": "क्या संयुक्त अरब अमीरात के ड्रोन उसी बेस से संचालित हो रहे थे जहां अमेरिकी सेना ने सोमालिया में नागरिकों पर हमला किया था?",
-   "summary": "क्या संयुक्त अरब अमीरात के ड्रोन उसी बेस से संचालित हो रहे थे जहां अमेरिकी सेना ने सोमालिया में नागरिकों पर हमला किया था?",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "क्या संयुक्त अरब अमीरात के ड्रोन उसी बेस से संचालित हो रहे थे जहां अमेरिकी सेना ने सोमालिया में नागरिकों पर हमला किया था?"
-    }
-   ],
-   "source": "TodayPress.tv",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM08zODhvQllzcGZNV0Fyd0I2UzhBdF96NUV1YUh1cVQxSm05ckk4eThjNGNzWmg1bnZGcjVYUkhqcTAxX1p6WXQwVFZmVUE0NEhzdmFpTm1uY3B5NkJlRm5NR0NTcjk5aVNKalBQVms4OGpuOVZvNXNfM2xlNllSQzFXUGZLSmNGeDFzdHZjYi1iZUEzODlCekNfWTdTRzNaaWZPTk5QZUxKczFZZWl4Zkl5RFhFUQ?oc=5",
-   "type": null,
-   "time": "2026-11-30T14:17:39Z",
-   "countries": [
-    "Somalia",
-    "United Arab Emirates",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "uae-agrees-to-help-japan-replenish-its-depleted-",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "संयुक्त अरब अमीरात जापान को उसके ख़त्म हुए कच्चे तेल के भंडार को फिर से भरने में मदद करने के लिए सहमत है",
-   "summary": "संयुक्त अरब अमीरात जापान को उसके ख़त्म हुए कच्चे तेल के भंडार को फिर से भरने में मदद करने के लिए सहमत है",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "संयुक्त अरब अमीरात जापान को उसके ख़त्म हुए कच्चे तेल के भंडार को फिर से भरने में मदद करने के लिए सहमत है।"
-    }
-   ],
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjJmUGR5MG1HMWVIUU9CWXdZU216RXVERnlQZ3hwSEVmbzZnQWY5R2phNHJRaEtxdVBVV0hrWVhoMlN6LU0yem9RZGhQbmtRd3ItXzJtNDZZeXEydnpNRjQxY09kX1BhbmIyNEdRRGxPYm9BX0VHYmpDa0oyLUxLeS1VbUNNVVJSYkh2a0JwNzFNRkFaNERXVnByeTNmSU5mSDZyc2Y3M1k4dkRTcGVoZUJISWNsQQ?oc=5",
-   "type": null,
-   "time": "2026-11-30T10:15:10Z",
-   "countries": [
-    "United Arab Emirates",
-    "Japan"
+    "Afghanistan"
    ]
   }
  ]

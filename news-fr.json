@@ -1,45 +1,10 @@
 {
- "updated": "2026-11-30T16:15:50.501200Z",
+ "updated": "2026-12-01T07:03:55.832234Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
   {
-   "id": "pakistan-sends-troops-to-saudi-arabia-to-help-de",
-   "country": "Yemen",
-   "label": "YÉMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Le Pakistan envoie des troupes en Arabie Saoudite pour l'aider à se défendre contre les Houthis",
-   "summary": "L’armée pakistanaise affirme envoyer des troupes pour soutenir l’Arabie saoudite alors que celle-ci continue d’être attaquée par les Houthis du Yémen.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan envoie des troupes en Arabie Saoudite pour l'aider à se défendre contre les Houthis."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "L’armée pakistanaise affirme envoyer des troupes pour soutenir l’Arabie saoudite alors que celle-ci continue d’être attaquée par les Houthis du Yémen."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-30T09:43:01Z",
-   "countries": [
-    "Yemen",
-    "Pakistan",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "kim-jong-un-to-visit-china-says-state-media",
+   "id": "north-korea-s-kim-jong-un-heads-to-china-for-fir",
    "country": "North Korea",
    "label": "CORÉE DU NORD",
    "lat": 40.0,
@@ -47,46 +12,12 @@
    "flag": "🇰🇵",
    "severity": "info",
    "category": "World",
-   "headline": "Kim Jong Un se rendra en Chine, selon les médias d'État",
-   "summary": "Ce voyage marquerait la deuxième rencontre de Kim avec Xi cette année, après la visite de Xi à Pyongyang en juin.",
+   "headline": "Kim Jong Un de Corée du Nord se rend en Chine pour sa première visite d'État",
+   "summary": "La correspondante chinoise Laura Bicker revient sur le voyage de Kim en Chine et sur ce que cela pourrait signifier pour les relations entre les États-Unis et la Corée du Nord.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Kim Jong Un se rendra en Chine, selon les médias d'État."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Compris. Continue."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Ce voyage marquerait la deuxième rencontre de Kim avec Xi cette année, après la visite de Xi à Pyongyang en juin."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-11-30T09:53:36Z",
-   "countries": [
-    "North Korea",
-    "China"
-   ]
-  },
-  {
-   "id": "pakistan-s-first-astronaut-in-orbit-returns-to-e",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "Le premier astronaute pakistanais en orbite revient sur Terre",
-   "summary": "Le Pakistanais Zeeshan Ali est de retour sur Terre après une mission historique de cinq jours à bord de la station spatiale chinoise Tiangong.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le premier astronaute pakistanais en orbite revient sur Terre."
+     "text": "Kim Jong Un de Corée du Nord se rend en Chine pour sa première visite d'État."
     },
     {
      "role": "COMMANDER",
@@ -94,163 +25,430 @@
     },
     {
      "role": "ANALYST",
-     "text": "Le Pakistanais Zeeshan Ali est de retour sur Terre après une mission historique de cinq jours à bord de la station spatiale chinoise Tiangong."
+     "text": "La correspondante chinoise Laura Bicker revient sur le voyage de Kim en Chine et sur ce que cela pourrait signifier pour les relations entre les États-Unis et la Corée du Nord."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistans-first-astronaut-in-orbit-returns-to-earth?traffic_source=rss",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
    "type": null,
-   "time": "2026-11-30T11:44:33Z",
+   "time": "2026-12-01T01:47:24Z",
+   "countries": [
+    "North Korea",
+    "China",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-to-send-troops-to-saudi-arabia-as-riyad",
+   "country": "Yemen",
+   "label": "YÉMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Le Pakistan va envoyer des troupes en Arabie Saoudite alors que Riyad repousse les attaques des Houthis",
+   "summary": "Le Pakistan va envoyer des troupes en Arabie Saoudite alors que Riyad repousse les attaques des Houthis",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Pakistan va envoyer des troupes en Arabie Saoudite alors que Riyad repousse les attaques des Houthis."
+    }
+   ],
+   "source": "Breaking Defense",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNW5Kd2pfcGlUdWJNRlNNdU01cS1lSnpCOHNJOEc5NlhBMHV1Mm5vMmJGOHE2cDdrOWJKOVRWVU5BcVViZGx6OUxON1NzYWc0c3VRMGs3cGlvRGNYYUw5ZDBDc1laU05qNnVWRkJIeEZKQW9wZDItWHNWX0ZpejBOcmdMdDgzTEMzaDhfbl9ia0F6Ukl0dG5sNDFwdGQxTTVBYVlBTzlrOVBreVpkZ3dj?oc=5",
+   "type": null,
+   "time": "2026-11-30T16:06:55Z",
+   "countries": [
+    "Yemen",
+    "Pakistan",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "uae-to-help-refill-japan-s-oil-reserves",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Les Émirats arabes unis vont aider à reconstituer les réserves de pétrole du Japon",
+   "summary": "Les Émirats arabes unis vont aider à reconstituer les réserves de pétrole du Japon",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les Émirats arabes unis vont aider à reconstituer les réserves de pétrole du Japon."
+    }
+   ],
+   "source": "Briefs Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXNBTjdoTnM3ZTNuVm5VSXRqM2Y1eFF6d2tXWVlkM25CX3VGcmFuSDY5d082Z05qSE5Jal9xN2RtMnRuLTFyekFXbDllSVpyQUhNbmhpdWVISEdHWWFlWVNudXA0anVvYzBVdTZwdVpZWXQ5VkJGQ192Q1d3R3Q4SWwzaURCZnU0Y1BNX0NIV19OZw?oc=5",
+   "type": null,
+   "time": "2026-11-30T20:30:00Z",
+   "countries": [
+    "United Arab Emirates",
+    "Japan"
+   ]
+  },
+  {
+   "id": "dw-news-muhammad-zeeshan-ali-has-become-the-firs",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "watch",
+   "category": "Pakistan",
+   "headline": "Nouvelles DW. . Muhammad Zeeshan Ali est devenu le premier Pakistanais à se rendre en orbite, accomplissant une mission vers la station spatiale chinoise Tiangong à bord du vaisseau spatial Shenzhou 24. Après avoir passé du temps sur la station aux côtés des astronautes chinois, Ali est désormais revenu sur Terre sain et sauf. #dwnews",
+   "summary": "Nouvelles DW. . Muhammad Zeeshan Ali est devenu le premier Pakistanais à se rendre en orbite, accomplissant une mission vers la station spatiale chinoise Tiangong à bord du vaisseau spatial Shenzhou 24. Après avoir passé du temps sur la station aux côtés des astronautes chinois, Ali est désormais revenu sur Terre sain et sauf. #dwnews",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Nouvelles DW. . Muhammad Zeeshan Ali est devenu le premier Pakistanais à se rendre en orbite, accomplissant une mission vers la station spatiale chinoise Tiangong à bord du vaisseau spatial Shenzhou 24. Après avoir passé du temps sur la station aux côtés des astronautes chinois, Ali est désormais revenu sur Terre sain et sauf. #dwnews."
+    }
+   ],
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTl5R05lODlWLXFkVExoa0lvVXA1ZUdIOUFDWnhSZkNHcFFZS2JZcTBBWF9ib1Q1ZFVjWkpMa2hpMkJhamlKRExfNlRrYy1YWDg3Y25rc0dqRWp2OWxwTmhRY3B2NXdyLTZvbGhFb1k1Y0c1d1FSTlZXNFVDVnhTWk5mel9rbFQ0WDlSd1dFSHFuSnd6dmRGTTNzM0UxWERPTnFpSy1teWhVUk5uSjZ2Tm1FZWVoMXZEMUQ5LUE0aldYemZxNnhv?oc=5",
+   "type": null,
+   "time": "2026-12-01T00:07:06Z",
    "countries": [
     "Pakistan",
     "China"
    ]
   },
   {
-   "id": "pakistan-to-send-troops-to-saudi-arabia-as-riyad",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Le Pakistan va envoyer des troupes en Arabie Saoudite alors que Riyad se défend contre les attaques des Houthis",
-   "summary": "Le Pakistan va envoyer des troupes en Arabie Saoudite alors que Riyad se défend contre les attaques des Houthis",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan va envoyer des troupes en Arabie Saoudite alors que Riyad se défend contre les attaques des Houthis."
-    }
-   ],
-   "source": "Breaking Defense",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNW5Kd2pfcGlUdWJNRlNNdU01cS1lSnpCOHNJOEc5NlhBMHV1Mm5vMmJGOHE2cDdrOWJKOVRWVU5BcVViZGx6OUxON1NzYWc0c3VRMGs3cGlvRGNYYUw5ZDBDc1laU05qNnVWRkJIeEZKQW9wZDItWHNWX0ZpejBOcmdMdDgzTEMzaDhfbl9ia0F6Ukl0dG5sNDFwdGQxTTVBYVlBTzlrOVBreVpkZ3dj?oc=5",
-   "type": null,
-   "time": "2026-11-30T16:07:17Z",
-   "countries": [
-    "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "iran-threatens-to-inflict-greatest-economic-cris",
+   "id": "iran-backed-houthis-fire-cruise-missiles-toward-",
    "country": "Iran",
    "label": "L'IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
    "severity": "critical",
-   "category": "Tech",
-   "headline": "L’Iran menace de provoquer « la plus grande crise économique du siècle » si les États-Unis reprennent la guerre",
-   "summary": "Une approche MESURÉE semble être un défi de taille pour l’Inde d’aujourd’hui.",
+   "category": "Middle East",
+   "headline": "Les Houthis, soutenus par l'Iran, tirent des missiles de croisière vers Riyad, selon la coalition dirigée par l'Arabie saoudite, alors que les combats s'intensifient",
+   "summary": "Les Houthis, soutenus par l'Iran, tirent des missiles de croisière vers Riyad, selon la coalition dirigée par l'Arabie saoudite, alors que les combats s'intensifient",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L’Iran menace de provoquer « la plus grande crise économique du siècle » si les États-Unis reprennent la guerre."
+     "text": "Les Houthis, soutenus par l'Iran, tirent des missiles de croisière vers Riyad, affirme la coalition dirigée par l'Arabie saoudite, alors que les combats s'intensifient."
+    }
+   ],
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZk5lTmdCa1UtNEVwQUFnSWYtSDB6TC1KZ2lsTkRWal9QZ2NzYXNvRFBNUE9NeVhmRS1nMmYwWlZUTHJNTXo0LTZsNXJaVjVjQXBVQjk4eTc0X1N0YjJXdDFESDJoSTN0NWN5U3U4cTXSAXZBVV95cUxPUk9MX243N1A2alJHQWlvMGsxRHN6THQ2M2JnMjZCeXJfSUFJeWljUldKTnhIbHhjVXJPQjhEdFY4d09JSzVOODJfaGlYWk5wV2VYN0NRenhZa3h5OTVCaF95TTlNYzlhTTVBVnBDUG5IZS1UNzl3?oc=5",
+   "type": null,
+   "time": "2026-12-01T04:06:00Z",
+   "countries": [
+    "Iran",
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "houthis-attack-saudi-gas-station-as-fighting-in-",
+   "country": "Yemen",
+   "label": "YÉMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Les Houthis attaquent une station-service saoudienne alors que les combats au Yémen déplacent 370 000 personnes",
+   "summary": "L'attaque de drones contre Khamis Mushait intervient alors que les familles déplacées de Taiz, au Yémen, sont confrontées à une aggravation des pénuries alimentaires.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les Houthis attaquent une station-service saoudienne alors que les combats au Yémen entraînent le déplacement de 370 000 personnes."
     },
     {
      "role": "COMMANDER",
-     "text": "Des victimes ?"
+     "text": "Que savons-nous jusqu’à présent ?"
     },
     {
      "role": "ANALYST",
-     "text": "Une approche MESURÉE semble être un défi de taille pour l’Inde d’aujourd’hui."
+     "text": "L'attaque de drones contre Khamis Mushait intervient alors que les familles déplacées de Taiz, au Yémen, sont confrontées à une aggravation des pénuries alimentaires."
     }
    ],
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
-   "type": "LIVE",
-   "time": "2026-11-30T15:53:00Z",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-01T03:47:08Z",
    "countries": [
-    "Iran",
-    "United States of America",
-    "India"
+    "Yemen",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "us-destroys-iranian-unmanned-vessel-attempting-t",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
+   "id": "pakistan-asks-netflix-to-block-indian-content-ci",
+   "country": "India",
+   "label": "INDE",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "info",
    "category": "World",
-   "headline": "Les États-Unis détruisent un navire iranien sans pilote qui tentait de poser des mines dans le détroit d'Ormuz, selon le CENTCOM",
-   "summary": "Les États-Unis détruisent un navire iranien sans pilote qui tentait de poser des mines dans le détroit d'Ormuz, selon le CENTCOM",
+   "headline": "Le Pakistan demande à Netflix de bloquer le contenu indien, citant des restrictions sur les émissions pakistanaises en Inde",
+   "summary": "Le Pakistan demande à Netflix de bloquer le contenu indien, citant des restrictions sur les émissions pakistanaises en Inde",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Les États-Unis détruisent un navire iranien sans pilote qui tentait de poser des mines dans le détroit d'Ormuz, selon le CENTCOM."
+     "text": "Le Pakistan demande à Netflix de bloquer le contenu indien, citant les restrictions imposées aux émissions pakistanaises en Inde."
     }
    ],
-   "source": "The Jerusalem Post",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BbnhRSXNKbVlfUzVvUTh5RmQzSzlyUEpoRC1keS1OME52cmtZSTJ0OGktSnZmZ1c0UWxBd01IWnAxRzZ5N182X242NHVXSTEwMlIzSFJ0dTd1UHBTRHZmblRTSWJlMTc3OUE?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORTFRVkZ0ekhZbGJEMFFhbW5YVjdUbkkwYzBqUVU1eVZBMFNuUG1GRXUxT2tKNHo4Z2oxUEU5Vm4tUVY2bTQzaU5HN2NKcW5tWlEtenVMZnliUndBbVhaV21zVmktdm42RGVRY2VHT1Zzc1RvQ1B4YlQ3dWRpSVVjOGs0U01sOHdaWkxVQnR6NGw3RmtEVDNLajE3SXpKdGxwNHl4dUNGU1ZXNGhIdHVyZVl1Q2gxcWpBQ3pybGNkUHVBdnc?oc=5",
    "type": null,
-   "time": "2026-11-30T06:02:23Z",
+   "time": "2026-11-30T16:10:57Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "India",
+    "Pakistan"
    ]
   },
   {
-   "id": "japan-and-the-uae-agreed-to-triple-adnoc-s-crude",
-   "country": "Japan",
-   "label": "JAPON",
-   "lat": 36.2,
-   "lon": 138.3,
-   "flag": "🇯🇵",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Le Japon et les Émirats arabes unis ont convenu de tripler la capacité de stockage de pétrole brut d'ADNOC au Japon",
-   "summary": "Le Japon et les Émirats arabes unis ont convenu de tripler la capacité de stockage de pétrole brut d'ADNOC au Japon",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Japon et les Émirats arabes unis ont convenu de tripler la capacité de stockage de pétrole brut de l'ADNOC au Japon."
-    }
-   ],
-   "source": "Quartz",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16UmM5YTl2UjNNMlFJWDVXYWdNQ212U3lpUlRweGRzUUV6OUZrUklqVkxmVzhQYXhHcUJXazRHaUtKWnV6VFIwcFpYelZEX3U1SFhldXo3RlJ6cWFrakNNeVBjMW5UREw5RHRnNzRVdldSODZz?oc=5",
-   "type": null,
-   "time": "2026-11-30T13:58:54Z",
-   "countries": [
-    "Japan",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "pm-shehbaz-arrives-in-russia-on-4-day-official-v",
+   "id": "estonia-shuts-border-with-russia-over-alleged-ru",
    "country": "Russia",
    "label": "RUSSIE",
    "lat": 55.75,
    "lon": 37.6,
    "flag": "🇷🇺",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "Le Premier ministre Shehbaz arrive en Russie pour une visite officielle de 4 jours, prévue pour rencontrer Poutine",
-   "summary": "Le Premier ministre Shehbaz Sharif est arrivé lundi en Russie pour une visite officielle de quatre jours, avec une rencontre avec le président Vladimir Poutine prévue à Moscou. L'agence de presse russe Spoutnik a indiqué que le Premier ministre était arrivé à Moscou.",
+   "severity": "info",
+   "category": "World",
+   "headline": "L'Estonie ferme sa frontière avec la Russie en raison d'un prétendu complot de sabotage russe",
+   "summary": "L'Estonie a fermé ses cinq postes frontaliers avec la Russie, coupant ainsi l'une des rares routes terrestres restantes pour les Russes.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le Premier ministre Shehbaz arrive en Russie pour une visite officielle de 4 jours, prévue pour rencontrer Poutine."
+     "text": "L'Estonie ferme sa frontière avec la Russie en raison d'un prétendu complot de sabotage russe."
     },
     {
      "role": "COMMANDER",
-     "text": "Pourquoi ce déménagement ?"
+     "text": "D'accord, quoi d'autre ?"
     },
     {
      "role": "ANALYST",
-     "text": "Le Premier ministre Shehbaz Sharif est arrivé lundi en Russie pour une visite officielle de quatre jours, avec une rencontre avec le président Vladimir Poutine prévue à Moscou. L'agence de presse russe Spoutnik a indiqué que le Premier ministre était arrivé à Moscou."
+     "text": "L'Estonie a fermé ses cinq postes frontaliers avec la Russie, coupant ainsi l'une des rares routes terrestres restantes pour les Russes."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2048113/pm-shehbaz-arrives-in-russia-on-4-day-official-visit-scheduled-to-meet-putin",
+   "source": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2tPSEExY1o2Q25QMEs4Q25xT0J1OGNUYlpRLWRidmk5S1A1UHczUnpaaENuZGpiVkNjN3NKRjVYTDJ1MDZTVklBUkpzdTNzTnhZSDFTOWRtZkpIazItTDFjczFZOHhwMUlWaVVBU1REZ0pPSVBkc3QzQXBPZm1XMktUQW9rRE9VTmhwel9pcXh6OWtCdk5wTk1sRklBTzFOT2fSAaIBQVVfeXFMT21qbEQtSVh5VGNNREhKeUVJZUljdWF1ZDRENXlwZ185QVBNS2V6VGFSS2Ziby0wRkE2SHNMTE1WTGlFdWRMT1dwRUtBSE9IUUt1U0dsbGxqYUQySmxUMlpIUkRTamplU1V3NzRNY2E3X3NMT0VlYzNKVXFqdWZRcmtmdm1tTE8xekpmQTVIeGhHU3NxQkxXazJja2YtZUVVQUxB?oc=5",
    "type": null,
-   "time": "2026-11-30T16:13:01Z",
+   "time": "2026-12-01T01:40:31Z",
    "countries": [
     "Russia"
+   ]
+  },
+  {
+   "id": "uae-postpones-music-licensing-fees-for-businesse",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Les Émirats arabes unis reportent les frais de licence musicale pour les entreprises",
+   "summary": "Les Émirats arabes unis reportent les frais de licence musicale pour les entreprises",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les Émirats arabes unis reportent les frais de licence musicale pour les entreprises."
+    }
+   ],
+   "source": "The Filipino Times",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUFxTzZ2YnZWUU5YYlEzOGh2NlF0UU1Tc042STgwZl9OT2dfc3NKX0ZuLWdQalpZbFBkVkJvOUNqQTBZdURRX0RvajhBRUlnaFRqUDRHS1IwZm1VN3p0LWVBeHYzOGd4ZkhKMVZwQWZqUkl6UUlBdGJZX0REWW4xaG82R014OXpyeEVtU2NxMEZZWm1kRmF1ZEFrSnNmWTdo?oc=5",
+   "type": null,
+   "time": "2026-12-01T05:35:37Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iran-war-live-tehran-says-new-steps-to-counter-u",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "La guerre en Iran est en direct : Téhéran annonce de nouvelles mesures pour contrer le blocus naval américain « bientôt »",
+   "summary": "Le commandant de la marine iranienne Shahram Irani a déclaré que Téhéran entreprendrait « bientôt » de nouvelles actions en mer pour contrer le blocus naval américain.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La guerre en Iran est en direct : Téhéran annonce « bientôt » de nouvelles mesures pour contrer le blocus naval américain."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce confirmé ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le commandant de la marine iranienne Shahram Irani a déclaré que Téhéran entreprendrait « bientôt » de nouvelles actions en mer pour contrer le blocus naval américain."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-01T00:00:00Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "trump-administration-warns-of-new-significant-ri",
+   "country": "China",
+   "label": "CHINE",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "World",
+   "headline": "L’administration Trump met en garde contre de nouveaux risques « importants » pour les entreprises américaines en Chine",
+   "summary": "Un avis du gouvernement américain met en garde contre les risques croissants pour les entreprises opérant en Chine, citant les récents décrets publiés par Pékin",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L’administration Trump met en garde contre de nouveaux risques « importants » pour les entreprises américaines en Chine."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Compris. Continue."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Un avis du gouvernement américain met en garde contre les risques croissants pour les entreprises opérant en Chine, citant les récents décrets publiés par Pékin"
+    }
+   ],
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
+   "type": null,
+   "time": "2026-11-30T23:56:00Z",
+   "countries": [
+    "China",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "uae-cuts-december-fuel-prices-as-saudi-flight-di",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Les Émirats arabes unis réduisent les prix du carburant en décembre alors que les perturbations des vols saoudiens persistent dans un contexte de tensions américano-iraniennes - Avi-Go",
+   "summary": "Les Émirats arabes unis réduisent les prix du carburant en décembre alors que les perturbations des vols saoudiens persistent dans un contexte de tensions américano-iraniennes - Avi-Go",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les Émirats arabes unis réduisent les prix du carburant en décembre alors que les perturbations des vols saoudiens persistent dans un contexte de tensions américano-iraniennes - Avi-Go."
+    }
+   ],
+   "source": "Avi-Go",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVcDRSSWd1bnJpUmU0MFJxVVdOWEpzZUp4SFRSNW1mNURRTU0yZ3dqLU5oY002aWdUTE9mTlpFY2xQZFZYQ0pXZnZsQnpXaUQwVmVwTlMwcWhNeXdIUjlzcklsSnJSYl9QZ0tjaVZYSGpsaEk?oc=5",
+   "type": null,
+   "time": "2026-12-01T04:36:52Z",
+   "countries": [
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "pakistan-russia-set-for-new-cooperation-deals-as",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Le Pakistan et la Russie s'apprêtent à conclure de nouveaux accords de coopération alors que Sharif rencontre Poutine",
+   "summary": "Le Pakistan et la Russie s'apprêtent à conclure de nouveaux accords de coopération alors que Sharif rencontre Poutine",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Pakistan et la Russie s'apprêtent à conclure de nouveaux accords de coopération alors que Sharif rencontre Poutine."
+    }
+   ],
+   "source": "Arab News PK",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVk5NajBvS2ZROXB2Rld1UTJpbkVkQmhFT1IzTGdIWkRpek84TjdVaXdud3RVdEVaQ3pmd3dUcUZ3RmI4X3VvT0E2dzdqRHU5QjN5Y2phZXlZRWVmck5JYWd4am5nNVpDdENUSmU0VmdlT0s4VC02bXMtUXBkUFU4MWtlZDdaQXdLT1pjWUVpM1FtaHFaakxsSUwySHEyaHFVVlV6YVo0eFY2VlQ5?oc=5",
+   "type": null,
+   "time": "2026-12-01T06:45:56Z",
+   "countries": [
+    "Pakistan",
+    "Russia"
+   ]
+  },
+  {
+   "id": "canada-says-some-websites-may-go-offline-after-a",
+   "country": "Canada",
+   "label": "CANADA",
+   "lat": 56.1,
+   "lon": -106.3,
+   "flag": "🇨🇦",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "Le Canada affirme que certains sites Web pourraient être mis hors ligne après des cyberattaques « basées sur l’IA »",
+   "summary": "Le ministre des Affaires étrangères a déclaré que le portail commercial du Canada avait été temporairement suspendu à la suite d'une faille de sécurité.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Canada affirme que certains sites Web peuvent être mis hors ligne après des cyberattaques « basées sur l’IA »."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qu'est-ce que cela signifie pour les prix ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le ministre des Affaires étrangères a déclaré que le portail commercial du Canada avait été temporairement suspendu à la suite d'une faille de sécurité."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-01T04:01:01Z",
+   "countries": [
+    "Canada"
+   ]
+  },
+  {
+   "id": "an-iran-us-deal-is-still-possible",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Business",
+   "headline": "Un accord Iran-États-Unis est encore possible",
+   "summary": "Mais pour que cela se concrétise, il faut un effort international concerté et de persuasion.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Un accord Iran-États-Unis est encore possible."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Compris. Continue."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Mais pour que cela se concrétise, il faut un effort international concerté et de persuasion."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-01T06:44:31Z",
+   "countries": [
+    "Iran",
+    "United States of America"
    ]
   },
   {
@@ -273,7 +471,7 @@
    "source": "Axios",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGlpT3ZzTGZ6T0JXd284aElCdkNFb0RzaVBwRUhmZWV0R1M1NWRJdWV0aGtjOGViMjlScnhzU1ZjYW1KRURSVmRSbWRZVGUyeHQ0ekFoaTZ6NEo5RGpjX1pCc0lDRmpPU3RNTm15NzJnbTUwYWM2OFhPSXluMnVuMEV3?oc=5",
    "type": null,
-   "time": "2026-11-30T15:15:47Z",
+   "time": "2026-11-30T12:58:54Z",
    "countries": [
     "United States of America",
     "Israel",
@@ -281,268 +479,55 @@
    ]
   },
   {
-   "id": "pakistan-asks-netflix-to-bar-indian-content-in-r",
+   "id": "coalition-intercepts-two-houthi-cruise-missiles-",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "La coalition intercepte deux missiles de croisière Houthis et six drones ciblant l'Arabie saoudite",
+   "summary": "La coalition intercepte deux missiles de croisière Houthis et six drones ciblant l'Arabie saoudite",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La coalition intercepte deux missiles de croisière Houthis et six drones ciblant l'Arabie saoudite."
+    }
+   ],
+   "source": "Jordan News",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY1JmelQ2aDVEY1NIVjd4MlNUX0RDWS1KRU1MZ2JNaWFpZWFxMEhpWWRaS24wZExhYzFaNkptUld2MUFzS3QzcERkbUtSYzFib25UR1V0RXFyckR3Y1BhOWtiUktVXzlfS29odW5XRVl6X1ZKaHBxeVhNR1R3VmdzdHdRRnRGY09kODlEb3E0ZTRfZ25sOUdvbUpTbDhkUm1RUUxrXzd3bVFLeUVxdjEtSzQ3V1JLbDlORDRRV0NDVEJOUENOQVgwVF9UcFJUdi1PVGV5NVdSdw?oc=5",
+   "type": null,
+   "time": "2026-12-01T04:53:19Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "seven-afghans-among-11-coal-miners-killed-in-pak",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "info",
+   "severity": "critical",
    "category": "Pakistan",
-   "headline": "Le Pakistan demande à Netflix d'interdire le contenu indien en représailles",
-   "summary": "Le Pakistan demande à Netflix d'interdire le contenu indien en représailles",
+   "headline": "Sept Afghans parmi 11 mineurs de charbon tués au Baloutchistan au Pakistan",
+   "summary": "Sept Afghans parmi 11 mineurs de charbon tués au Baloutchistan au Pakistan",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le Pakistan demande à Netflix d'interdire le contenu indien en représailles."
+     "text": "Sept Afghans parmi 11 mineurs de charbon tués au Baloutchistan au Pakistan."
     }
    ],
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkVlN0dyY1M3aGN1MkJUM1Z4SFFLUnphTXNpMlEzbzhnVkhvRHZHYmQwOUJhMHgtZ0xsUnJLbF9YakFaN0VCUFFsUFJuaC1iRWFNWWZyTEJiT0F6TF9IYlJpY2lmWVJCSXlCNEFINU9Sdy1nc0hqbjZMNlZIRGxmR3VyZjh4WmZQZnUwYUhPbHlqaUFfdnhjQnhjTEtUTGYxVW5BcFFka3A4N2RtMzNrRXlZYUQ?oc=5",
+   "source": "Khaama Press",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nTXRtSHllSm0zSkVXdk9GVlBxUm9KaUtvbzJiZnRvWm4zMGhZVUd6aDZ6LTN3Nmo3M2lQQ05jbDBhcXVpVlFuYUNnZjFiMzFPZzFDeTNBU0JSNkxnaG1JR3JsSWI2TmNnTDNSd0dhQzIwLWVVYkRJ?oc=5",
    "type": null,
-   "time": "2026-11-30T14:46:16Z",
+   "time": "2026-12-01T05:35:40Z",
    "countries": [
     "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "uae-delays-plans-to-charge-businesses-fees-for-p",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Les Émirats arabes unis retardent leur projet de facturer des frais aux entreprises pour la diffusion de musique protégée par le droit d'auteur",
-   "summary": "Les Émirats arabes unis retardent leur projet de facturer des frais aux entreprises pour la diffusion de musique protégée par le droit d'auteur",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les Émirats arabes unis retardent leur projet de facturer des frais aux entreprises pour la diffusion de musique protégée par le droit d'auteur."
-    }
-   ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ29CbVRqQ0JxNTNNb3JYOUJoZHdkZFVHQW5jdjZxS2ozeEZTdFhjbG03bG1NeFQ2cnpmRlY1ejZVQlpIamI2eURtSEZMSHRSdGlNaUdVYlowLWJ2X3JFVExXd0ZzWHNRenY5R0JiXzJpVEl2NmI3bVlod2RoRmRZdUZZbnlicVBUVmN0S2QtcjVhbDFvU0M4SlRGQmdaZHNBYlV2Tk5LUTJGY3pNaWIxR3p3LXBOSGRJQ3RnRkVrRkE0LXc?oc=5",
-   "type": null,
-   "time": "2026-11-30T13:28:32Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "hippo-kills-tourist-as-she-walked-back-to-lodge-",
-   "country": "South Africa",
-   "label": "AFRIQUE DU SUD",
-   "lat": -30.6,
-   "lon": 22.9,
-   "flag": "🇿🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Hippo tue une touriste alors qu'elle rentrait chez elle avec son mari en Afrique du Sud",
-   "summary": "Le mari de la femme a été témoin de l'attaque mais il est indemne, a déclaré un responsable à la BBC.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Hippo tue une touriste alors qu'elle rentrait chez elle avec son mari en Afrique du Sud."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le mari de la femme a été témoin de l'attaque mais il est indemne, a déclaré un responsable à la BBC."
-    }
-   ],
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGlUZHFaT2JFY3BldUJjWEY3OEhDTC1WRExpMnZZQjVGcVVzRkFKQ010amk5NmZqTE9hcFoyNDVJa0xIN2w0a2w2XzNyZTZLR1VUb1B4ZWJHSS1hOHBmckZUWDdFMUNTN3NKb09jNFI3eC1mdGo0WmJXOHRMS0l3dWtmZnB4WTctclE3M1NpZFBPOXpHdkZWcFlB?oc=5",
-   "type": null,
-   "time": "2026-11-30T15:43:38Z",
-   "countries": [
-    "South Africa"
-   ]
-  },
-  {
-   "id": "is-iran-carrying-out-double-tap-attacks-on-ships",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "L’Iran mène-t-il des attaques doubles contre les navires passant par Ormuz ?",
-   "summary": "Les experts affirment que les frappes répétées font partie de la stratégie iranienne visant à maximiser les dégâts et à dissuader les navires de transiter par le détroit.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L’Iran mène-t-il des attaques à double tapotement contre les navires passant par Ormuz ?"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qui est derrière tout ça ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Les experts affirment que les frappes répétées font partie de la stratégie iranienne visant à maximiser les dégâts et à dissuader les navires de transiter par le détroit."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-30T10:53:11Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "houthis-say-peace-proposal-sent-to-oman-for-medi",
-   "country": "Yemen",
-   "label": "YÉMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "high",
-   "category": "Middle East",
-   "headline": "Les Houthis déclarent qu'une proposition de « paix » a été envoyée à Oman pour une médiation avec les Saoudiens",
-   "summary": "La proposition comprend un cessez-le-feu complet, garantissant que les aéroports et les ports restent ouverts et exempts de blocus.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les Houthis affirment qu'une proposition de « paix » a été envoyée à Oman pour une médiation avec les Saoudiens."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Donnez-moi les détails."
-    },
-    {
-     "role": "ANALYST",
-     "text": "La proposition comprend un cessez-le-feu complet, garantissant que les aéroports et les ports restent ouverts et exempts de blocus."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-30T11:07:01Z",
-   "countries": [
-    "Yemen",
-    "Oman",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "are-yemen-s-warring-parties-any-closer-to-peace-",
-   "country": "Yemen",
-   "label": "YÉMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Les parties belligérantes au Yémen se rapprochent-elles de la paix alors qu’elles échangent des attaques ?",
-   "summary": "Malgré une proposition de cessez-le-feu avec l'Arabie saoudite proposée par les Houthis, les analystes ne voient pas la paix à l'horizon.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les parties belligérantes au Yémen se rapprochent-elles de la paix alors qu’elles échangent des attaques ?"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Malgré une proposition de cessez-le-feu avec l'Arabie saoudite proposée par les Houthis, les analystes ne voient pas la paix à l'horizon."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
-   "type": null,
-   "time": "2026-11-30T15:20:40Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "u-s-forces-destroy-irgc-sea-drone-to-disrupt-min",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Les forces américaines détruisent un drone maritime du CGRI pour interrompre une tentative de pose de mines dans le détroit d'Ormuz",
-   "summary": "Les forces américaines détruisent un drone maritime du CGRI pour interrompre une tentative de pose de mines dans le détroit d'Ormuz",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les forces américaines détruisent un drone maritime du CGRI pour interrompre une tentative de pose de mines dans le détroit d'Ormuz."
-    }
-   ],
-   "source": "U.S. Central Command (.mil)",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc2JSdVZhVXUwOXNzckV2THdLeEd5UjJvUHlxVTM1a3R4RWRGSFJIN0hQMmFkdHY0ZU5jY1NTVDM3SHNFeDQyZGVldUliNkRJUDhDb1pOblhPQlEteFFqZnRCSFFTZVV4bUNQZEVpMHFXaGJRM0Y3ZVY2SnoxankxbVVpMFZmejEtTWUwckFPbUdIZlJFeXZCZlE0OFNUWEZITGl6emhUM1M5ZlBaRHdqMG9xbW9uYlZpdXFGYnhMV3NWckpvSlFwUGd2SkpvT0FYSEc5b1M1WWRnZw?oc=5",
-   "type": null,
-   "time": "2026-11-30T02:28:37Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "did-uae-drones-operating-from-the-same-base-as-u",
-   "country": "Somalia",
-   "label": "SOMALIE",
-   "lat": 5.2,
-   "lon": 46.2,
-   "flag": "🇸🇴",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Les drones des Émirats arabes unis opérant depuis la même base que les forces américaines ont-ils frappé des civils en Somalie ?",
-   "summary": "Les drones des Émirats arabes unis opérant depuis la même base que les forces américaines ont-ils frappé des civils en Somalie ?",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les drones des Émirats arabes unis opérant depuis la même base que les forces américaines ont-ils frappé des civils en Somalie ?"
-    }
-   ],
-   "source": "TodayPress.tv",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM08zODhvQllzcGZNV0Fyd0I2UzhBdF96NUV1YUh1cVQxSm05ckk4eThjNGNzWmg1bnZGcjVYUkhqcTAxX1p6WXQwVFZmVUE0NEhzdmFpTm1uY3B5NkJlRm5NR0NTcjk5aVNKalBQVms4OGpuOVZvNXNfM2xlNllSQzFXUGZLSmNGeDFzdHZjYi1iZUEzODlCekNfWTdTRzNaaWZPTk5QZUxKczFZZWl4Zkl5RFhFUQ?oc=5",
-   "type": null,
-   "time": "2026-11-30T14:17:39Z",
-   "countries": [
-    "Somalia",
-    "United Arab Emirates",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "uae-agrees-to-help-japan-replenish-its-depleted-",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Les Émirats arabes unis acceptent d’aider le Japon à reconstituer ses stocks épuisés de brut",
-   "summary": "Les Émirats arabes unis acceptent d’aider le Japon à reconstituer ses stocks épuisés de brut",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les Émirats arabes unis acceptent d'aider le Japon à reconstituer ses stocks épuisés de brut."
-    }
-   ],
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjJmUGR5MG1HMWVIUU9CWXdZU216RXVERnlQZ3hwSEVmbzZnQWY5R2phNHJRaEtxdVBVV0hrWVhoMlN6LU0yem9RZGhQbmtRd3ItXzJtNDZZeXEydnpNRjQxY09kX1BhbmIyNEdRRGxPYm9BX0VHYmpDa0oyLUxLeS1VbUNNVVJSYkh2a0JwNzFNRkFaNERXVnByeTNmSU5mSDZyc2Y3M1k4dkRTcGVoZUJISWNsQQ?oc=5",
-   "type": null,
-   "time": "2026-11-30T10:15:10Z",
-   "countries": [
-    "United Arab Emirates",
-    "Japan"
+    "Afghanistan"
    ]
   }
  ]
