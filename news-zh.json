@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-01T07:03:55.832234Z",
+ "updated": "2026-12-02T04:36:35.058461Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
   {
-   "id": "north-korea-s-kim-jong-un-heads-to-china-for-fir",
-   "country": "North Korea",
-   "label": "朝鲜",
-   "lat": 40.0,
-   "lon": 127.0,
-   "flag": "🇰🇵",
+   "id": "saudi-arabia-qatar-sign-defence-cooperation-agre",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
    "severity": "info",
-   "category": "World",
-   "headline": "朝鲜金正恩将赴中国进行首次国事访问",
-   "summary": "中国记者劳拉·比克 (Laura Bicker) 探讨金正恩的中国之行及其对美朝关系的影响。",
+   "category": "Middle East",
+   "headline": "沙特阿拉伯与卡塔尔签署防务合作协议",
+   "summary": "部长表示，该协议将有助于卡塔尔与沙特的“防务伙伴关系和加强联合协调”。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "朝鲜领导人金正恩即将前往中国进行首次国事访问。"
+     "text": "沙特阿拉伯与卡塔尔签署防务合作协议。"
     },
     {
      "role": "COMMANDER",
@@ -25,461 +25,72 @@
     },
     {
      "role": "ANALYST",
-     "text": "中国记者劳拉·比克 (Laura Bicker) 探讨金正恩的中国之行及其对美朝关系的影响。"
+     "text": "部长表示，该协议将有助于卡塔尔与沙特的“防务伙伴关系和加强联合协调”。"
     }
    ],
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
    "type": null,
-   "time": "2026-12-01T01:47:24Z",
+   "time": "2026-12-02T02:52:13Z",
    "countries": [
-    "North Korea",
-    "China",
-    "United States of America"
+    "Saudi Arabia",
+    "Qatar"
    ]
   },
   {
-   "id": "pakistan-to-send-troops-to-saudi-arabia-as-riyad",
-   "country": "Yemen",
-   "label": "也门",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "巴基斯坦将向沙特阿拉伯派遣军队，以抵御利雅得胡塞武装的袭击",
-   "summary": "巴基斯坦将向沙特阿拉伯派遣军队，以抵御利雅得胡塞武装的袭击",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "巴基斯坦将向沙特阿拉伯派遣军队，以帮助利雅得抵御胡塞武装的袭击。"
-    }
-   ],
-   "source": "Breaking Defense",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNW5Kd2pfcGlUdWJNRlNNdU01cS1lSnpCOHNJOEc5NlhBMHV1Mm5vMmJGOHE2cDdrOWJKOVRWVU5BcVViZGx6OUxON1NzYWc0c3VRMGs3cGlvRGNYYUw5ZDBDc1laU05qNnVWRkJIeEZKQW9wZDItWHNWX0ZpejBOcmdMdDgzTEMzaDhfbl9ia0F6Ukl0dG5sNDFwdGQxTTVBYVlBTzlrOVBreVpkZ3dj?oc=5",
-   "type": null,
-   "time": "2026-11-30T16:06:55Z",
-   "countries": [
-    "Yemen",
-    "Pakistan",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "uae-to-help-refill-japan-s-oil-reserves",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "阿联酋将帮助补充日本石油储备",
-   "summary": "阿联酋将帮助补充日本石油储备",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "阿联酋将帮助补充日本的石油储备。"
-    }
-   ],
-   "source": "Briefs Finance",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXNBTjdoTnM3ZTNuVm5VSXRqM2Y1eFF6d2tXWVlkM25CX3VGcmFuSDY5d082Z05qSE5Jal9xN2RtMnRuLTFyekFXbDllSVpyQUhNbmhpdWVISEdHWWFlWVNudXA0anVvYzBVdTZwdVpZWXQ5VkJGQ192Q1d3R3Q4SWwzaURCZnU0Y1BNX0NIV19OZw?oc=5",
-   "type": null,
-   "time": "2026-11-30T20:30:00Z",
-   "countries": [
-    "United Arab Emirates",
-    "Japan"
-   ]
-  },
-  {
-   "id": "dw-news-muhammad-zeeshan-ali-has-become-the-firs",
+   "id": "russia-and-pakistan-seek-to-expand-economic-coop",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "watch",
+   "severity": "info",
    "category": "Pakistan",
-   "headline": "德国之声新闻。 。穆罕默德·泽尚·阿里 (Muhammad Zeeshan Ali) 搭乘神舟 24 号飞船完成了前往中国天宫空间站的任务，成为第一位进入轨道的巴基斯坦人。在与中国宇航员一起在空间站度过一段时光后，阿里现已安全返回地球。 #德国之声新闻",
-   "summary": "德国之声新闻。 。穆罕默德·泽尚·阿里 (Muhammad Zeeshan Ali) 搭乘神舟 24 号飞船完成了前往中国天宫空间站的任务，成为第一位进入轨道的巴基斯坦人。在与中国宇航员一起在空间站度过一段时光后，阿里现已安全返回地球。 #德国之声新闻",
+   "headline": "俄罗斯和巴基斯坦寻求扩大经济合作",
+   "summary": "俄罗斯和巴基斯坦寻求扩大经济合作",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "德国之声新闻。 。穆罕默德·泽尚·阿里 (Muhammad Zeeshan Ali) 搭乘神舟 24 号飞船完成了前往中国天宫空间站的任务，成为第一位进入轨道的巴基斯坦人。在与中国宇航员一起在空间站度过一段时光后，阿里现已安全返回地球。 #dwnews。"
+     "text": "俄罗斯和巴基斯坦寻求扩大经济合作。"
     }
    ],
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTl5R05lODlWLXFkVExoa0lvVXA1ZUdIOUFDWnhSZkNHcFFZS2JZcTBBWF9ib1Q1ZFVjWkpMa2hpMkJhamlKRExfNlRrYy1YWDg3Y25rc0dqRWp2OWxwTmhRY3B2NXdyLTZvbGhFb1k1Y0c1d1FSTlZXNFVDVnhTWk5mel9rbFQ0WDlSd1dFSHFuSnd6dmRGTTNzM0UxWERPTnFpSy1teWhVUk5uSjZ2Tm1FZWVoMXZEMUQ5LUE0aldYemZxNnhv?oc=5",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOV9MaDdxTUg1eXpFeUxkaGx2WWJGVFBvVnk4T2xlZm9iZXBDS3hCcnhQSzU0QVFjaFVUSDYwOVo2X0VKTGdsR3pQRzNfeG0wVkpNSktiMUlGUWN3ZHV6a0xpb1lvTnQ0UEw0MEtqU3NxZ2NHZlcwSVNZWUt0RVBIRkpNTXNJNW52VkxUM2NmSzgtalBBaEVua2hzeXczaTlhMEE5TVgwRnpkM1FUMDlHNjA2c3ZSaUpU0gG-AUFVX3lxTE1ieFBoSnAtWTJZZl9Wb3JwVnlYTUtoTzA1N0ZpOERYajk4dUg5UEszS1lTeVFTRnBjcUw3d05Fc3NhdkEzRlhFVDlBNVk5UUhPTVBKUmtCM3pSTGFyRHEyQWcyWnZjNTVFdWxZajBKc3dhWk44OF9TSlFKX1Z5SENHX0pVTDJrTDRLX3NZWGpnMjNYMkxVOUIzZ3I5Y0N6WUtjREdHRUtFZlUteE5xSUFDZzVHMXB2bXhHR05XVGc?oc=5",
    "type": null,
-   "time": "2026-12-01T00:07:06Z",
+   "time": "2026-12-01T19:09:55Z",
    "countries": [
     "Pakistan",
-    "China"
+    "Russia"
    ]
   },
   {
-   "id": "iran-backed-houthis-fire-cruise-missiles-toward-",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "沙特领导的联盟称，随着战斗升级，伊朗支持的胡塞武装向利雅得发射巡航导弹",
-   "summary": "沙特领导的联盟称，随着战斗升级，伊朗支持的胡塞武装向利雅得发射巡航导弹",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "沙特领导的联军称，随着战斗升级，伊朗支持的胡塞武装向利雅得发射巡航导弹。"
-    }
-   ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZk5lTmdCa1UtNEVwQUFnSWYtSDB6TC1KZ2lsTkRWal9QZ2NzYXNvRFBNUE9NeVhmRS1nMmYwWlZUTHJNTXo0LTZsNXJaVjVjQXBVQjk4eTc0X1N0YjJXdDFESDJoSTN0NWN5U3U4cTXSAXZBVV95cUxPUk9MX243N1A2alJHQWlvMGsxRHN6THQ2M2JnMjZCeXJfSUFJeWljUldKTnhIbHhjVXJPQjhEdFY4d09JSzVOODJfaGlYWk5wV2VYN0NRenhZa3h5OTVCaF95TTlNYzlhTTVBVnBDUG5IZS1UNzl3?oc=5",
-   "type": null,
-   "time": "2026-12-01T04:06:00Z",
-   "countries": [
-    "Iran",
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "houthis-attack-saudi-gas-station-as-fighting-in-",
-   "country": "Yemen",
-   "label": "也门",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "也门战斗导致 37 万人流离失所，胡塞武装袭击沙特加油站",
-   "summary": "海米斯穆谢特遭遇无人机袭击之际，也门塔伊兹的流离失所家庭面临着日益严重的粮食短缺。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "也门战斗导致 37 万人流离失所，胡塞武装袭击沙特加油站。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "海米斯穆谢特遭遇无人机袭击之际，也门塔伊兹的流离失所家庭面临着日益严重的粮食短缺。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-01T03:47:08Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "pakistan-asks-netflix-to-block-indian-content-ci",
-   "country": "India",
-   "label": "印度",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "info",
-   "category": "World",
-   "headline": "巴基斯坦要求 Netflix 屏蔽印度内容，理由是印度限制巴基斯坦节目",
-   "summary": "巴基斯坦要求 Netflix 屏蔽印度内容，理由是印度限制巴基斯坦节目",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "巴基斯坦以印度限制巴基斯坦节目为由，要求 Netflix 屏蔽印度内容。"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORTFRVkZ0ekhZbGJEMFFhbW5YVjdUbkkwYzBqUVU1eVZBMFNuUG1GRXUxT2tKNHo4Z2oxUEU5Vm4tUVY2bTQzaU5HN2NKcW5tWlEtenVMZnliUndBbVhaV21zVmktdm42RGVRY2VHT1Zzc1RvQ1B4YlQ3dWRpSVVjOGs0U01sOHdaWkxVQnR6NGw3RmtEVDNLajE3SXpKdGxwNHl4dUNGU1ZXNGhIdHVyZVl1Q2gxcWpBQ3pybGNkUHVBdnc?oc=5",
-   "type": null,
-   "time": "2026-11-30T16:10:57Z",
-   "countries": [
-    "India",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "estonia-shuts-border-with-russia-over-alleged-ru",
+   "id": "putin-sharif-hold-moscow-talks-to-deepen-russia-",
    "country": "Russia",
    "label": "俄罗斯",
    "lat": 55.75,
    "lon": 37.6,
    "flag": "🇷🇺",
-   "severity": "info",
+   "severity": "watch",
    "category": "World",
-   "headline": "爱沙尼亚因涉嫌俄罗斯破坏阴谋而关闭与俄罗斯的边境",
-   "summary": "爱沙尼亚已关闭与俄罗斯的所有五个过境点，切断了俄罗斯人仅存的几条陆路之一",
+   "headline": "普京与谢里夫在莫斯科举行会谈以深化俄巴关系",
+   "summary": "普京与谢里夫在莫斯科举行会谈以深化俄巴关系",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "爱沙尼亚因涉嫌俄罗斯破坏阴谋而关闭与俄罗斯的边境。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "好吧，还有什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "爱沙尼亚已关闭与俄罗斯的所有五个过境点，切断了俄罗斯人仅存的几条陆路之一"
+     "text": "普京与谢里夫在莫斯科举行会谈，深化俄巴关系。"
     }
    ],
-   "source": "DW.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2tPSEExY1o2Q25QMEs4Q25xT0J1OGNUYlpRLWRidmk5S1A1UHczUnpaaENuZGpiVkNjN3NKRjVYTDJ1MDZTVklBUkpzdTNzTnhZSDFTOWRtZkpIazItTDFjczFZOHhwMUlWaVVBU1REZ0pPSVBkc3QzQXBPZm1XMktUQW9rRE9VTmhwel9pcXh6OWtCdk5wTk1sRklBTzFOT2fSAaIBQVVfeXFMT21qbEQtSVh5VGNNREhKeUVJZUljdWF1ZDRENXlwZ185QVBNS2V6VGFSS2Ziby0wRkE2SHNMTE1WTGlFdWRMT1dwRUtBSE9IUUt1U0dsbGxqYUQySmxUMlpIUkRTamplU1V3NzRNY2E3X3NMT0VlYzNKVXFqdWZRcmtmdm1tTE8xekpmQTVIeGhHU3NxQkxXazJja2YtZUVVQUxB?oc=5",
+   "source": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qQzJvbW5HX1JBZlNNbXE1ZmljZ0Zva0FENlF4X0Ntd2s4Wi03LTVWTUg0TGlfaW1mZFlnYjVTN3FiclFnVEpnclY3U3hSQnc5NzA5THNUTUg?oc=5",
    "type": null,
-   "time": "2026-12-01T01:40:31Z",
+   "time": "2026-12-01T17:42:20Z",
    "countries": [
-    "Russia"
+    "Russia",
+    "Pakistan"
    ]
   },
   {
-   "id": "uae-postpones-music-licensing-fees-for-businesse",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "阿联酋推迟向企业收取音乐许可费",
-   "summary": "阿联酋推迟向企业收取音乐许可费",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "阿联酋推迟向企业收取音乐许可费。"
-    }
-   ],
-   "source": "The Filipino Times",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUFxTzZ2YnZWUU5YYlEzOGh2NlF0UU1Tc042STgwZl9OT2dfc3NKX0ZuLWdQalpZbFBkVkJvOUNqQTBZdURRX0RvajhBRUlnaFRqUDRHS1IwZm1VN3p0LWVBeHYzOGd4ZkhKMVZwQWZqUkl6UUlBdGJZX0REWW4xaG82R014OXpyeEVtU2NxMEZZWm1kRmF1ZEFrSnNmWTdo?oc=5",
-   "type": null,
-   "time": "2026-12-01T05:35:37Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "iran-war-live-tehran-says-new-steps-to-counter-u",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "伊朗战争直播：德黑兰表示“很快”将采取新措施对抗美国海军封锁",
-   "summary": "伊朗海军司令沙赫拉姆·伊拉尼表示，德黑兰将“很快”在海上采取新行动，对抗美国的海上封锁。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "伊朗战争直播：德黑兰表示“很快”将采取新措施对抗美国的海上封锁。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "确认了吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "伊朗海军司令沙赫拉姆·伊拉尼表示，德黑兰将“很快”在海上采取新行动，对抗美国的海上封锁。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-01T00:00:00Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "trump-administration-warns-of-new-significant-ri",
-   "country": "China",
-   "label": "中国",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "info",
-   "category": "World",
-   "headline": "特朗普政府警告美国在华企业面临新的“重大”风险",
-   "summary": "美国政府咨询援引北京最近发布的法令，警告在华经营的企业面临越来越大的风险",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "特朗普政府警告美国在华企业面临新的“重大”风险。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "明白了。继续。"
-    },
-    {
-     "role": "ANALYST",
-     "text": "美国政府咨询援引北京最近发布的法令，警告在华经营的企业面临越来越大的风险"
-    }
-   ],
-   "source": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
-   "type": null,
-   "time": "2026-11-30T23:56:00Z",
-   "countries": [
-    "China",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "uae-cuts-december-fuel-prices-as-saudi-flight-di",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "由于美伊关系紧张，沙特航班持续中断，阿联酋下调 12 月燃油价格 - Avi-Go",
-   "summary": "由于美伊关系紧张，沙特航班持续中断，阿联酋下调 12 月燃油价格 - Avi-Go",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "由于美伊关系紧张，沙特航班持续中断，阿联酋下调 12 月燃油价格 - Avi-Go。"
-    }
-   ],
-   "source": "Avi-Go",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVcDRSSWd1bnJpUmU0MFJxVVdOWEpzZUp4SFRSNW1mNURRTU0yZ3dqLU5oY002aWdUTE9mTlpFY2xQZFZYQ0pXZnZsQnpXaUQwVmVwTlMwcWhNeXdIUjlzcklsSnJSYl9QZ0tjaVZYSGpsaEk?oc=5",
-   "type": null,
-   "time": "2026-12-01T04:36:52Z",
-   "countries": [
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "pakistan-russia-set-for-new-cooperation-deals-as",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "谢里夫会见普京时，巴基斯坦和俄罗斯将达成新的合作协议",
-   "summary": "谢里夫会见普京时，巴基斯坦和俄罗斯将达成新的合作协议",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "谢里夫会见普京时，巴基斯坦和俄罗斯将达成新的合作协议。"
-    }
-   ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVk5NajBvS2ZROXB2Rld1UTJpbkVkQmhFT1IzTGdIWkRpek84TjdVaXdud3RVdEVaQ3pmd3dUcUZ3RmI4X3VvT0E2dzdqRHU5QjN5Y2phZXlZRWVmck5JYWd4am5nNVpDdENUSmU0VmdlT0s4VC02bXMtUXBkUFU4MWtlZDdaQXdLT1pjWUVpM1FtaHFaakxsSUwySHEyaHFVVlV6YVo0eFY2VlQ5?oc=5",
-   "type": null,
-   "time": "2026-12-01T06:45:56Z",
-   "countries": [
-    "Pakistan",
-    "Russia"
-   ]
-  },
-  {
-   "id": "canada-says-some-websites-may-go-offline-after-a",
-   "country": "Canada",
-   "label": "加拿大",
-   "lat": 56.1,
-   "lon": -106.3,
-   "flag": "🇨🇦",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "加拿大表示，一些网站可能会在“人工智能”网络攻击后离线",
-   "summary": "外交部长表示，加拿大的贸易门户网站因安全漏洞而被暂时关闭。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "加拿大表示，一些网站可能会在“人工智能”网络攻击后离线。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "这对价格意味着什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "外交部长表示，加拿大的贸易门户网站因安全漏洞而被暂时关闭。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-01T04:01:01Z",
-   "countries": [
-    "Canada"
-   ]
-  },
-  {
-   "id": "an-iran-us-deal-is-still-possible",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Business",
-   "headline": "伊朗与美国仍有可能达成协议",
-   "summary": "但它需要国际社会的共同努力和说服才能实现。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "伊朗与美国达成协议仍有可能。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "明白了。继续。"
-    },
-    {
-     "role": "ANALYST",
-     "text": "但它需要国际社会的共同努力和说服才能实现。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-01T06:44:31Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "trump-to-axios-israel-shouldn-t-attack-iran-befo",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "特朗普对Axios表示：在新政府组建之前以色列不应攻击伊朗",
-   "summary": "特朗普对Axios表示：在新政府组建之前以色列不应攻击伊朗",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "特朗普对 Axios 表示：在新政府组建之前，以色列不应攻击伊朗。"
-    }
-   ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGlpT3ZzTGZ6T0JXd284aElCdkNFb0RzaVBwRUhmZWV0R1M1NWRJdWV0aGtjOGViMjlScnhzU1ZjYW1KRURSVmRSbWRZVGUyeHQ0ekFoaTZ6NEo5RGpjX1pCc0lDRmpPU3RNTm15NzJnbTUwYWM2OFhPSXluMnVuMEV3?oc=5",
-   "type": null,
-   "time": "2026-11-30T12:58:54Z",
-   "countries": [
-    "United States of America",
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "coalition-intercepts-two-houthi-cruise-missiles-",
+   "id": "houthi-strike-on-saudi-arabia-reportedly-kills-6",
    "country": "Saudi Arabia",
    "label": "沙特阿拉伯",
    "lat": 24.7,
@@ -487,25 +98,118 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "联军拦截针对沙特阿拉伯的两枚胡塞巡航导弹和六架无人机",
-   "summary": "联军拦截针对沙特阿拉伯的两枚胡塞巡航导弹和六架无人机",
+   "headline": "据报道胡塞武装袭击沙特阿拉伯造成60名也门士兵死亡",
+   "summary": "据报道胡塞武装袭击沙特阿拉伯造成60名也门士兵死亡",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "联军拦截了针对沙特阿拉伯的两枚胡塞巡航导弹和六架无人机。"
+     "text": "据报道，胡塞武装对沙特阿拉伯的袭击造成 60 名也门士兵死亡。"
     }
    ],
-   "source": "Jordan News",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY1JmelQ2aDVEY1NIVjd4MlNUX0RDWS1KRU1MZ2JNaWFpZWFxMEhpWWRaS24wZExhYzFaNkptUld2MUFzS3QzcERkbUtSYzFib25UR1V0RXFyckR3Y1BhOWtiUktVXzlfS29odW5XRVl6X1ZKaHBxeVhNR1R3VmdzdHdRRnRGY09kODlEb3E0ZTRfZ25sOUdvbUpTbDhkUm1RUUxrXzd3bVFLeUVxdjEtSzQ3V1JLbDlORDRRV0NDVEJOUENOQVgwVF9UcFJUdi1PVGV5NVdSdw?oc=5",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUEdoMjRHSVVfalJ5UUNlQjkzaE41Y0ZxemcyLWk1R3J3OGVMakpUQV9rYVpvTU5BSF9kUENXLVgweVNsMXYtLVNEbk9rdHh1U2JtbHJ0MlpXZDY4Y0NsTVN3SmYxYmdNZmFVekNnYTZlODVaS29RRDFabnhTMEFuLW1LU0dvaUR6RUIwUXRBQVdQM2lLYjM2N0ExZHVsbXJacEphRWs3bDg?oc=5",
    "type": null,
-   "time": "2026-12-01T04:53:19Z",
+   "time": "2026-12-02T02:30:00Z",
    "countries": [
     "Saudi Arabia",
     "Yemen"
    ]
   },
   {
-   "id": "seven-afghans-among-11-coal-miners-killed-in-pak",
+   "id": "f1-abu-dhabi-gp-2026-how-and-where-to-watch-in-a",
+   "country": "Australia",
+   "label": "澳大利亚",
+   "lat": -25.3,
+   "lon": 133.8,
+   "flag": "🇦🇺",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "F1 阿布扎比大奖赛 2026：在澳大利亚和新西兰如何以及在哪里观看",
+   "summary": "F1 阿布扎比大奖赛 2026：在澳大利亚和新西兰如何以及在哪里观看",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "F1 阿布扎比大奖赛 2026：在澳大利亚和新西兰如何以及在哪里观看。"
+    }
+   ],
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUGE5dngyR05jRk80T1VTemt0VlBvaUhjWENWVnplRVhPM2piZGNsTXBUck9MMmd2em1Qb2JaY2I3X2VGVnBVcDNZUDlNd0hrdERLSmdnV0w1RUVMNFdKYkplMzFmeTZoYWJaTFJTdy03elpjQWIzWDVLdk8?oc=5",
+   "type": null,
+   "time": "2026-12-02T02:30:00Z",
+   "countries": [
+    "Australia",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "tributes-flow-for-michael-caine-dead-at-93",
+   "country": "United Kingdom",
+   "label": "英国",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
+   "severity": "critical",
+   "category": "World",
+   "headline": "悼念迈克尔·凯恩 (Michael Caine)，享年 93 岁",
+   "summary": "人们纷纷向去世、享年 93 岁的英国演员迈克尔·凯恩表示哀悼。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "悼念迈克尔·凯恩 (Michael Caine)，享年 93 岁。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有人员伤亡吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "人们纷纷向去世、享年 93 岁的英国演员迈克尔·凯恩表示哀悼。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-02T04:15:21Z",
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "israel-likely-committed-war-crimes-in-lebanon-du",
+   "country": "Lebanon",
+   "label": "黎巴嫩",
+   "lat": 33.9,
+   "lon": 35.8,
+   "flag": "🇱🇧",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "联合国调查称，以色列可能在与真主党的战争期间在黎巴嫩犯下战争罪",
+   "summary": "以色列否认该报告存在偏见，称联合国人权办公室传达的信息是“恐怖主义是有代价的”。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "联合国调查称，以色列可能在与真主党的战争期间在黎巴嫩犯下战争罪。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "以色列否认该报告存在偏见，称联合国人权办公室传达的信息是“恐怖主义是有代价的”。"
+    }
+   ],
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSkU4bzJkR3pJLUFwX1pmWlVfbjhiRGhaZlpYcXdMYTloOTh2N1R1dTdJLTk1RVJDRXdMLXV3M3NybWRNLWxoN1dNcU1mZVFZazM2dFpGS2hxeG5WdzJnZmxzUEpoemZnUmg2Wm1FLXFXbnZ1R2RDcTZtWnNzYWhHQTBzaDJfREJWNnlsdHZ3?oc=5",
+   "type": null,
+   "time": "2026-12-02T03:34:40Z",
+   "countries": [
+    "Lebanon",
+    "Israel"
+   ]
+  },
+  {
+   "id": "pakistan-will-send-troops-to-saudi-arabia-to-str",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
@@ -513,21 +217,300 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "巴基斯坦俾路支省11名煤矿工人遇难，其中7名是阿富汗人",
-   "summary": "巴基斯坦俾路支省11名煤矿工人遇难，其中7名是阿富汗人",
+   "headline": "胡塞武装袭击后巴基斯坦将向沙特派遣军队加强防御",
+   "summary": "胡塞武装袭击后巴基斯坦将向沙特派遣军队加强防御",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "巴基斯坦俾路支省 11 名煤矿工人遇难，其中 7 名是阿富汗人。"
+     "text": "胡塞武装袭击后，巴基斯坦将向沙特派遣军队加强防御。"
     }
    ],
-   "source": "Khaama Press",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nTXRtSHllSm0zSkVXdk9GVlBxUm9KaUtvbzJiZnRvWm4zMGhZVUd6aDZ6LTN3Nmo3M2lQQ05jbDBhcXVpVlFuYUNnZjFiMzFPZzFDeTNBU0JSNkxnaG1JR3JsSWI2TmNnTDNSd0dhQzIwLWVVYkRJ?oc=5",
+   "source": "Religion News Service",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa2d5cVctTGNGMkh1TjUzV1ptbXlsVFRCZFVaQk9OQUpkWnNHZ0hkZmRObHA0cHhQcG9TTTdxVmp6ZXEtSk8zNUh0aDR0MjhXbE1vSy03YnNibFV1LWdIMUdpLThNYkdoNThFOW5aSHRVTXdyYjlzZUhXWjJOOTRYYkUtTkJmZy1tUjhGd3hacE1xazBHOGo3SUlqNXNuWkNqUzhGaTRXODljNHhiRDJTZ2VGRWNjVzhfV1lUUXZacw?oc=5",
    "type": null,
-   "time": "2026-12-01T05:35:40Z",
+   "time": "2026-12-01T15:23:47Z",
    "countries": [
     "Pakistan",
-    "Afghanistan"
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "oil-prices-climb-amid-strait-of-hormuz-attacks-s",
+   "country": "Iran",
+   "label": "霍尔木兹海峡",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "霍尔木兹海峡袭击导致油价攀升，供应风险持续",
+   "summary": "霍尔木兹海峡袭击导致油价攀升，供应风险持续",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "霍尔木兹海峡袭击导致油价攀升，供应风险持续存在。"
+    }
+   ],
+   "source": "Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWtsLWtURWphSXQ1Sm1YS2syU096b1RFcVRmMmhZZzJHMkVuYm00VGNjUnNPUlp4dHRpeXBubHYydW1fNkR1Y1hoUXJrZjFkSG14aHl5M0ZMWDFhNUVvcmRzY2tuVlBWRU9Kb1FLbGVodGNURzdHV3V2RFMwQlZwc1FiWmFpZExLeml4MElFd2w2d2VNR2hBNXFFVQ?oc=5",
+   "type": null,
+   "time": "2026-12-02T02:27:17Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "google-doodle-celebrates-uae-s-55th-eid-al-etiha",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "Google 涂鸦庆祝阿联酋第 55 届开斋节",
+   "summary": "Google 涂鸦庆祝阿联酋第 55 届开斋节",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Google 涂鸦庆祝阿联酋第 55 届开斋节。"
+    }
+   ],
+   "source": "The National",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGdYbjIxb1dsVmcwcUMyaEU5ZmtaVFY5OUpWX1RzdjFQNl9hTFY4bV9TV0wyM18tX21sclZSLUNKN2VST1hZT3ZVNWNGS1M5M2ZWZ1dGOGQzdFRpWFN6MDFJOUZzS21hVkx2a1FrZURYMEJOLTByVTdVbjVhT0I1NmZVUi1aemZRcFNUVVZMRFVCOEdsd3VsbEJfODBYTU1EdlFhZnROc1Y1WEwyNk1LQ3ZEWV9vTTMw?oc=5",
+   "type": null,
+   "time": "2026-12-02T03:53:45Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "pakistan-asks-netflix-to-block-indian-content-as",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "法瓦德·汗系列剧争端升级，巴基斯坦要求 Netflix 屏蔽印度内容",
+   "summary": "法瓦德·汗系列剧争端升级，巴基斯坦要求 Netflix 屏蔽印度内容",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "随着《法瓦德·汗》系列剧的争端升级，巴基斯坦要求 Netflix 屏蔽印度内容。"
+    }
+   ],
+   "source": "The National",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQVV0a21vVFNvbkRid3ZTQ056ZlprVktaSm4zVnlkOEt0cEk3RkZLcEJrd2xjdUpoMFYxY2lXbGFBSm1kazVZVVdwUV80MFp6akgwMF9XTng5aEVLb0xKWlVOdE9BVnFNZDlLLVdPc0czeDBBSXJ3MEFjNExXMWF5Z28yZWVXT0xwSVJ2WFYzdlRQdlhQemZhaHBFUnlJc19pWC1uaWJsenBZN2ZaSUZaLTlrTU11eDZvT3FmV0lFVmQyYVViQk1SVHdtMVo0cmRjZEJpUW5FRjRVMlM4eGc?oc=5",
+   "type": null,
+   "time": "2026-12-01T19:23:59Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "uae-at-55-from-thuraya-to-mars-space-goes-made-i",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "阿联酋 55 周年：从 Thuraya 到火星，太空由阿联酋制造",
+   "summary": "阿联酋 55 周年：从 Thuraya 到火星，太空由阿联酋制造",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "阿联酋 55 周年：从 Thuraya 到火星，太空由阿联酋制造。"
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbUFjY3VnUFhEalFaelpaVG50NGpvYXN6OXFqRzd6VjNNdUQwLWRCamo3TlJPYU96ZjFxcVMwNWRNZXMtdDdqN1o1RjI4Y2E2MlhkS2dtLUJKR1dlbDBmb0ZpUTdoYk9lV3dmNUh2UkVpVmVMbzRVQ3QzRVFGTlQxM2VzZ1JGZzB1QkFhREh4ekx5UmNy0gGkAUFVX3lxTFBHMmx5Vk0tY1ExUG93cEpqdXNhSW9JdDdNQ0IxeHUxSWV1dVFudXlvQVhGbFYyMzQ1SFJEUXRob2MwOXV5VFNIZC1GRjY5bkxmdlYxOWVBZ0ZpV3FYeVRjRVpXNFQ4TGlaRnI5a202UkdxMm9vRlUtTkJNaVk1THJhM0JLd1RZeFl4bWpsVy1yNldKaXNWcE5lZXRLa3VXMW11dTZK?oc=5",
+   "type": null,
+   "time": "2026-12-02T03:00:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "china-s-xi-vows-firm-support-to-kim-on-first-day",
+   "country": "China",
+   "label": "中国",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "World",
+   "headline": "中国习近平在朝鲜领导人国事访问的第一天誓言“坚定支持”金正恩",
+   "summary": "这是继习近平六月访问平壤后，金正恩今年与习近平第二次会面。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "中国习近平在朝鲜领导人国事访问的第一天誓言“坚定支持”金正恩。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "好吧，还有什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "这是继习近平六月访问平壤后，金正恩今年与习近平第二次会面。"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-01T12:57:05Z",
+   "countries": [
+    "China",
+    "North Korea"
+   ]
+  },
+  {
+   "id": "iran-backed-attacks-on-saudi-arabia-take-new-tur",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "随着核武器国家派遣军队，伊朗支持的对沙特阿拉伯的袭击出现新的转变",
+   "summary": "随着核武器国家派遣军队，伊朗支持的对沙特阿拉伯的袭击出现新的转变",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "随着核武器国家派遣军队，伊朗支持的对沙特阿拉伯的袭击出现了新的转变。"
+    }
+   ],
+   "source": "Fox News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMm93d3JnVENKS29nZFo0T3NzVjBNQmllQVJwSm9rb0xOWVZ6M21CRFh4aG1SMjdCeG5xRHNDT2FzNWtGdzRuVG5QM2VkVnp4VnlQX2l6UmMtcGo4akphT3FRWFVnaHRnZ3RUamhoVFA1SlRrZ2lFZmtkWTFLRjRXYjRKblVoVC1qLU1IVlhSX1ZVN3lJcHR1a0VOV3LSAaIBQVVfeXFMTzQtOTNwNzQwUXdsUkdLSUQxVEU2QmQ0dWRhSVRJU3ZtdXBNRHVMeGpfWHdsbEV0Y3dnZWxXYVV1a3VYNmV1U05iay1ZMGJrYWUyNnlkUTJkeUlrNmpJWTZJWUduU1F0QlJfT29xTnlnT2NrSGg2c1FHZFV3YWVkcURPd0gyMkRCYVpBckdVQ2pEVnlOSXZqYWxCYzV1aU1GTzVR?oc=5",
+   "type": null,
+   "time": "2026-12-01T20:45:34Z",
+   "countries": [
+    "Saudi Arabia",
+    "Iran"
+   ]
+  },
+  {
+   "id": "uae-emerges-as-strategic-hub-for-high-value-asse",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "在全球贸易不确定性的情况下，阿联酋成为高价值资产的战略中心",
+   "summary": "在全球贸易不确定性的情况下，阿联酋成为高价值资产的战略中心",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "在全球贸易不确定性的背景下，阿联酋成为高价值资产的战略中心。"
+    }
+   ],
+   "source": "Gulf Business",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWVJOYWhxWHR6NTA3eG04aGtoSFhWaWpVNXBwNkQyY3pUU0FzS0xXamxWWGl0Sm1ZdnhTckYxNGVZMHBYa2w2YnZ1bFBUQkE5c3FhbFBYZVducUU3LXBCbDBTaFRLM3lZQ1ZQd29OdDRtcWxBbDl5SzNMOHFFc3pSSDEwUFM0LWVqWFgzVTVoY21xdW5CX3VoRWw4czhMR2d3VUJwa0ZEVlhMZmozT2ZCUVRQcDlnNFZVQ0ZjY2VOdm8xbHZM?oc=5",
+   "type": null,
+   "time": "2026-12-02T04:01:47Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "pentagon-says-china-recently-tested-space-weapon",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "五角大楼称中国最近在地球轨道上测试了太空武器",
+   "summary": "五角大楼称中国最近在地球轨道上测试了太空武器",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "五角大楼表示，中国最近在地球轨道上测试了太空武器。"
+    }
+   ],
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjhWbnJZLURicERxTjRpTkxoenJOaFlTNHc3bEw4SzN5OFpMTV9lWThrYWtFLWtOSWNUaG5mMkRHNGptZ1F3YnA0VzdpT1RwMnpUNGNFRmNGMGFSRnExa0hmR0g4TzY1TGxWUGhJZDgtM3B6S1JRNDlXNG5ObXdCQzBvaFh5V3ZjT2hhTHB3?oc=5",
+   "type": null,
+   "time": "2026-12-02T02:33:00Z",
+   "countries": [
+    "United States of America",
+    "China"
+   ]
+  },
+  {
+   "id": "lebanese-soldier-killed-during-hezbollah-protest",
+   "country": "Lebanon",
+   "label": "黎巴嫩",
+   "lat": 33.9,
+   "lon": 35.8,
+   "flag": "🇱🇧",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "黎巴嫩士兵在真主党抗议中丧生",
+   "summary": "一名黎巴嫩士兵在抗议政府起诉 13 人的决定时被杀。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "黎巴嫩士兵在真主党抗议中被杀。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "确认了吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "一名黎巴嫩士兵在抗议政府起诉 13 人的决定时被杀。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-02T01:53:44Z",
+   "countries": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "two-explosions-rock-mexico-s-zacatecas-state-ami",
+   "country": "Mexico",
+   "label": "墨西哥",
+   "lat": 23.6,
+   "lon": -102.5,
+   "flag": "🇲🇽",
+   "severity": "critical",
+   "category": "World",
+   "headline": "墨西哥萨卡特卡斯州发生卡特尔地盘争夺战，两起爆炸震撼人心",
+   "summary": "由于专家报告炸弹袭击事件有所增加，当局尚未确定这些爆炸是否有关联。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "在卡特尔地盘争夺战中，墨西哥萨卡特卡斯州发生两起爆炸。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "背后是谁？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "由于专家报告炸弹袭击事件有所增加，当局尚未确定这些爆炸是否有关联。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-02T01:46:52Z",
+   "countries": [
+    "Mexico"
    ]
   }
  ]
