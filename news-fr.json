@@ -1,35 +1,10 @@
 {
- "updated": "2026-12-05T12:39:56.626936Z",
+ "updated": "2026-12-05T20:56:59.825394Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
   {
-   "id": "main-card-results-ufc-saudi-arabia",
-   "country": "Saudi Arabia",
-   "label": "ARABIE SAOUDITE",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "Résultats de la carte principale | UFC Arabie Saoudite",
-   "summary": "Résultats de la carte principale | UFC Arabie Saoudite",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Résultats de la carte principale | UFC Arabie Saoudite."
-    }
-   ],
-   "source": "UFC.com",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YM3dKS0tnUjdWamFrQ05CS3o0dWFqcTI5a196MmFhdTVQcEs1eWlxMWVkOUVVYzI5REF6bkV6MmptdVVtSGIxeGxRRkt3VmZvS1R4eUFERVJRalc5bXpRaWo4bC1wZ3dCMnRyWV9QSTJ0SEJ6RGg5UA?oc=5",
-   "type": null,
-   "time": "2026-12-05T07:08:04Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "five-killed-and-foreign-hostages-seized-in-milit",
+   "id": "gunmen-attack-copper-and-gold-mine-in-pakistan-k",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -37,63 +12,189 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "Pakistan : cinq morts et des otages étrangers capturés lors d'une attaque militante contre une mine",
-   "summary": "Des Australiens et des Sud-Africains feraient partie des otages du projet minier Reko Diq au Baloutchistan.",
+   "headline": "Des hommes armés attaquent une mine de cuivre et d'or au Pakistan, tuent 5 personnes et prennent des otages étrangers",
+   "summary": "Des hommes armés attaquent une mine de cuivre et d'or au Pakistan, tuent 5 personnes et prennent des otages étrangers",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Cinq otages tués et étrangers capturés lors d'une attaque militante contre une mine au Pakistan."
+     "text": "Des hommes armés attaquent une mine de cuivre et d'or au Pakistan, tuent 5 personnes et prennent des otages étrangers."
+    }
+   ],
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0JyVUM4RG9YMHVYWHg1TzhsT2swQ013XzBpRUdLT0ZVUzRRTFU4a3pXTzM5dVhiM3BGTDFNUGo5WnlmbFVTeWhxQVA5UkNDZTJ6Yk1OeWlXS1JXc0dnOURLT2hhSU9qdXZiMWk3c1M5YnIwUVk1VFl4UWcyaTlYSnI4U011YkluYzFFSVlYcl9MYUh2V3I2SmktNl9DSEkzejZBRUdZbHhfTzFLdzJnTVY0N3RZRXdfaUE?oc=5",
+   "type": null,
+   "time": "2026-12-05T14:29:50Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "hadjar-stuns-with-maiden-pole-at-f1-abu-dhabi-gp",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "Hadjar éblouit avec sa première pole au GP de F1 d'Abu Dhabi",
+   "summary": "Hadjar éblouit avec sa première pole au GP de F1 d'Abu Dhabi",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Hadjar étourdit avec sa première pole au GP de F1 d'Abu Dhabi."
+    }
+   ],
+   "source": "Autoweek",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZGdRdHQyWWJBMVBZel9Nem5MYTBWLVJvVHczTmNZV2ZCUGJmN2daQUtOUzNXZGdBSWxWZFZPVlBfZFUweHhGX25ic3lMLTVhcHJKc293M1l0YXgtVmtrMmFVRWhoN0lFWEJGcmVMSFdxdkdqendZWTE0a0RWb1hEbGQ4YnBtX250MEZoRDE4T2I?oc=5",
+   "type": null,
+   "time": "2026-12-05T18:04:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "three-foreigners-among-eight-killed-in-militant-",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Trois étrangers parmi huit tués dans une attaque militante contre une mine au Pakistan",
+   "summary": "Des dizaines d'autres ont été retenus en otages lors de l'attaque du projet minier de Reko Diq au Baloutchistan.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Trois étrangers sur huit tués dans une attaque militante contre une mine au Pakistan."
     },
     {
      "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
+     "text": "Qui est derrière tout ça ?"
     },
     {
      "role": "ANALYST",
-     "text": "Des Australiens et des Sud-Africains feraient partie des otages du projet minier Reko Diq au Baloutchistan."
+     "text": "Des dizaines d'autres ont été retenus en otages lors de l'attaque du projet minier de Reko Diq au Baloutchistan."
     }
    ],
    "source": "bbc.co.uk",
    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-05T11:46:11Z",
+   "time": "2026-12-05T20:30:55Z",
    "countries": [
-    "Pakistan",
-    "Australia",
-    "South Africa"
+    "Pakistan"
    ]
   },
   {
-   "id": "pilot-rescued-after-us-fighter-jet-downed-in-str",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "ufc-saudi-arabia-live-updates-adesanya-vs-kopylo",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
    "severity": "info",
-   "category": "World",
-   "headline": "Un pilote sauvé après la chute d'un avion de combat américain dans le détroit d'Ormuz",
+   "category": "Middle East",
+   "headline": "Mises à jour en direct de l’UFC Arabie Saoudite : résultats Adesanya contre Kopylov, couverture tour par tour",
+   "summary": "Mises à jour en direct de l’UFC Arabie Saoudite : résultats Adesanya contre Kopylov, couverture tour par tour",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Mises à jour en direct de l’UFC Arabie Saoudite : résultats Adesanya contre Kopylov, couverture tour par tour."
+    }
+   ],
+   "source": "MMA Junkie",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkowVEp4Um5XYXptYk9pNVc4eW12UVFlS3JrQTIxQWFIZ2h4X1B1QnlqX0ZUd00xQkt4YWdjNmtPeHFEN0RzUzFEb0k4WWFPYnI4M0xWMUQ3T0l6ZXp3dHlSUm9mN3BDOGNoWjBlQ0ZLWmJ5R05fc2VSOWZRai1JanBYTVpqTng5Tl9XRjREa1R5NU1xQWVMeVo3b1FlQzRlUEIzNWR6NkowZmIxV0Q1YlgxMUVwOHdxY21WbTBzRHdyV3E0RWZWRFRHWHk4YU11NWdDRW14OE9XXzNsUGpqWTNGT0FfQi0yNDl2OU1JQ0JmQQ?oc=5",
+   "type": null,
+   "time": "2026-12-05T19:24:00Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "pilot-rescued-after-f-16-fighter-jet-goes-down-n",
+   "country": "Iran",
+   "label": "DÉTROIT D'HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "Un pilote secouru après la chute d'un avion de combat F-16 près du détroit d'Ormuz",
    "summary": "Donald Trump affirme que le pilote \"est en pleine forme\" et que \"personne ne sait exactement ce qui est arrivé à l'avion\".",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pilote sauvé après la chute d'un avion de combat américain dans le détroit d'Ormuz."
+     "text": "Pilote secouru après la chute d'un avion de combat F-16 près du détroit d'Ormuz."
     },
     {
      "role": "COMMANDER",
-     "text": "D'accord, quoi d'autre ?"
+     "text": "Compris. Continue."
     },
     {
      "role": "ANALYST",
      "text": "Donald Trump affirme que le pilote \"est en pleine forme\" et que \"personne ne sait exactement ce qui est arrivé à l'avion\"."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5",
    "type": null,
-   "time": "2026-12-05T12:28:39Z",
+   "time": "2026-12-05T18:30:17Z",
    "countries": [
+    "Iran",
     "United States of America"
+   ]
+  },
+  {
+   "id": "2026-abu-dhabi-grand-prix-qualifying-report",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "GRAND PRIX D'ABU DHABI 2026 - RAPPORT DE QUALIFICATION",
+   "summary": "GRAND PRIX D'ABU DHABI 2026 - RAPPORT DE QUALIFICATION",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "GRAND PRIX D'ABU DHABI 2026 - RAPPORT DE QUALIFICATION."
+    }
+   ],
+   "source": "McLaren",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObHJJRG1yNWM3TmRqNW1BVXExdEUzb3dVdUpoOFZSdS02U2hzdjF4eWw4OXk0dDc2bTJ5WlVpc2dubHotSkhjSFNXb1F3UlhUX2FUT0E3SzdjUVpZNFVFUzd5T2JScE9HcmlXLXJsSDluQkpUMUd5MXBmSVlxeHRXRUJTRmlGTXdmZDNrZW5B?oc=5",
+   "type": null,
+   "time": "2026-12-05T17:00:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "pakistan-accuses-india-afghanistan-after-deadly-",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Le Pakistan accuse l'Inde et l'Afghanistan après l'attaque meurtrière d'un camp minier",
+   "summary": "Le Pakistan accuse l'Inde et l'Afghanistan après l'attaque meurtrière d'un camp minier",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Pakistan accuse l'Inde et l'Afghanistan après l'attaque meurtrière d'un camp minier."
+    }
+   ],
+   "source": "OregonLive.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2J3NFUyWGJ2aDA0NEYxOXpTTXQwQVVBZVcwNWdGcnNjVm96S3BXSUlnY3BVeXpJbUpkWWNkWWtrM29XTk1KTVZGSk0wczNicDNHNk9xUG9LZ0xWYXY4WXZoZ1JTck1WU3Y0azJqdmc0RXE0SlRyY0hIM2xZbHBjNWJaVVFtLUZqZTB0UmNTazdxdHFHUjk3em5UenRvZWlyZFRtUVdLcGJWN1VwbTNRdktOTQ?oc=5",
+   "type": null,
+   "time": "2026-12-05T20:28:00Z",
+   "countries": [
+    "Pakistan",
+    "India",
+    "Afghanistan"
    ]
   },
   {
@@ -113,7 +214,7 @@
      "text": "L’Arabie saoudite réduit tous les prix du pétrole vers l’Asie à partir de janvier 2027."
     }
    ],
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDllbWU4ZGRSaDVOSk9MVDJLWVJVVHp4TG5mZkFVZDU3a04weGpWbVd2X2FjZmNRRUxNVnN3bXpzZWpuNTVOYWhRWnpVekdzRjVqaU5hMzZWUGxWM1Z0MDM4WGhzVnVBRG1RWUtUM3RGQWVFZGpoenJSdEpZY05GWEd5Y1RzQ3hNVkkzWXliUXFzS2dZZGF3LUJ6R1JkYmlURTQyTVNPX2Utcjl3?oc=5",
    "type": null,
    "time": "2026-12-05T08:22:43Z",
@@ -122,98 +223,7 @@
    ]
   },
   {
-   "id": "reko-diq-attack-can-pakistan-protect-its-biggest",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Attaque de Reko Diq : le Pakistan peut-il protéger son plus gros pari minier ?",
-   "summary": "Les garanties de sécurité du Pakistan sont sous surveillance après que des séparatistes baloutches ont pris d'assaut un camp sur son plus grand projet minier.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Attaque de Reko Diq : le Pakistan peut-il protéger son plus gros pari minier ?"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Les garanties de sécurité du Pakistan sont sous surveillance après que des séparatistes baloutches ont pris d'assaut un camp sur son plus grand projet minier."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-05T11:55:42Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "norris-tops-final-practice-session-in-abu-dhabi-",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Norris en tête de la dernière séance d'essais à Abu Dhabi - RACER",
-   "summary": "Norris en tête de la dernière séance d'essais à Abu Dhabi - RACER",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Norris en tête de la dernière séance d'essais à Abu Dhabi - RACER."
-    }
-   ],
-   "source": "RACER - Racing News",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQazFpaGJRQTh1NEhpN1FRUVpkQnlCLWQ2cG81R2puNDVvNVZlN3Z4WWdHNW02VmFjbUJnZE12ai1WWjJHRGFwczBpWnczSk5uMVdMUjdOQWNYcnBnUkZwOG96aEF1cVJqTkpFOWJGc2pMQ1hBY0tjZVluME0xblBsZC13?oc=5",
-   "type": null,
-   "time": "2026-12-05T12:13:00Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "truck-fire-in-china-kills-26-in-fujian-highway-t",
-   "country": "China",
-   "label": "CHINE",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Un incendie de camion en Chine fait 26 morts dans un tunnel routier du Fujian, rapporte CCTV",
-   "summary": "Un camion a pris feu dans un tunnel routier dans une province du sud de la Chine, selon les médias officiels.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Un incendie de camion en Chine fait 26 morts dans le tunnel routier du Fujian, rapporte CCTV."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Un camion a pris feu dans un tunnel routier dans une province du sud de la Chine, selon les médias officiels."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
-   "type": null,
-   "time": "2026-12-05T11:19:20Z",
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "id": "us-f-16-pilot-in-good-condition-after-fighter-do",
+   "id": "iran-claims-us-military-jet-downed-by-friendly-f",
    "country": "Iran",
    "label": "L'IRAN",
    "lat": 32.4,
@@ -221,139 +231,64 @@
    "flag": "🇮🇷",
    "severity": "high",
    "category": "Middle East",
-   "headline": "Un pilote américain de F-16 en bon état après l'abattage d'un chasseur près de l'Iran, selon l'armée américaine",
-   "summary": "Un pilote américain de F-16 en bon état après l'abattage d'un chasseur près de l'Iran, selon l'armée américaine",
+   "headline": "L'Iran affirme qu'un avion militaire américain a été abattu par un tir ami près du détroit d'Ormuz",
+   "summary": "L'Iran affirme qu'un avion militaire américain a été abattu par un tir ami près du détroit d'Ormuz",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Un pilote américain de F-16 est en bon état après que son chasseur ait été abattu près de l'Iran, selon l'armée américaine."
+     "text": "L'Iran affirme qu'un avion militaire américain a été abattu par des tirs amis près du détroit d'Ormuz."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1R1dU9pdTBIQ21HaUlFRmlSV082UC1SNGJQZncyTW8wRl9UQ2Y2aS1vYUZOb1FMUzR5MGlENGtVMW9YcFZyUUZhemw3TVR6MDlxVVlZcnQyWVl4SVlxeWdxdExQSEw2ZGZOOGVRd1V4RWVCS1ZtMVZHMzNmajVYdEtxTkw5RWlodEo1U0V2eWs1U3ctNUpiNERiWHRFQ1R4WDd1V0hsek5oTVB0ZC1kczNNbGtNYVU?oc=5",
    "type": null,
-   "time": "2026-12-05T07:49:54Z",
+   "time": "2026-12-05T16:01:00Z",
    "countries": [
     "Iran",
     "United States of America"
    ]
   },
   {
-   "id": "at-least-5-killed-as-fighters-take-hostages-at-p",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Au moins 5 morts alors que des combattants prennent des otages dans une mine de cuivre et d'or au Pakistan",
-   "summary": "Au moins 5 morts alors que des combattants prennent des otages dans une mine de cuivre et d'or au Pakistan",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Au moins 5 morts alors que des combattants prennent des otages dans une mine de cuivre et d'or au Pakistan."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEZyOU5mMEhlS1FWNDlRdTR3R25DVTJNaFRlT0xIOWpyOUs1dG9DTUxETjNjcXh4TjhjQUg3V1BxNXBMSDlCZ2Z0bmI2V2NGc0RHRWE1YWFLMFo3Nk9Gb0ktQlR1clFLNUtodjVlcEdOVFhkckd3ZWJ1Yk03clluR3Y0eEswQWVNQmhTNUctRXVHcThVV3BuYmppNjgzSHJ4cGFrOXoyZXU4a3RqcEhNRG4zZzVNUdIBuwFBVV95cUxOTHluY0Y0OUFEeHpjeXVXVmk0TkpiTmNySGVCUUgtbmRkdjlYUk5hNkt0elJQYkNwdnU2X0lHVHlNcWtpUWZRMDVqZWxMTGVFeGw1Rk1oS0JXUkxRNjlleXhJVm1HdVM4b1Q3VXNWLVNHX2tLSDFfZ1d6cG9PRFpDdFdXWVhldUNXbFpoY3BiWXVxRmhUR2huN3FpUTEtV1VYVm5hampOZmpORjNBMEFZb253MkVfT0xKS1lN?oc=5",
-   "type": null,
-   "time": "2026-12-05T09:19:38Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "norris-beats-russell-and-piastri-in-abu-dhabi-fp",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Norris bat Russell et Piastri lors du FP3 d'Abu Dhabi",
-   "summary": "Norris bat Russell et Piastri lors du FP3 d'Abu Dhabi",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Norris bat Russell et Piastri lors du FP3 d'Abu Dhabi."
-    }
-   ],
-   "source": "Formula 1",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUXdQaVlGSkhNUV9NQ0FwdGhwY0o2c1FyaVhDLWFJSGYwM3NDR3BqZUs5OHZ0amRtMXJ5RHRTaGVCYWZ0TEstajVOSURJazQtMGtUV0dTYTU1VXhWSzdsRXRIcGQzN1R4ZzJmYVZWUnN6ZlhJeThrWGFzQVBKU2c5aWpCWWo3bHhyamFyaXdYVE12U2JzaXR3OUJnamJJOUNpb21GaDBKQ2tCTlE1dHJoX3lqVEl5R1NIZUZQY1VDY1VLMkJZRFltU0JZcVNQU2tyMlB6NHRiZGIwVnc2UFRYeVdOOA?oc=5",
-   "type": null,
-   "time": "2026-12-05T11:45:00Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "saudi-led-coalition-reports-houthi-missile-drone",
+   "id": "saudi-arabia-accuses-houthis-of-port-attack-and-",
    "country": "Saudi Arabia",
    "label": "ARABIE SAOUDITE",
    "lat": 24.7,
    "lon": 46.7,
    "flag": "🇸🇦",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "La coalition dirigée par l'Arabie saoudite signale des attaques de missiles et de drones Houthis à Farasan, dans le sud du pays",
-   "summary": "La coalition dirigée par l'Arabie saoudite signale des attaques de missiles et de drones Houthis à Farasan, dans le sud du pays",
+   "category": "Business",
+   "headline": "L'Arabie Saoudite accuse les Houthis d'avoir attaqué un port et autres informations au Moyen-Orient",
+   "summary": "L'Arabie Saoudite accuse les Houthis d'avoir attaqué un port et autres informations au Moyen-Orient",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "La coalition dirigée par l'Arabie saoudite signale des attaques de missiles et de drones Houthis à Farasan, dans la région du sud."
+     "text": "L'Arabie saoudite accuse les Houthis d'attaque portuaire et d'autres informations au Moyen-Orient."
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdXVFBhbmFOZU40LWVheFVpZWRvUmc0dDZrazhfS2hQUHlkY0l4UXdXNkttVk9JX3NTWmRmWGVqSHBFQzZNcEF1R0Q4UjdwNktyVFVVSl9aaFJDVFhHN3BuUWZGcXR6NGNvaGJuV041NHpKczFLRjZhdktLYUhuYmVLdjR4aEh5OFF4cEM3bDlkcVZfSkdBVEhTT0RrS0VVT0gtOWJTNjZlc2FwbjJYREUzaTFadzA1VXVOblhiTQ?oc=5",
+   "source": "The Seattle Times",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXhRUnllcDBhZm1LdUg5cXFlekpVaThLUHQ3NWY2MGpZX0I1dTM2YjlEaThCZnZtR3ZYaXd1akdQWE5iUkEzS0p0X05wMm41YWZCbXdzX29fLW5YWnRkWnFhZDFHRk5aR2dQdC1lUkg2OGJoZWdzcjIzVmkyTFNOUkpzV2l0TEEwN3pCUl9ZUnNvM2R0TW00Wnd2RVhpOUV6VmJQV2dmUU95UGpQNFE?oc=5",
    "type": null,
-   "time": "2026-12-05T11:38:31Z",
+   "time": "2026-12-05T19:00:31Z",
    "countries": [
     "Saudi Arabia",
     "Yemen"
    ]
   },
   {
-   "id": "two-tankers-catch-fire-off-uae-after-attacks-mar",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Deux pétroliers prennent feu au large des Émirats arabes unis après des attaques (agences maritimes)",
-   "summary": "Deux pétroliers prennent feu au large des Émirats arabes unis après des attaques (agences maritimes)",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Deux pétroliers prennent feu au large des Émirats arabes unis après des attaques : agences maritimes."
-    }
-   ],
-   "source": "Arab News",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNazJoclhNV1hKQkM5V2E3ZVNzRDZRSWtVUTd2U05peHpvZjdJcXlwQnQ3ejFhQ1pNaFRMaTBIVTVjemFadlhOb09iSWI4UkVJTzVZQ0NIVkswTGwzMk1VYl9faFpWc1psZ2RLNFRfS21VNEpyNW1rSHNYRkloTGwtME4zV2djUTNzOTdjVFpuRU1teGRIa21VLUd5ME1kTTVIYnRnS0o1Vko1NUk?oc=5",
-   "type": null,
-   "time": "2026-12-05T09:47:17Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "at-least-four-people-killed-in-russian-missile-a",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
+   "id": "road-tunnel-fire-kills-26-people-in-china-state-",
+   "country": "China",
+   "label": "CHINE",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
    "severity": "critical",
    "category": "World",
-   "headline": "Au moins quatre personnes tuées dans des attaques de missiles russes contre l'Ukraine",
-   "summary": "Le président Volodymyr Zelensky s'inquiète du « terrorisme balistique » et du manque de missiles Patriot pour défendre l'Ukraine.",
+   "headline": "L'incendie d'un tunnel routier tue 26 personnes en Chine, rapporte les médias d'État, le plus meurtrier au monde depuis des décennies",
+   "summary": "Un camion a pris feu dans un tunnel routier dans une province du sud de la Chine, selon les médias officiels.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Au moins quatre personnes tuées dans des attaques de missiles russes contre l'Ukraine."
+     "text": "L'incendie d'un tunnel routier tue 26 personnes en Chine, rapportent les médias d'État, le plus meurtrier au monde depuis des décennies."
     },
     {
      "role": "COMMANDER",
@@ -361,74 +296,146 @@
     },
     {
      "role": "ANALYST",
-     "text": "Le président Volodymyr Zelensky s'inquiète du « terrorisme balistique » et du manque de missiles Patriot pour défendre l'Ukraine."
+     "text": "Un camion a pris feu dans un tunnel routier dans une province du sud de la Chine, selon les médias officiels."
+    }
+   ],
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zVEpXVEZOVWhONzhEQ1AtR0E4WENUTkxaZElSUG9zUnF5b3JjZFR5dVM0ZzVKUzE2Y0RKUkdKZm9uSnFoNnd0UXM1Y0hMVGY3dlJKcVRoZ2d0d1ZWeEhjRlR6UExsZVplSjVwOWx3RQ?oc=5",
+   "type": null,
+   "time": "2026-12-05T10:33:00Z",
+   "countries": [
+    "China"
+   ]
+  },
+  {
+   "id": "more-than-600-000-russian-troops-killed-in-ukrai",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Plus de 600 000 soldats russes tués dans la guerre en Ukraine, déclare le chef du MI6 dans un rare discours",
+   "summary": "Plus de 600 000 soldats russes tués dans la guerre en Ukraine, déclare le chef du MI6 dans un rare discours",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Plus de 600 000 soldats russes ont été tués dans la guerre en Ukraine, a déclaré le chef du MI6 dans un rare discours."
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cGVLV1JLaU9zdENRUVBsWHhnRDlRYnMzYTFaM1JJM29DU1NidUVva21VVHdMRmxHUlN0cUN1dlhoS3ZuUW9rZmRWT0s3NWd6eE1HdUMwejJKSHdmM0NwX3lKRi1NQWIyWGxkb3RYYkFqQQ?oc=5",
+   "type": null,
+   "time": "2026-12-05T13:06:38Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "is-iran-s-influence-weakening-in-iraq-",
+   "country": "Iraq",
+   "label": "IRAK",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "L’influence de l’Iran s’affaiblit-elle en Irak ?",
+   "summary": "La volonté d’obtenir le contrôle de l’État sur le pétrole et les armes fait monter les tensions avec Téhéran.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L’influence de l’Iran s’affaiblit-elle en Irak ?"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qu'est-ce que cela signifie pour les prix ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "La volonté d’obtenir le contrôle de l’État sur le pétrole et les armes fait monter les tensions avec Téhéran."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
    "type": null,
-   "time": "2026-12-05T05:28:55Z",
+   "time": "2026-12-05T20:06:41Z",
    "countries": [
-    "Russia",
-    "Ukraine"
+    "Iraq",
+    "Iran"
    ]
   },
   {
-   "id": "yemen-s-houthis-attack-saudi-arabia-s-red-sea-po",
-   "country": "Yemen",
-   "label": "YÉMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Les Houthis du Yémen attaquent le port saoudien de la mer Rouge alors que la coalition bombarde Sanaa",
-   "summary": "Les Houthis du Yémen attaquent le port saoudien de la mer Rouge alors que la coalition bombarde Sanaa",
+   "id": "fort-hood-shooter-nidal-hasan-executed-by-firing",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "high",
+   "category": "World",
+   "headline": "Le tireur de Fort Hood, Nidal Hasan, exécuté par un peloton d'exécution",
+   "summary": "Cette exécution, la première menée par l'armée américaine depuis 1961, avait fait l'objet d'une bataille juridique de plusieurs années.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Les Houthis du Yémen attaquent le port saoudien de la mer Rouge tandis que la coalition bombarde Sanaa."
+     "text": "Le tireur de Fort Hood, Nidal Hasan, exécuté par un peloton d'exécution."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Quelle est la situation maintenant ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Cette exécution, la première menée par l'armée américaine depuis 1961, avait fait l'objet d'une bataille juridique de plusieurs années."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5",
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGU4WHNRX0lrZkZndlk0Ty1sQmtidzZidURKdWhEWmdIbE1nVEV2X2lIcWJXc1FOT0tHQi1mdk5EX25nZEtaNnJadGRKNGhmcjJaSFpFUjV4SjlXLU1IMnBrellfVUFBeS1IaG1qLW93ZDJVVlJ5bGtTejVqbDhUZGw2SFBpUW5EVFdv0gGQAUFVX3lxTE1JQnM1UnhSa29jVzh3aE1qWElFQTk4eThFTnAzcHd3c1Q3ZjJfc3Y1ZWNZOWhrZUtDUnp0enprNjdOMlRaVHQyX1NVdkFPbHN5bU5KdmtaZVlXV20xaDg3cy02RlNTNktpVWlqM2VydVRDNURCdENlZmhBOTcwN0tFdjR4WU5VbUJhS3I2Y0NJRg?oc=5",
    "type": null,
-   "time": "2026-12-05T12:36:23Z",
+   "time": "2026-12-05T19:27:00Z",
    "countries": [
-    "Yemen",
-    "Saudi Arabia"
+    "United States of America"
    ]
   },
   {
-   "id": "leaders-at-doha-forum-voice-frustration-as-us-ir",
-   "country": "Qatar",
-   "label": "QATAR",
-   "lat": 25.3,
-   "lon": 51.2,
-   "flag": "🇶🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Les dirigeants du Forum de Doha expriment leur frustration alors que la guerre entre les États-Unis et l'Iran et les frappes à Gaza se prolongent",
-   "summary": "Les dirigeants du Forum de Doha expriment leur frustration alors que la guerre entre les États-Unis et l'Iran et les frappes à Gaza se prolongent",
+   "id": "british-spy-chief-warns-of-ai-s-catastrophic-ris",
+   "country": "United Kingdom",
+   "label": "ROYAUME-UNI",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "Le chef du renseignement britannique met en garde contre les « risques catastrophiques » de l’IA et les cyber-perturbations à venir",
+   "summary": "Le chef de l’agence d’espionnage britannique MI6 a mis en garde samedi contre les « risques potentiellement catastrophiques » posés par l’IA et a appelé à la coopération entre l’Occident et la Chine pour garantir que les humains gardent le contrôle de cette technologie en évolution rapide.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Les dirigeants du Forum de Doha expriment leur frustration alors que la guerre entre les États-Unis et l’Iran et les frappes à Gaza se prolongent."
+     "text": "Le chef du renseignement britannique met en garde contre les « risques catastrophiques » de l’IA et les cyber-perturbations à venir."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qu'est-ce que cela signifie pour les prix ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le chef de l’agence d’espionnage britannique MI6 a mis en garde samedi contre les « risques potentiellement catastrophiques » posés par l’IA et a appelé à la coopération entre l’Occident et la Chine pour garantir que les humains gardent le contrôle de cette technologie en évolution rapide."
     }
    ],
    "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
    "type": null,
-   "time": "2026-12-05T10:30:00Z",
+   "time": "2026-12-05T17:20:00Z",
    "countries": [
-    "Qatar",
-    "United States of America",
-    "Iran",
-    "Palestine"
+    "United Kingdom",
+    "China"
    ]
   },
   {
-   "id": "at-least-30-hostages-taken-at-canadian-run-mine-",
+   "id": "deadly-attack-on-canadian-operated-gold-mine-in-",
    "country": "Canada",
    "label": "CANADA",
    "lat": 56.1,
@@ -436,75 +443,75 @@
    "flag": "🇨🇦",
    "severity": "critical",
    "category": "World",
-   "headline": "Au moins 30 otages pris dans une mine canadienne au Pakistan",
-   "summary": "Au moins 30 otages pris dans une mine canadienne au Pakistan",
+   "headline": "Une attaque meurtrière contre une mine d'or exploitée par le Canada au Pakistan laisse des dizaines de personnes en otages",
+   "summary": "Une attaque meurtrière contre une mine d'or exploitée par le Canada au Pakistan laisse des dizaines de personnes en otages",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Au moins 30 otages pris dans une mine canadienne au Pakistan."
+     "text": "Une attaque meurtrière contre une mine d'or exploitée par le Canada au Pakistan laisse des dizaines de personnes en otages."
     }
    ],
-   "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDRkUmY1UEtvel8xeWhsYzI5dXBrSmhYNDJfX1NHXzQ5cHFQV1dNNG94Z2lWaDNJbHZLTk92cGJkX3JtR1hjQjNMdTVfN19POEJDNDVHdDQtNnNRaS15LUZsTnpBMDVMd1hjQmJ5RWxDQzM5aExXaDYySVBMZ3NFNTNxSzZrODdLTkhqOHBrTjdCWWc3TTBXU3ViU0hoTXJfN2tIelRzbWU1LUpHQk0yNDNxeGMzdU5XYkFxS1JlVXBxcVl1a2N6UWpR?oc=5",
+   "source": "Fox News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenkxLTBZejdyd2pRVnR5VDhvNmdPVVE1eUpGS1ExUXRnc1NsczV5TFdheGNDR3dTM3JGNzNZRWpsaTlIamRmRXZldEJrbHVPbTN3VEdGQmZjOUwyN1dpYTFiQnFudEtaTWlBSmZwVVRpaUdQVmZYd3Q3akozNUZtLVdfYkhMbzF3YmZUM3RBWDZfZFpSQWZXLTFucVhMRERIVVdJTTVlYy1lVFXSAbABQVVfeXFMTnF6cUNqMnQyV0N3MHJVbXpMVmYtdmRlQzctTk1DcnM0WmQ1UGxhckJJM29MSGJPMXQ4Vmh5UWRqLW1ralJhYXpQSHpydDRHNmxtT0FBNEpWNnRmWDlueTlIM1BUOVl5UkxIUVNqcmhaYVJ0b190SGk1ZEN4eHpTSlJ3VXZPZndseERIb0IzRS02c09EOGlaWDdialNBWnZwb1oxZzhpMi11RTAwWERvWXg?oc=5",
    "type": null,
-   "time": "2026-12-05T06:12:11Z",
+   "time": "2026-12-05T16:18:46Z",
    "countries": [
     "Canada",
     "Pakistan"
    ]
   },
   {
-   "id": "mi6-chief-says-conflict-with-russia-not-inexorab",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
+   "id": "iran-says-war-with-us-remains-volatile-as-leader",
+   "country": "Qatar",
+   "label": "QATAR",
+   "lat": 25.3,
+   "lon": 51.2,
+   "flag": "🇶🇦",
    "severity": "critical",
-   "category": "World",
-   "headline": "Le chef du MI6 déclare que le conflit avec la Russie n’est pas « inexorable », les actions de l’Iran pourraient relancer la guerre",
-   "summary": "Le chef du MI6 déclare que le conflit avec la Russie n’est pas « inexorable », les actions de l’Iran pourraient relancer la guerre",
+   "category": "Middle East",
+   "headline": "L'Iran affirme que la guerre avec les États-Unis reste volatile alors que les dirigeants du Forum de Doha expriment leur frustration",
+   "summary": "L'Iran affirme que la guerre avec les États-Unis reste volatile alors que les dirigeants du Forum de Doha expriment leur frustration",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le chef du MI6 affirme que le conflit avec la Russie n’est pas « inexorable » et que les actions de l’Iran pourraient relancer la guerre."
+     "text": "L'Iran affirme que la guerre avec les États-Unis reste volatile alors que les dirigeants du Forum de Doha expriment leur frustration."
     }
    ],
-   "source": "Al Arabiya English",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbVozWDJkc0l2OGJkNHJFUEdibldGeS1yYXI4VG85blIzTTY3MjY5dld4SFRYc3dwNjROc3JaemtFbFFBWVhHOGgzNm5TVUJfS3UwVVBCSDdmc3BvS1lGcUZqUEJRcG9qWjBYdFRGdU05clVsMkVDOXQxdUxkei1BQXY3aVJLLUtUcFl1a0dnOWVxLTFDOUM0WGFHN1k5X2hEa0cxU0V2Nkl2emJpSDJpUkZBWG02NzZCRlh2andMc3RaRWlZcHNybkl6d0pWSHVK0gHWAUFVX3lxTE9lcktWbkFsRy14VHBjeXFmVWd1YWFBOTBGa0pGMmRzenBPTzhESlk2ZzZVODlfWFdDUm1ndS1QdzVUMFJQbEN3N25iblo5ZFdSYS1OZEh4aUhlRldnZjJBeDA2Z09IVll2bnJTd3dJUmR2OTFHWV92V25PeW9peG1aMlNfVUlrLXl5bVczVWZQYXFrRFFhNHM1TGZFZTVtNW1BTHJvc0V3T1I2Qk11RUxDQTI4TkMtUEM3Zm5hU0JzdUZXbkZ6VDVtNkVWakZUUEZwVzhyY0E?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
    "type": null,
-   "time": "2026-12-05T09:16:00Z",
+   "time": "2026-12-05T19:22:00Z",
    "countries": [
-    "Russia",
-    "Iran"
+    "Qatar",
+    "Iran",
+    "United States of America"
    ]
   },
   {
-   "id": "germany-news-wadephul-urges-pakistan-china-to-he",
-   "country": "Germany",
-   "label": "ALLEMAGNE",
-   "lat": 51.2,
-   "lon": 10.4,
-   "flag": "🇩🇪",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Allemagne : Wadephul exhorte le Pakistan et la Chine à mettre fin à la guerre en Ukraine",
-   "summary": "Allemagne : Wadephul exhorte le Pakistan et la Chine à mettre fin à la guerre en Ukraine",
+   "id": "iran-and-saudi-arabia-discuss-regional-escalatio",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "L’Iran et l’Arabie Saoudite discutent d’une escalade régionale alors que les Houthis menacent leurs cibles à Riyad",
+   "summary": "L’Iran et l’Arabie Saoudite discutent d’une escalade régionale alors que les Houthis menacent leurs cibles à Riyad",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Actualités Allemagne : Wadephul exhorte le Pakistan et la Chine à aider à mettre fin à la guerre en Ukraine."
+     "text": "L’Iran et l’Arabie Saoudite discutent d’une escalade régionale alors que les Houthis menacent leurs cibles à Riyad."
     }
    ],
-   "source": "DW.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUktaN0t1R0hrVFVYRHVsa2N2OWxrbjlONmVtR0xBMnJXOWVMTHIzaW5YeE04VUpQZV9EWENUdGRZYThNUUFFNEpzZC1Fa3Fobm95dUk3TmhLYTlXUnpmRnpvX3RNTTJYYS1NTW1MVnh4RkpFc1hNaUI5MGNVSUZmbzZSZThOSV9rSHEwYlAzeTRZMjFSUDJWczVzb1A5ZThpYnF3Yw?oc=5",
+   "source": "Kurdistan24",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbGNFLVpIS0FlRUJwc0F6eXVlR1Vrc0pxcW9UdG43V1FfdEVzbkN0QkpfdU9RYzBDZ1dxRzFNWDNCek9KM1ZUOHVrT0ZoZ3ZsS2NaUnBWT0Z4MDVhNnJvMlpZTWxTVzdlbE1PeFV2b3ktcXppS0tQZmhaUXdySlMxRjctaV9ocmRQdmZmTXpHZ3Z5Z2pBaC0ySTVqSXFpcnhISmpFS2ZJTjV1YkdUcThpb0djYkdKZURqYzdkSGlrbVVXa1E5Q1FF?oc=5",
    "type": null,
-   "time": "2026-12-05T09:23:36Z",
+   "time": "2026-12-05T19:22:00Z",
    "countries": [
-    "Germany",
-    "Pakistan",
-    "China",
-    "Ukraine"
+    "Iran",
+    "Saudi Arabia",
+    "Yemen"
    ]
   }
  ]
