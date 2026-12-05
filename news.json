@@ -1,9 +1,101 @@
 {
- "updated": "2026-12-04T22:02:01.524741Z",
+ "updated": "2026-12-05T03:40:22.321155Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "official-weigh-in-results-ufc-saudi-arabia",
+   "id": "us-f-16-fighter-jet-goes-down-near-iran-trump-sa",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'",
+   "summary": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Okay, what else?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+   "type": null,
+   "time": "2026-12-05T02:24:36Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "militants-attack-barrick-mining-s-reko-diq-proje",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Militants attack Barrick Mining’s Reko Diq project in Pakistan",
+   "summary": "Militants attack Barrick Mining’s Reko Diq project in Pakistan",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Militants attack Barrick Mining’s Reko Diq project in Pakistan."
+    }
+   ],
+   "source": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVNNNXFrSEV3ZGlIWk5LUG9pWEZpZllkMFU1Um0xVlVXVFhJV0d2SlpHUVhTZDUzaFVSQ0x2cUh2UUx5dllqeDljRmpBaTlITHk1WTB6anFHSERqZkx5ckU2RDFEVDBqSU9URW1lMUVRUXdBSG1EenI1WHBZOTFndzh3UlE3YnA3R1AzZmhB?oc=5",
+   "type": null,
+   "time": "2026-12-05T01:52:30Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "armed-fighters-take-foreign-hostages-at-pakistan",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+   "summary": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province's chief minister says.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province's chief minister says."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-05T03:10:28Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "ufc-saudi-arabia-full-card-predictions-will-isra",
    "country": "Saudi Arabia",
    "label": "SAUDI ARABIA",
    "lat": 24.7,
@@ -11,20 +103,55 @@
    "flag": "🇸🇦",
    "severity": "info",
    "category": "Middle East",
-   "headline": "Official Weigh-In Results | UFC Saudi Arabia",
-   "summary": "Official Weigh-In Results | UFC Saudi Arabia",
+   "headline": "UFC Saudi Arabia full card predictions: Will Israel Adesanya finally end his losing streak?",
+   "summary": "UFC Saudi Arabia full card predictions: Will Israel Adesanya finally end his losing streak?",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Official Weigh-In Results | UFC Saudi Arabia."
+     "text": "UFC Saudi Arabia full card predictions: Will Israel Adesanya finally end his losing streak?."
     }
    ],
-   "source": "UFC.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2hmd0tpdkd5d3c0QzJhdzdXeDNFcUphRGFjZ3h1aDBZbDloenNRSjkzQlg5MW9ycEFyY291RmowcGhuazBDRVBiMms5UFhfV2lBUkVjNHdKYlZ3ZEVuTFVpZ2hTVUNIMnJjSlhPazF1N0I5OGpoNFZrSVZLTlBQaTYtLVJ5aVlJM1RMRg?oc=5",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX2JtNEJJczZkOWdJRVRLUTB2ekowM2haRm9zVmpnOWRpSHhVT3hzTEEydm9uWURIQlByeGtySWsxaVF5SHdhUkhQQUZPdGRhYTUzY3JXNnNER0ZYWWF4UW16VWNXaHoxMVRrdmxBNlF0M213S0F3eFBxeTdQbERpblZPTUc3TnlOUm42MFdHNHhSUUQ1TS1SMENva3VSVW81Y3FQa2FLNXJlRFRTTktBYkV4eUVHQ1hZR3JOUnhkUnlrUGpEQjNRNC1QMDlyYzlneE1vMWtsU0g?oc=5",
    "type": null,
-   "time": "2026-12-04T21:09:12Z",
+   "time": "2026-12-04T20:54:38Z",
    "countries": [
-    "Saudi Arabia"
+    "Saudi Arabia",
+    "Israel"
+   ]
+  },
+  {
+   "id": "iran-war-live-us-air-force-f-16-crashes-near-str",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+   "summary": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-05T00:00:00Z",
+   "countries": [
+    "Iran",
+    "United States of America"
    ]
   },
   {
@@ -45,7 +172,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Why the move?"
+     "text": "What does it mean for prices?"
     },
     {
      "role": "ANALYST",
@@ -63,69 +190,129 @@
    ]
   },
   {
-   "id": "rights-on-hold",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Rights on hold",
-   "summary": "HOW much longer must Pakistan’s religious minorities wait for an institution mandated by law to safeguard their rights?",
+   "id": "f-16-goes-down-over-strait-of-hormuz-and-drone-b",
+   "country": "Iran",
+   "label": "STRAIT OF HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+   "summary": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Rights on hold."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "HOW much longer must Pakistan’s religious minorities wait for an institution mandated by law to safeguard their rights?"
+     "text": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2048934/rights-on-hold",
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON25TNU9QRmJ3dVBKOGNHNWpILVhzdUNZMVdIVTVlYW4xYlExXzZhUG91SUU2cHN0UWFYRnVpR2tnRk5fLTdibTVTWTBhN3VJZVo2QlhKMk5UNXZ5UWRPd2NOdDVadjVCLW9aRW5Zb0ZRTDNiSWY1VjdNRVFOODBOMDJoM0ktYUZFajFxZTgzUDFsdVRtZDdMS0dBdWUwckh5ZXJDb0pLZTJtYUtQLTk5UTE0em_SAboBQVVfeXFMUG1fZTRvRU9xaGVpQjZ5QThwcDZES29PT0NNZHlvdkFLMmNSbzVieDQ3TW9zT29WWHhHWXFrVWltc2lHdVpPOUhrR01JVFQ4LXhyV1k0dFpnelYycW0tYURPdWdSLTRmRHRwcmhFVlB0X2JlMmZrR3J2ZG9fRktCZmVHc2NQcGZwaWFaQkwtUVdNZHN6VDI3a3dsT2JzS0ZQWnVuUTN4dGRTT2k4Uk94SWIzcy1RS3l4YnJ3?oc=5",
    "type": null,
-   "time": "2026-12-04T13:48:21Z",
+   "time": "2026-12-05T00:01:12Z",
    "countries": [
-    "Pakistan"
+    "Iran",
+    "United States of America"
    ]
   },
   {
-   "id": "five-dead-at-russian-nuclear-arms-research-facil",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Five dead at Russian nuclear arms research facility after ammunition explosion",
-   "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+   "id": "f1-abu-dhabi-practice-verstappen-norris-and-othe",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "F1 Abu Dhabi Practice: Verstappen, Norris, and Other Drivers React",
+   "summary": "F1 Abu Dhabi Practice: Verstappen, Norris, and Other Drivers React",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Five dead at Russian nuclear arms research facility after ammunition explosion."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
+     "text": "F1 Abu Dhabi Practice: Verstappen, Norris, and Other Drivers React."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOFNjMXl5eGFOOEV0YlAxSkRna2ZTTEM0Um05dnE4ZVBMQWZpdkRxVjZGZC1LN0drU0tUOTkwbFY4OTN4QTh2S0o5LW5xaU5fM3phMzJfcEw4SUU4YmtpMzJHRUk1cmMydW5pY1FYSmU0VDBSS1ZjMXBWMkxfRExkS1pQdlpKY3B0QWE3dQ?oc=5",
    "type": null,
-   "time": "2026-12-04T14:59:19Z",
+   "time": "2026-12-05T01:35:26Z",
    "countries": [
-    "Russia"
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "president-trump-speaks-about-f-16-going-down-in-",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "President Trump speaks about F-16 going down in Strait of Hormuz",
+   "summary": "President Trump speaks about F-16 going down in Strait of Hormuz",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "President Trump speaks about F-16 going down in Strait of Hormuz."
+    }
+   ],
+   "source": "WSMV",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTmhiYzBpaHpxMTBOYjlaUzZTanMzNzVCRVFwbHVkSFN2YUl6dUJfR21ZaEFMTENQTm56TWJNLXJyS1JhdlFLbmhlak9WNkJ5eWxXQW9mcXQ5OUZINi1XcnVSZnltSUNfYXpxUEp1OVFTcTJPNW5VTHVPN1VNN090UjlCd3VxQmlidEUweDQ3ZFdkSGI3Z3pKQ192TWszQQ?oc=5",
+   "type": null,
+   "time": "2026-12-05T01:22:00Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "ufc-saudi-arabia-live-stream-how-to-watch-adesan",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "UFC Saudi Arabia live stream: How to watch Adesanya vs. Kopylov, start time, channel",
+   "summary": "UFC Saudi Arabia live stream: How to watch Adesanya vs. Kopylov, start time, channel",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UFC Saudi Arabia live stream: How to watch Adesanya vs. Kopylov, start time, channel."
+    }
+   ],
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRlFtS0FFSDI1Q3RKcG9DQUxsNEY0VkZoQnIzaFlralNhRlkzQ3FoYXp3ckNueDBTUmM5X1c1dXp2V09wVUI5TXcyMjdWbWZ1TEozMldScjZ1dDhIX2VJelN1V3FkdDZ6OUhlVnFIZnUxOWlucWcxUUluUTBKN2ExQU1NbkRqVVpa?oc=5",
+   "type": null,
+   "time": "2026-12-05T03:00:00Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "2026-abu-dhabi-grand-prix-practice-report",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "2026 ABU DHABI GRAND PRIX - PRACTICE REPORT",
+   "summary": "2026 ABU DHABI GRAND PRIX - PRACTICE REPORT",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "2026 ABU DHABI GRAND PRIX - PRACTICE REPORT."
+    }
+   ],
+   "source": "McLaren.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2pVOEZfNjBRQ0dPS3k2NXFKS3ROVzBxbFNSeS15NGZPZ2xxZnoxQVZGYzlzSlhNaTRITkttQmlIS3YtVXFFVmg4NXZXeS0zLUNBaEl6Y2ppei0xY1VoMzJlR2ktcVdOVW92OXplc2kyazF2eFYyXzdvckJvSkFaczhjQnMwYUJwUjNN?oc=5",
+   "type": null,
+   "time": "2026-12-04T16:00:00Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -146,7 +333,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "What do we know so far?"
+     "text": "Who is behind it?"
     },
     {
      "role": "ANALYST",
@@ -163,129 +350,7 @@
    ]
   },
   {
-   "id": "russia-complains-to-uk-and-france-over-alleged-m",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "info",
-   "category": "World",
-   "headline": "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake",
-   "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRklSaFY4UmkyZ0NyY0kwdC1XNURmX3p1YzJGWVo3eVQzNHBHMjJQSkszel9SdGpkd0VYTHdsZWZIc2NwY1YzNHlEZXdZQlJRYkJLaUpiclRCc0IxVWp1dXNVTTRYbmZyZDRfWWJlMk9IWG1pdGNvTWpveEVXYVB5bFE5Qm9uOFhVU05kQk1weGtxbTdObTNKUkpySDNHcEg0U28yMnd0bkN2MkVsN1ZGMQ?oc=5",
-   "type": null,
-   "time": "2026-12-04T17:50:00Z",
-   "countries": [
-    "Russia",
-    "United Kingdom",
-    "France"
-   ]
-  },
-  {
-   "id": "iran-seeks-collective-cooperation-as-it-hosts-ec",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-   "summary": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran seeks collective cooperation as it hosts ECO summit months into war."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-04T20:05:19Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "fears-grow-that-iran-war-is-expanding-after-syri",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
-   "summary": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia."
-    }
-   ],
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0syXzlSOGt0WDl1bndCWkdwUkZyNTFUZm55THlXamU3Y1JhTi0xSk10Y1lMVWlSSGJPRmt3ZlRlZzVRVFZBNW5WRWs3TElHazJ0c0xSWkNsUV82NTE5d2FOQzRXRE5mbWF1LV9qVGhPb1YxYl9MdENMUkV4YzlMUGdwcnFRQUIxc3o3RW5Ba3Q5Y05IYjNqTk1WcWhxUEV1dWVkaHhpYmszUWRpeGNqTmNSdXBwUFFMMnd1aU1jd1hEdTZ1QVE?oc=5",
-   "type": null,
-   "time": "2026-12-04T09:41:05Z",
-   "countries": [
-    "Saudi Arabia",
-    "Iran",
-    "Syria"
-   ]
-  },
-  {
-   "id": "us-forces-strike-iranian-sea-drone-laying-mines-",
-   "country": "Iran",
-   "label": "STRAIT OF HORMUZ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "US forces strike Iranian sea drone laying mines in Hormuz",
-   "summary": "US forces strike Iranian sea drone laying mines in Hormuz",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US forces strike Iranian sea drone laying mines in Hormuz."
-    }
-   ],
-   "source": "Arab News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVhJU0k1WHZyeThJRy15MHN2TWVkZERXT2ptQW5EWERIa0RSV1VtT3dpZ2JiZXlEMlhRajk0dEhkaUhqYmhvNlhnRTJ2Qnk1X1V6Z01HMjF3dlh2X2MwUVVfQjdGYmRWWGxRZXIzT183YU54dWFxWVBBb1BsaGktZGVESWJYejl0bHZBcXN5dURBXzhVekVtMVNLdlZXbTJrbUdHag?oc=5",
-   "type": null,
-   "time": "2026-12-04T18:53:38Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "what-is-sarov-and-why-is-it-central-to-russia-s-",
+   "id": "five-killed-in-explosion-at-russian-nuclear-cent",
    "country": "Russia",
    "label": "RUSSIA",
    "lat": 55.75,
@@ -293,138 +358,12 @@
    "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
-   "summary": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
+   "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+   "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-04T18:47:22Z",
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "ukraine-s-western-allies-vow-tougher-clampdown-o",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
-   "summary": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What does it mean for prices?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-04T18:00:30Z",
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "France"
-   ]
-  },
-  {
-   "id": "why-are-attacks-intensifying-in-the-strait-of-ho",
-   "country": "Iran",
-   "label": "STRAIT OF HORMUZ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
-   "summary": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Why are attacks intensifying in the Strait of Hormuz and what’s next?."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXVwZmM4aF9UR1dPZjVPVkNBTS1GaGtJQlZ6dHlaS0lnSjJtR3ZENmh0T0ZQaTYwbHhUZjFmWW5Ha0dUUU54MF9pdVBib050T3RON1NDbEkxQnpDZGJaUHcxbTN1Y290cTJTYVhra1M3WWROZWMyTzFGcE9Nbkk2S3V6WHVmdEZsUVhnQUEtOWs0OG9MMkFQVTVuV05WQjNmSENtUG9pZDlzR2s10gGyAUFVX3lxTE9Xd0d1ZWdqejVpNkgxNkU0dE1WX0p0VU9QOVRGWW90eXFCZGI2T0xVR19manVjM1NTT3d2MjJQU1hWUElwM3Y2dm1hemp0T19CNjVuNTBNcUZZYmFOVHVYazYtenBFRnNGTENuOEQ3ZUZjVmZrWlFScE94N254MDJqZ0UxUGcyYk5IMlBRQTFfaU5nbWctTWFiN3FodVpEeWJhTGc4cjhUbkZtaTZrOWQ5c0E?oc=5",
-   "type": null,
-   "time": "2026-12-04T12:05:38Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "4th-polio-case-from-bannu-takes-pakistan-s-2026-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "high",
-   "category": "Pakistan",
-   "headline": "4th polio case from Bannu takes Pakistan's 2026 tally to 12",
-   "summary": "ISLAMABAD: Pakistan reported its 12th polio case of the ongoing year on Friday, with a five-year-old boy from Khyber Pakhtunkhwa’s Bannu testing positive.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "4th polio case from Bannu takes Pakistan's 2026 tally to 12."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "How serious is it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ISLAMABAD: Pakistan reported its 12th polio case of the ongoing year on Friday, with a five-year-old boy from Khyber Pakhtunkhwa’s Bannu testing positive."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049000/4th-polio-case-from-bannu-takes-pakistans-2026-tally-to-12",
-   "type": null,
-   "time": "2026-12-04T11:52:13Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "us-supreme-court-will-not-stop-fort-hood-attacke",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US Supreme Court will not stop Fort Hood attacker's execution."
+     "text": "Five killed in explosion at Russian nuclear centre, officials say."
     },
     {
      "role": "COMMANDER",
@@ -432,32 +371,109 @@
     },
     {
      "role": "ANALYST",
-     "text": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday."
+     "text": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-04T18:19:52Z",
+   "countries": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "the-pilot-was-rescued-by-a-drone-boat-us-media-r",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "The pilot was rescued by a drone boat, US media report.",
+   "summary": "The pilot was rescued by a drone boat, US media report.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "The pilot was rescued by a drone boat, US media report.."
     }
    ],
    "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRFktdkVmWjVTcVRqcE9nWkVjRnlORmJDNGdzbnN4UUFkMFBSQTFqdDRWdzk2VnRLeG8waWh2Wld1c3dsVEx4TWMtWFVuYVFETVNWQjZmWUxtaWM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?oc=5",
    "type": null,
-   "time": "2026-12-04T21:00:52Z",
+   "time": "2026-12-05T01:10:02Z",
    "countries": [
     "United States of America"
    ]
   },
   {
-   "id": "german-foreign-minister-to-visit-pakistan-on-dec",
-   "country": "Germany",
-   "label": "GERMANY",
-   "lat": 51.2,
-   "lon": 10.4,
-   "flag": "🇩🇪",
-   "severity": "info",
-   "category": "Business",
-   "headline": "German foreign minister to visit Pakistan on Dec 5-6: FO",
-   "summary": "German Foreign Minister Johann David Wadephul will arrive in Pakistan on Saturday for a two-day official visit at the invitation of Deputy Prime Minister and Foreign Minister Ishaq Dar, the Foreign Office (FO) said on Friday.",
+   "id": "from-uae-s-f1-to-qatar-s-doha-forum-gulf-tests-r",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "From UAE’s F1 to Qatar’s Doha Forum, Gulf tests return to normalcy despite Iran war - Al-Monitor",
+   "summary": "From UAE’s F1 to Qatar’s Doha Forum, Gulf tests return to normalcy despite Iran war - Al-Monitor",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "German foreign minister to visit Pakistan on Dec 5-6: FO."
+     "text": "From UAE’s F1 to Qatar’s Doha Forum, Gulf tests return to normalcy despite Iran war - Al-Monitor."
+    }
+   ],
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN0dONV9fTFhwWU9TMVNpc0FSeFExU2R0T0tBcmZZaDU1UU90N2xhZGdPVV9hY0s5a3d3b0ZXbFhIN3daRnRfOUM0ZHFHYXIxVjh5SmI4SzJlUjZna211Q3hyRTRIeGF1V3BDanZ3dkNMYnBHaHpnSzF2UzR0eHhDMURYR0owcU1wODBNNGhJaHVrbWI2OWZWVFpQV2Rld1RfSDczWDQ0LXo2ZVR1TGwxZHI5dXY?oc=5",
+   "type": null,
+   "time": "2026-12-05T03:18:56Z",
+   "countries": [
+    "United Arab Emirates",
+    "Qatar",
+    "Iran"
+   ]
+  },
+  {
+   "id": "oil-falls-after-us-employment-declines-crude-inv",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Oil falls after US employment declines, crude inventories build",
+   "summary": "Oil falls after US employment declines, crude inventories build",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Oil falls after US employment declines, crude inventories build."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+   "type": null,
+   "time": "2026-12-04T20:16:22Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "russia-s-claims-of-burnham-macron-call-a-new-low",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "info",
+   "category": "World",
+   "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russia's claims of Burnham-Macron call 'a new low', say UK and France."
     },
     {
      "role": "COMMANDER",
@@ -465,109 +481,51 @@
     },
     {
      "role": "ANALYST",
-     "text": "German Foreign Minister Johann David Wadephul will arrive in Pakistan on Saturday for a two-day official visit at the invitation of Deputy Prime Minister and Foreign Minister Ishaq Dar, the Foreign Office (FO) said on Friday."
+     "text": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049004/german-foreign-minister-to-visit-pakistan-on-dec-5-6-fo",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-04T12:19:57Z",
+   "time": "2026-12-04T18:34:47Z",
    "countries": [
-    "Germany",
-    "Pakistan"
+    "Russia",
+    "France",
+    "United Kingdom"
    ]
   },
   {
-   "id": "mosquitoes-swarm-khartoum-as-authorities-step-up",
-   "country": "Sudan",
-   "label": "SUDAN",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-   "summary": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Mosquitoes swarm Khartoum as authorities step up control campaigns."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-04T20:33:25Z",
-   "countries": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "trump-to-make-the-case-for-his-foreign-policy-an",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Trump to make the case for his foreign policy and Iran war",
-   "summary": "Trump to make the case for his foreign policy and Iran war",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Trump to make the case for his foreign policy and Iran war."
-    }
-   ],
-   "source": "MS NOW",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rSzJmOVBxdDItckxJMUxjSjFUR1dGeTRFTlJZU1hqZk90eENralpEWWpRb1BJQTYzemY2N3J1cnl3c20xQktUcVpFaVZGZWpLTVJsOTgzUUIweE1GamFkUTRSNHJwenI3Y2pBWk1yTURieUNfUkVCMkxXRzVlQQ?oc=5",
-   "type": null,
-   "time": "2026-12-04T20:26:35Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "israeli-army-kills-six-people-near-southern-syri",
+   "id": "palestinian-dies-of-medical-neglect-in-israeli-p",
    "country": "Israel",
    "label": "ISRAEL",
    "lat": 31.4,
    "lon": 35.0,
    "flag": "🇮🇱",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Israeli army kills six people near southern Syria buffer zone",
-   "summary": "Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.",
+   "category": "Middle East",
+   "headline": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+   "summary": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Israeli army kills six people near southern Syria buffer zone."
+     "text": "Palestinian dies of medical neglect in Israeli prison, rights groups say."
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "What do we know so far?"
     },
     {
      "role": "ANALYST",
-     "text": "Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone."
+     "text": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
    "type": null,
-   "time": "2026-12-04T17:37:57Z",
+   "time": "2026-12-04T23:47:16Z",
    "countries": [
     "Israel",
-    "Syria"
+    "Palestine"
    ]
   }
  ]
