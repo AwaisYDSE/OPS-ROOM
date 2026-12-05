@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T22:02:01.524741Z",
+ "updated": "2026-12-05T12:39:56.626936Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
   {
-   "id": "official-weigh-in-results-ufc-saudi-arabia",
+   "id": "main-card-results-ufc-saudi-arabia",
    "country": "Saudi Arabia",
    "label": "沙特阿拉伯",
    "lat": 24.7,
@@ -12,59 +12,24 @@
    "flag": "🇸🇦",
    "severity": "info",
    "category": "Middle East",
-   "headline": "官方称重结果| UFC 沙特阿拉伯",
-   "summary": "官方称重结果| UFC 沙特阿拉伯",
+   "headline": "主卡结果 | UFC 沙特阿拉伯",
+   "summary": "主卡结果 | UFC 沙特阿拉伯",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "官方称重结果| UFC 沙特阿拉伯。"
+     "text": "主卡结果 | UFC 沙特阿拉伯。"
     }
    ],
    "source": "UFC.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2hmd0tpdkd5d3c0QzJhdzdXeDNFcUphRGFjZ3h1aDBZbDloenNRSjkzQlg5MW9ycEFyY291RmowcGhuazBDRVBiMms5UFhfV2lBUkVjNHdKYlZ3ZEVuTFVpZ2hTVUNIMnJjSlhPazF1N0I5OGpoNFZrSVZLTlBQaTYtLVJ5aVlJM1RMRg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YM3dKS0tnUjdWamFrQ05CS3o0dWFqcTI5a196MmFhdTVQcEs1eWlxMWVkOUVVYzI5REF6bkV6MmptdVVtSGIxeGxRRkt3VmZvS1R4eUFERVJRalc5bXpRaWo4bC1wZ3dCMnRyWV9QSTJ0SEJ6RGg5UA?oc=5",
    "type": null,
-   "time": "2026-12-04T21:09:12Z",
+   "time": "2026-12-05T07:08:04Z",
    "countries": [
     "Saudi Arabia"
    ]
   },
   {
-   "id": "at-eco-summit-pm-shehbaz-offers-to-again-host-ir",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "在经济合作组织峰会上，谢赫巴兹总理提议再次在伊斯兰堡主办伊朗与美国会谈",
-   "summary": "伊斯兰堡：周五，总理谢赫巴兹·谢里夫邀请伊朗和美国再次在伊斯兰堡举行会谈，以缓和局势，因为两国仍处于长达数月的冲突之中。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "在经济合作组织峰会上，谢赫巴兹总理提出再次在伊斯兰堡主办伊朗与美国会谈。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "为什么要搬家？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "伊斯兰堡：周五，总理谢赫巴兹·谢里夫邀请伊朗和美国再次在伊斯兰堡举行会谈，以缓和局势，因为两国仍处于长达数月的冲突之中。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2048980/at-eco-summit-pm-shehbaz-offers-to-again-host-iran-us-talks-in-islamabad",
-   "type": null,
-   "time": "2026-12-04T18:54:06Z",
-   "countries": [
-    "Pakistan",
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "rights-on-hold",
+   "id": "five-killed-and-foreign-hostages-seized-in-milit",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
@@ -72,78 +37,12 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "保留权利",
-   "summary": "巴基斯坦的宗教少数群体还要等待法律授权的机构来维护他们的权利多久？",
+   "headline": "武装分子袭击巴基斯坦矿井，造成五人死亡，外国人质被扣押",
+   "summary": "据报道，俾路支省雷科迪克采矿项目的人质中有澳大利亚人和南非人。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "权利被搁置。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "确认了吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "巴基斯坦的宗教少数群体还要等待法律授权的机构来维护他们的权利多久？"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2048934/rights-on-hold",
-   "type": null,
-   "time": "2026-12-04T13:48:21Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "five-dead-at-russian-nuclear-arms-research-facil",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "俄罗斯核武器研究设施弹药爆炸致五人死亡",
-   "summary": "紧急事务官员表示，核武器开发和研究设施发生事件后“不存在威胁”。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "俄罗斯核武器研究设施弹药爆炸造成五人死亡。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "紧急事务官员表示，核武器开发和研究设施发生事件后“不存在威胁​​”。"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
-   "type": null,
-   "time": "2026-12-04T14:59:19Z",
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "troop-deployment-in-saudi-arabia-not-expected-to",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "《FO》：在沙特阿拉伯部署部队“预计不会”损害巴基斯坦作为地区对话调解者的作用",
-   "summary": "外交部发言人萨贾德·海德尔·汗 (Sajjad Haider Khan) 周五澄清说，根据《麦加防务协定》在沙特阿拉伯部署巴基斯坦军队“预计不会”损害伊斯兰堡作为旨在实现和平的区域对话促进者的作用。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "在沙特阿拉伯部署部队“预计不会”损害巴基斯坦作为地区对话协调者的角色：FO。"
+     "text": "武装分子袭击巴基斯坦矿井，造成五人死亡，外国人质被劫持。"
     },
     {
      "role": "COMMANDER",
@@ -151,33 +50,34 @@
     },
     {
      "role": "ANALYST",
-     "text": "外交部发言人萨贾德·海德尔·汗 (Sajjad Haider Khan) 周五澄清说，根据《麦加防务协定》在沙特阿拉伯部署巴基斯坦军队“预计不会”损害伊斯兰堡作为旨在实现和平的区域对话促进者的作用。"
+     "text": "据报道，俾路支省雷科迪克采矿项目的人质中有澳大利亚人和南非人。"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2048998/troop-deployment-in-saudi-arabia-not-expected-to-compromise-pakistans-role-as-facilitator-of-regional-dialogue-fo",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-04T18:18:51Z",
+   "time": "2026-12-05T11:46:11Z",
    "countries": [
-    "Saudi Arabia",
-    "Pakistan"
+    "Pakistan",
+    "Australia",
+    "South Africa"
    ]
   },
   {
-   "id": "russia-complains-to-uk-and-france-over-alleged-m",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
+   "id": "pilot-rescued-after-us-fighter-jet-downed-in-str",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "info",
    "category": "World",
-   "headline": "俄罗斯向英国和法国投诉马克龙-伯纳姆的成绩单被贴上虚假标签",
-   "summary": "两国政府谴责莫斯科有关两国领导人通话内容被泄露并召见大使的说法。",
+   "headline": "美军战斗机在霍尔木兹海峡被击落 飞行员获救",
+   "summary": "唐纳德·特朗普表示，飞行员“状态良好”，“没有人确切知道飞机发生了什么事”。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "俄罗斯向英国和法国抱怨马克龙-伯纳姆的文字记录被贴上虚假标签。"
+     "text": "美军战斗机在霍尔木兹海峡被击落，飞行员获救。"
     },
     {
      "role": "COMMANDER",
@@ -185,121 +85,115 @@
     },
     {
      "role": "ANALYST",
-     "text": "两国政府谴责莫斯科有关两国领导人通话内容被泄露并召见大使的说​​法。"
+     "text": "唐纳德·特朗普表示，飞行员“状态良好”，“没有人确切知道飞机发生了什么事”。"
     }
    ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRklSaFY4UmkyZ0NyY0kwdC1XNURmX3p1YzJGWVo3eVQzNHBHMjJQSkszel9SdGpkd0VYTHdsZWZIc2NwY1YzNHlEZXdZQlJRYkJLaUpiclRCc0IxVWp1dXNVTTRYbmZyZDRfWWJlMk9IWG1pdGNvTWpveEVXYVB5bFE5Qm9uOFhVU05kQk1weGtxbTdObTNKUkpySDNHcEg0U28yMnd0bkN2MkVsN1ZGMQ?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-04T17:50:00Z",
+   "time": "2026-12-05T12:28:39Z",
    "countries": [
-    "Russia",
-    "United Kingdom",
-    "France"
-   ]
-  },
-  {
-   "id": "iran-seeks-collective-cooperation-as-it-hosts-ec",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "伊朗在战争数月后主办经济合作组织峰会时寻求集体合作",
-   "summary": "在冲突、制裁、通货膨胀和美国海军封锁之际，来自 10 个国家的高级官员齐聚德黑兰。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "伊朗在战争数月后主办经济合作组织峰会时寻求集体合作。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "背后是谁？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "在冲突、制裁、通货膨胀和美国海军封锁之际，来自 10 个国家的高级官员齐聚德黑兰。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-04T20:05:19Z",
-   "countries": [
-    "Iran",
     "United States of America"
    ]
   },
   {
-   "id": "fears-grow-that-iran-war-is-expanding-after-syri",
+   "id": "saudi-arabia-cuts-all-oil-prices-to-asia-for-jan",
    "country": "Saudi Arabia",
    "label": "沙特阿拉伯",
    "lat": 24.7,
    "lon": 46.7,
    "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "叙利亚军官在沙特阿拉伯被杀后，人们越来越担心伊朗战争正在扩大",
-   "summary": "叙利亚军官在沙特阿拉伯被杀后，人们越来越担心伊朗战争正在扩大",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "沙特阿拉伯下调 2027 年 1 月至亚洲的所有石油价格",
+   "summary": "沙特阿拉伯下调 2027 年 1 月至亚洲的所有石油价格",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "叙利亚军官在沙特阿拉伯被杀后，人们越来越担心伊朗战争正在扩大。"
+     "text": "沙特阿拉伯下调 2027 年 1 月至亚洲的所有石油价格。"
     }
    ],
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0syXzlSOGt0WDl1bndCWkdwUkZyNTFUZm55THlXamU3Y1JhTi0xSk10Y1lMVWlSSGJPRmt3ZlRlZzVRVFZBNW5WRWs3TElHazJ0c0xSWkNsUV82NTE5d2FOQzRXRE5mbWF1LV9qVGhPb1YxYl9MdENMUkV4YzlMUGdwcnFRQUIxc3o3RW5Ba3Q5Y05IYjNqTk1WcWhxUEV1dWVkaHhpYmszUWRpeGNqTmNSdXBwUFFMMnd1aU1jd1hEdTZ1QVE?oc=5",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDllbWU4ZGRSaDVOSk9MVDJLWVJVVHp4TG5mZkFVZDU3a04weGpWbVd2X2FjZmNRRUxNVnN3bXpzZWpuNTVOYWhRWnpVekdzRjVqaU5hMzZWUGxWM1Z0MDM4WGhzVnVBRG1RWUtUM3RGQWVFZGpoenJSdEpZY05GWEd5Y1RzQ3hNVkkzWXliUXFzS2dZZGF3LUJ6R1JkYmlURTQyTVNPX2Utcjl3?oc=5",
    "type": null,
-   "time": "2026-12-04T09:41:05Z",
+   "time": "2026-12-05T08:22:43Z",
    "countries": [
-    "Saudi Arabia",
-    "Iran",
-    "Syria"
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "us-forces-strike-iranian-sea-drone-laying-mines-",
-   "country": "Iran",
-   "label": "霍尔木兹海峡",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
+   "id": "reko-diq-attack-can-pakistan-protect-its-biggest",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "美军打击在霍尔木兹布雷的伊朗海上无人机",
-   "summary": "美军打击在霍尔木兹布雷的伊朗海上无人机",
+   "category": "Pakistan",
+   "headline": "雷科迪克袭击：巴基斯坦能否保护其最大的采矿赌注？",
+   "summary": "俾路支分裂分子袭击了巴基斯坦最大采矿项目的营地后，巴基斯坦的安全保证受到密切关注。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "美军袭击了在霍尔木兹布雷的伊朗海上无人机。"
+     "text": "雷科迪克袭击：巴基斯坦能否保护其最大的采矿赌注？"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有人员伤亡吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "俾路支分裂分子袭击了巴基斯坦最大采矿项目的营地后，巴基斯坦的安全保证受到密切关注。"
     }
    ],
-   "source": "Arab News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVhJU0k1WHZyeThJRy15MHN2TWVkZERXT2ptQW5EWERIa0RSV1VtT3dpZ2JiZXlEMlhRajk0dEhkaUhqYmhvNlhnRTJ2Qnk1X1V6Z01HMjF3dlh2X2MwUVVfQjdGYmRWWGxRZXIzT183YU54dWFxWVBBb1BsaGktZGVESWJYejl0bHZBcXN5dURBXzhVekVtMVNLdlZXbTJrbUdHag?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
    "type": null,
-   "time": "2026-12-04T18:53:38Z",
+   "time": "2026-12-05T11:55:42Z",
    "countries": [
-    "Iran",
-    "United States of America"
+    "Pakistan"
    ]
   },
   {
-   "id": "what-is-sarov-and-why-is-it-central-to-russia-s-",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
+   "id": "norris-tops-final-practice-session-in-abu-dhabi-",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "诺里斯在阿布扎比的最后一场练习赛中名列前茅 - RACER",
+   "summary": "诺里斯在阿布扎比的最后一场练习赛中名列前茅 - RACER",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "诺里斯在阿布扎比 - RACER 的最后一场练习赛中名列前茅。"
+    }
+   ],
+   "source": "RACER - Racing News",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQazFpaGJRQTh1NEhpN1FRUVpkQnlCLWQ2cG81R2puNDVvNVZlN3Z4WWdHNW02VmFjbUJnZE12ai1WWjJHRGFwczBpWnczSk5uMVdMUjdOQWNYcnBnUkZwOG96aEF1cVJqTkpFOWJGc2pMQ1hBY0tjZVluME0xblBsZC13?oc=5",
+   "type": null,
+   "time": "2026-12-05T12:13:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "truck-fire-in-china-kills-26-in-fujian-highway-t",
+   "country": "China",
+   "label": "中国",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
    "severity": "critical",
    "category": "World",
-   "headline": "萨罗夫是什么？为什么它是俄罗斯核武器计划的核心？",
-   "summary": "萨罗夫是俄罗斯一座封闭的城市，其核研究设施发生致​​命爆炸后仍处于保密状态。",
+   "headline": "央视报道福建公路隧道卡车起火已造成26人死亡",
+   "summary": "据官方媒体报道，一辆卡车在中国南部省份的高速公路隧道内起火。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "萨罗夫是什么？为什么它是俄罗斯核武器计划的核心？"
+     "text": "据央视报道，中国福建公路隧道卡车起火，造成 26 人死亡。"
     },
     {
      "role": "COMMANDER",
@@ -307,125 +201,159 @@
     },
     {
      "role": "ANALYST",
-     "text": "萨罗夫是俄罗斯一座封闭的城市，其核研究设施发生致​​命爆炸后仍处于保密状态。"
+     "text": "据官方媒体报道，一辆卡车在中国南部省份的高速公路隧道内起火。"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
    "type": null,
-   "time": "2026-12-04T18:47:22Z",
+   "time": "2026-12-05T11:19:20Z",
    "countries": [
-    "Russia"
+    "China"
    ]
   },
   {
-   "id": "ukraine-s-western-allies-vow-tougher-clampdown-o",
-   "country": "Ukraine",
-   "label": "乌克兰",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "乌克兰西方盟友誓言对俄罗斯“影子舰队”进行更严厉的打击",
-   "summary": "巴黎会议后发表的声明称，各国将对油轮实施更严格的检查、制裁和拦截。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "乌克兰的西方盟友发誓要对俄罗斯的“影子舰队”进行更严厉的打击。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "这对价格意味着什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "巴黎会议后发表的声明称，各国将对油轮实施更严格的检查、制裁和拦截。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-04T18:00:30Z",
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "France"
-   ]
-  },
-  {
-   "id": "why-are-attacks-intensifying-in-the-strait-of-ho",
+   "id": "us-f-16-pilot-in-good-condition-after-fighter-do",
    "country": "Iran",
-   "label": "霍尔木兹海峡",
-   "lat": 26.6,
-   "lon": 56.4,
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "critical",
+   "severity": "high",
    "category": "Middle East",
-   "headline": "为什么霍尔木兹海峡的袭击愈演愈烈？接下来会发生什么？",
-   "summary": "为什么霍尔木兹海峡的袭击愈演愈烈？接下来会发生什么？",
+   "headline": "美国军方称，战斗机在伊朗附近被击落后，美国F-16飞行员状况良好",
+   "summary": "美国军方称，战斗机在伊朗附近被击落后，美国F-16飞行员状况良好",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "为什么霍尔木兹海峡的袭击愈演愈烈？接下来会发生什么？"
+     "text": "美国军方表示，战斗机在伊朗附近被击落后，美国 F-16 飞行员状况良好。"
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXVwZmM4aF9UR1dPZjVPVkNBTS1GaGtJQlZ6dHlaS0lnSjJtR3ZENmh0T0ZQaTYwbHhUZjFmWW5Ha0dUUU54MF9pdVBib050T3RON1NDbEkxQnpDZGJaUHcxbTN1Y290cTJTYVhra1M3WWROZWMyTzFGcE9Nbkk2S3V6WHVmdEZsUVhnQUEtOWs0OG9MMkFQVTVuV05WQjNmSENtUG9pZDlzR2s10gGyAUFVX3lxTE9Xd0d1ZWdqejVpNkgxNkU0dE1WX0p0VU9QOVRGWW90eXFCZGI2T0xVR19manVjM1NTT3d2MjJQU1hWUElwM3Y2dm1hemp0T19CNjVuNTBNcUZZYmFOVHVYazYtenBFRnNGTENuOEQ3ZUZjVmZrWlFScE94N254MDJqZ0UxUGcyYk5IMlBRQTFfaU5nbWctTWFiN3FodVpEeWJhTGc4cjhUbkZtaTZrOWQ5c0E?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
    "type": null,
-   "time": "2026-12-04T12:05:38Z",
+   "time": "2026-12-05T07:49:54Z",
    "countries": [
-    "Iran"
+    "Iran",
+    "United States of America"
    ]
   },
   {
-   "id": "4th-polio-case-from-bannu-takes-pakistan-s-2026-",
+   "id": "at-least-5-killed-as-fighters-take-hostages-at-p",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "high",
+   "severity": "critical",
    "category": "Pakistan",
-   "headline": "班努出现第 4 例脊髓灰质炎病例，使巴基斯坦 2026 年的病例数达到 12 例",
-   "summary": "伊斯兰堡：周五，巴基斯坦报告了今年第 12 例小儿麻痹症病例，其中一名来自开伯尔-普赫图赫瓦省班努的 5 岁男孩检测结果呈阳性。",
+   "headline": "巴基斯坦铜金矿武装分子劫持人质 至少5人死亡",
+   "summary": "巴基斯坦铜金矿武装分子劫持人质 至少5人死亡",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Bannu 出现第 4 例脊髓灰质炎病例，使巴基斯坦 2026 年的病例总数达到 12 例。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有多严重？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "伊斯兰堡：周五，巴基斯坦报告了今年第 12 例小儿麻痹症病例，其中一名来自开伯尔-普赫图赫瓦省班努的 5 岁男孩检测结果呈阳性。"
+     "text": "武装分子在巴基斯坦铜金矿劫持人质，造成至少 5 人死亡。"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049000/4th-polio-case-from-bannu-takes-pakistans-2026-tally-to-12",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEZyOU5mMEhlS1FWNDlRdTR3R25DVTJNaFRlT0xIOWpyOUs1dG9DTUxETjNjcXh4TjhjQUg3V1BxNXBMSDlCZ2Z0bmI2V2NGc0RHRWE1YWFLMFo3Nk9Gb0ktQlR1clFLNUtodjVlcEdOVFhkckd3ZWJ1Yk03clluR3Y0eEswQWVNQmhTNUctRXVHcThVV3BuYmppNjgzSHJ4cGFrOXoyZXU4a3RqcEhNRG4zZzVNUdIBuwFBVV95cUxOTHluY0Y0OUFEeHpjeXVXVmk0TkpiTmNySGVCUUgtbmRkdjlYUk5hNkt0elJQYkNwdnU2X0lHVHlNcWtpUWZRMDVqZWxMTGVFeGw1Rk1oS0JXUkxRNjlleXhJVm1HdVM4b1Q3VXNWLVNHX2tLSDFfZ1d6cG9PRFpDdFdXWVhldUNXbFpoY3BiWXVxRmhUR2huN3FpUTEtV1VYVm5hampOZmpORjNBMEFZb253MkVfT0xKS1lN?oc=5",
    "type": null,
-   "time": "2026-12-04T11:52:13Z",
+   "time": "2026-12-05T09:19:38Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "us-supreme-court-will-not-stop-fort-hood-attacke",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "美国最高法院不会阻止对胡德堡袭击者的处决",
-   "summary": "尼达尔·哈桑 (Nidal Hasan) 于 2009 年在德克萨斯州的一个基地杀害了 13 名手无寸铁的士兵，他的处决曾多次被推迟。现在安排在星期六。",
+   "id": "norris-beats-russell-and-piastri-in-abu-dhabi-fp",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "诺里斯在阿布扎比 FP3 击败拉塞尔和皮亚斯特里",
+   "summary": "诺里斯在阿布扎比 FP3 击败拉塞尔和皮亚斯特里",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "美国最高法院不会阻止对胡德堡袭击者的处决。"
+     "text": "诺里斯在阿布扎比 FP3 中击败拉塞尔和皮亚斯特里。"
+    }
+   ],
+   "source": "Formula 1",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUXdQaVlGSkhNUV9NQ0FwdGhwY0o2c1FyaVhDLWFJSGYwM3NDR3BqZUs5OHZ0amRtMXJ5RHRTaGVCYWZ0TEstajVOSURJazQtMGtUV0dTYTU1VXhWSzdsRXRIcGQzN1R4ZzJmYVZWUnN6ZlhJeThrWGFzQVBKU2c5aWpCWWo3bHhyamFyaXdYVE12U2JzaXR3OUJnamJJOUNpb21GaDBKQ2tCTlE1dHJoX3lqVEl5R1NIZUZQY1VDY1VLMkJZRFltU0JZcVNQU2tyMlB6NHRiZGIwVnc2UFRYeVdOOA?oc=5",
+   "type": null,
+   "time": "2026-12-05T11:45:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "saudi-led-coalition-reports-houthi-missile-drone",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "沙特领导的联盟报告胡塞武装导弹和无人机袭击南部地区法拉桑",
+   "summary": "沙特领导的联盟报告胡塞武装导弹和无人机袭击南部地区法拉桑",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "沙特领导的联盟报告胡塞武装导弹和无人机袭击南部地区法拉桑。"
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdXVFBhbmFOZU40LWVheFVpZWRvUmc0dDZrazhfS2hQUHlkY0l4UXdXNkttVk9JX3NTWmRmWGVqSHBFQzZNcEF1R0Q4UjdwNktyVFVVSl9aaFJDVFhHN3BuUWZGcXR6NGNvaGJuV041NHpKczFLRjZhdktLYUhuYmVLdjR4aEh5OFF4cEM3bDlkcVZfSkdBVEhTT0RrS0VVT0gtOWJTNjZlc2FwbjJYREUzaTFadzA1VXVOblhiTQ?oc=5",
+   "type": null,
+   "time": "2026-12-05T11:38:31Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "two-tankers-catch-fire-off-uae-after-attacks-mar",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "两艘油轮在袭击后在阿联酋附近起火：海事机构",
+   "summary": "两艘油轮在袭击后在阿联酋附近起火：海事机构",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "两艘油轮在袭击后在阿联酋附近起火：海事机构。"
+    }
+   ],
+   "source": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNazJoclhNV1hKQkM5V2E3ZVNzRDZRSWtVUTd2U05peHpvZjdJcXlwQnQ3ejFhQ1pNaFRMaTBIVTVjemFadlhOb09iSWI4UkVJTzVZQ0NIVkswTGwzMk1VYl9faFpWc1psZ2RLNFRfS21VNEpyNW1rSHNYRkloTGwtME4zV2djUTNzOTdjVFpuRU1teGRIa21VLUd5ME1kTTVIYnRnS0o1Vko1NUk?oc=5",
+   "type": null,
+   "time": "2026-12-05T09:47:17Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "at-least-four-people-killed-in-russian-missile-a",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "俄罗斯导弹袭击乌克兰 造成至少四人死亡",
+   "summary": "由于缺乏保卫乌克兰的爱国者导弹，总统泽伦斯基对“弹道恐怖”发出警报。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "俄罗斯对乌克兰的导弹袭击造成至少四人死亡。"
     },
     {
      "role": "COMMANDER",
@@ -433,142 +361,150 @@
     },
     {
      "role": "ANALYST",
-     "text": "尼达尔·哈桑 (Nidal Hasan) 于 2009 年在德克萨斯州的一个基地杀害了 13 名手无寸铁的士兵，他的处决曾多次被推迟。现在安排在星期六。"
+     "text": "由于缺乏保卫乌克兰的爱国者导弹，总统泽伦斯基对“弹道恐怖”发出警报。"
     }
    ],
-   "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRFktdkVmWjVTcVRqcE9nWkVjRnlORmJDNGdzbnN4UUFkMFBSQTFqdDRWdzk2VnRLeG8waWh2Wld1c3dsVEx4TWMtWFVuYVFETVNWQjZmWUxtaWM?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
    "type": null,
-   "time": "2026-12-04T21:00:52Z",
+   "time": "2026-12-05T05:28:55Z",
    "countries": [
-    "United States of America"
+    "Russia",
+    "Ukraine"
    ]
   },
   {
-   "id": "german-foreign-minister-to-visit-pakistan-on-dec",
+   "id": "yemen-s-houthis-attack-saudi-arabia-s-red-sea-po",
+   "country": "Yemen",
+   "label": "也门",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "也门胡塞武装袭击沙特阿拉伯红海港口，联军轰炸萨那",
+   "summary": "也门胡塞武装袭击沙特阿拉伯红海港口，联军轰炸萨那",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "当联军轰炸萨那时，也门胡塞武装袭击了沙特阿拉伯的红海港口。"
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5",
+   "type": null,
+   "time": "2026-12-05T12:36:23Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "leaders-at-doha-forum-voice-frustration-as-us-ir",
+   "country": "Qatar",
+   "label": "卡塔尔",
+   "lat": 25.3,
+   "lon": 51.2,
+   "flag": "🇶🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "多哈论坛领导人对美伊战争和加沙袭击拖延表示失望",
+   "summary": "多哈论坛领导人对美伊战争和加沙袭击拖延表示失望",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "随着美伊战争和加沙袭击的拖延，多哈论坛的领导人表达了沮丧之情。"
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
+   "type": null,
+   "time": "2026-12-05T10:30:00Z",
+   "countries": [
+    "Qatar",
+    "United States of America",
+    "Iran",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "at-least-30-hostages-taken-at-canadian-run-mine-",
+   "country": "Canada",
+   "label": "加拿大",
+   "lat": 56.1,
+   "lon": -106.3,
+   "flag": "🇨🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "加拿大经营的巴基斯坦矿场至少 30 名人质被劫持",
+   "summary": "加拿大经营的巴基斯坦矿场至少 30 名人质被劫持",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "至少 30 名人质在加拿大经营的巴基斯坦矿场被劫持。"
+    }
+   ],
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDRkUmY1UEtvel8xeWhsYzI5dXBrSmhYNDJfX1NHXzQ5cHFQV1dNNG94Z2lWaDNJbHZLTk92cGJkX3JtR1hjQjNMdTVfN19POEJDNDVHdDQtNnNRaS15LUZsTnpBMDVMd1hjQmJ5RWxDQzM5aExXaDYySVBMZ3NFNTNxSzZrODdLTkhqOHBrTjdCWWc3TTBXU3ViU0hoTXJfN2tIelRzbWU1LUpHQk0yNDNxeGMzdU5XYkFxS1JlVXBxcVl1a2N6UWpR?oc=5",
+   "type": null,
+   "time": "2026-12-05T06:12:11Z",
+   "countries": [
+    "Canada",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "mi6-chief-says-conflict-with-russia-not-inexorab",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "军情六处负责人表示，与俄罗斯的冲突并非“不可避免”，伊朗的行动可能会重启战争",
+   "summary": "军情六处负责人表示，与俄罗斯的冲突并非“不可避免”，伊朗的行动可能会重启战争",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "军情六处负责人表示，与俄罗斯的冲突并非“不可避免”，伊朗的行动可能会重启战争。"
+    }
+   ],
+   "source": "Al Arabiya English",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbVozWDJkc0l2OGJkNHJFUEdibldGeS1yYXI4VG85blIzTTY3MjY5dld4SFRYc3dwNjROc3JaemtFbFFBWVhHOGgzNm5TVUJfS3UwVVBCSDdmc3BvS1lGcUZqUEJRcG9qWjBYdFRGdU05clVsMkVDOXQxdUxkei1BQXY3aVJLLUtUcFl1a0dnOWVxLTFDOUM0WGFHN1k5X2hEa0cxU0V2Nkl2emJpSDJpUkZBWG02NzZCRlh2andMc3RaRWlZcHNybkl6d0pWSHVK0gHWAUFVX3lxTE9lcktWbkFsRy14VHBjeXFmVWd1YWFBOTBGa0pGMmRzenBPTzhESlk2ZzZVODlfWFdDUm1ndS1QdzVUMFJQbEN3N25iblo5ZFdSYS1OZEh4aUhlRldnZjJBeDA2Z09IVll2bnJTd3dJUmR2OTFHWV92V25PeW9peG1aMlNfVUlrLXl5bVczVWZQYXFrRFFhNHM1TGZFZTVtNW1BTHJvc0V3T1I2Qk11RUxDQTI4TkMtUEM3Zm5hU0JzdUZXbkZ6VDVtNkVWakZUUEZwVzhyY0E?oc=5",
+   "type": null,
+   "time": "2026-12-05T09:16:00Z",
+   "countries": [
+    "Russia",
+    "Iran"
+   ]
+  },
+  {
+   "id": "germany-news-wadephul-urges-pakistan-china-to-he",
    "country": "Germany",
    "label": "德国",
    "lat": 51.2,
    "lon": 10.4,
    "flag": "🇩🇪",
-   "severity": "info",
-   "category": "Business",
-   "headline": "德国外长将于12月5日至6日访问巴基斯坦：FO",
-   "summary": "德国外交部周五表示，应副总理兼外交部长伊沙克·达尔的邀请，德国外交部长约翰·大卫·瓦德菲尔将于周六抵达巴基斯坦，进行为期两天的正式访问。",
+   "severity": "critical",
+   "category": "World",
+   "headline": "德国新闻：瓦德菲尔敦促巴基斯坦和中国帮助结束乌克兰战争",
+   "summary": "德国新闻：瓦德菲尔敦促巴基斯坦和中国帮助结束乌克兰战争",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "德国外交部长将于 12 月 5 日至 6 日访问巴基斯坦：FO。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "明白了。继续。"
-    },
-    {
-     "role": "ANALYST",
-     "text": "德国外交部周五表示，应副总理兼外交部长伊沙克·达尔的邀请，德国外交部长约翰·大卫·瓦德菲尔将于周六抵达巴基斯坦，进行为期两天的正式访问。"
+     "text": "德国新闻：瓦德菲尔敦促巴基斯坦和中国帮助结束乌克兰战争。"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049004/german-foreign-minister-to-visit-pakistan-on-dec-5-6-fo",
+   "source": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUktaN0t1R0hrVFVYRHVsa2N2OWxrbjlONmVtR0xBMnJXOWVMTHIzaW5YeE04VUpQZV9EWENUdGRZYThNUUFFNEpzZC1Fa3Fobm95dUk3TmhLYTlXUnpmRnpvX3RNTTJYYS1NTW1MVnh4RkpFc1hNaUI5MGNVSUZmbzZSZThOSV9rSHEwYlAzeTRZMjFSUDJWczVzb1A5ZThpYnF3Yw?oc=5",
    "type": null,
-   "time": "2026-12-04T12:19:57Z",
+   "time": "2026-12-05T09:23:36Z",
    "countries": [
     "Germany",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "mosquitoes-swarm-khartoum-as-authorities-step-up",
-   "country": "Sudan",
-   "label": "苏丹",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
-   "severity": "critical",
-   "category": "World",
-   "headline": "当局加强控制行动，蚊子涌入喀土穆",
-   "summary": "战争破坏的基础设施和卫生设施不足加剧了喀土穆蚊媒疾病的传播。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "随着当局加大控制力度，喀土穆蚊子蜂拥而至。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "背后是谁？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "战争破坏的基础设施和卫生设施不足加剧了喀土穆蚊媒疾病的传播。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-04T20:33:25Z",
-   "countries": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "trump-to-make-the-case-for-his-foreign-policy-an",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "特朗普为其外交政策和伊朗战争辩护",
-   "summary": "特朗普为其外交政策和伊朗战争辩护",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "特朗普为其外交政策和伊朗战争辩护。"
-    }
-   ],
-   "source": "MS NOW",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rSzJmOVBxdDItckxJMUxjSjFUR1dGeTRFTlJZU1hqZk90eENralpEWWpRb1BJQTYzemY2N3J1cnl3c20xQktUcVpFaVZGZWpLTVJsOTgzUUIweE1GamFkUTRSNHJwenI3Y2pBWk1yTURieUNfUkVCMkxXRzVlQQ?oc=5",
-   "type": null,
-   "time": "2026-12-04T20:26:35Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "israeli-army-kills-six-people-near-southern-syri",
-   "country": "Israel",
-   "label": "以色列",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "以色列军队在叙利亚南部缓冲区附近杀死六人",
-   "summary": "叙利亚通讯社报道称，政府正在调查涉嫌试图进入该地区的武装组织。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "以色列军队在叙利亚南部缓冲区附近打死六人。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "叙利亚通讯社报道称，政府正在调查涉嫌试图进入该地区的武装组织。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-04T17:37:57Z",
-   "countries": [
-    "Israel",
-    "Syria"
+    "Pakistan",
+    "China",
+    "Ukraine"
    ]
   }
  ]
