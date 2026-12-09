@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-09T07:13:06.181185Z",
+ "updated": "2026-12-09T22:33:19.811097Z",
  "generator": "rss",
  "stories": [
+  {
+   "id": "afghanistan-and-pakistan-say-they-launched-strik",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Afghanistan and Pakistan say they launched strikes on each other after Barrick mine attack",
+   "summary": "Afghanistan and Pakistan say they launched strikes on each other after Barrick mine attack",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Afghanistan and Pakistan say they launched strikes on each other after Barrick mine attack."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+   "type": null,
+   "time": "2026-12-09T18:32:17Z",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
   {
    "id": "saudi-kingdom-tower-damaged-13-injured-in-latest",
    "country": "Saudi Arabia",
@@ -9,241 +35,35 @@
    "lat": 24.7,
    "lon": 46.7,
    "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
-   "summary": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
+   "severity": "info",
+   "category": "Business",
+   "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark",
+   "summary": "Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was ​damaged in a Houthi attack in the early hours of Wednesday in yet another strike by the group ‌on a Saudi landmark.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark."
+     "text": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark."
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "Understood. Go on."
     },
     {
      "role": "ANALYST",
-     "text": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike."
+     "text": "Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was ​damaged in a Houthi attack in the early hours of Wednesday in yet another strike by the group ‌on a Saudi landmark."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2050062/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-riyadh-landmark",
    "type": null,
-   "time": "2026-12-09T06:57:43Z",
+   "time": "2026-12-09T11:39:23Z",
    "countries": [
     "Saudi Arabia",
     "Yemen"
    ]
   },
   {
-   "id": "what-happens-next-as-senate-fails-to-block-trump",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "high",
-   "category": "Business",
-   "headline": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
-   "summary": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Give me the details."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-08T23:49:34Z",
-   "countries": [
-    "United States of America",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "afghanistan-launches-strikes-on-pakistan-as-conf",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "Afghanistan launches strikes on Pakistan as conflict intensifies",
-   "summary": "Afghanistan launches strikes on Pakistan as conflict intensifies",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Afghanistan launches strikes on Pakistan as conflict intensifies."
-    }
-   ],
-   "source": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWs1TWVZWm5aay1aS0JZWTlsWk5iQlRqeFB4VTNLcmUtMUF2dW5RcU5pTzA4M3M0NHNicXZfRG9XMl9Bb1gzVnhicGw3YmFKMTdXWUZReHdLdDhCY0JZVEp4M09fTnVzNDZySTMwWUtZaW85LWdVdlRheVlrMUNHWmpEVlc5TkthenIxQkJOemlob2UwUzBvaXhodkFTVExpbXRZY3Y5bjdYSi15bHotTU9CNU1LV2x2TGZDcHBKOGNjVTQ?oc=5",
-   "type": null,
-   "time": "2026-12-09T00:33:27Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "pakistan-says-strike-on-militant-site-killed-3-d",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
-   "summary": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died."
-    }
-   ],
-   "source": "Daily Local",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWlpCaGRsRUxtenJjejYteDdtaDlETnc2czZ6MExEWVQ3b2o2QWJYaGZqWDhtMkh4MC1rMDhBOTBjdzVJTl9MQlU2OHhrRWE5emQyMWp2eG1TMXZyY09xVVZjZmhiRkJIcTRDTzZZTXNuYzVsU2phSUJFeDhPSjltb1FuemtBM00?oc=5",
-   "type": null,
-   "time": "2026-12-09T01:48:51Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "pakistan-uk-elevate-trade-dialogue",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Pakistan, UK elevate trade dialogue",
-   "summary": "KARACHI: Pakistan and the United Kingdom, at the second Ministerial Trade Dialogue held on Tuesday, reaffirmed their ambition to grow bilateral trade, address business barriers, and expand commercial opportunities in both countries.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan, UK elevate trade dialogue."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What does it mean for prices?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "KARACHI: Pakistan and the United Kingdom, at the second Ministerial Trade Dialogue held on Tuesday, reaffirmed their ambition to grow bilateral trade, address business barriers, and expand commercial opportunities in both countries."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049979/pakistan-uk-elevate-trade-dialogue",
-   "type": null,
-   "time": "2026-12-09T02:00:38Z",
-   "countries": [
-    "Pakistan",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "us-alleges-chinese-ceo-worked-with-megaspeed-to-",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-   "summary": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-   "type": null,
-   "time": "2026-12-09T03:33:13Z",
-   "countries": [
-    "United States of America",
-    "China"
-   ]
-  },
-  {
-   "id": "afghanistan-conducts-retaliatory-airstrikes-in-s",
-   "country": "Afghanistan",
-   "label": "AFGHANISTAN",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Afghanistan conducts retaliatory airstrikes in southwestern Pakistan",
-   "summary": "Afghanistan conducts retaliatory airstrikes in southwestern Pakistan",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Afghanistan conducts retaliatory airstrikes in southwestern Pakistan."
-    }
-   ],
-   "source": "upi",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWszclFNZlN2QWlpeHVIM0plc1ZlYjVGYlZKYmhrOWFOOWtSTjBhVUFOaXdJR0MzTS05M2FWSFpDUXFQQ0lLNW4zUGZHQTlYMHhWUWhpWUF4all6eHE3VXg5Q0locVpvMUh4YVJKWS1wclFzUkp1TjV5WXdrV1ZqYlhZVHQ0ZEFaLUViS0FTU1J2eTdTUFFGM3ZubzZwUdIBowFBVV95cUxQbnllQmtCWl9JeEZxRG81SjFDbEtIb2pDV1J1V1p2Yjd4Tk1oWWZTQm9tTnBLVnRGd3BoemxBRzhzLWNieE5JUUFmMHczcEFwRmVnMEdJc0FXX2lidVg1djhOY1g1TVE2U0pKYmhDdWJ0R3U3NjFfakFjRHdjVG1IaDQyNGVvMU9QQThjTzJPQjBGcTR3X29zY0diZjRaaVlyVkZJ?oc=5",
-   "type": null,
-   "time": "2026-12-09T06:38:07Z",
-   "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "pakistan-airstrike-in-afghanistan-kills-dozens-o",
-   "country": "Afghanistan",
-   "label": "AFGHANISTAN",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
-   "summary": "Pakistan successfully targeted a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, killing more than three dozen terrorists, including a “few high-value targets”, the information minister said on Tuesday.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Pakistan successfully targeted a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, killing more than three dozen terrorists, including a “few high-value targets”, the information minister said on Tuesday."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack",
-   "type": null,
-   "time": "2026-12-08T15:38:56Z",
-   "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "blast-rocks-riyadh-as-saudi-arabia-intercepts-ho",
+   "id": "houthi-projectile-hits-riyadh-skyscraper-injurin",
    "country": "Saudi Arabia",
    "label": "SAUDI ARABIA",
    "lat": 24.7,
@@ -251,33 +71,34 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
-   "summary": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
+   "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles."
+     "text": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say."
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "Is it confirmed?"
     },
     {
      "role": "ANALYST",
-     "text": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen."
+     "text": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-09T01:16:30Z",
+   "time": "2026-12-09T10:33:42Z",
    "countries": [
     "Saudi Arabia",
-    "Yemen"
+    "Yemen",
+    "Iran"
    ]
   },
   {
-   "id": "uae-condemns-houthi-attack-on-saudi-gas-facility",
+   "id": "iran-backed-houthi-rebels-strike-skyscraper-in-s",
    "country": "Saudi Arabia",
    "label": "SAUDI ARABIA",
    "lat": 24.7,
@@ -285,64 +106,262 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "UAE condemns Houthi attack on Saudi gas facility",
-   "summary": "UAE condemns Houthi attack on Saudi gas facility",
+   "headline": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+   "summary": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "UAE condemns Houthi attack on Saudi gas facility."
+     "text": "Iran-backed Houthi rebels strike skyscraper in Saudi capital."
     }
    ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5",
-   "type": "LIVE",
-   "time": "2026-12-09T02:53:46Z",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVNZM0k2S19KRXNrTVB2dXphNFh5RExMQ2UxRHdXVjV5eWdEMi1EZlB5cnpVWWVQc0RaTkZvajNiS2VsY2l1YUVvWEkxN0lpa2hKZ3ZxdFNiX3N5WURuM3FrMkRRNkEwZ1ViN3VoT1UzZ0d0UkZFYlJJS3d0ckpzcDBMUkhUZUVITERV?oc=5",
+   "type": null,
+   "time": "2026-12-09T08:40:12Z",
    "countries": [
     "Saudi Arabia",
-    "United Arab Emirates",
+    "Iran",
     "Yemen"
    ]
   },
   {
-   "id": "bessent-says-iran-s-economy-is-collapsing-as-fre",
+   "id": "iran-in-public-shutdown-over-flu-outbreak-and-ga",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-   "summary": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+   "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport."
+     "text": "Iran in public shutdown over flu outbreak and gas shortages."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-09T12:49:43Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "oil-falls-on-larger-than-expected-build-in-us-cr",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Oil falls on larger-than-expected build in US crude stockpiles",
+   "summary": "Oil falls on larger-than-expected build in US crude stockpiles",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Oil falls on larger-than-expected build in US crude stockpiles."
     }
    ],
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
    "type": null,
-   "time": "2026-12-08T20:54:29Z",
+   "time": "2026-12-09T18:46:32Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "iran-war-ranks-third-in-uae-s-2026-google-search",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "Iran war ranks third in UAE's 2026 Google searches, behind two World Cups",
+   "summary": "Iran war ranks third in UAE's 2026 Google searches, behind two World Cups",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran war ranks third in UAE's 2026 Google searches, behind two World Cups."
+    }
+   ],
+   "source": "PPC Land",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYThPRVJNMEZQWnJ5cGlRRURkMlB4TXY1RG01UVBiOTdTdXc3VFBPSzFfMUJIN3ZNTVdvd24tRmtBaXFIMEl0TVpqY0MxdUtkVUtLZE94SEV4aXVMX0g4UVFkZlhCZ2dRUkR4MTZMLXE4VHVrZ096emE3dElRenR3aVVoR2dFaGx3NlpRLTdZTnViMkE?oc=5",
+   "type": null,
+   "time": "2026-12-09T20:02:21Z",
+   "countries": [
+    "United Arab Emirates",
+    "Iran"
+   ]
+  },
+  {
+   "id": "zelensky-says-trump-administration-doesn-t-want-",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "info",
+   "category": "World",
+   "headline": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+   "summary": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost."
+    }
+   ],
+   "source": "Meduza",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdkRWZFJrZ2tNaG1OYTlaNzlOY2RpenV3c3NCVWszeWRWZmRuZGtUUzVSLWx5WW90TXBNa3JXTW5pZktCRDRpdWhUa1ZpN1g3R1ROYTJLcFhPak1nOEt6LUtNMm5Pd0pmSVk4TFB0S3l3ZE1CQ3R6NnpFMlpDQTh2T1d3UG1KRU9oeF9UNW93YUlfZVVzOWQtNnMxT3JDQlI2dGJqOXNnT01yTTdzQ1haQUR1X0M0NXdzYjRsWFV2emkzQi1YUWhDMW00ejl6V2lxdEd5RnRYeWF2WmdwaU82LXQxdldoN3VNTUFYYV9Kd3Uwd9IB9wFBVV95cUxQMS1OTGt2cTM3Uy0yUlZjeDI5RDhrdC1vTEJwSkUtNVZocmNFRXJRX2NVSjZZSHlVcDFLZE1KRlhVWUZ0YUpNa0FpLVFuQ2JaaHliVUlwZy1sVmkzOG5kN28xTDBPYnExU2U1dS1RYmpPekQxa3FEaWluenQ5OFdmbkhoU0dHR1h2eXoteVJVck1Ob1poRnpIczl5eDk5b0NFU0FId0tiQVMwSld5S0R1ZEdHUW5naEttbzJOdXVlVUdnM0s4cHdNa0gzR3ctd0JDY2tiZHlVdlk1WUQ1UThzMDFRLXQxcV92enNHRkxkWV96emxQMkU0?oc=5",
+   "type": null,
+   "time": "2026-12-09T13:14:00Z",
+   "countries": [
+    "Ukraine",
+    "United States of America",
+    "Russia"
+   ]
+  },
+  {
+   "id": "pm-shehbaz-emphasises-cooperation-between-pakist",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "PM Shehbaz emphasises cooperation between Pakistan, US in countering terrorism",
+   "summary": "Prime Minister Shehbaz Sharif on Wednesday emphasised the need for “close cooperation” between Pakistan and the United States in countering terrorism.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "PM Shehbaz emphasises cooperation between Pakistan, US in countering terrorism."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Prime Minister Shehbaz Sharif on Wednesday emphasised the need for “close cooperation” between Pakistan and the United States in countering terrorism."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2050110/pm-shehbaz-emphasises-cooperation-between-pakistan-us-in-countering-terrorism",
+   "type": null,
+   "time": "2026-12-09T16:28:20Z",
+   "countries": [
+    "Pakistan",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "afghanistan-says-it-struck-an-isi-linked-site-in",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Afghanistan says it struck an ISI-linked site in Pakistan after Nimroz raids, with both sides disputing casualty figures",
+   "summary": "Afghanistan says it struck an ISI-linked site in Pakistan after Nimroz raids, with both sides disputing casualty figures",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Afghanistan says it struck an ISI-linked site in Pakistan after Nimroz raids, with both sides disputing casualty figures."
+    }
+   ],
+   "source": "Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2lObV9wX1hCUUUzY25kMUNXVV9iR1QyMnFJYmtZdUVhMjFZWjJjcUxXMTJNSmpUNjBQb0dQd0NlX1BfQWNraWQ1NGpyUXhHSmE5Z3dCN25TZFIyamtRUjdSWUpqQ0hXLThuaWpaQXNaZFFNanZRaF8tY0RTQmtXX0V6R08?oc=5",
+   "type": null,
+   "time": "2026-12-09T13:13:00Z",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "a-99-story-skyscraper-is-struck-as-houthis-attac",
+   "country": "Yemen",
+   "label": "YEMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
+   "summary": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power."
+    }
+   ],
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
+   "type": null,
+   "time": "2026-12-09T21:46:51Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "navy-reports-14-sailor-suicides-124-attempts-sin",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Navy reports 14 sailor suicides, 124 attempts since start of Iran war",
+   "summary": "Navy reports 14 sailor suicides, 124 attempts since start of Iran war",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Navy reports 14 sailor suicides, 124 attempts since start of Iran war."
+    }
+   ],
+   "source": "13newsnow.com",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeU1IM3BLR2FpdTktbmxrN0Z3SU9idTVLNWk1dmI3cEVPX2NPaHNvRE5hSG5keTduUXYtVHoxaklhR1dfdTJjV0drX3djc2lEd18yX0ZINkpVZi1qQzUwLXIta2tHMDQ4bDhLMGxWTDY4YzBMVlBFMTBxNzVmb3pkNWprdk9WZkgwQ3ZQZ21FTnFFR3lGS2JMLXVFMkhmb0paTVMtQ0xIb0hBM3NXX0VfeDlOMjk0SEFVb2NmVzZNNk04NzRLYXpwQXVuOHJWWXVEMVFsSTBRU2VVSngzaEx3ZXNudFJGUE1Vc3dDeFpibm15SXZXYjdMRHN1NXJpZw?oc=5",
+   "type": null,
+   "time": "2026-12-09T21:28:00Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "pentagon-prepares-to-pull-troops-from-europe-and",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "house-passes-short-term-funding-bill-to-avoid-sh",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
    "category": "Business",
-   "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+   "headline": "House passes short-term funding bill to avoid shutdown as Senate pursues broader deal",
+   "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down."
+     "text": "House passes short-term funding bill to avoid shutdown as Senate pursues broader deal."
     },
     {
      "role": "COMMANDER",
@@ -350,191 +369,151 @@
     },
     {
      "role": "ANALYST",
-     "text": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+     "text": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVdHRjZ4eTA3NzU2WldjQVpwa1ZnX181c1Jsd1RBSVlkZ0l1SVAwVEtnd1hoNENHNFNhNlB6SnQ4NnhjSVROVnY2dGN2ZDF5VzVUaExoVnRjWl8wZ0x3NVF5a0lFblgwc09MQUlDa2g3Y21DTEtad05ZUkt3ckdyR19mZXhUZlJKWFhKWHRyN0pDamZycHc?oc=5",
    "type": null,
-   "time": "2026-12-08T12:18:11Z",
+   "time": "2026-12-09T19:44:48Z",
    "countries": [
-    "United States of America",
-    "Ukraine"
+    "Iran"
    ]
   },
   {
-   "id": "ports-gold-and-power-inside-the-uae-s-expanding-",
+   "id": "rubio-calls-ukraine-s-zelensky-ungrateful-for-qu",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "info",
+   "category": "World",
+   "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+   "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Understood. Go on."
+    },
+    {
+     "role": "ANALYST",
+     "text": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-09T19:25:51Z",
+   "countries": [
+    "Ukraine",
+    "United States of America",
+    "Russia"
+   ]
+  },
+  {
+   "id": "explosion-reported-off-sharjah-coast",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
    "lon": 55.3,
    "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Explosion Reported off Sharjah Coast",
+   "summary": "Explosion Reported off Sharjah Coast",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Explosion Reported off Sharjah Coast."
+    }
+   ],
+   "source": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wSm9pRUdsRDY1UWJkWnB6eXM3R2N2TFlURWQzZDNjcmdSbjg3MENSWkpGZ21PMzRTWWQyMEVGSHJfeXpWNkVtQ3VrTGJmaHE0WlBrOHdZRjlUUGMyakVsb2Z3cUg3SmM?oc=5",
+   "type": null,
+   "time": "2026-12-09T14:40:46Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "upstate-businessman-found-dead-in-dubai",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Upstate businessman found dead in Dubai",
+   "summary": "Upstate businessman found dead in Dubai",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Upstate businessman found dead in Dubai."
+    }
+   ],
+   "source": "FOX Carolina News",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ0VXUHJZaUNRZXFHWnIxNU9uclFwaHZ4em1obEVHUVpzTTRMLVdfSVdrVW9mVTZ2MmlGYnFtc1hUNHZOQ2ZwTy0xUlduRHpkQkVwU2V3Vmt5QVlHV19mSThWTzRpTElfZWxrLW5wcjJlR1N5NDg5TWhrVms4a0NXbmpFaHNmMEFObWc?oc=5",
+   "type": null,
+   "time": "2026-12-09T21:14:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "china-s-producer-price-inflation-eases-in-novemb",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
    "severity": "markets",
    "category": "Markets",
-   "headline": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
-   "summary": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty.",
+   "headline": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+   "summary": "China's producer price inflation eases in November amid lower oil prices, soft demand",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Ports, gold and power: Inside the UAE’s expanding role in Africa."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Why the move?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty."
+     "text": "China's producer price inflation eases in November amid lower oil prices, soft demand."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
    "type": null,
-   "time": "2026-12-09T00:02:21Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "mclaren-seeking-to-overturn-lando-norris-pivotal",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "McLaren seeking to overturn Lando Norris' pivotal five-second penalty in Abu Dhabi",
-   "summary": "McLaren seeking to overturn Lando Norris' pivotal five-second penalty in Abu Dhabi",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "McLaren seeking to overturn Lando Norris' pivotal five-second penalty in Abu Dhabi."
-    }
-   ],
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc1ZWbFcyVkRWdDIxeVJ0S2w4eDJIbnVLbU03UzJQSjVuWkRrYjZXSkRiUF9HMmhUUEJEYzdGY3RJQTU2NTJSV3QxWG0tZXpSNzhfVEs2MTFKQ0Z5a1hSWXl3Wmt3cTVxZTJ3Szd6a1o5c2VhdmpKbkx4c0hKOHZWems3RUVNam1YUXNkODJza014dw?oc=5",
-   "type": null,
-   "time": "2026-12-08T22:02:00Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "eu-set-to-unveil-kill-switch-in-case-of-trade-wa",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "EU set to unveil ‘kill switch’ in case of trade war with China",
-   "summary": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "EU set to unveil ‘kill switch’ in case of trade war with China."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Brussels readies faster import bans and supply chain rules to cut reliance on China."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-09T04:45:03Z",
+   "time": "2026-12-09T04:30:24Z",
    "countries": [
     "China"
    ]
   },
   {
-   "id": "is-iran-losing-its-grip-on-iraq-",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "Is Iran losing its grip on Iraq?",
-   "summary": "Is Iran losing its grip on Iraq?",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Is Iran losing its grip on Iraq?."
-    }
-   ],
-   "source": "Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tRThENVk4VFBXT0JKS3FfeWtHMERBRWFYOHJtZzRncW5uT2dVanJpMEdkR1lCVE9RWVdDcDhHeksxUHFfckFsODlFSmZUS3B3NWc?oc=5",
-   "type": null,
-   "time": "2026-12-09T04:36:58Z",
-   "countries": [
-    "Iran",
-    "Iraq"
-   ]
-  },
-  {
-   "id": "metrocenter-mall-developer-killed-in-dubai",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Metrocenter Mall developer killed in Dubai",
-   "summary": "Metrocenter Mall developer killed in Dubai",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Metrocenter Mall developer killed in Dubai."
-    }
-   ],
-   "source": "WJTV",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaE83MEJOOW5BcllJMm9OMzdGemo1THRGR2RHM01ZQUhmY0owUldWWjRMXzA0TXFYZTkwTU5hN1k5eDE5bTl2WVpsYjlENTFmU2xqMm1CM3E4R1JaNFU2a1p3MlhWVW1VS3BYZk1tVHItUlhoU1FHYm0wNExqeUQ0djlBZ2PSAYoBQVVfeXFMTWM3T2ZJMGJiZ0o1Q0NpRmlDbHkyaUdhc0J3Q2dheFlKQUpLY2RadEVsTFZfWXc1ZmZWUDA5YWVYX3QzdVgyX1N4cVN5enBkN2Jfck02cGRwYnN6Q09yeXZMa3pGT0praFBTZ0poSzhUalZsWENHUUY2Z0gxaV9Qc1ZSUmVGSHBVWHV3?oc=5",
-   "type": null,
-   "time": "2026-12-08T23:14:56Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "executive-linked-to-megaspeed-charged-with-diver",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
+   "id": "republicans-vote-against-blocking-trump-s-nuclea",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "high",
-   "category": "Tech",
-   "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "category": "Business",
+   "headline": "Republicans Vote Against Blocking Trump’s Nuclear Deal With Saudi Arabia",
+   "summary": "Republicans Vote Against Blocking Trump’s Nuclear Deal With Saudi Arabia",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "How serious is it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+     "text": "Republicans Vote Against Blocking Trump’s Nuclear Deal With Saudi Arabia."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "source": "Truthout",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQlNydE1DaHI5R2JVeVVFNXpqSVZ3ZG1lVVBHMVlyQlNFX3FLZ2ExS2FBVXNkR2pjS1EzTXp5Vi0yWmJMVzQ0UnRXb0wwZ2NCZEFLd2M4aFV2QkM4bnREQVZ4QjlycUlVYWdNdHoyY2JNOUdxdFNJLTJNbERuWE84d18yQ1RHTzh6XzBIRm5XbjlhcWx4UHBDemlSbjJUS09hMmM4Qw?oc=5",
    "type": null,
-   "time": "2026-12-08T18:58:15Z",
+   "time": "2026-12-09T20:21:23Z",
    "countries": [
-    "China"
+    "United States of America",
+    "Saudi Arabia"
    ]
   }
  ]

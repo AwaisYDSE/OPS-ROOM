@@ -1,188 +1,70 @@
 {
- "updated": "2026-12-08T10:59:34.054616Z",
+ "updated": "2026-12-09T22:33:19.811097Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
   {
-   "id": "pentagon-prepares-to-pull-troops-from-europe-and",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "如果美国政府关门，五角大楼准备从欧洲撤军并停止对乌克兰的援助",
-   "summary": "此举旨在向民主党和共和党施压，要求其在 12 月 11 日最后期限前就预算达成协议。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "如果美国政府关门，五角大楼准备从欧洲撤军并停止对乌克兰的援助。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "此举旨在向民主党和共和党施压，要求其在 12 月 11 日最后期限前就预算达成协议。"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-08T10:21:37Z",
-   "countries": [
-    "United States of America",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "what-s-next-ufc-saudi-arabia-winners",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "接下来是什么：UFC 沙特阿拉伯获胜者",
-   "summary": "接下来是什么：UFC 沙特阿拉伯获胜者",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "接下来是什么：UFC 沙特阿拉伯获胜者。"
-    }
-   ],
-   "source": "Cageside Press",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa05mLXNiU2dhWDZKRWRIUDJMeEZ6T1dyUWlGLVJkekpQNjFEMy1aR0JsWmVHYnVtN19hVzVvOUNzb2NuUTF0N29NdjY2V2lCR1BMb09Ndnl2VGRpZXpCOVNwZFpQNGFwX3BFc2czdUZ4TUcwWXNORjU0NjJHLWJpWg?oc=5",
-   "type": null,
-   "time": "2026-12-08T02:03:44Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "pakistan-airstrike-in-afghanistan-kills-dozens-o",
-   "country": "Afghanistan",
-   "label": "阿富汗",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "巴基斯坦在阿富汗的空袭杀死了数十名恐怖分子，其中包括与雷科迪克袭击“有关”的高价值目标",
-   "summary": "巴基斯坦信息部长周二表示，巴基斯坦成功袭击了阿富汗尼姆鲁兹省的一个“恐怖分子策划和协助综合体”，杀死了三打多名恐怖分子，其中包括“一些高价值目标”。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "巴基斯坦在阿富汗的空袭杀死了数十名恐怖分子，其中包括与雷科迪克袭击“有关”的高价值目标。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "确认了吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "巴基斯坦信息部长周二表示，巴基斯坦成功袭击了阿富汗尼姆鲁兹省的一个“恐怖分子策划和协助综合体”，杀死了三打多名恐怖分子，其中包括“一些高价值目标”。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack",
-   "type": null,
-   "time": "2026-12-08T10:38:46Z",
-   "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "pakistan-says-strike-on-militant-site-killed-3-d",
+   "id": "afghanistan-and-pakistan-say-they-launched-strik",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
+   "severity": "info",
    "category": "Pakistan",
-   "headline": "巴基斯坦称对武装分子据点的袭击导致三打武装分子死亡，阿富汗官员称三名军官死亡",
-   "summary": "巴基斯坦称对武装分子据点的袭击导致三打武装分子死亡，阿富汗官员称三名军官死亡",
+   "headline": "阿富汗和巴基斯坦表示，巴里克矿井袭击事件后，两国互相发动了袭击",
+   "summary": "阿富汗和巴基斯坦表示，巴里克矿井袭击事件后，两国互相发动了袭击",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "巴基斯坦称对武装分子据点的袭击导致 3 名武装分子死亡，阿富汗官员称 3 名军官死亡。"
+     "text": "阿富汗和巴基斯坦表示，巴里克地雷袭击事件后，两国相互发动了袭击。"
     }
    ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0c5Wmlwb0JSeUp3ZzZhMDdvTXprTEp1X3NEMENweWJuNUdPZHpRaGgwU3dyd2VQVWFjcHM1UjFOd2R6QnBiSVE0RE1SLUs1UXRLZnRuZF92QmNjVDNEaGxwdV9tR1dzZ0g1R3ZTUnhGNHFQbmZhank0TVV5UWtrY0pTYnhiNnVmRWc5RUx4ODcxTVpOUUk1MDBhWDdpa0hoa295UkdVbVJQd2REUlNmRmI4Y2ZLMXFlS0c0?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
    "type": null,
-   "time": "2026-12-08T09:52:00Z",
+   "time": "2026-12-09T18:32:17Z",
    "countries": [
     "Pakistan",
     "Afghanistan"
    ]
   },
   {
-   "id": "un-security-council-condemns-reko-diq-attack-as-",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "联合国安理会谴责雷科迪克袭击“令人发指且懦弱”",
-   "summary": "华盛顿：联合国安理会强烈谴责俾路支省雷科迪克采矿项目营地发生的恐怖袭击事件，并向袭击中遇难的九人家属表示哀悼。",
+   "id": "saudi-kingdom-tower-damaged-13-injured-in-latest",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Business",
+   "headline": "胡塞武装最近袭击利雅得地标建筑，沙特王国塔受损，13人受伤",
+   "summary": "沙特阿拉伯王国塔是一座以其开瓶器形状的倒拱而闻名的摩天大楼，在周三凌晨的胡塞武装袭击中受损，这是该组织对沙特地标建筑的又一次袭击。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "联合国安理会谴责雷科迪克的袭击是“令人发指和懦弱的”。"
+     "text": "胡塞武装最近对利雅得地标性建筑发动袭击，沙特王国塔受损，13 人受伤。"
     },
     {
      "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
+     "text": "明白了。继续。"
     },
     {
      "role": "ANALYST",
-     "text": "华盛顿：联合国安理会强烈谴责俾路支省雷科迪克采矿项目营地发生的恐怖袭击事件，并向袭击中遇难的九人家属表示哀悼。"
+     "text": "沙特阿拉伯王国塔是一座以其开瓶器形状的倒拱而闻名的摩天大楼，在周三凌晨的胡塞武装袭击中受损，这是该组织对沙特地标建筑的又一次袭击。"
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049835/un-security-council-condemns-reko-diq-attack-as-heinous-and-cowardly",
+   "url": "https://www.dawn.com/news/2050062/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-riyadh-landmark",
    "type": null,
-   "time": "2026-12-08T05:07:16Z",
+   "time": "2026-12-09T11:39:23Z",
    "countries": [
-    "Pakistan",
-    "United States of America"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
-   "id": "pakistan-says-more-than-three-dozen-terrorists-k",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "巴基斯坦称巴里克矿井袭击事件造成三打以上“恐怖分子”死亡",
-   "summary": "巴基斯坦称巴里克矿井袭击事件造成三打以上“恐怖分子”死亡",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "巴基斯坦称，巴里克矿井袭击事件导致三打以上“恐怖分子”死亡。"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
-   "type": null,
-   "time": "2026-12-08T10:12:10Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "saudi-arabia-announces-interception-of-houthi-mi",
+   "id": "houthi-projectile-hits-riyadh-skyscraper-injurin",
    "country": "Saudi Arabia",
    "label": "沙特阿拉伯",
    "lat": 24.7,
@@ -190,242 +72,12 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "沙特阿拉伯宣布拦截胡塞武装瞄准利雅得的导弹",
-   "summary": "沙特阿拉伯宣布拦截胡塞武装瞄准利雅得的导弹",
+   "headline": "沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤",
+   "summary": "也门伊朗支持的胡塞叛军警告称，他们正准备在周二晚上袭击之前袭击王国塔。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "沙特阿拉伯宣布拦截针对利雅得的胡塞武装导弹。"
-    }
-   ],
-   "source": "Yemen Online",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDXzlCVEI2NGVpQnJoV0JzNWpUZXZwYm1ILXViMzc5Q3JtSF9FSmZTTFpIUlNpb25ucVl4alY0TmFqQ2dIMHV2Szc2VFU0dGV3Tnc?oc=5",
-   "type": null,
-   "time": "2026-12-08T08:21:54Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "bangladesh-condemns-attack-on-workers-camp-pakis",
-   "country": "Bangladesh",
-   "label": "孟加拉国",
-   "lat": 23.7,
-   "lon": 90.4,
-   "flag": "🇧🇩",
-   "severity": "critical",
-   "category": "World",
-   "headline": "孟加拉国谴责对巴基斯坦工人营地的袭击",
-   "summary": "孟加拉国谴责对巴基斯坦工人营地的袭击",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "孟加拉国谴责对巴基斯坦工人营地的袭击。"
-    }
-   ],
-   "source": "New Age BD",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONWlBc0w2X3hyaHBKVXVVUDNId3Z6Y3pwZUZ5SHpQREhtaXRSeG5UR1RvLUx3TW1oR1VIVnlydFhtenpKcUZuOExpNGttd0xnak5wTHVrdjkzM2ZYRUd5cEZlb0lBckRsTklaUFRTR0s4TUs3UXBoWXB5S3lVZGF5akhXbGdOWlpYVzdZUGlUMkJZNlk3UVFGdDZsV09sRXZBT1lqYjRwbw?oc=5",
-   "type": null,
-   "time": "2026-12-08T07:56:00Z",
-   "countries": [
-    "Bangladesh",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "australian-arrested-on-suspicion-of-collecting-i",
-   "country": "Australia",
-   "label": "澳大利亚",
-   "lat": -25.3,
-   "lon": 133.8,
-   "flag": "🇦🇺",
-   "severity": "high",
-   "category": "World",
-   "headline": "澳大利亚人因涉嫌为中国收集信息被捕",
-   "summary": "澳大利亚警方逮捕了一名被指控为中国国家安全部从事间谍活动的 40 岁男子。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "澳大利亚人因涉嫌为中国收集信息而被捕。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有多严重？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "澳大利亚警方逮捕了一名被指控为中国国家安全部从事间谍活动的 40 岁男子。"
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSG5WYUJGcGp5aG5mTF9faVU3QnVSXzM1MFg5b2lUdVM1RkE5dWxLaG1PTndlb00wUmNEWkZXNGtGSHFZOVpQMFc0NW55UzJqbDdfaFdhSk84UUVYRG4waVpHQU8tWWV1U1lSS2oybFl0TXBUWDY1Vi1XV3dSa2tEdkswQQ?oc=5",
-   "type": null,
-   "time": "2026-12-08T08:37:00Z",
-   "countries": [
-    "Australia",
-    "China"
-   ]
-  },
-  {
-   "id": "metrocenter-mall-developer-killed-in-dubai",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Metrocenter 购物中心开发商在迪拜被杀",
-   "summary": "Metrocenter 购物中心开发商在迪拜被杀",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Metrocenter 购物中心开发商在迪拜被杀。"
-    }
-   ],
-   "source": "WLBT",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jRE52RkswZHpaNUpiTmhjQXdXNk1BWnZibVlDTEl4XzV4XzVlMlhLdkdFdUZ2ajBfekMwSkwxbkMxMWY0VkdBa3ZfWXhHZ0pDakhfNG4tblEyYWktaUpXREgxV25HRW50UVM1dFpObWFDdGd5eTVxYzBoN3rSAZABQVVfeXFMTjhTdktEOERLSW01czkxQ2FhRlk4UVp5eTlld0RrcHVyaUZiMXhVRklmNW9TVU5wNmc4VmN0bXBPZHdsLUNxWXpHSzZUMS1SZjU1amhia3kwRTd4MnBNU0lWbXJzd2hzUkQ2Z3ZQd3F2aVI2S3BFMkltVDhpTm1ZUWhvODA5OG16c00wRS0taV83?oc=5",
-   "type": null,
-   "time": "2026-12-08T02:40:00Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "pcb-reopens-direct-signing-window-for-psl-12-aft",
-   "country": "Sri Lanka",
-   "label": "斯里兰卡",
-   "lat": 7.9,
-   "lon": 80.8,
-   "flag": "🇱🇰",
-   "severity": "critical",
-   "category": "Sports",
-   "headline": "PCB 在特许经营推动后重新开放 PSL 12 的直接签约窗口",
-   "summary": "巴基斯坦板球委员会 (PCB) 已批准在第 12 届赛事之前为 8 个 HBL 巴基斯坦超级联赛 (PSL) 球队额外直接签约球员，推翻了之前限制每支球队只能签约一名球员的决定。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "PCB 在特许经营推广后重新开放 PSL 12 的直接签约窗口。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "背后是谁？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "巴基斯坦板球委员会 (PCB) 已批准在第 12 届赛事之前为 8 个 HBL 巴基斯坦超级联赛 (PSL) 球队额外直接签约球员，推翻了之前限制每支球队只能签约一名球员的决定。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049864/pcb-reopens-direct-signing-window-for-psl-12-after-franchise-push",
-   "type": null,
-   "time": "2026-12-08T10:12:56Z",
-   "countries": [
-    "Sri Lanka",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "abu-dhabi-launches-government-post-quantum-readi",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "随着阿联酋过渡超过 15% 的关键基础设施，阿布扎比通过 QuantumGate 启动政府后量子准备计划",
-   "summary": "随着阿联酋过渡超过 15% 的关键基础设施，阿布扎比通过 QuantumGate 启动政府后量子准备计划",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "随着阿联酋过渡超过 15% 的关键基础设施，阿布扎比通过 QuantumGate 启动政府后量子准备计划。"
-    }
-   ],
-   "source": "Quantum Computing Report",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOX0F4NWVUVmpQeEVmLWdhLVJ6RG8zclBNZ0ZkX3hCNUVfRExuTnZ1aWc1VmFVZ1VZdkoyZG5OTjlubFBMRWx4WG5HRWxOMVBGZ0h3clpjNXh4dUZnNWdaRHRrWHhEZEllNEtNQ2s2c0xfRWV1c1BybUxyYm5fRHcxSVVDNW5pQmVDZzM0d3E0b3Y2dU1VdDJYUC1yS2cyblNQN1phckQ4c0Q0TlVQNkZzRC1TaGNZdy11bGtOQXhvRGI0eDAyNkJCaDZwc3lSMVU5SWZhNWFMTHhpTVpmQlRySHo4UlpPOUVMT3YxRTJEODQ2SDJNdmxrQ3VjONIBgAJBVV95cUxNbzNRdTN1NjZDLTVac3l0MHFGLTZWOFQ5VmFUMkRvU3VmZjhzaTc1RGJfWWh3cWh0Mnp5Q1NCN3pOR1FkUC1mX2hQNkZZTmlmOU9XUEFabncxY1I1czF5Xy1xb01tRENRLVNZaHkzTWs4U0ZzOEU4ODZQY1hVVG9GOUdLYmVDVXVTaVdWY2R2T09FRVAyYTB3UEJoX25sWTlQdEs0TjVGaDNnd1JEc1VyTklSNWpNVG1odGN2YUFWejZMOWxIdDNsS3Q2djBqMmlobi1ucDVRZjUwTERXR2h2eTAtYVFNZ2dRZHFhWE1kZDZfNWpKcjJQcUNKaWstWklr?oc=5",
-   "type": null,
-   "time": "2026-12-08T08:23:54Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "human-rights-watch-accuses-uae-of-training-colom",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "人权观察指责阿联酋为苏丹战争训练哥伦比亚战士和无国界医生组织成员",
-   "summary": "人权观察指责阿联酋为苏丹战争训练哥伦比亚战士和无国界医生组织成员",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "人权观察指责阿联酋为苏丹战争训练哥伦比亚战士和无国界医生组织成员。"
-    }
-   ],
-   "source": "Middle East Monitor",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1VLR2NzVG1wUklJbnRVXzFnWnE2OWhsY291Yk90WHVSSWlhTGFCMThZUGp5bGlGSjg0V1NCaDdHRFVvc044OXI3Qll5RUZ1ZWUtTlVERVV0VmJOS29jd0o5aDk2MXdUZ0lBZEh3cGRBNTY0TG9NMHJwcVVITC1aUVpLelJscDBFejVtR1NYUGdpLWlyRkhHNklhSXh4b2d3X1htNld2OEhaSzFzZ2NoenlwZFUtczJxbDlqN09ESzBLLXZqbkVxS2FIT2ZuSzF10gHWAUFVX3lxTE4yVHpwNWdVazFHR0NEdXJYa3dDc0tPOEw1S0xIS2tZa0Q4VXF2REtkQWhia1l0TjJzV0ZyZWhEYnUtdlJNZHVKNExwWld1M2FsUnNEX0RiMXRjTXR0RWotbUZYMHJ5VV95T1ZWRlM0NWMxMjJuMnhaaTNpNFMta216RUpKRkdhUEJvZVVHMnhCU1VQck5vMVIwMTY5Zl9IX3lTTzV0ZXZUU01UMHVJaEdJMWN3VUdJRU5XX3Biekl6MXRtQk0zdDhENTF3cGR6Z0tzMTVTOGc?oc=5",
-   "type": null,
-   "time": "2026-12-08T08:11:00Z",
-   "countries": [
-    "United Arab Emirates",
-    "Sudan"
-   ]
-  },
-  {
-   "id": "australian-police-arrest-citizen-accused-of-spyi",
-   "country": "Australia",
-   "label": "澳大利亚",
-   "lat": -25.3,
-   "lon": 133.8,
-   "flag": "🇦🇺",
-   "severity": "high",
-   "category": "World",
-   "headline": "澳大利亚警方逮捕被控为中国从事间谍活动的公民",
-   "summary": "警方称，一名悉尼男子为中国国家安全收集了一名亲香港民主活动人士的详细信息。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "澳大利亚警方逮捕了被指控为中国从事间谍活动的公民。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "给我详细信息。"
-    },
-    {
-     "role": "ANALYST",
-     "text": "警方称，一名悉尼男子为中国国家安全收集了一名亲香港民主活动人士的详细信息。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-08T02:29:42Z",
-   "countries": [
-    "Australia",
-    "China"
-   ]
-  },
-  {
-   "id": "ethiopian-athlete-frehiwot-gesese-found-dead-at-",
-   "country": "Ethiopia",
-   "label": "埃塞俄比亚",
-   "lat": 9.1,
-   "lon": 40.5,
-   "flag": "🇪🇹",
-   "severity": "critical",
-   "category": "World",
-   "headline": "埃塞俄比亚运动员 Frehiwot Gesese 被发现死亡，年仅 20 岁",
-   "summary": "20 岁的格塞塞于 2024 年在秘鲁举行的世界 20 岁以下田径锦标赛 3000 米障碍赛中获得铜牌，从而在全国声名鹊起。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "埃塞俄比亚运动员 Frehiwot Gesese 被发现死亡，年仅 20 岁。"
+     "text": "沙特官员称，胡塞武装的炮弹击中利雅得摩天大楼，造成至少 13 人受伤。"
     },
     {
      "role": "COMMANDER",
@@ -433,58 +85,61 @@
     },
     {
      "role": "ANALYST",
-     "text": "20 岁的格塞塞于 2024 年在秘鲁举行的世界 20 岁以下田径锦标赛 3000 米障碍赛中获得铜牌，从而在全国声名鹊起。"
+     "text": "也门伊朗支持的胡塞叛军警告称，他们正准备在周二晚上袭击之前袭击王国塔。"
     }
    ],
    "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-08T09:05:02Z",
+   "time": "2026-12-09T10:33:42Z",
    "countries": [
-    "Ethiopia"
+    "Saudi Arabia",
+    "Yemen",
+    "Iran"
    ]
   },
   {
-   "id": "pakistani-air-strike-in-afghanistan-kills-3-secu",
-   "country": "Afghanistan",
-   "label": "阿富汗",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
+   "id": "iran-backed-houthi-rebels-strike-skyscraper-in-s",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
    "severity": "critical",
-   "category": "World",
-   "headline": "官员称巴基斯坦空袭阿富汗造成3名安全人员死亡",
-   "summary": "官员称巴基斯坦空袭阿富汗造成3名安全人员死亡",
+   "category": "Middle East",
+   "headline": "伊朗支持的胡塞武装袭击沙特首都的摩天大楼",
+   "summary": "伊朗支持的胡塞武装袭击沙特首都的摩天大楼",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "官员称，巴基斯坦对阿富汗的空袭造成 3 名安全人员死亡。"
+     "text": "伊朗支持的胡塞武装袭击了沙特首都的摩天大楼。"
     }
    ],
-   "source": "South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUY0bE1kRVE5N04yNjNWYXZNU21QNk9oVFp0NzNtTGdVUVdjS1N2Zms5S3hreDhmbTd1QzlvdTN2OGd4SVNhZ1JqenV6c3JYSzhCcWtqMUNrYXBrOEprNFVLVDNRTzlhUTlic0hxbG04UkVNNHE1ejVpNUJGbG5KY3pVWTRPTEQ0aXZNV0hYNGRsTTNaYTR0bjlReUQ0QTYyS3Y3dkdRYUZKcjByQk96SUdHWkRTLUxDSWFGT1lKaEhqUWQtUXhucGxhbw?oc=5",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVNZM0k2S19KRXNrTVB2dXphNFh5RExMQ2UxRHdXVjV5eWdEMi1EZlB5cnpVWWVQc0RaTkZvajNiS2VsY2l1YUVvWEkxN0lpa2hKZ3ZxdFNiX3N5WURuM3FrMkRRNkEwZ1ViN3VoT1UzZ0d0UkZFYlJJS3d0ckpzcDBMUkhUZUVITERV?oc=5",
    "type": null,
-   "time": "2026-12-08T08:30:12Z",
+   "time": "2026-12-09T08:40:12Z",
    "countries": [
-    "Afghanistan",
-    "Pakistan"
+    "Saudi Arabia",
+    "Iran",
+    "Yemen"
    ]
   },
   {
-   "id": "indonesia-evacuates-more-than-3-600-from-riot-hi",
-   "country": "Indonesia",
-   "label": "印度尼西亚",
-   "lat": -0.8,
-   "lon": 113.9,
-   "flag": "🇮🇩",
+   "id": "iran-in-public-shutdown-over-flu-outbreak-and-ga",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
-   "category": "World",
-   "headline": "印度尼西亚从巴布亚遭受骚乱的城市疏散3600多人",
-   "summary": "上周学生抗议演变成暴力活动，造成 60 多人死亡。",
+   "category": "Middle East",
+   "headline": "伊朗因流感爆发和天然气短缺而关闭",
+   "summary": "伊朗领导人警告人们，由于美国对其天然气基础设施的袭击，今年冬天将变得更糟。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "印度尼西亚从巴布亚遭受骚乱的城市疏散了 3,600 多人。"
+     "text": "伊朗因流感爆发和天然气短缺而关闭。"
     },
     {
      "role": "COMMANDER",
@@ -492,48 +147,374 @@
     },
     {
      "role": "ANALYST",
-     "text": "上周学生抗议演变成暴力活动，造成 60 多人死亡。"
+     "text": "伊朗领导人警告人们，由于美国对其天然气基础设施的袭击，今年冬天将变得更糟。"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-08T07:51:31Z",
+   "time": "2026-12-09T12:49:43Z",
    "countries": [
-    "Indonesia"
+    "Iran",
+    "United States of America"
    ]
   },
   {
-   "id": "charges-against-teen-suspects-in-nyc-killing-of-",
+   "id": "oil-falls-on-larger-than-expected-build-in-us-cr",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "美国原油库存增加超出预期导致油价下跌",
+   "summary": "美国原油库存增加超出预期导致油价下跌",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "由于美国原油库存增加超出预期，油价下跌。"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+   "type": null,
+   "time": "2026-12-09T18:46:32Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "iran-war-ranks-third-in-uae-s-2026-google-search",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "伊朗战争在阿联酋 2026 年谷歌搜索中排名第三，仅次于两届世界杯",
+   "summary": "伊朗战争在阿联酋 2026 年谷歌搜索中排名第三，仅次于两届世界杯",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "伊朗战争在阿联酋 2026 年谷歌搜索中排名第三，仅次于两届世界杯。"
+    }
+   ],
+   "source": "PPC Land",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYThPRVJNMEZQWnJ5cGlRRURkMlB4TXY1RG01UVBiOTdTdXc3VFBPSzFfMUJIN3ZNTVdvd24tRmtBaXFIMEl0TVpqY0MxdUtkVUtLZE94SEV4aXVMX0g4UVFkZlhCZ2dRUkR4MTZMLXE4VHVrZ096emE3dElRenR3aVVoR2dFaGx3NlpRLTdZTnViMkE?oc=5",
+   "type": null,
+   "time": "2026-12-09T20:02:21Z",
+   "countries": [
+    "United Arab Emirates",
+    "Iran"
+   ]
+  },
+  {
+   "id": "zelensky-says-trump-administration-doesn-t-want-",
+   "country": "Ukraine",
+   "label": "乌克兰",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "info",
+   "category": "World",
+   "headline": "泽伦斯基表示，特朗普政府不希望乌克兰赢得战争，因为它担心如果俄罗斯输了会发生什么",
+   "summary": "泽伦斯基表示，特朗普政府不希望乌克兰赢得战争，因为它担心如果俄罗斯输了会发生什么",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "泽伦斯基表示，特朗普政府不希望乌克兰赢得战争，因为它担心如果俄罗斯失败会发生什么。"
+    }
+   ],
+   "source": "Meduza",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdkRWZFJrZ2tNaG1OYTlaNzlOY2RpenV3c3NCVWszeWRWZmRuZGtUUzVSLWx5WW90TXBNa3JXTW5pZktCRDRpdWhUa1ZpN1g3R1ROYTJLcFhPak1nOEt6LUtNMm5Pd0pmSVk4TFB0S3l3ZE1CQ3R6NnpFMlpDQTh2T1d3UG1KRU9oeF9UNW93YUlfZVVzOWQtNnMxT3JDQlI2dGJqOXNnT01yTTdzQ1haQUR1X0M0NXdzYjRsWFV2emkzQi1YUWhDMW00ejl6V2lxdEd5RnRYeWF2WmdwaU82LXQxdldoN3VNTUFYYV9Kd3Uwd9IB9wFBVV95cUxQMS1OTGt2cTM3Uy0yUlZjeDI5RDhrdC1vTEJwSkUtNVZocmNFRXJRX2NVSjZZSHlVcDFLZE1KRlhVWUZ0YUpNa0FpLVFuQ2JaaHliVUlwZy1sVmkzOG5kN28xTDBPYnExU2U1dS1RYmpPekQxa3FEaWluenQ5OFdmbkhoU0dHR1h2eXoteVJVck1Ob1poRnpIczl5eDk5b0NFU0FId0tiQVMwSld5S0R1ZEdHUW5naEttbzJOdXVlVUdnM0s4cHdNa0gzR3ctd0JDY2tiZHlVdlk1WUQ1UThzMDFRLXQxcV92enNHRkxkWV96emxQMkU0?oc=5",
+   "type": null,
+   "time": "2026-12-09T13:14:00Z",
+   "countries": [
+    "Ukraine",
+    "United States of America",
+    "Russia"
+   ]
+  },
+  {
+   "id": "pm-shehbaz-emphasises-cooperation-between-pakist",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "谢赫巴兹总理强调巴基斯坦与美国在反恐方面的合作",
+   "summary": "巴基斯坦总理谢赫巴兹·谢里夫周三强调，巴基斯坦和美国在反恐方面需要“密切合作”。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "谢赫巴兹总理强调巴基斯坦与美国在反恐方面的合作。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "巴基斯坦总理谢赫巴兹·谢里夫周三强调，巴基斯坦和美国在反恐方面需要“密切合作”。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2050110/pm-shehbaz-emphasises-cooperation-between-pakistan-us-in-countering-terrorism",
+   "type": null,
+   "time": "2026-12-09T16:28:20Z",
+   "countries": [
+    "Pakistan",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "afghanistan-says-it-struck-an-isi-linked-site-in",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "阿富汗称尼姆鲁兹袭击后袭击了巴基斯坦境内一处与三军情报局有关的地点，双方对伤亡数字存在争议",
+   "summary": "阿富汗称尼姆鲁兹袭击后袭击了巴基斯坦境内一处与三军情报局有关的地点，双方对伤亡数字存在争议",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "阿富汗称，在尼姆鲁兹袭击后，它袭击了巴基斯坦境内一个与三军情报局有关的地点，双方对伤亡数字存在争议。"
+    }
+   ],
+   "source": "Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2lObV9wX1hCUUUzY25kMUNXVV9iR1QyMnFJYmtZdUVhMjFZWjJjcUxXMTJNSmpUNjBQb0dQd0NlX1BfQWNraWQ1NGpyUXhHSmE5Z3dCN25TZFIyamtRUjdSWUpqQ0hXLThuaWpaQXNaZFFNanZRaF8tY0RTQmtXX0V6R08?oc=5",
+   "type": null,
+   "time": "2026-12-09T13:13:00Z",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "a-99-story-skyscraper-is-struck-as-houthis-attac",
+   "country": "Yemen",
+   "label": "也门",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "胡塞武装袭击沙特权力象征 99层摩天大楼被击中",
+   "summary": "胡塞武装袭击沙特权力象征 99层摩天大楼被击中",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "胡塞武装袭击了沙特权力的象征，一座 99 层的摩天大楼被击中。"
+    }
+   ],
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
+   "type": null,
+   "time": "2026-12-09T21:46:51Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "navy-reports-14-sailor-suicides-124-attempts-sin",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "海军报告称，自伊朗战争爆发以来，已有 14 名水手自杀，其中有 124 次企图自杀",
+   "summary": "海军报告称，自伊朗战争爆发以来，已有 14 名水手自杀，其中有 124 次企图自杀",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "海军报告称，已有 14 名水手自杀，自伊朗战争爆发以来已有 124 起企图自杀事件。"
+    }
+   ],
+   "source": "13newsnow.com",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeU1IM3BLR2FpdTktbmxrN0Z3SU9idTVLNWk1dmI3cEVPX2NPaHNvRE5hSG5keTduUXYtVHoxaklhR1dfdTJjV0drX3djc2lEd18yX0ZINkpVZi1qQzUwLXIta2tHMDQ4bDhLMGxWTDY4YzBMVlBFMTBxNzVmb3pkNWprdk9WZkgwQ3ZQZ21FTnFFR3lGS2JMLXVFMkhmb0paTVMtQ0xIb0hBM3NXX0VfeDlOMjk0SEFVb2NmVzZNNk04NzRLYXpwQXVuOHJWWXVEMVFsSTBRU2VVSngzaEx3ZXNudFJGUE1Vc3dDeFpibm15SXZXYjdMRHN1NXJpZw?oc=5",
+   "type": null,
+   "time": "2026-12-09T21:28:00Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "house-passes-short-term-funding-bill-to-avoid-sh",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "众议院通过短期融资法案以避免参议院寻求更广泛协议而关门",
+   "summary": "尚不清楚参议院是否会在周五截止日期之前采取不包括限制伊朗战争资金的措施。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "随着参议院寻求更广泛的协议，众议院通过短期融资法案以避免政府关门。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有人员伤亡吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "尚不清楚参议院是否会在周五截止日期之前采取不包括限制伊朗战争资金的措施。"
+    }
+   ],
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVdHRjZ4eTA3NzU2WldjQVpwa1ZnX181c1Jsd1RBSVlkZ0l1SVAwVEtnd1hoNENHNFNhNlB6SnQ4NnhjSVROVnY2dGN2ZDF5VzVUaExoVnRjWl8wZ0x3NVF5a0lFblgwc09MQUlDa2g3Y21DTEtad05ZUkt3ckdyR19mZXhUZlJKWFhKWHRyN0pDamZycHc?oc=5",
+   "type": null,
+   "time": "2026-12-09T19:44:48Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "rubio-calls-ukraine-s-zelensky-ungrateful-for-qu",
+   "country": "Ukraine",
+   "label": "乌克兰",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "info",
+   "category": "World",
+   "headline": "卢比奥称乌克兰泽伦斯基质疑特朗普的支持“忘恩负义”",
+   "summary": "泽伦斯基在接受采访时指责特朗普政府不希望乌克兰赢得对俄罗斯的战争。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "卢比奥称乌克兰泽伦斯基质疑特朗普的支持“忘恩负义”。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "明白了。继续。"
+    },
+    {
+     "role": "ANALYST",
+     "text": "泽伦斯基在接受采访时指责特朗普政府不希望乌克兰赢得对俄罗斯的战争。"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-09T19:25:51Z",
+   "countries": [
+    "Ukraine",
+    "United States of America",
+    "Russia"
+   ]
+  },
+  {
+   "id": "explosion-reported-off-sharjah-coast",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "沙迦海岸发生爆炸",
+   "summary": "沙迦海岸发生爆炸",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "据报道沙迦海岸发生爆炸。"
+    }
+   ],
+   "source": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wSm9pRUdsRDY1UWJkWnB6eXM3R2N2TFlURWQzZDNjcmdSbjg3MENSWkpGZ21PMzRTWWQyMEVGSHJfeXpWNkVtQ3VrTGJmaHE0WlBrOHdZRjlUUGMyakVsb2Z3cUg3SmM?oc=5",
+   "type": null,
+   "time": "2026-12-09T14:40:46Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "upstate-businessman-found-dead-in-dubai",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "北部商人在迪拜被发现死亡",
+   "summary": "北部商人在迪拜被发现死亡",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "北部商人在迪拜被发现死亡。"
+    }
+   ],
+   "source": "FOX Carolina News",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ0VXUHJZaUNRZXFHWnIxNU9uclFwaHZ4em1obEVHUVpzTTRMLVdfSVdrVW9mVTZ2MmlGYnFtc1hUNHZOQ2ZwTy0xUlduRHpkQkVwU2V3Vmt5QVlHV19mSThWTzRpTElfZWxrLW5wcjJlR1N5NDg5TWhrVms4a0NXbmpFaHNmMEFObWc?oc=5",
+   "type": null,
+   "time": "2026-12-09T21:14:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "china-s-producer-price-inflation-eases-in-novemb",
    "country": "China",
    "label": "中国",
    "lat": 35.0,
    "lon": 104.0,
    "flag": "🇨🇳",
-   "severity": "critical",
-   "category": "World",
-   "headline": "对纽约杀害梁杰才的青少年嫌疑人的指控升级为谋杀",
-   "summary": "梁是一名厨师，也是一名中国移民，他在下班回家的路上在地铁上遭到袭击。",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "由于油价下跌、需求疲软，中国11月份生产者价格通胀有所放缓",
+   "summary": "由于油价下跌、需求疲软，中国11月份生产者价格通胀有所放缓",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "对纽约杀害梁杰才的青少年嫌疑人的指控升级为谋杀。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "背后是谁？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "梁是一名厨师，也是一名中国移民，他在下班回家的路上在地铁上遭到袭击。"
+     "text": "China's producer price inflation eases in November amid lower oil prices, soft demand."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
    "type": null,
-   "time": "2026-12-07T23:00:49Z",
+   "time": "2026-12-09T04:30:24Z",
    "countries": [
     "China"
+   ]
+  },
+  {
+   "id": "republicans-vote-against-blocking-trump-s-nuclea",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "high",
+   "category": "Business",
+   "headline": "共和党人投票反对阻止特朗普与沙特阿拉伯的核协议",
+   "summary": "共和党人投票反对阻止特朗普与沙特阿拉伯的核协议",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "共和党人投票反对阻止特朗普与沙特阿拉伯的核协议。"
+    }
+   ],
+   "source": "Truthout",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQlNydE1DaHI5R2JVeVVFNXpqSVZ3ZG1lVVBHMVlyQlNFX3FLZ2ExS2FBVXNkR2pjS1EzTXp5Vi0yWmJMVzQ0UnRXb0wwZ2NCZEFLd2M4aFV2QkM4bnREQVZ4QjlycUlVYWdNdHoyY2JNOUdxdFNJLTJNbERuWE84d18yQ1RHTzh6XzBIRm5XbjlhcWx4UHBDemlSbjJUS09hMmM4Qw?oc=5",
+   "type": null,
+   "time": "2026-12-09T20:21:23Z",
+   "countries": [
+    "United States of America",
+    "Saudi Arabia"
    ]
   }
  ]
