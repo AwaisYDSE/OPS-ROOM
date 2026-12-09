@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-08T22:27:09.390223Z",
+ "updated": "2026-12-09T07:13:06.181185Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "pakistan-says-it-killed-dozens-in-afghanistan-af",
-   "country": "Afghanistan",
-   "label": "AFGHANISTAN",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
+   "id": "saudi-kingdom-tower-damaged-13-injured-in-latest",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack",
-   "summary": "Pakistan successfully targeted a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, killing more than three dozen terrorists, including a “few high-value targets”, the information minister said on Tuesday.",
+   "category": "Middle East",
+   "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+   "summary": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack."
+     "text": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark."
     },
     {
      "role": "COMMANDER",
@@ -24,16 +24,136 @@
     },
     {
      "role": "ANALYST",
-     "text": "Pakistan successfully targeted a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, killing more than three dozen terrorists, including a “few high-value targets”, the information minister said on Tuesday."
+     "text": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike."
     }
    ],
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
    "type": null,
-   "time": "2026-12-08T14:22:41Z",
+   "time": "2026-12-09T06:57:43Z",
    "countries": [
-    "Afghanistan",
-    "Pakistan"
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "what-happens-next-as-senate-fails-to-block-trump",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "high",
+   "category": "Business",
+   "headline": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+   "summary": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Give me the details."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-08T23:49:34Z",
+   "countries": [
+    "United States of America",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "afghanistan-launches-strikes-on-pakistan-as-conf",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Afghanistan launches strikes on Pakistan as conflict intensifies",
+   "summary": "Afghanistan launches strikes on Pakistan as conflict intensifies",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Afghanistan launches strikes on Pakistan as conflict intensifies."
+    }
+   ],
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWs1TWVZWm5aay1aS0JZWTlsWk5iQlRqeFB4VTNLcmUtMUF2dW5RcU5pTzA4M3M0NHNicXZfRG9XMl9Bb1gzVnhicGw3YmFKMTdXWUZReHdLdDhCY0JZVEp4M09fTnVzNDZySTMwWUtZaW85LWdVdlRheVlrMUNHWmpEVlc5TkthenIxQkJOemlob2UwUzBvaXhodkFTVExpbXRZY3Y5bjdYSi15bHotTU9CNU1LV2x2TGZDcHBKOGNjVTQ?oc=5",
+   "type": null,
+   "time": "2026-12-09T00:33:27Z",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "pakistan-says-strike-on-militant-site-killed-3-d",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+   "summary": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died."
+    }
+   ],
+   "source": "Daily Local",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWlpCaGRsRUxtenJjejYteDdtaDlETnc2czZ6MExEWVQ3b2o2QWJYaGZqWDhtMkh4MC1rMDhBOTBjdzVJTl9MQlU2OHhrRWE5emQyMWp2eG1TMXZyY09xVVZjZmhiRkJIcTRDTzZZTXNuYzVsU2phSUJFeDhPSjltb1FuemtBM00?oc=5",
+   "type": null,
+   "time": "2026-12-09T01:48:51Z",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "pakistan-uk-elevate-trade-dialogue",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Pakistan, UK elevate trade dialogue",
+   "summary": "KARACHI: Pakistan and the United Kingdom, at the second Ministerial Trade Dialogue held on Tuesday, reaffirmed their ambition to grow bilateral trade, address business barriers, and expand commercial opportunities in both countries.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan, UK elevate trade dialogue."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What does it mean for prices?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "KARACHI: Pakistan and the United Kingdom, at the second Ministerial Trade Dialogue held on Tuesday, reaffirmed their ambition to grow bilateral trade, address business barriers, and expand commercial opportunities in both countries."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2049979/pakistan-uk-elevate-trade-dialogue",
+   "type": null,
+   "time": "2026-12-09T02:00:38Z",
+   "countries": [
+    "Pakistan",
+    "United Kingdom"
    ]
   },
   {
@@ -46,58 +166,84 @@
    "severity": "info",
    "category": "Tech",
    "headline": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-   "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
+   "summary": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
    "lines": [
     {
      "role": "OPERATOR",
      "text": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China."
     }
    ],
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
    "type": null,
-   "time": "2026-12-08T20:29:03Z",
+   "time": "2026-12-09T03:33:13Z",
    "countries": [
     "United States of America",
     "China"
    ]
   },
   {
-   "id": "afghanistan-says-it-struck-targets-in-pakistan-s",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "afghanistan-conducts-retaliatory-airstrikes-in-s",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
    "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes",
-   "summary": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes",
+   "category": "World",
+   "headline": "Afghanistan conducts retaliatory airstrikes in southwestern Pakistan",
+   "summary": "Afghanistan conducts retaliatory airstrikes in southwestern Pakistan",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes."
+     "text": "Afghanistan conducts retaliatory airstrikes in southwestern Pakistan."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+   "source": "upi",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWszclFNZlN2QWlpeHVIM0plc1ZlYjVGYlZKYmhrOWFOOWtSTjBhVUFOaXdJR0MzTS05M2FWSFpDUXFQQ0lLNW4zUGZHQTlYMHhWUWhpWUF4all6eHE3VXg5Q0locVpvMUh4YVJKWS1wclFzUkp1TjV5WXdrV1ZqYlhZVHQ0ZEFaLUViS0FTU1J2eTdTUFFGM3ZubzZwUdIBowFBVV95cUxQbnllQmtCWl9JeEZxRG81SjFDbEtIb2pDV1J1V1p2Yjd4Tk1oWWZTQm9tTnBLVnRGd3BoemxBRzhzLWNieE5JUUFmMHczcEFwRmVnMEdJc0FXX2lidVg1djhOY1g1TVE2U0pKYmhDdWJ0R3U3NjFfakFjRHdjVG1IaDQyNGVvMU9QQThjTzJPQjBGcTR3X29zY0diZjRaaVlyVkZJ?oc=5",
    "type": null,
-   "time": "2026-12-08T21:43:23Z",
+   "time": "2026-12-09T06:38:07Z",
    "countries": [
-    "Pakistan",
-    "Afghanistan"
+    "Afghanistan",
+    "Pakistan"
    ]
   },
   {
-   "id": "egypt-uae-kuwait-denounce-houthi-attack-on-saudi",
+   "id": "pakistan-airstrike-in-afghanistan-kills-dozens-o",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
+   "summary": "Pakistan successfully targeted a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, killing more than three dozen terrorists, including a “few high-value targets”, the information minister said on Tuesday.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Pakistan successfully targeted a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, killing more than three dozen terrorists, including a “few high-value targets”, the information minister said on Tuesday."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack",
+   "type": null,
+   "time": "2026-12-08T15:38:56Z",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "blast-rocks-riyadh-as-saudi-arabia-intercepts-ho",
    "country": "Saudi Arabia",
    "label": "SAUDI ARABIA",
    "lat": 24.7,
@@ -105,24 +251,81 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Egypt, UAE, Kuwait denounce Houthi attack on Saudi petrol station",
-   "summary": "Egypt, UAE, Kuwait denounce Houthi attack on Saudi petrol station",
+   "headline": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+   "summary": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Egypt, UAE, Kuwait denounce Houthi attack on Saudi petrol station."
+     "text": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen."
     }
    ],
-   "source": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRkN5cUllQVJHVDdaenVGNmhRSXlXajVQS25wY3ZwY2ljZDdMRWphMkYzNHdObXVTcWhyR21TbmVZNDFVSnV5VkhGSHFnR1BOaHEyZWIxcmhSX1ctd3lyY0ZuengzM1hqOHlXazVMeGRibUc1bFlhNUt0MTJPcE54QWJFSGs2VjR0c25uQW8xY2J2RTVKeGFIcWM0OS1SS2VCdzJuRllaRm90TkY5bEdZcU8zMVA?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
    "type": null,
-   "time": "2026-12-08T18:57:00Z",
+   "time": "2026-12-09T01:16:30Z",
    "countries": [
     "Saudi Arabia",
-    "Egypt",
-    "United Arab Emirates",
-    "Kuwait",
     "Yemen"
+   ]
+  },
+  {
+   "id": "uae-condemns-houthi-attack-on-saudi-gas-facility",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "UAE condemns Houthi attack on Saudi gas facility",
+   "summary": "UAE condemns Houthi attack on Saudi gas facility",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE condemns Houthi attack on Saudi gas facility."
+    }
+   ],
+   "source": "The National",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5",
+   "type": "LIVE",
+   "time": "2026-12-09T02:53:46Z",
+   "countries": [
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "bessent-says-iran-s-economy-is-collapsing-as-fre",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
+   "summary": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+   "type": null,
+   "time": "2026-12-08T20:54:29Z",
+   "countries": [
+    "Iran"
    ]
   },
   {
@@ -143,7 +346,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "What do we know so far?"
+     "text": "Any casualties?"
     },
     {
      "role": "ANALYST",
@@ -160,36 +363,145 @@
    ]
   },
   {
-   "id": "apple-pay-launches-in-pakistan-as-country-moves-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "Apple Pay launches in Pakistan as country moves towards cashless economy",
-   "summary": "Apple Pay on Tuesday launched its services in Pakistan, confirmed IT Minister Shaza Fatima Khawaja, describing it as a significant milestone in the country’s digital economy. “Welcome to Pakistan Apple Pay!",
+   "id": "ports-gold-and-power-inside-the-uae-s-expanding-",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+   "summary": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Apple Pay launches in Pakistan as country moves towards cashless economy."
+     "text": "Ports, gold and power: Inside the UAE’s expanding role in Africa."
     },
     {
      "role": "COMMANDER",
-     "text": "Okay, what else?"
+     "text": "Why the move?"
     },
     {
      "role": "ANALYST",
-     "text": "Apple Pay on Tuesday launched its services in Pakistan, confirmed IT Minister Shaza Fatima Khawaja, describing it as a significant milestone in the country’s digital economy. “Welcome to Pakistan Apple Pay!"
+     "text": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
    "type": null,
-   "time": "2026-12-08T15:14:42Z",
+   "time": "2026-12-09T00:02:21Z",
    "countries": [
-    "Pakistan"
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "mclaren-seeking-to-overturn-lando-norris-pivotal",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "McLaren seeking to overturn Lando Norris' pivotal five-second penalty in Abu Dhabi",
+   "summary": "McLaren seeking to overturn Lando Norris' pivotal five-second penalty in Abu Dhabi",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "McLaren seeking to overturn Lando Norris' pivotal five-second penalty in Abu Dhabi."
+    }
+   ],
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc1ZWbFcyVkRWdDIxeVJ0S2w4eDJIbnVLbU03UzJQSjVuWkRrYjZXSkRiUF9HMmhUUEJEYzdGY3RJQTU2NTJSV3QxWG0tZXpSNzhfVEs2MTFKQ0Z5a1hSWXl3Wmt3cTVxZTJ3Szd6a1o5c2VhdmpKbkx4c0hKOHZWems3RUVNam1YUXNkODJza014dw?oc=5",
+   "type": null,
+   "time": "2026-12-08T22:02:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "eu-set-to-unveil-kill-switch-in-case-of-trade-wa",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "EU set to unveil ‘kill switch’ in case of trade war with China",
+   "summary": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "EU set to unveil ‘kill switch’ in case of trade war with China."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Brussels readies faster import bans and supply chain rules to cut reliance on China."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-09T04:45:03Z",
+   "countries": [
+    "China"
+   ]
+  },
+  {
+   "id": "is-iran-losing-its-grip-on-iraq-",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "Is Iran losing its grip on Iraq?",
+   "summary": "Is Iran losing its grip on Iraq?",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Is Iran losing its grip on Iraq?."
+    }
+   ],
+   "source": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tRThENVk4VFBXT0JKS3FfeWtHMERBRWFYOHJtZzRncW5uT2dVanJpMEdkR1lCVE9RWVdDcDhHeksxUHFfckFsODlFSmZUS3B3NWc?oc=5",
+   "type": null,
+   "time": "2026-12-09T04:36:58Z",
+   "countries": [
+    "Iran",
+    "Iraq"
+   ]
+  },
+  {
+   "id": "metrocenter-mall-developer-killed-in-dubai",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Metrocenter Mall developer killed in Dubai",
+   "summary": "Metrocenter Mall developer killed in Dubai",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Metrocenter Mall developer killed in Dubai."
+    }
+   ],
+   "source": "WJTV",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaE83MEJOOW5BcllJMm9OMzdGemo1THRGR2RHM01ZQUhmY0owUldWWjRMXzA0TXFYZTkwTU5hN1k5eDE5bTl2WVpsYjlENTFmU2xqMm1CM3E4R1JaNFU2a1p3MlhWVW1VS3BYZk1tVHItUlhoU1FHYm0wNExqeUQ0djlBZ2PSAYoBQVVfeXFMTWM3T2ZJMGJiZ0o1Q0NpRmlDbHkyaUdhc0J3Q2dheFlKQUpLY2RadEVsTFZfWXc1ZmZWUDA5YWVYX3QzdVgyX1N4cVN5enBkN2Jfck02cGRwYnN6Q09yeXZMa3pGT0praFBTZ0poSzhUalZsWENHUUY2Z0gxaV9Qc1ZSUmVGSHBVWHV3?oc=5",
+   "type": null,
+   "time": "2026-12-08T23:14:56Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -210,7 +522,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Give me the details."
+     "text": "How serious is it?"
     },
     {
      "role": "ANALYST",
@@ -223,318 +535,6 @@
    "time": "2026-12-08T18:58:15Z",
    "countries": [
     "China"
-   ]
-  },
-  {
-   "id": "pakistan-says-strike-on-militant-site-killed-3-d",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
-   "summary": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0c5Wmlwb0JSeUp3ZzZhMDdvTXprTEp1X3NEMENweWJuNUdPZHpRaGgwU3dyd2VQVWFjcHM1UjFOd2R6QnBiSVE0RE1SLUs1UXRLZnRuZF92QmNjVDNEaGxwdV9tR1dzZ0g1R3ZTUnhGNHFQbmZhank0TVV5UWtrY0pTYnhiNnVmRWc5RUx4ODcxTVpOUUk1MDBhWDdpa0hoa295UkdVbVJQd2REUlNmRmI4Y2ZLMXFlS0c0?oc=5",
-   "type": null,
-   "time": "2026-12-08T09:52:00Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "mclaren-lodge-petition-against-norris-abu-dhabi-",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
-   "summary": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "McLaren lodge petition against Norris’ Abu Dhabi penalty."
-    }
-   ],
-   "source": "Formula 1",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRnF1cmhWeHJWSDZYdVN3Ymt6Z0NwUmRYMUxwdFFkMUNIaWIzbDVBeEVBSWs2czY4TmtaVklTSW5EcGxrUzd6SE9HSWxYaldjNTI3V0ZENDNaeG5xTV9Kb01QQkZBVmFEVkpvaHZBbDRaclM4NFlVTWVkQVFwRVpKVHY0REJWUlpFa1IzTlVfd0hNeVl0V1dTLXBTSTE3X1VxTjhzc0M2QW9NTWpLTU1yeEZVdEdIOVVYMW43anBn?oc=5",
-   "type": null,
-   "time": "2026-12-08T21:05:00Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "can-qatar-still-mediate-after-iran-s-attack-on-i",
-   "country": "Qatar",
-   "label": "QATAR",
-   "lat": 25.3,
-   "lon": 51.2,
-   "flag": "🇶🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-   "summary": "After Iran's attack on Qatar’s LNG carrier, analyst Abdulla Al-Otaibi warns hardliners are gaining.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Can Qatar still mediate after Iran’s attack on its LNG carrier?."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "After Iran's attack on Qatar’s LNG carrier, analyst Abdulla Al-Otaibi warns hardliners are gaining."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-08T20:32:03Z",
-   "countries": [
-    "Qatar",
-    "Iran"
-   ]
-  },
-  {
-   "id": "us-navy-says-14-sailors-died-by-suicide-since-ir",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "US Navy says 14 sailors died by suicide since Iran war’s start",
-   "summary": "US Navy says 14 sailors died by suicide since Iran war’s start",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US Navy says 14 sailors died by suicide since Iran war’s start."
-    }
-   ],
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnpYWjFBakpmT1JxcG1zbkZNWExwSjZDOWU3Sm9DYTlCNUpIdWMwRFloQXo3QTdScmplOG9wcS1CVDIyZVpWV1ljSG1EeERrWTExX2V4bmlfN19rbFd5MjAyZGFFWkc2M2JUZGxscU5JNEZrb1lwcU1jYS04S2g4dGFvdzk5MjhDa0RoczhpVQ?oc=5",
-   "type": null,
-   "time": "2026-12-08T19:17:00Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "afghanistan-claims-retaliatory-airstrikes-on-pak",
-   "country": "Afghanistan",
-   "label": "AFGHANISTAN",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Afghanistan claims retaliatory airstrikes on Pakistan after deadly strike in Nimroz",
-   "summary": "Afghanistan claims retaliatory airstrikes on Pakistan after deadly strike in Nimroz",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Afghanistan claims retaliatory airstrikes on Pakistan after deadly strike in Nimroz."
-    }
-   ],
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNY0VlU3puUnRDSnVjQno5MGtzSUNVRGItLWJwTGxTeFh3VHFFb3c1LWY5VEU0bTJ2bW1wczUyck94emRHWDZCblV6azUyTks4d1RvaHN2N1dzN1NnUFU3R2JMMk9CV2RRVk12OEFZNHNRS2FFYjR1cTQ3MWcwTFMwaGl4dUVDWUJRSEhIRHd5M3c0cFAyLVZFMkVEUnZ3aVlkS2NpcVlLMTN2Qk5jaktVLVFCR3ZkRVJ6dTJSNmF1RVpOb3kwU0xZQ2FtbmlRbk0wYkVWUXNoYnp5dURxN3VMOEVhUzEtaHAtNXRMM0pvTGU5ZVlG0gH6AUFVX3lxTE12cTRnZnJnMlpuNWYwTzdEdjk1OFIya2RZSUw2TVBqUjRoZ1loS1NqYjBxTkN2NnlxWXRVcTJ5eGRtUHdKX1lfQ0tKa3YtcTlHSFJTQmpXT3QtWnJjaDZpbWdMSHRyd0gybjkyTG1VNzJsSGplQmY4dXBnaUZBMm8tUi1Rb3dPTXJOT2tUbmJHQWg3OWRrcTdqNGFENk5XZ2p2d1I0S3ZNOG9Ld2pULXVFSkYyTjJqX0xpWXZhZW1zX1EtblVNWkltNExQSjQzNWJOX2FreWpBVXhJa0F6SFloRGk4S0dSUF9Zcl8wUjI4eU8zRlNUcEdZZEE?oc=5",
-   "type": null,
-   "time": "2026-12-08T20:59:00Z",
-   "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "2026-abu-dhabi-post-season-test-report",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "2026 ABU DHABI POST-SEASON TEST - REPORT",
-   "summary": "2026 ABU DHABI POST-SEASON TEST - REPORT",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "2026 ABU DHABI POST-SEASON TEST - REPORT."
-    }
-   ],
-   "source": "McLaren",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12amtySVU2UzdxWlByNU5CT3R5Y0p3RXlJekpyUFBGcmlDdG5Bd29CdEt5cE1qYXRoSk9uM2NtU2J6eFpEeGt1b3QtZUg0M1IxaE12SVNzRnJlY2MzSkF2WUxhLVVIczhxWFNDeE9oQl96Ui1ZSGo3MkpBLUxuQQ?oc=5",
-   "type": null,
-   "time": "2026-12-08T15:45:00Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "uae-president-receives-un-secretary-general-in-a",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "UAE President receives UN Secretary-General in Abu Dhabi",
-   "summary": "UAE President receives UN Secretary-General in Abu Dhabi",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE President receives UN Secretary-General in Abu Dhabi."
-    }
-   ],
-   "source": "Dubai Eye 103.8",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkdZYTU4V2g4SHo2Q2JZNW1DQUFLNlJNNmZBN1B6NF91NWNwSWh6MHAtVnVmTzdyTWxTQURUd2kxZ25WeXpDYk5CMVgwNkpiMndQQ3R0by1GQkZia00xT1ZpYlBBUHp5cE5nR1BudkFaaDdaNXY0R1lvcEc4dnNDVG9aTDd4czNkWFhuV201ZjE0b19xb01raU1kd1J3dw?oc=5",
-   "type": null,
-   "time": "2026-12-08T19:18:56Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "estonia-questions-whether-nato-ready-to-fend-off",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-   "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Estonia questions whether Nato ready to fend off Russian threat by 2030."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-08T17:18:43Z",
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "far-right-takes-power-in-german-state-for-first-",
-   "country": "Germany",
-   "label": "GERMANY",
-   "lat": 51.2,
-   "lon": 10.4,
-   "flag": "🇩🇪",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Far right takes power in German state for first time since World War Two",
-   "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Far right takes power in German state for first time since World War Two."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-08T16:56:50Z",
-   "countries": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "the-dubai-job-that-landed-colombian-veterans-in-",
-   "country": "Sudan",
-   "label": "SUDAN",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
-   "severity": "critical",
-   "category": "World",
-   "headline": "The Dubai Job That Landed Colombian Veterans in Sudan’s War",
-   "summary": "The Dubai Job That Landed Colombian Veterans in Sudan’s War",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "The Dubai Job That Landed Colombian Veterans in Sudan’s War."
-    }
-   ],
-   "source": "LatinAmerican Post",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDVVNnNKZGdMeTlhd0o1bll3WC1MaElzVGVvMThWMFgyTWphRDc5XzBGdXVnVzlVWDIxSnRNSUFqX0lXaXl0QWZXUUpDQXdfTVhGa3pJMmFkUUU4bDRnQlVZcnk0YThLVkxJWW16RV8zbU5VTlBPa1lEVXg5aHJhaGF0NTFnSTJmeXpORUlrcmNQaV9pT0tndnpxWG9sYXc?oc=5",
-   "type": null,
-   "time": "2026-12-08T20:04:25Z",
-   "countries": [
-    "Sudan",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "brother-of-south-african-killed-in-reko-diq-atta",
-   "country": "South Africa",
-   "label": "SOUTH AFRICA",
-   "lat": -30.6,
-   "lon": 22.9,
-   "flag": "🇿🇦",
-   "severity": "info",
-   "category": "World",
-   "headline": "Brother of South African killed in Reko Diq attack says terrorists sent hostage video",
-   "summary": "Juan Enslin was sending messages to his family in South Africa as gunfire and explosions ripped through Barrick Mining’s Reko Diq copper-gold project, where terrorists launched a deadly attack over the weekend.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Brother of South African killed in Reko Diq attack says terrorists sent hostage video."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Juan Enslin was sending messages to his family in South Africa as gunfire and explosions ripped through Barrick Mining’s Reko Diq copper-gold project, where terrorists launched a deadly attack over the weekend."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2049904/brother-of-south-african-killed-in-reko-diq-attack-says-terrorists-sent-hostage-video",
-   "type": null,
-   "time": "2026-12-08T18:02:13Z",
-   "countries": [
-    "South Africa"
    ]
   }
  ]
