@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:29:55.836420Z",
+ "updated": "2026-12-12T11:32:21.816613Z",
  "generator": "rss",
  "lang": "ur",
  "stories": [
@@ -10,10 +10,10 @@
    "lat": 49.0,
    "lon": 31.4,
    "flag": "🇺🇦",
-   "severity": "critical",
+   "severity": "high",
    "category": "World",
    "headline": "روس کے صدر پیوٹن نے یوکرین میں تعطیلات کی جنگ بندی پر اتفاق کیا ہے۔",
-   "summary": "روس کے صدر ولادیمیر پوتن نے اس ماہ کے آخر میں چھٹیوں کی جنگ بندی پر اتفاق کیا ہے، ماسکو اور کیف نے کرسمس کی تعطیلات کے ارد گرد اضافی دنوں کا وزن کیا ہے، امریکی صدر ڈونلڈ ٹرمپ نے جمعے کے روز کہا کہ اس نے اپنے ساتھ ایک \"بہت نتیجہ خیز\" کال قرار دیا۔",
+   "summary": "امریکی صدر ڈونلڈ ٹرمپ کا کہنا ہے کہ روس نے دو چھٹیوں کی جنگ بندی پر اتفاق کیا ہے۔ یوکرین نے ان تجاویز کی حمایت کی ہے۔",
    "lines": [
     {
      "role": "OPERATOR",
@@ -21,17 +21,17 @@
     },
     {
      "role": "COMMANDER",
-     "text": "کوئی جانی نقصان؟"
+     "text": "اب کیا حال ہے؟"
     },
     {
      "role": "ANALYST",
-     "text": "روس کے صدر ولادیمیر پوتن نے اس ماہ کے آخر میں چھٹیوں کی جنگ بندی پر اتفاق کیا ہے، ماسکو اور کیف نے کرسمس کی تعطیلات کے ارد گرد اضافی دنوں کا وزن کیا ہے، امریکی صدر ڈونلڈ ٹرمپ نے جمعے کے روز کہا کہ اس نے اپنے ساتھ ایک \"بہت نتیجہ خیز\" کال قرار دیا۔"
+     "text": "امریکی صدر ڈونلڈ ٹرمپ کا کہنا ہے کہ روس نے دو چھٹیوں کی جنگ بندی پر اتفاق کیا ہے۔ یوکرین نے ان تجاویز کی حمایت کی ہے۔"
     }
    ],
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
    "type": null,
-   "time": "2026-12-11T17:23:20Z",
+   "time": "2026-12-12T05:39:11Z",
    "countries": [
     "Ukraine",
     "Russia",
@@ -39,105 +39,47 @@
    ]
   },
   {
-   "id": "guggenheim-abu-dhabi-opens-casting-a-light-on-gl",
-   "country": "United Arab Emirates",
-   "label": "متحدہ عرب امارات",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "گوگن ہائیم ابوظہبی کھل گیا، عالمی پاپ آرٹ پر روشنی ڈالی۔",
-   "summary": "گوگن ہائیم ابوظہبی کھل گیا، عالمی پاپ آرٹ پر روشنی ڈالی۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "گوگن ہائیم ابوظہبی کھل گیا، عالمی پاپ آرٹ پر روشنی ڈالی۔"
-    }
-   ],
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92ZnRKRlpTeTQ5TEhDRC02XzBvVV9pZml2V1RDR1ZOTlhTcmgwSThPSlY1aWhvNUdtV0NzUDU3UnR5WUdSSUdhekZyU3ZzSlRQNGVXYUN6V2prN0ZxRElwSVBlejI3WG5qLS1yaW5uclAwRG14M2hjVDBTdw?oc=5",
-   "type": null,
-   "time": "2026-12-11T18:26:52Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "car-bomb-kills-three-senior-military-officers-in",
-   "country": "Ukraine",
-   "label": "یوکرین",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "کیف میں کار بم دھماکے میں تین اعلیٰ فوجی افسران ہلاک ہو گئے۔",
-   "summary": "یوکرین کے نامہ نگار ڈین جانسن کی رپورٹ کے مطابق کیف میں بظاہر ٹارگٹڈ حملے میں چار افراد ہلاک ہو گئے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "کیف میں کار بم دھماکے میں تین اعلیٰ فوجی افسران ہلاک ہو گئے۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "اس کے پیچھے کون ہے؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "یوکرین کے نامہ نگار ڈین جانسن کی رپورٹ کے مطابق کیف میں بظاہر ٹارگٹڈ حملے میں چار افراد ہلاک ہو گئے۔"
-    }
-   ],
-   "source": "Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
-   "type": null,
-   "time": "2026-12-11T14:05:10Z",
-   "countries": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "pakistan-warns-u-s-of-threat-from-25-militant-gr",
-   "country": "Afghanistan",
-   "label": "افغانستان",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
+   "id": "exclusive-trump-to-hold-up-saudi-nuclear-deal-ov",
+   "country": "Israel",
+   "label": "اسرائیل",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
    "severity": "high",
-   "category": "World",
-   "headline": "پاکستان نے امریکہ کو افغانستان سے سرگرم 25 عسکریت پسند گروپوں کے خطرے سے خبردار کیا ہے۔",
-   "summary": "پاکستان نے امریکہ کو افغانستان سے سرگرم 25 عسکریت پسند گروپوں کے خطرے سے خبردار کیا ہے۔",
+   "category": "Business",
+   "headline": "خصوصی | ٹرمپ اسرائیل کو معمول پر لانے پر سعودی جوہری معاہدے کو روکیں گے۔",
+   "summary": "خصوصی | ٹرمپ اسرائیل کو معمول پر لانے پر سعودی جوہری معاہدے کو روکیں گے۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "پاکستان نے امریکہ کو افغانستان سے سرگرم 25 عسکریت پسند گروپوں کے خطرے سے خبردار کیا ہے۔"
+     "text": "خصوصی | ٹرمپ اسرائیل کو معمول پر لانے پر سعودی جوہری معاہدے کو روکیں گے۔"
     }
    ],
-   "source": "Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVhnSFcwUEtSdFIxRzdCV3JIMnlHZTBScVVwOTMtcEVkT0Z6anVhNEd2YmhsY3B3bDBaSW5ISmNnZ3RyZm9jVnhXVE8zLUdIVmlsWi1yb3VVNm1YU3RUdVBudUlMX3dfRjg3Wl9RcUN0NjdsOVEwUWZXVDhkWDRxbmVncHJQUGV3SFdiZTN4YjBvWWNFLTJCSWNyQWVFV3NwbUM5MGszS0ZuNnV4YXJRaDZyQzJEbXJYcE41WGN6cVBaZ1ZkZ3RGZUV1VzU1Zw?oc=5",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3BVVVBHWjhUTVB6aFg4aVZaZ05wOHNsQ29DQWJKTUEyTVpmczVMdEpqSll0T2VObUNuZ0pvMjZPMVlTTktyWklHV0w2Sl9TNVFJRVRGWEo0emFfZkR5Sy01VmlGNXk3UG9WQ25RbWtJZVZvT3NqN2s5Qk02XzBhYlI1UXRwTjF2LWNxX0MzU0RGc0V1REVXNTVEeXZzRW9XTUhPdy1sVDZhdw?oc=5",
    "type": null,
-   "time": "2026-12-11T20:40:20Z",
+   "time": "2026-12-11T20:49:00Z",
    "countries": [
-    "Afghanistan",
-    "Pakistan",
-    "United States of America"
+    "Israel",
+    "United States of America",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "pak-afghan-border-crossings-to-remain-closed-unt",
-   "country": "Afghanistan",
-   "label": "افغانستان",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
+   "id": "imf-approves-1-2bn-disbursement-for-pakistan-urg",
+   "country": "Pakistan",
+   "label": "پاکستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "markets",
    "category": "Tech",
-   "headline": "سیکیورٹی بہتر ہونے تک پاک افغان سرحدی گزرگاہیں بند رہیں گی، وزیر نے سینیٹ کو بتایا",
-   "summary": "اسلام آباد: پارلیمانی امور کے وزیر طارق فضل چوہدری نے جمعہ کے روز پاکستان افغانستان سرحدی گزرگاہوں کے دوبارہ کھولے جانے کو مسترد کر دیا جب تک کہ سیکیورٹی کی صورتحال میں بہتری نہیں آتی، تاہم انہوں نے اعتراف کیا کہ بندش سے دو طرفہ تعلقات بری طرح متاثر ہوئے ہیں۔",
+   "headline": "آئی ایم ایف نے پاکستان کے لیے 1.2 بلین ڈالر کی تقسیم کی منظوری دی، اعلی اقتصادی خطرات کے درمیان اصلاحات کی رفتار پر زور دیا",
+   "summary": "بین الاقوامی مالیاتی فنڈ (آئی ایم ایف) نے ہفتے کے روز کہا کہ اس نے قرض دینے کے دو پروگراموں کا جائزہ مکمل کرنے کے بعد پاکستان کو تقریبا$ 1.2 بلین ڈالر کی تقسیم کی منظوری دے دی ہے، حالانکہ انتباہ ہے کہ ملک کے معاشی آؤٹ لک کو خطرات زیادہ ہیں۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "سیکیورٹی بہتر ہونے تک پاک افغان سرحدی گزرگاہیں بند رہیں گی، وزیر نے سینیٹ کو بتایا۔"
+     "text": "آئی ایم ایف نے پاکستان کے لیے 1.2 بلین ڈالر کی تقسیم کی منظوری دے دی، اعلی اقتصادی خطرات کے درمیان اصلاحات کی رفتار پر زور دیا۔"
     },
     {
      "role": "COMMANDER",
@@ -145,124 +87,46 @@
     },
     {
      "role": "ANALYST",
-     "text": "اسلام آباد: پارلیمانی امور کے وزیر طارق فضل چوہدری نے جمعہ کے روز پاکستان افغانستان سرحدی گزرگاہوں کے دوبارہ کھولے جانے کو مسترد کر دیا جب تک کہ سیکیورٹی کی صورتحال میں بہتری نہیں آتی، تاہم انہوں نے اعتراف کیا کہ بندش سے دو طرفہ تعلقات بری طرح متاثر ہوئے ہیں۔"
+     "text": "بین الاقوامی مالیاتی فنڈ (آئی ایم ایف) نے ہفتے کے روز کہا کہ اس نے قرض دینے کے دو پروگراموں کا جائزہ مکمل کرنے کے بعد پاکستان کو تقریبا$ 1.2 بلین ڈالر کی تقسیم کی منظوری دے دی ہے، حالانکہ انتباہ ہے کہ ملک کے معاشی آؤٹ لک کو خطرات زیادہ ہیں۔"
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
+   "url": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
    "type": null,
-   "time": "2026-12-11T12:58:37Z",
+   "time": "2026-12-12T03:45:27Z",
    "countries": [
-    "Afghanistan",
     "Pakistan"
    ]
   },
   {
-   "id": "oil-falls-after-us-house-vote-to-curb-iran-war-n",
-   "country": "United States of America",
-   "label": "ریاستہائے متحدہ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
+   "id": "pakistan-warns-us-of-threat-from-25-militant-gro",
+   "country": "Afghanistan",
+   "label": "افغانستان",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "high",
    "category": "World",
-   "headline": "ایران کی جنگ روکنے کے لیے امریکی ایوان کے ووٹ کے بعد تیل گرا، نیتن یاہو کی برطرفی",
-   "summary": "ایران کی جنگ روکنے کے لیے امریکی ایوان کے ووٹ کے بعد تیل گرا، نیتن یاہو کی برطرفی",
+   "headline": "پاکستان نے امریکہ کو افغانستان سے سرگرم 25 عسکریت پسند گروپوں کے خطرے سے خبردار کیا ہے - ABC News",
+   "summary": "پاکستان نے امریکہ کو افغانستان سے سرگرم 25 عسکریت پسند گروپوں کے خطرے سے خبردار کیا ہے - ABC News",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "امریکی ایوان میں ایران جنگ روکنے کے لیے ووٹ کے بعد تیل گرا، نیتن یاہو کی برطرفی۔"
+     "text": "پاکستان نے امریکہ کو افغانستان سے سرگرم 25 عسکریت پسند گروپوں کے خطرے سے خبردار کیا ہے - ABC News"
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUU5QVpVaUxiTXptLTFneFlHY2Z4Q2d0dkplZzgzem9MY2I1RWhqeFpYa2pwT2dYR2VTWHNBWWRJYVVXNWRreE0ydWY3RlBqT1dnX0VkX0dnb0ZiN0pES0FJdTY3OUhTcEtsZXNCT3EyTXBwcVpvbjNlSUJ0b2tNalNzS2wtR0lsNzgwb2N1Z2RnRjhubk5LbWhMY2NBWUZoZnNpTmxyTm00TlXSAbABQVVfeXFMTWRkdDVKWXFKN2R4T2J0Z3JIOUhlZHJOOEdZRWtPd3JXY1RsTW9sTnZvQVB2YVp1Y2stY1lfXzZpMm41aDRyYWZHc0RLemIyck5ud2ZGdzNhQTVDMUI2QnZlUVNwMkY4MUxVSlNEQU5zRVNldUJtRkFodmZjbVlXeEZoNkZscndzNndmRi1kaUtqN2RNRGN1a3FDRllUeDViR1NacFNQT0F5S0RoazUyWEY?oc=5",
    "type": null,
-   "time": "2026-12-11T17:28:47Z",
+   "time": "2026-12-11T19:16:37Z",
    "countries": [
-    "United States of America",
-    "Iran",
-    "Israel"
+    "Afghanistan",
+    "Pakistan",
+    "United States of America"
    ]
   },
   {
-   "id": "gop-rep-tells-reporter-to-drop-dead-over-iran-wa",
-   "country": "Iran",
-   "label": "ایران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "جی او پی کے نمائندے نے ایرانی جنگ کے سوالات پر رپورٹر کو 'مردہ چھوڑنے' کو کہا",
-   "summary": "جی او پی کے نمائندے نے ایرانی جنگ کے سوالات پر رپورٹر کو 'مردہ چھوڑنے' کو کہا",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "جی او پی کے نمائندے نے ایرانی جنگ کے سوالات پر رپورٹر کو 'مردہ چھوڑنے' کو کہا۔"
-    }
-   ],
-   "source": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVkgyWW9VS3doS1ZOS3BzRVRoRUxQOGpENnRPNzIta3EwaExsVV9CeTJiTDNmaTNWaUhWbzc1UlJOa2JYc1NRcDRKYU9EMmJJM2dwUVY4eFpZLUhNR3p1M1pIVnN6V3NqaW5MWDN0WEx6THZjT3lTSkp0eWtOam4tRmcwLW9id9IBiwFBVV95cUxNVzBRWmVtQ0ltOFFNdGNWLUhSTzZvd1BHcmRSQ3ZyZzRBVngzSDExYnR3bF9TelRSM200OThJUVVZaWFoeFg2RHVDcW9tbzU3OWc5d0lwZE9CR2VBTlRVOEdIbnFUZHFGWWZOSDRMYl9mS1ZoWFo3SG53RHUzWTFsMVNYYkZWRlh4UTRv?oc=5",
-   "type": null,
-   "time": "2026-12-11T20:15:00Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-houthis-issue-fresh-attack-threats-in-hormu",
-   "country": "Iran",
-   "label": "آبنائے ہرمز",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "ایران، حوثیوں نے ہرمز اور سعودی عرب میں تازہ حملوں کی دھمکیاں جاری کیں۔",
-   "summary": "ایران، حوثیوں نے ہرمز اور سعودی عرب میں تازہ حملوں کی دھمکیاں جاری کیں۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ایران، حوثیوں نے ہرمز اور سعودی عرب میں تازہ حملوں کی دھمکیاں جاری کیں۔"
-    }
-   ],
-   "source": "www.rivieramm.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWW9ObzdwYmoyaDB0NjAta1pHZzM4NVZJOTJvNDRfUVJCX1FiM2JMOVQzX0k4TENadUNPQzgxNmpZcW5JTUJLQXFJM05kWWkwZXV3M0p3S3RZZnVnMGo1YXdxdGdDWGN3RXk0UWdTbEI2ZlBtWXFGNVgyemF3NGhsbW1NX0pKWXpwUlBtQVE4UGZiN2FOZG5GSHNzaGd2a09aUVJ2bDFxWW8wWGU3TFlNdHREdm1PUQ?oc=5",
-   "type": null,
-   "time": "2026-12-11T15:03:47Z",
-   "countries": [
-    "Iran",
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "oil-prices-drop-to-lowest-level-since-august-ami",
-   "country": "Iran",
-   "label": "ایران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "ایران کی جنگ میں کمی کی امیدوں کے درمیان تیل کی قیمتیں اگست کے بعد سے کم ترین سطح پر آگئیں",
-   "summary": "ایران کی جنگ میں کمی کی امیدوں کے درمیان تیل کی قیمتیں اگست کے بعد سے کم ترین سطح پر آگئیں",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ایران کی جنگ میں کمی کی امیدوں کے درمیان تیل کی قیمتیں اگست کے بعد سے کم ترین سطح پر آگئیں۔"
-    }
-   ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
-   "type": null,
-   "time": "2026-12-11T17:42:00Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "inside-the-new-guggenheim-abu-dhabi-what-to-see-",
+   "id": "guggenheim-abu-dhabi-opens-its-doors-after-a-nea",
    "country": "United Arab Emirates",
    "label": "متحدہ عرب امارات",
    "lat": 25.2,
@@ -270,212 +134,24 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "نیو گوگن ہائیم ابوظہبی کے اندر: فرینک گیری کے فائنل میوزیم میں کیا دیکھنا ہے",
-   "summary": "نیو گوگن ہائیم ابوظہبی کے اندر: فرینک گیری کے فائنل میوزیم میں کیا دیکھنا ہے",
+   "headline": "Guggenheim ابوظہبی نے تقریباً دو دہائیوں کے انتظار کے بعد اپنے دروازے کھول دیے۔",
+   "summary": "Guggenheim ابوظہبی نے تقریباً دو دہائیوں کے انتظار کے بعد اپنے دروازے کھول دیے۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "نیو گوگن ہائیم ابوظہبی کے اندر: فرینک گیری کے فائنل میوزیم میں کیا دیکھنا ہے۔"
+     "text": "Guggenheim ابوظہبی نے تقریباً دو دہائیوں کے انتظار کے بعد اپنے دروازے کھول دیے۔"
     }
    ],
-   "source": "AFAR",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdndWTHB2TENxX2hnRGpYTjBqbGVlV2pBMW94RmMtRS1XcjZkdUExLVRlcWhHeS1rVWhYLXNiRHNuMUU3QjIyNHNLUkJRUm8wNDFHb0J3dDlBVWdCV3JVWlg5akZ1U3djWENOT190VThUYWMzdXNic1FjbEhhaE1JaXl2MkxDTWMydWc?oc=5",
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTV5OW5pLWs5R21MWUZfTFg4aXpOTmd0ZVF1TXItSzBlenUwTzdIUFcxSzFTbEpHdUhsSzY1ZlFDQWNyblRmMjk3dno1TXNoeEdCZ2x6MHdOVXFGeXY1aUI2d3hXVkNyMzZndU5CYTVnLVdBekNrMjh0Y3dxeVhTNEgyTlVXMlBzMUdGZk9MYVJfaXFmNjFWTGdYbTVGdU5MSXVr?oc=5",
    "type": null,
-   "time": "2026-12-11T16:28:02Z",
+   "time": "2026-12-12T00:37:29Z",
    "countries": [
     "United Arab Emirates"
    ]
   },
   {
-   "id": "at-inaugural-political-dialogue-pakistan-uk-agre",
-   "country": "Pakistan",
-   "label": "پاکستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "افتتاحی سیاسی مذاکرات میں، پاکستان، برطانیہ انسداد دہشت گردی تعاون کو مضبوط بنانے پر متفق ہیں: ایف او",
-   "summary": "دفتر خارجہ (ایف او) نے کہا کہ پاکستان اور برطانیہ نے دوطرفہ انسداد دہشت گردی تعاون کو مزید مضبوط بنانے پر اتفاق کیا کیونکہ دونوں ممالک نے ایک روز قبل ’سیاسی دو طرفہ مذاکرات‘ کا پہلا دور منعقد کیا۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "افتتاحی سیاسی مذاکرات میں، پاکستان، برطانیہ انسداد دہشت گردی تعاون کو مضبوط بنانے پر متفق ہیں: ایف او۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ہم اب تک کیا جانتے ہیں؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "دفتر خارجہ (ایف او) نے کہا کہ پاکستان اور برطانیہ نے دوطرفہ انسداد دہشت گردی تعاون کو مزید مضبوط بنانے پر اتفاق کیا کیونکہ دونوں ممالک نے ایک روز قبل ’سیاسی دو طرفہ مذاکرات‘ کا پہلا دور منعقد کیا۔"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2050549/at-inaugural-political-dialogue-pakistan-uk-agree-to-strengthen-counter-terrorism-cooperation-fo",
-   "type": null,
-   "time": "2026-12-11T10:53:13Z",
-   "countries": [
-    "Pakistan",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "zelensky-condemns-insane-russian-strike-on-bus-a",
-   "country": "Ukraine",
-   "label": "یوکرین",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "زیلنسکی نے بس پر روسی حملے کی مذمت کی کیونکہ یوکرین میں حملوں میں 29 افراد ہلاک ہوئے۔",
-   "summary": "کیف میں کار دھماکے میں یوکرین کے تین اعلیٰ فوجیوں کی ہلاکت کے بعد ایک شہر میں بسوں پر حملوں میں کم از کم 25 افراد ہلاک ہو گئے ہیں۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "زیلنسکی نے بس پر روسی حملے کی مذمت کی کیونکہ یوکرین میں حملوں میں 29 افراد ہلاک ہوئے۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "اس کے پیچھے کون ہے؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "کیف میں کار دھماکے میں یوکرین کے تین اعلیٰ فوجیوں کی ہلاکت کے بعد ایک شہر میں بسوں پر حملوں میں کم از کم 25 افراد ہلاک ہو گئے ہیں۔"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-11T21:09:39Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "us-dems-make-last-minute-push-to-stop-iran-war-f",
-   "country": "United States of America",
-   "label": "ریاستہائے متحدہ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "امریکی ڈیموں نے شٹ ڈاؤن تعطل میں ایران کی جنگ کی فنڈنگ روکنے کے لیے آخری لمحات میں زور دیا۔",
-   "summary": "حکومتی شٹ ڈاؤن کے ساتھ، کانگریس ایران جنگی رکاوٹوں کے بغیر اسٹاپ گیپ فنڈنگ بل کو منظور کرنے کے لیے تیار دکھائی دیتی ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "امریکی ڈیموں نے شٹ ڈاؤن تعطل میں ایران کی جنگ کی فنڈنگ ​​روکنے کے لیے آخری لمحات میں زور دیا۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ہم اب تک کیا جانتے ہیں؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "حکومتی شٹ ڈاؤن کے ساتھ، کانگریس ایران جنگی رکاوٹوں کے بغیر اسٹاپ گیپ فنڈنگ ​​بل کو منظور کرنے کے لیے تیار دکھائی دیتی ہے۔"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-11T19:44:03Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "pakistan-reserves-the-right-to-self-defence-agai",
-   "country": "Pakistan",
-   "label": "پاکستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "پاکستان افغانستان سے سرحد پار دہشت گردی کے خلاف اپنے دفاع کا حق محفوظ رکھتا ہے، سفیر نے یو این ایس سی کو بتایا",
-   "summary": "اقوام متحدہ: پاکستان نے خبردار کیا ہے کہ وہ افغانستان سے ہونے والی سرحد پار سے ہونے والی دہشت گردی کے خلاف اپنے دفاع میں کارروائی کرنے کا حق محفوظ رکھتا ہے، طالبان پر الزام لگاتے ہوئے کہ وہ دہشت گرد گروپوں کو افغان سرزمین سے کام کرنے اور خطے کو غیر مستحکم کرنے کی اجازت دے رہا ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "سفیر نے یو این ایس سی کو بتایا کہ پاکستان افغانستان سے سرحد پار دہشت گردی کے خلاف اپنے دفاع کا حق محفوظ رکھتا ہے۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "کیا یہ تصدیق شدہ ہے؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "اقوام متحدہ: پاکستان نے خبردار کیا ہے کہ وہ افغانستان سے ہونے والی سرحد پار سے ہونے والی دہشت گردی کے خلاف اپنے دفاع میں کارروائی کرنے کا حق محفوظ رکھتا ہے، طالبان پر الزام لگاتے ہوئے کہ وہ دہشت گرد گروپوں کو افغان سرزمین سے کام کرنے اور خطے کو غیر مستحکم کرنے کی اجازت دے رہا ہے۔"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2050525/pakistan-reserves-the-right-to-self-defence-against-cross-border-terrorism-from-afghanistan-envoy-tells-unsc",
-   "type": null,
-   "time": "2026-12-11T05:25:03Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "pakistan-us-hold-bilateral-talks-after-decade-fo",
-   "country": "Pakistan",
-   "label": "پاکستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "پاکستان اور امریکا کے درمیان دہائی کے بعد دوطرفہ مذاکرات، تجارت، سیکیورٹی پر توجہ مرکوز",
-   "summary": "پاکستان اور امریکا کے درمیان دہائی کے بعد دوطرفہ مذاکرات، تجارت، سیکیورٹی پر توجہ مرکوز",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "پاکستان اور امریکا کے درمیان دہائی کے بعد دوطرفہ مذاکرات، تجارت، سیکیورٹی پر توجہ مرکوز"
-    }
-   ],
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR29nX3lETEhmUUw3V2JTVEZrS2pQUTdJU3NDamFvNHVxeUlfaFNKOWZaRzBLNlFRMzkyRy1Ub2QzSFhpNENDdEptcUZkTUhMenpaY00xXzNWcFlKNVZqaVYtcExYaGloUkpKVWUtWEo3d2hzbUhVcE4wQlJNY3lYeG5Sb3ZLaVJ0YTMxdEMxM3B2VkxLdlVuVnF5RkkxTHpndW90SjRrNHVGVndsQTB6Z05oLXNDWnVyVG9ldXVJczR1WXI4a3hPcnRJZV8tU2N1bk44RNIB1AFBVV95cUxPR29nX3lETEhmUUw3V2JTVEZrS2pQUTdJU3NDamFvNHVxeUlfaFNKOWZaRzBLNlFRMzkyRy1Ub2QzSFhpNENDdEptcUZkTUhMenpaY00xXzNWcFlKNVZqaVYtcExYaGloUkpKVWUtWEo3d2hzbUhVcE4wQlJNY3lYeG5Sb3ZLaVJ0YTMxdEMxM3B2VkxLdlVuVnF5RkkxTHpndW90SjRrNHVGVndsQTB6Z05oLXNDWnVyVG9ldXVJczR1WXI4a3hPcnRJZV8tU2N1bk44RA?oc=5",
-   "type": null,
-   "time": "2026-12-11T13:58:11Z",
-   "countries": [
-    "Pakistan",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "us-markets-point-higher-as-oil-prices-tumble-aft",
-   "country": "Israel",
-   "label": "اسرائیل",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "اسرائیل میں بجلی کی تبدیلی کے بعد تیل کی قیمتوں میں گراوٹ کے باعث امریکی منڈیوں میں اضافہ ہوا ہے۔",
-   "summary": "اسرائیل میں بجلی کی تبدیلی کے بعد تیل کی قیمتوں میں گراوٹ کے باعث امریکی منڈیوں میں اضافہ ہوا ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "اسرائیل میں بجلی کی تبدیلی کے بعد تیل کی قیمتوں میں گراوٹ کے باعث امریکی منڈیوں میں اضافہ ہوا ہے۔"
-    }
-   ],
-   "source": "Hartford Courant",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HNmp4TVF6eDc3b2JyNHMyWmFfdXhuUUFSUWR2SHpaQ3AtR0UzdjQ4cDRIWmp0WlNvYzN2TXB2LVdyQkF6MW5UVTFxR0UtSFJwOEdwMm9PSXRRbG51enRlLW5OeWRKdU4ybDl0UlBlU0JKZw?oc=5",
-   "type": null,
-   "time": "2026-12-11T13:41:35Z",
-   "countries": [
-    "Israel",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "saudi-arabia-s-mbs-to-skip-g20-in-miami",
+   "id": "why-saudi-arabia-is-struggling-to-stop-houthi-dr",
    "country": "Saudi Arabia",
    "label": "سعودی عرب",
    "lat": 24.7,
@@ -483,24 +159,77 @@
    "flag": "🇸🇦",
    "severity": "info",
    "category": "Middle East",
-   "headline": "سعودی عرب کے ایم بی ایس میامی میں جی 20 کو چھوڑیں گے۔",
-   "summary": "سعودی عرب کے ایم بی ایس میامی میں جی 20 کو چھوڑیں گے۔",
+   "headline": "سعودی عرب حوثی ڈرونز کو ریاض کی اسکائی لائن سے ٹکرانے سے روکنے کے لیے کیوں جدوجہد کر رہا ہے؟",
+   "summary": "سعودی عرب حوثی ڈرونز کو ریاض کی اسکائی لائن سے ٹکرانے سے روکنے کے لیے کیوں جدوجہد کر رہا ہے؟",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "سعودی عرب کے ایم بی ایس میامی میں جی 20 کو چھوڑیں گے۔"
+     "text": "سعودی عرب حوثی ڈرونز کو ریاض کی اسکائی لائن سے ٹکرانے سے روکنے کے لیے کیوں جدوجہد کر رہا ہے۔"
     }
    ],
-   "source": "Semafor",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lajUtX3hPcGxUTnU5a3MwUUNJRGJfQzAwVUNSNWljemRrMW01NUtic0RQSTY0RWhnSjd4ZG1qZEF2aFctdE1ranFoaWNyQklXQ3NqaGhhamRYZXZ4NDI5VVlaTVdWeXp1emxRMnN6NjV0OENVYTlpRHhNaWJOZw?oc=5",
+   "source": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTlJ0MWRyMnF5UC1kVU1QaG1TS1k2a1dYVWl1NVJvTWJxTlFoQVF4aVozOXk2eTRQTzdTbTJmSnhxZWF2RUhFUXZITGV6RkVXMGxZSWlJOUFuaGdubzQyNlh3cjdST0pSUGV6SnhMdVdmN1FmeW1iaVFhdDBrcXlIM0N0VFZJbFlxOHlid0ZDZw?oc=5",
    "type": null,
-   "time": "2026-12-11T13:21:00Z",
+   "time": "2026-12-12T09:04:09Z",
    "countries": [
-    "Saudi Arabia"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
-   "id": "uae-amends-tax-procedures-law-to-speed-up-audits",
+   "id": "iran-update-december-11-2026",
+   "country": "Iran",
+   "label": "ایران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "ایران اپ ڈیٹ، 11 دسمبر 2026",
+   "summary": "ایران اپ ڈیٹ، 11 دسمبر 2026",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ایران اپ ڈیٹ، 11 دسمبر 2026۔"
+    }
+   ],
+   "source": "Institute for the Study of War",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzFtRlo4cldvdEFGaFNLSHZIRWhwNTJlY2JfWGstdzBZQ0ZkaXVtaTNNWU1WZHFNSTdiYzVKNFpWMmJ0SWNDSndEcG10MEtIME5rc0dTOC1wSThKQ2oyX25mbENpcGxSOVNkR3NYdmM3UkgySlM3Q01lVExBN2RVa1RqellCdw?oc=5",
+   "type": null,
+   "time": "2026-12-12T00:24:13Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "oil-falls-on-us-house-vote-to-curb-iran-war-neta",
+   "country": "United States of America",
+   "label": "ریاستہائے متحدہ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "ایران جنگ روکنے کے لیے امریکی ایوان کے ووٹ پر تیل گرا، نیتن یاہو کی رخصتی۔",
+   "summary": "ایران جنگ روکنے کے لیے امریکی ایوان کے ووٹ پر تیل گرا، نیتن یاہو کی رخصتی۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ایران جنگ روکنے کے لیے امریکی ایوان کے ووٹ پر تیل گرا، نیتن یاہو کی رخصتی۔"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "type": null,
+   "time": "2026-12-11T22:01:44Z",
+   "countries": [
+    "United States of America",
+    "Iran",
+    "Israel"
+   ]
+  },
+  {
+   "id": "mclaren-s-abu-dhabi-right-of-review-rejected",
    "country": "United Arab Emirates",
    "label": "متحدہ عرب امارات",
    "lat": 25.2,
@@ -508,20 +237,273 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "UAE نے آڈٹ کو تیز کرنے اور جرمانے کے تصفیے کی اجازت دینے کے لیے ٹیکس کے طریقہ کار کے قانون میں ترمیم کی ہے۔",
-   "summary": "UAE نے آڈٹ کو تیز کرنے اور جرمانے کے تصفیے کی اجازت دینے کے لیے ٹیکس کے طریقہ کار کے قانون میں ترمیم کی ہے۔",
+   "headline": "میک لارن کے ابوظہبی کے جائزے کے حق کو مسترد کر دیا گیا۔",
+   "summary": "میک لارن کے ابوظہبی کے جائزے کے حق کو مسترد کر دیا گیا۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "UAE نے آڈٹ کو تیز کرنے اور جرمانے کے تصفیے کی اجازت دینے کے لیے ٹیکس کے طریقہ کار کے قانون میں ترمیم کی ہے۔"
+     "text": "میک لارن کے ابوظہبی کے جائزے کے حق کو مسترد کر دیا گیا۔"
     }
    ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWG92Zm9fMldwaGJaTTI0bFhqR01xQmRXdVJYOC15cWs3YkdNclJqa0xocVBQdjBlTEhWU1oyczJZcll1eVZpM29jUTFYaEF5NDRKQ21SbWJ2N3l0QmhrM0RMVmc5bWppaGc1aXNvVWJaeW0wWHh3RUlSS1A5QmVxTnp5azRYM1lPY0p4TTdNWXFSaXhKcXRWeVVCUTQ1cVlZWXpibFpkMjN0Z0xCUkt6UkxsbEFvWkptSlBXSkxOR0hIWXdfb1hpWUxRSlQtWmxIZUdwZGtn?oc=5",
+   "source": "Motorsport.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalRqTHpWSEJRWThXbkd4anBVbDJ2STFZejNnTlFsY1J0Qkw2b3lueTNFOW1hendqY2xjWURrZ3VmRm5rUjVzNlg1T1gzVzNRS2kzMF9sZ3ZxQi14Qk9wX3liRGRYZE1CZi1UUjhHbFlqdFZEalQ0ZlFFTnZ0Z2diSlotM3d6QjRrVTZaWkptcGN2Zw?oc=5",
    "type": null,
-   "time": "2026-12-11T12:33:20Z",
+   "time": "2026-12-12T09:01:47Z",
    "countries": [
     "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "oil-prices-plunge-to-four-month-lows-as-investor",
+   "country": "Iran",
+   "label": "ایران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "تیل کی قیمتیں چار ماہ کی کم ترین سطح پر آگئیں کیونکہ سرمایہ کاروں نے ایران کی جنگ میں کمی پر شرط لگا دی ہے۔",
+   "summary": "تیل کی قیمتیں چار ماہ کی کم ترین سطح پر آگئی ہیں کیونکہ سرمایہ کاروں نے ایران جنگ میں تناؤ پر شرط لگا رکھی ہے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "تیل کی قیمتیں چار ماہ کی کم ترین سطح پر آگئی ہیں کیونکہ سرمایہ کاروں نے ایران جنگ میں تناؤ پر شرط لگا رکھی ہے۔"
+    }
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUg3anlYN0ltM0Q0SzNuWFl5RnFKLUgwMmRzT1hIcFJlVkVLTVVWRVFyU0QtYzBJbGFkMG5NQ241T2gybVVHU2ZjdkhiUE1LYXJONzJHQi1qQmJCRnU4LVNIQnhZb2dWTzN3MmU0SzVIMWd1Vm55cjV5cGZmZTlTYUU3dHdaaDhmT041ZngwS3RxdUhTVHg0OEpta2xfWlB5X2sxdEhB?oc=5",
+   "type": null,
+   "time": "2026-12-11T15:36:06Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "saudi-led-coalition-says-intercepted-two-houthi-",
+   "country": "Saudi Arabia",
+   "label": "سعودی عرب",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "سعودی زیرقیادت اتحاد کا کہنا ہے کہ حوثی باغیوں کے دو میزائلوں کو ناکارہ بنا دیا گیا، ریاض پر ڈرون فائر کیے گئے۔",
+   "summary": "سعودی زیرقیادت اتحاد کا کہنا ہے کہ حوثی باغیوں کے دو میزائلوں کو ناکارہ بنا دیا گیا، ریاض پر ڈرون فائر کیے گئے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "سعودی زیرقیادت اتحاد کا کہنا ہے کہ حوثی باغیوں کے دو میزائلوں کو ناکارہ بنا دیا گیا، ریاض پر ڈرون فائر کیے گئے۔"
+    }
+   ],
+   "source": "The New Region",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nZGE1OHduUHhhRVFsYmZkQ2MwUHFUZUJZTXMzOVRBNWhnTmc5T2RFcEJadzY0ZHgxMHNBVExuZmk0LVFDNUhVZnQtZw?oc=5",
+   "type": null,
+   "time": "2026-12-12T07:16:48Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "pm-shehbaz-says-maritime-security-linked-to-econ",
+   "country": "Pakistan",
+   "label": "پاکستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "وزیراعظم شہباز شریف کا کہنا ہے کہ میری ٹائم سیکیورٹی کا تعلق معاشی سیکیورٹی سے ہے۔",
+   "summary": "وزیر اعظم شہباز شریف نے ہفتے کے روز اس بات پر زور دیا کہ میری ٹائم سیکیورٹی معاشی سلامتی سے منسلک ہے اور ایک محفوظ، خوشحال اور معاشی طور پر لچکدار پاکستان کا لازمی جزو ہے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "وزیراعظم شہباز شریف کا کہنا ہے کہ میری ٹائم سیکیورٹی کا تعلق معاشی سیکیورٹی سے ہے۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "کوئی جانی نقصان؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "وزیر اعظم شہباز شریف نے ہفتے کے روز اس بات پر زور دیا کہ میری ٹائم سیکیورٹی معاشی سلامتی سے منسلک ہے اور ایک محفوظ، خوشحال اور معاشی طور پر لچکدار پاکستان کا لازمی جزو ہے۔"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2050766/pm-shehbaz-says-maritime-security-linked-to-economic-security",
+   "type": null,
+   "time": "2026-12-12T11:07:37Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "oil-prices-fall-as-new-israeli-government-eases-",
+   "country": "Israel",
+   "label": "اسرائیل",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "نئی اسرائیلی حکومت کے یکطرفہ ایرانی حملے کے خطرے کو کم کرنے کے بعد تیل کی قیمتوں میں کمی",
+   "summary": "نئی اسرائیلی حکومت کے یکطرفہ ایرانی حملے کے خطرے کو کم کرنے کے بعد تیل کی قیمتوں میں کمی",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "نئی اسرائیلی حکومت کے یکطرفہ ایرانی حملے کے خطرے کو کم کرنے کے بعد تیل کی قیمتوں میں کمی۔"
+    }
+   ],
+   "source": "Haaretz",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5",
+   "type": null,
+   "time": "2026-12-12T06:55:00Z",
+   "countries": [
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "senate-passes-funding-bill-to-avert-us-governmen",
+   "country": "United States of America",
+   "label": "ریاستہائے متحدہ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "امریکی حکومت کے شٹ ڈاؤن کو روکنے کے لیے سینیٹ نے فنڈنگ بل منظور کر لیا۔",
+   "summary": "سینیٹ نے ایوان سے پہلے ہی منظور شدہ قانون سازی کے اخراجات کے حق میں ووٹ دیا ہے اور بل صدر ٹرمپ کو بھیج دیا ہے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "امریکی حکومت کے شٹ ڈاؤن کو روکنے کے لیے سینیٹ نے فنڈنگ ​​بل منظور کر لیا۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ٹھیک ہے، اور کیا؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "سینیٹ نے ایوان سے پہلے ہی منظور شدہ قانون سازی کے اخراجات کے حق میں ووٹ دیا ہے اور بل صدر ٹرمپ کو بھیج دیا ہے۔"
+    }
+   ],
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
+   "type": null,
+   "time": "2026-12-12T03:54:14Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-warns-un-of-threat-to-global-energy-sec",
+   "country": "Iran",
+   "label": "آبنائے ہرمز",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "پاکستان نے اقوام متحدہ کو بحیرہ احمر کے ہرمز میں عدم استحکام سے عالمی توانائی کی سلامتی کے لیے خطرے سے خبردار کیا ہے۔",
+   "summary": "پاکستان نے اقوام متحدہ کو بحیرہ احمر کے ہرمز میں عدم استحکام سے عالمی توانائی کی سلامتی کے لیے خطرے سے خبردار کیا ہے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "پاکستان نے اقوام متحدہ کو بحیرہ احمر کے ہرمز میں عدم استحکام سے عالمی توانائی کی سلامتی کے لیے خطرے سے خبردار کیا ہے۔"
+    }
+   ],
+   "source": "The Diplomatic Insight",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWER6REJZOWNlM25mV25tM0FQNUdOWERfektRaGU1dTBpbk00YnJ2RlpMQ1ZZaklNQTg2dG9qd0JfR2YxQjUzYnhSaTZ4NEp6SGpFMG9qMjBnMmtDLWpGYVA3VXRobk1SWTRVUFlORnBwMkllb0R1ZGhZUzZKSGNTdTZvVTJ0Y3ctUi1hc1d3ZVpGY1RRNHpraUxLUFhoVThRQ1RfRTJqRTNCUQ?oc=5",
+   "type": null,
+   "time": "2026-12-12T06:45:39Z",
+   "countries": [
+    "Iran",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "militants-attack-barrick-s-reko-diq-project-in-p",
+   "country": "Pakistan",
+   "label": "پاکستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "عسکریت پسندوں نے پاکستان میں بیرک کے ریکوڈک پروجیکٹ پر حملہ کیا، یرغمال بنا لیا۔",
+   "summary": "عسکریت پسندوں نے پاکستان میں بیرک کے ریکوڈک پروجیکٹ پر حملہ کیا، یرغمال بنا لیا۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "عسکریت پسندوں نے پاکستان میں بیرک کے ریکوڈک پروجیکٹ پر حملہ کیا، یرغمال بنا لیا۔"
+    }
+   ],
+   "source": "The Daily News | Texas' Oldest Newspaper",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPelJrWms2dmpIQ0x0cVJ1WkltS2tLcm5yTlEyc0M1UmlsamNxT0FpZkVnTERpN0E1WU0xd2VoOFBoSTllNTRoMWlmWE1OWnRJemE0VWsyMlZSNkxuV0x4elA0Y0lQa3Y0ZnRET085YWVja1JFNUdSUmQtVGNzQ09ZTVpORnBNQXR1WEs3VVl6ZUZVNzkwT1Z5eWJ6ZDd0Z2dic2dXU28wbDlNUU5BLXI3V1JoaHI5dy1DTGdsVlpLMGlTYUxEQ1FPVTFOalhMTHlqUGp0OVZjRVF6RXlpVHU3VDNJVHRZOG4weTloUmV1b3FQR0p4N2c?oc=5",
+   "type": null,
+   "time": "2026-12-12T06:33:35Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "pregnant-woman-and-husband-among-five-killed-in-",
+   "country": "Israel",
+   "label": "اسرائیل",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "غزہ پر اسرائیلی حملوں میں حاملہ خاتون اور شوہر سمیت پانچ افراد ہلاک ہو گئے۔",
+   "summary": "آئزن کوٹ کے اقتدار سنبھالنے کے دوسرے روز بھی انکلیو پر اسرائیلی حملے جاری ہیں۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "غزہ پر اسرائیلی حملوں میں حاملہ خاتون اور شوہر سمیت پانچ افراد ہلاک ہو گئے۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ہم اب تک کیا جانتے ہیں؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "آئزن کوٹ کے اقتدار سنبھالنے کے دوسرے روز بھی انکلیو پر اسرائیلی حملے جاری ہیں۔"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-12T10:02:37Z",
+   "countries": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "death-toll-from-strike-on-houthi-run-prison-clim",
+   "country": "Yemen",
+   "label": "یمن",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "حوثیوں کے زیرانتظام جیل پر ہڑتال سے مرنے والوں کی تعداد 41 تک پہنچ گئی، اور مشرق وسطیٰ کی مزید خبریں۔",
+   "summary": "حوثیوں کے زیرانتظام جیل پر ہڑتال سے مرنے والوں کی تعداد 41 تک پہنچ گئی، اور مشرق وسطیٰ کی مزید خبریں۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "حوثیوں کے زیرانتظام جیل پر ہڑتال سے مرنے والوں کی تعداد 41 تک پہنچ گئی، اور مشرق وسطیٰ کی مزید خبریں۔"
+    }
+   ],
+   "source": "WTOP News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFNuc2xoN3V1OXh2R3REMzU2Y1ZRVUl6MmtQSnRlTXpqeDM3X2poZHdOLVZWc0h2TVlXM19fNDdpOWxESEljYTF1Q2wxYWtYWk5oV1UwZTNkaUVYWjNidnlsVmhWR1FwUExGbG9TRnBfN3ZMbWVfVFkzTW5HcmFvZEVaYk94Rm0xVF9rUGJUWExjVE96RnhmdlhQNlBneVJhdXhsQUZTTGdzM3dmaXE0Qm5iTQ?oc=5",
+   "type": null,
+   "time": "2026-12-12T09:56:50Z",
+   "countries": [
+    "Yemen"
    ]
   }
  ]

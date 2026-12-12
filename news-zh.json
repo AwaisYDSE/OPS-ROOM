@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:29:55.836420Z",
+ "updated": "2026-12-12T11:32:21.816613Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
@@ -10,28 +10,28 @@
    "lat": 49.0,
    "lon": 31.4,
    "flag": "🇺🇦",
-   "severity": "critical",
+   "severity": "high",
    "category": "World",
    "headline": "俄罗斯总统普京同意乌克兰假期停火",
-   "summary": "美国总统唐纳德·特朗普周五表示，俄罗斯总统弗拉基米尔·普京已同意本月晚些时候实现假期停火，莫斯科和基辅正在考虑在圣诞假期前后延长几天，此前他称与俄罗斯总统进行了“非常富有成效”的通话。",
+   "summary": "美国总统唐纳德·特朗普表示，俄罗斯已同意两次假期停火。乌克兰支持这些提议。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Russia's Putin agrees to a holiday ceasefire in Ukraine."
+     "text": "俄罗斯普京同意乌克兰假期停火。"
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "现在情况如何？"
     },
     {
      "role": "ANALYST",
-     "text": "美国总统唐纳德·特朗普周五表示，俄罗斯总统弗拉基米尔·普京已同意本月晚些时候实现假期停火，莫斯科和基辅正在考虑在圣诞假期前后延长几天，此前他称与俄罗斯总统进行了“非常富有成效”的通话。"
+     "text": "美国总统唐纳德·特朗普表示，俄罗斯已同意两次假期停火。乌克兰支持这些提议。"
     }
    ],
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
    "type": null,
-   "time": "2026-12-11T17:23:20Z",
+   "time": "2026-12-12T05:39:11Z",
    "countries": [
     "Ukraine",
     "Russia",
@@ -39,105 +39,47 @@
    ]
   },
   {
-   "id": "guggenheim-abu-dhabi-opens-casting-a-light-on-gl",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "阿布扎比古根海姆博物馆开幕，点亮全球波普艺术",
-   "summary": "阿布扎比古根海姆博物馆开幕，点亮全球波普艺术",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "阿布扎比古根海姆美术馆开幕，为全球波普艺术带来光明。"
-    }
-   ],
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92ZnRKRlpTeTQ5TEhDRC02XzBvVV9pZml2V1RDR1ZOTlhTcmgwSThPSlY1aWhvNUdtV0NzUDU3UnR5WUdSSUdhekZyU3ZzSlRQNGVXYUN6V2prN0ZxRElwSVBlejI3WG5qLS1yaW5uclAwRG14M2hjVDBTdw?oc=5",
-   "type": null,
-   "time": "2026-12-11T18:26:52Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "car-bomb-kills-three-senior-military-officers-in",
-   "country": "Ukraine",
-   "label": "乌克兰",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "汽车炸弹在基辅炸死三名高级军官",
-   "summary": "据乌克兰记者丹·约翰逊报道，基辅发生的这起明显有针对性的袭击造成四人死亡。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Car bomb kills three senior military officers in Kyiv."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "背后是谁？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "据乌克兰记者丹·约翰逊报道，基辅发生的这起明显有针对性的袭击造成四人死亡。"
-    }
-   ],
-   "source": "Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
-   "type": null,
-   "time": "2026-12-11T14:05:10Z",
-   "countries": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "pakistan-warns-u-s-of-threat-from-25-militant-gr",
-   "country": "Afghanistan",
-   "label": "阿富汗",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
+   "id": "exclusive-trump-to-hold-up-saudi-nuclear-deal-ov",
+   "country": "Israel",
+   "label": "以色列",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
    "severity": "high",
-   "category": "World",
-   "headline": "巴基斯坦警告美国来自阿富汗的 25 个武装组织的威胁",
-   "summary": "巴基斯坦警告美国来自阿富汗的 25 个武装组织的威胁",
+   "category": "Business",
+   "headline": "独家|特朗普将因以色列正常化而搁置沙特核协议",
+   "summary": "独家|特朗普将因以色列正常化而搁置沙特核协议",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "巴基斯坦警告美国注意来自阿富汗的 25 个武装组织的威胁。"
+     "text": "独家|特朗普因以色列正常化而推迟沙特核协议。"
     }
    ],
-   "source": "Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVhnSFcwUEtSdFIxRzdCV3JIMnlHZTBScVVwOTMtcEVkT0Z6anVhNEd2YmhsY3B3bDBaSW5ISmNnZ3RyZm9jVnhXVE8zLUdIVmlsWi1yb3VVNm1YU3RUdVBudUlMX3dfRjg3Wl9RcUN0NjdsOVEwUWZXVDhkWDRxbmVncHJQUGV3SFdiZTN4YjBvWWNFLTJCSWNyQWVFV3NwbUM5MGszS0ZuNnV4YXJRaDZyQzJEbXJYcE41WGN6cVBaZ1ZkZ3RGZUV1VzU1Zw?oc=5",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3BVVVBHWjhUTVB6aFg4aVZaZ05wOHNsQ29DQWJKTUEyTVpmczVMdEpqSll0T2VObUNuZ0pvMjZPMVlTTktyWklHV0w2Sl9TNVFJRVRGWEo0emFfZkR5Sy01VmlGNXk3UG9WQ25RbWtJZVZvT3NqN2s5Qk02XzBhYlI1UXRwTjF2LWNxX0MzU0RGc0V1REVXNTVEeXZzRW9XTUhPdy1sVDZhdw?oc=5",
    "type": null,
-   "time": "2026-12-11T20:40:20Z",
+   "time": "2026-12-11T20:49:00Z",
    "countries": [
-    "Afghanistan",
-    "Pakistan",
-    "United States of America"
+    "Israel",
+    "United States of America",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "pak-afghan-border-crossings-to-remain-closed-unt",
-   "country": "Afghanistan",
-   "label": "阿富汗",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
+   "id": "imf-approves-1-2bn-disbursement-for-pakistan-urg",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "markets",
    "category": "Tech",
-   "headline": "部长告诉参议院，巴基斯坦与阿富汗边境口岸将继续关闭，直至安全状况改善",
-   "summary": "伊斯兰堡：议会事务部长塔里克·法扎尔·乔杜里周五排除了重新开放巴基斯坦-阿富汗过境点的可能性，除非安全局势有所改善，但他承认关闭已严重影响了双边关系",
+   "headline": "国际货币基金组织批准向巴基斯坦拨款12亿美元，在高经济风险中敦促改革势头",
+   "summary": "国际货币基金组织（IMF）周六表示，在完成对两项贷款计划的审查后，已批准向巴基斯坦支付约 12 亿美元，但警告称该国经济前景面临的风险仍然很高。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "部长告诉参议院，巴基斯坦和阿富汗边境口岸将继续关闭，直到安全状况得到改善。"
+     "text": "国际货币基金组织批准向巴基斯坦拨款 12 亿美元，在经济风险高的情况下敦促改革势头。"
     },
     {
      "role": "COMMANDER",
@@ -145,124 +87,46 @@
     },
     {
      "role": "ANALYST",
-     "text": "伊斯兰堡：议会事务部长塔里克·法扎尔·乔杜里周五排除了重新开放巴基斯坦-阿富汗过境点的可能性，除非安全局势有所改善，但他承认关闭已严重影响了双边关系"
+     "text": "国际货币基金组织（IMF）周六表示，在完成对两项贷款计划的审查后，已批准向巴基斯坦支付约 12 亿美元，但警告称该国经济前景面临的风险仍然很高。"
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
+   "url": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
    "type": null,
-   "time": "2026-12-11T12:58:37Z",
+   "time": "2026-12-12T03:45:27Z",
    "countries": [
-    "Afghanistan",
     "Pakistan"
    ]
   },
   {
-   "id": "oil-falls-after-us-house-vote-to-curb-iran-war-n",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
+   "id": "pakistan-warns-us-of-threat-from-25-militant-gro",
+   "country": "Afghanistan",
+   "label": "阿富汗",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "high",
    "category": "World",
-   "headline": "美国众议院投票遏制伊朗战争、内塔尼亚胡下台后油价下跌",
-   "summary": "美国众议院投票遏制伊朗战争、内塔尼亚胡下台后油价下跌",
+   "headline": "巴基斯坦警告美国来自阿富汗的 25 个武装组织的威胁 - ABC News",
+   "summary": "巴基斯坦警告美国来自阿富汗的 25 个武装组织的威胁 - ABC News",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "美国众议院投票遏制伊朗战争、内塔尼亚胡下台后，油价下跌。"
+     "text": "巴基斯坦警告美国注意来自阿富汗的 25 个激进组织的威胁 - ABC 新闻。"
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUU5QVpVaUxiTXptLTFneFlHY2Z4Q2d0dkplZzgzem9MY2I1RWhqeFpYa2pwT2dYR2VTWHNBWWRJYVVXNWRreE0ydWY3RlBqT1dnX0VkX0dnb0ZiN0pES0FJdTY3OUhTcEtsZXNCT3EyTXBwcVpvbjNlSUJ0b2tNalNzS2wtR0lsNzgwb2N1Z2RnRjhubk5LbWhMY2NBWUZoZnNpTmxyTm00TlXSAbABQVVfeXFMTWRkdDVKWXFKN2R4T2J0Z3JIOUhlZHJOOEdZRWtPd3JXY1RsTW9sTnZvQVB2YVp1Y2stY1lfXzZpMm41aDRyYWZHc0RLemIyck5ud2ZGdzNhQTVDMUI2QnZlUVNwMkY4MUxVSlNEQU5zRVNldUJtRkFodmZjbVlXeEZoNkZscndzNndmRi1kaUtqN2RNRGN1a3FDRllUeDViR1NacFNQT0F5S0RoazUyWEY?oc=5",
    "type": null,
-   "time": "2026-12-11T17:28:47Z",
+   "time": "2026-12-11T19:16:37Z",
    "countries": [
-    "United States of America",
-    "Iran",
-    "Israel"
+    "Afghanistan",
+    "Pakistan",
+    "United States of America"
    ]
   },
   {
-   "id": "gop-rep-tells-reporter-to-drop-dead-over-iran-wa",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "共和党代表告诉记者在伊朗战争问题上“死掉”",
-   "summary": "共和党代表告诉记者在伊朗战争问题上“死掉”",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "共和党代表告诉记者在伊朗战争问题上“死掉”。"
-    }
-   ],
-   "source": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVkgyWW9VS3doS1ZOS3BzRVRoRUxQOGpENnRPNzIta3EwaExsVV9CeTJiTDNmaTNWaUhWbzc1UlJOa2JYc1NRcDRKYU9EMmJJM2dwUVY4eFpZLUhNR3p1M1pIVnN6V3NqaW5MWDN0WEx6THZjT3lTSkp0eWtOam4tRmcwLW9id9IBiwFBVV95cUxNVzBRWmVtQ0ltOFFNdGNWLUhSTzZvd1BHcmRSQ3ZyZzRBVngzSDExYnR3bF9TelRSM200OThJUVVZaWFoeFg2RHVDcW9tbzU3OWc5d0lwZE9CR2VBTlRVOEdIbnFUZHFGWWZOSDRMYl9mS1ZoWFo3SG53RHUzWTFsMVNYYkZWRlh4UTRv?oc=5",
-   "type": null,
-   "time": "2026-12-11T20:15:00Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-houthis-issue-fresh-attack-threats-in-hormu",
-   "country": "Iran",
-   "label": "霍尔木兹海峡",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "伊朗、胡塞武装对霍尔木兹和沙特阿拉伯发出新的袭击威胁",
-   "summary": "伊朗、胡塞武装对霍尔木兹和沙特阿拉伯发出新的袭击威胁",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "伊朗、胡塞武装对霍尔木兹和沙特阿拉伯发出新的袭击威胁。"
-    }
-   ],
-   "source": "www.rivieramm.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWW9ObzdwYmoyaDB0NjAta1pHZzM4NVZJOTJvNDRfUVJCX1FiM2JMOVQzX0k4TENadUNPQzgxNmpZcW5JTUJLQXFJM05kWWkwZXV3M0p3S3RZZnVnMGo1YXdxdGdDWGN3RXk0UWdTbEI2ZlBtWXFGNVgyemF3NGhsbW1NX0pKWXpwUlBtQVE4UGZiN2FOZG5GSHNzaGd2a09aUVJ2bDFxWW8wWGU3TFlNdHREdm1PUQ?oc=5",
-   "type": null,
-   "time": "2026-12-11T15:03:47Z",
-   "countries": [
-    "Iran",
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "oil-prices-drop-to-lowest-level-since-august-ami",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "由于伊朗战争局势缓和的希望，油价跌至8月以来最低水平",
-   "summary": "由于伊朗战争局势缓和的希望，油价跌至8月以来最低水平",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "由于伊朗战争局势缓和的希望，油价跌至八月以来的最低水平。"
-    }
-   ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
-   "type": null,
-   "time": "2026-12-11T17:42:00Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "inside-the-new-guggenheim-abu-dhabi-what-to-see-",
+   "id": "guggenheim-abu-dhabi-opens-its-doors-after-a-nea",
    "country": "United Arab Emirates",
    "label": "阿拉伯联合酋长国",
    "lat": 25.2,
@@ -270,212 +134,24 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "阿布扎比新古根海姆博物馆内部：弗兰克·盖里最后的博物馆的看点",
-   "summary": "阿布扎比新古根海姆博物馆内部：弗兰克·盖里最后的博物馆的看点",
+   "headline": "阿布扎比古根海姆博物馆在近两年的等待后开门迎客",
+   "summary": "阿布扎比古根海姆博物馆在近两年的等待后开门迎客",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "阿布扎比新古根海姆博物馆内部：弗兰克·盖里最终博物馆的景点。"
+     "text": "经过近两年的等待，阿布扎比古根海姆博物馆正式开幕。"
     }
    ],
-   "source": "AFAR",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdndWTHB2TENxX2hnRGpYTjBqbGVlV2pBMW94RmMtRS1XcjZkdUExLVRlcWhHeS1rVWhYLXNiRHNuMUU3QjIyNHNLUkJRUm8wNDFHb0J3dDlBVWdCV3JVWlg5akZ1U3djWENOT190VThUYWMzdXNic1FjbEhhaE1JaXl2MkxDTWMydWc?oc=5",
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTV5OW5pLWs5R21MWUZfTFg4aXpOTmd0ZVF1TXItSzBlenUwTzdIUFcxSzFTbEpHdUhsSzY1ZlFDQWNyblRmMjk3dno1TXNoeEdCZ2x6MHdOVXFGeXY1aUI2d3hXVkNyMzZndU5CYTVnLVdBekNrMjh0Y3dxeVhTNEgyTlVXMlBzMUdGZk9MYVJfaXFmNjFWTGdYbTVGdU5MSXVr?oc=5",
    "type": null,
-   "time": "2026-12-11T16:28:02Z",
+   "time": "2026-12-12T00:37:29Z",
    "countries": [
     "United Arab Emirates"
    ]
   },
   {
-   "id": "at-inaugural-political-dialogue-pakistan-uk-agre",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "在首次政治对话中，巴基斯坦和英国同意加强反恐合作：FO",
-   "summary": "英国外交部表示，巴基斯坦和英国在前一天举行了第一轮“政治双边对话”，同意进一步加强双边反恐合作。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "在首次政治对话中，巴基斯坦和英国同意加强反恐合作：FO。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "英国外交部表示，巴基斯坦和英国在前一天举行了第一轮“政治双边对话”，同意进一步加强双边反恐合作。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2050549/at-inaugural-political-dialogue-pakistan-uk-agree-to-strengthen-counter-terrorism-cooperation-fo",
-   "type": null,
-   "time": "2026-12-11T10:53:13Z",
-   "countries": [
-    "Pakistan",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "zelensky-condemns-insane-russian-strike-on-bus-a",
-   "country": "Ukraine",
-   "label": "乌克兰",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "泽伦斯基谴责俄罗斯对公共汽车的“疯狂”袭击，乌克兰袭击造成29人死亡",
-   "summary": "基辅发生汽车爆炸，三名乌克兰高级军事人员身亡，一座城市的公交车罢工造成至少 25 人死亡",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "泽伦斯基谴责俄罗斯对公共汽车的“疯狂”袭击，乌克兰袭击造成 29 人死亡。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "背后是谁？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "基辅发生汽车爆炸，三名乌克兰高级军事人员身亡，一座城市的公交车罢工造成至少 25 人死亡"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-11T21:09:39Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "us-dems-make-last-minute-push-to-stop-iran-war-f",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "美国民主党在关门僵局中在最后一刻推动停止为伊朗战争提供资金",
-   "summary": "随着政府关闭迫在眉睫，国会似乎准备在不受伊朗战争限制的情况下通过临时拨款法案。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "美国民主党在关门僵局中在最后一刻推动停止为伊朗战争提供资金。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "随着政府关闭迫在眉睫，国会似乎准备在不受伊朗战争限制的情况下通过临时拨款法案。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-11T19:44:03Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "pakistan-reserves-the-right-to-self-defence-agai",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "特使告诉联合国安理会，巴基斯坦保留针对来自阿富汗的跨境恐怖主义的自卫权利",
-   "summary": "联合国：巴基斯坦警告说，它保留对源自阿富汗的跨境恐怖主义采取自卫行动的权利，并指责塔利班允许恐怖组织在阿富汗领土上活动并破坏该地区的稳定。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "特使告诉联合国安理会，巴基斯坦保留针对来自阿富汗的跨境恐怖主义的自卫权利。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "确认了吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "联合国：巴基斯坦警告说，它保留对源自阿富汗的跨境恐怖主义采取自卫行动的权利，并指责塔利班允许恐怖组织在阿富汗领土上活动并破坏该地区的稳定。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2050525/pakistan-reserves-the-right-to-self-defence-against-cross-border-terrorism-from-afghanistan-envoy-tells-unsc",
-   "type": null,
-   "time": "2026-12-11T05:25:03Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "pakistan-us-hold-bilateral-talks-after-decade-fo",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "巴基斯坦和美国时隔十年举行双边会谈，重点讨论贸易和安全",
-   "summary": "巴基斯坦和美国时隔十年举行双边会谈，重点讨论贸易和安全",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "巴基斯坦和美国时隔十年举行双边会谈，重点讨论贸易和安全问题。"
-    }
-   ],
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR29nX3lETEhmUUw3V2JTVEZrS2pQUTdJU3NDamFvNHVxeUlfaFNKOWZaRzBLNlFRMzkyRy1Ub2QzSFhpNENDdEptcUZkTUhMenpaY00xXzNWcFlKNVZqaVYtcExYaGloUkpKVWUtWEo3d2hzbUhVcE4wQlJNY3lYeG5Sb3ZLaVJ0YTMxdEMxM3B2VkxLdlVuVnF5RkkxTHpndW90SjRrNHVGVndsQTB6Z05oLXNDWnVyVG9ldXVJczR1WXI4a3hPcnRJZV8tU2N1bk44RNIB1AFBVV95cUxPR29nX3lETEhmUUw3V2JTVEZrS2pQUTdJU3NDamFvNHVxeUlfaFNKOWZaRzBLNlFRMzkyRy1Ub2QzSFhpNENDdEptcUZkTUhMenpaY00xXzNWcFlKNVZqaVYtcExYaGloUkpKVWUtWEo3d2hzbUhVcE4wQlJNY3lYeG5Sb3ZLaVJ0YTMxdEMxM3B2VkxLdlVuVnF5RkkxTHpndW90SjRrNHVGVndsQTB6Z05oLXNDWnVyVG9ldXVJczR1WXI4a3hPcnRJZV8tU2N1bk44RA?oc=5",
-   "type": null,
-   "time": "2026-12-11T13:58:11Z",
-   "countries": [
-    "Pakistan",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "us-markets-point-higher-as-oil-prices-tumble-aft",
-   "country": "Israel",
-   "label": "以色列",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "以色列权力转移后油价暴跌，美国市场走高",
-   "summary": "以色列权力转移后油价暴跌，美国市场走高",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "由于以色列权力转移后油价暴跌，美国市场走高。"
-    }
-   ],
-   "source": "Hartford Courant",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HNmp4TVF6eDc3b2JyNHMyWmFfdXhuUUFSUWR2SHpaQ3AtR0UzdjQ4cDRIWmp0WlNvYzN2TXB2LVdyQkF6MW5UVTFxR0UtSFJwOEdwMm9PSXRRbG51enRlLW5OeWRKdU4ybDl0UlBlU0JKZw?oc=5",
-   "type": null,
-   "time": "2026-12-11T13:41:35Z",
-   "countries": [
-    "Israel",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "saudi-arabia-s-mbs-to-skip-g20-in-miami",
+   "id": "why-saudi-arabia-is-struggling-to-stop-houthi-dr",
    "country": "Saudi Arabia",
    "label": "沙特阿拉伯",
    "lat": 24.7,
@@ -483,24 +159,77 @@
    "flag": "🇸🇦",
    "severity": "info",
    "category": "Middle East",
-   "headline": "沙特阿拉伯王储将缺席迈阿密 G20 峰会",
-   "summary": "沙特阿拉伯王储将缺席迈阿密 G20 峰会",
+   "headline": "为什么沙特阿拉伯正在努力阻止胡塞武装无人机袭击利雅得的天际线",
+   "summary": "为什么沙特阿拉伯正在努力阻止胡塞武装无人机袭击利雅得的天际线",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "沙特阿拉伯王储将缺席迈阿密举行的 G20 峰会。"
+     "text": "为什么沙特阿拉伯正在努力阻止胡塞武装无人机袭击利雅得的天际线。"
     }
    ],
-   "source": "Semafor",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lajUtX3hPcGxUTnU5a3MwUUNJRGJfQzAwVUNSNWljemRrMW01NUtic0RQSTY0RWhnSjd4ZG1qZEF2aFctdE1ranFoaWNyQklXQ3NqaGhhamRYZXZ4NDI5VVlaTVdWeXp1emxRMnN6NjV0OENVYTlpRHhNaWJOZw?oc=5",
+   "source": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTlJ0MWRyMnF5UC1kVU1QaG1TS1k2a1dYVWl1NVJvTWJxTlFoQVF4aVozOXk2eTRQTzdTbTJmSnhxZWF2RUhFUXZITGV6RkVXMGxZSWlJOUFuaGdubzQyNlh3cjdST0pSUGV6SnhMdVdmN1FmeW1iaVFhdDBrcXlIM0N0VFZJbFlxOHlid0ZDZw?oc=5",
    "type": null,
-   "time": "2026-12-11T13:21:00Z",
+   "time": "2026-12-12T09:04:09Z",
    "countries": [
-    "Saudi Arabia"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
-   "id": "uae-amends-tax-procedures-law-to-speed-up-audits",
+   "id": "iran-update-december-11-2026",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "伊朗最新动态，2026 年 12 月 11 日",
+   "summary": "伊朗最新动态，2026 年 12 月 11 日",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "伊朗最新动态，2026 年 12 月 11 日。"
+    }
+   ],
+   "source": "Institute for the Study of War",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzFtRlo4cldvdEFGaFNLSHZIRWhwNTJlY2JfWGstdzBZQ0ZkaXVtaTNNWU1WZHFNSTdiYzVKNFpWMmJ0SWNDSndEcG10MEtIME5rc0dTOC1wSThKQ2oyX25mbENpcGxSOVNkR3NYdmM3UkgySlM3Q01lVExBN2RVa1RqellCdw?oc=5",
+   "type": null,
+   "time": "2026-12-12T00:24:13Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "oil-falls-on-us-house-vote-to-curb-iran-war-neta",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "美国众议院投票遏制伊朗战争、内塔尼亚胡下台，油价下跌",
+   "summary": "美国众议院投票遏制伊朗战争、内塔尼亚胡下台，油价下跌",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "美国众议院投票遏制伊朗战争，内塔尼亚胡下台，油价下跌。"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "type": null,
+   "time": "2026-12-11T22:01:44Z",
+   "countries": [
+    "United States of America",
+    "Iran",
+    "Israel"
+   ]
+  },
+  {
+   "id": "mclaren-s-abu-dhabi-right-of-review-rejected",
    "country": "United Arab Emirates",
    "label": "阿拉伯联合酋长国",
    "lat": 25.2,
@@ -508,20 +237,273 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "阿联酋修改税务程序法以加快审计速度并允许罚款和解",
-   "summary": "阿联酋修改税务程序法以加快审计速度并允许罚款和解",
+   "headline": "迈凯伦阿布扎比审查权被拒绝",
+   "summary": "迈凯伦阿布扎比审查权被拒绝",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "阿联酋修改税务程序法以加快审计速度并允许罚款和解。"
+     "text": "迈凯伦阿布扎比的审查权被拒绝。"
     }
    ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWG92Zm9fMldwaGJaTTI0bFhqR01xQmRXdVJYOC15cWs3YkdNclJqa0xocVBQdjBlTEhWU1oyczJZcll1eVZpM29jUTFYaEF5NDRKQ21SbWJ2N3l0QmhrM0RMVmc5bWppaGc1aXNvVWJaeW0wWHh3RUlSS1A5QmVxTnp5azRYM1lPY0p4TTdNWXFSaXhKcXRWeVVCUTQ1cVlZWXpibFpkMjN0Z0xCUkt6UkxsbEFvWkptSlBXSkxOR0hIWXdfb1hpWUxRSlQtWmxIZUdwZGtn?oc=5",
+   "source": "Motorsport.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalRqTHpWSEJRWThXbkd4anBVbDJ2STFZejNnTlFsY1J0Qkw2b3lueTNFOW1hendqY2xjWURrZ3VmRm5rUjVzNlg1T1gzVzNRS2kzMF9sZ3ZxQi14Qk9wX3liRGRYZE1CZi1UUjhHbFlqdFZEalQ0ZlFFTnZ0Z2diSlotM3d6QjRrVTZaWkptcGN2Zw?oc=5",
    "type": null,
-   "time": "2026-12-11T12:33:20Z",
+   "time": "2026-12-12T09:01:47Z",
    "countries": [
     "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "oil-prices-plunge-to-four-month-lows-as-investor",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "投资者押注伊朗战争升级，油价跌至四个月低点",
+   "summary": "投资者押注伊朗战争升级，油价跌至四个月低点",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "由于投资者押注伊朗战争缓和，油价跌至四个月低点。"
+    }
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUg3anlYN0ltM0Q0SzNuWFl5RnFKLUgwMmRzT1hIcFJlVkVLTVVWRVFyU0QtYzBJbGFkMG5NQ241T2gybVVHU2ZjdkhiUE1LYXJONzJHQi1qQmJCRnU4LVNIQnhZb2dWTzN3MmU0SzVIMWd1Vm55cjV5cGZmZTlTYUU3dHdaaDhmT041ZngwS3RxdUhTVHg0OEpta2xfWlB5X2sxdEhB?oc=5",
+   "type": null,
+   "time": "2026-12-11T15:36:06Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "saudi-led-coalition-says-intercepted-two-houthi-",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "沙特领导的联军称拦截了胡塞武装向利雅得发射的两枚导弹和无人机",
+   "summary": "沙特领导的联军称拦截了胡塞武装向利雅得发射的两枚导弹和无人机",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "沙特领导的联军称拦截了胡塞武装向利雅得发射的两枚导弹和无人机。"
+    }
+   ],
+   "source": "The New Region",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nZGE1OHduUHhhRVFsYmZkQ2MwUHFUZUJZTXMzOVRBNWhnTmc5T2RFcEJadzY0ZHgxMHNBVExuZmk0LVFDNUhVZnQtZw?oc=5",
+   "type": null,
+   "time": "2026-12-12T07:16:48Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "pm-shehbaz-says-maritime-security-linked-to-econ",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "谢巴兹总理表示海上安全与经济安全息息相关",
+   "summary": "谢赫巴兹·谢里夫总理周六强调，海上安全与经济安全息息相关，是巴基斯坦安全、繁荣和经济复原力不可或缺的一部分。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "谢巴兹总理表示，海上安全与经济安全息息相关。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有人员伤亡吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "谢赫巴兹·谢里夫总理周六强调，海上安全与经济安全息息相关，是巴基斯坦安全、繁荣和经济复原力不可或缺的一部分。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2050766/pm-shehbaz-says-maritime-security-linked-to-economic-security",
+   "type": null,
+   "time": "2026-12-12T11:07:37Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "oil-prices-fall-as-new-israeli-government-eases-",
+   "country": "Israel",
+   "label": "以色列",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "以色列新政府缓解伊朗单方面袭击风险，油价下跌",
+   "summary": "以色列新政府缓解伊朗单方面袭击风险，油价下跌",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "随着以色列新政府缓解伊朗单方面袭击的风险，油价下跌。"
+    }
+   ],
+   "source": "Haaretz",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5",
+   "type": null,
+   "time": "2026-12-12T06:55:00Z",
+   "countries": [
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "senate-passes-funding-bill-to-avert-us-governmen",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "参议院通过拨款法案以避免美国政府关门",
+   "summary": "参议院投票支持众议院已通过的支出法案，并将该法案发送给特朗普总统。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "参议院通过拨款法案以避免美国政府关门。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "好吧，还有什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "参议院投票支持众议院已通过的支出法案，并将该法案发送给特朗普总统。"
+    }
+   ],
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
+   "type": null,
+   "time": "2026-12-12T03:54:14Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-warns-un-of-threat-to-global-energy-sec",
+   "country": "Iran",
+   "label": "霍尔木兹海峡",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "巴基斯坦警告联合国，霍尔木兹和红海的不稳定局势对全球能源安全构成威胁",
+   "summary": "巴基斯坦警告联合国，霍尔木兹和红海的不稳定局势对全球能源安全构成威胁",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "巴基斯坦警告联合国红海霍尔木兹地区的不稳定对全球能源安全构成威胁。"
+    }
+   ],
+   "source": "The Diplomatic Insight",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWER6REJZOWNlM25mV25tM0FQNUdOWERfektRaGU1dTBpbk00YnJ2RlpMQ1ZZaklNQTg2dG9qd0JfR2YxQjUzYnhSaTZ4NEp6SGpFMG9qMjBnMmtDLWpGYVA3VXRobk1SWTRVUFlORnBwMkllb0R1ZGhZUzZKSGNTdTZvVTJ0Y3ctUi1hc1d3ZVpGY1RRNHpraUxLUFhoVThRQ1RfRTJqRTNCUQ?oc=5",
+   "type": null,
+   "time": "2026-12-12T06:45:39Z",
+   "countries": [
+    "Iran",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "militants-attack-barrick-s-reko-diq-project-in-p",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "武装分子袭击巴里克在巴基斯坦的 Reko Diq 项目并劫持人质",
+   "summary": "武装分子袭击巴里克在巴基斯坦的 Reko Diq 项目并劫持人质",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "武装分子袭击了巴里克在巴基斯坦的 Reko Diq 项目，并劫持了人质。"
+    }
+   ],
+   "source": "The Daily News | Texas' Oldest Newspaper",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPelJrWms2dmpIQ0x0cVJ1WkltS2tLcm5yTlEyc0M1UmlsamNxT0FpZkVnTERpN0E1WU0xd2VoOFBoSTllNTRoMWlmWE1OWnRJemE0VWsyMlZSNkxuV0x4elA0Y0lQa3Y0ZnRET085YWVja1JFNUdSUmQtVGNzQ09ZTVpORnBNQXR1WEs3VVl6ZUZVNzkwT1Z5eWJ6ZDd0Z2dic2dXU28wbDlNUU5BLXI3V1JoaHI5dy1DTGdsVlpLMGlTYUxEQ1FPVTFOalhMTHlqUGp0OVZjRVF6RXlpVHU3VDNJVHRZOG4weTloUmV1b3FQR0p4N2c?oc=5",
+   "type": null,
+   "time": "2026-12-12T06:33:35Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "pregnant-woman-and-husband-among-five-killed-in-",
+   "country": "Israel",
+   "label": "以色列",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "以色列对加沙的袭击造成五人死亡，其中包括孕妇和丈夫",
+   "summary": "艾森科特上台第二天，以色列继续对飞地发动袭击。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "以色列对加沙的袭击造成五人死亡，其中包括孕妇和丈夫。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "艾森科特上台第二天，以色列继续对飞地发动袭击。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-12T10:02:37Z",
+   "countries": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "death-toll-from-strike-on-houthi-run-prison-clim",
+   "country": "Yemen",
+   "label": "也门",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "胡塞武装监狱袭击造成的死亡人数攀升至 41 人，还有更多中东新闻",
+   "summary": "胡塞武装监狱袭击造成的死亡人数攀升至 41 人，还有更多中东新闻",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "胡塞武装管理的监狱遭到袭击，死亡人数攀升至 41 人，还有更多中东新闻。"
+    }
+   ],
+   "source": "WTOP News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFNuc2xoN3V1OXh2R3REMzU2Y1ZRVUl6MmtQSnRlTXpqeDM3X2poZHdOLVZWc0h2TVlXM19fNDdpOWxESEljYTF1Q2wxYWtYWk5oV1UwZTNkaUVYWjNidnlsVmhWR1FwUExGbG9TRnBfN3ZMbWVfVFkzTW5HcmFvZEVaYk94Rm0xVF9rUGJUWExjVE96RnhmdlhQNlBneVJhdXhsQUZTTGdzM3dmaXE0Qm5iTQ?oc=5",
+   "type": null,
+   "time": "2026-12-12T09:56:50Z",
+   "countries": [
+    "Yemen"
    ]
   }
  ]

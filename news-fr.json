@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:29:55.836420Z",
+ "updated": "2026-12-12T11:32:21.816613Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
@@ -10,10 +10,10 @@
    "lat": 49.0,
    "lon": 31.4,
    "flag": "🇺🇦",
-   "severity": "critical",
+   "severity": "high",
    "category": "World",
    "headline": "Le président russe Poutine accepte un cessez-le-feu en Ukraine",
-   "summary": "Le président russe Vladimir Poutine a accepté un cessez-le-feu pour les fêtes plus tard ce mois-ci, Moscou et Kiev pesant quelques jours supplémentaires autour des vacances de Noël, a déclaré vendredi le président américain Donald Trump à la suite de ce qu'il a qualifié d'appel « très productif » avec son",
+   "summary": "Le président américain Donald Trump a déclaré que la Russie avait accepté deux cessez-le-feu pendant les vacances. L'Ukraine a soutenu les propositions.",
    "lines": [
     {
      "role": "OPERATOR",
@@ -21,17 +21,17 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Des victimes ?"
+     "text": "Quelle est la situation maintenant ?"
     },
     {
      "role": "ANALYST",
-     "text": "Le président russe Vladimir Poutine a accepté un cessez-le-feu pour les fêtes plus tard ce mois-ci, Moscou et Kiev pesant quelques jours supplémentaires autour des vacances de Noël, a déclaré vendredi le président américain Donald Trump à la suite de ce qu'il a qualifié d'appel « très productif » avec son"
+     "text": "Le président américain Donald Trump a déclaré que la Russie avait accepté deux cessez-le-feu pendant les vacances. L'Ukraine a soutenu les propositions."
     }
    ],
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
    "type": null,
-   "time": "2026-12-11T17:23:20Z",
+   "time": "2026-12-12T05:39:11Z",
    "countries": [
     "Ukraine",
     "Russia",
@@ -39,105 +39,47 @@
    ]
   },
   {
-   "id": "guggenheim-abu-dhabi-opens-casting-a-light-on-gl",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Le Guggenheim Abu Dhabi ouvre ses portes et met en lumière le pop art mondial",
-   "summary": "Le Guggenheim Abu Dhabi ouvre ses portes et met en lumière le pop art mondial",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Guggenheim Abu Dhabi ouvre ses portes, mettant en lumière le pop art mondial."
-    }
-   ],
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92ZnRKRlpTeTQ5TEhDRC02XzBvVV9pZml2V1RDR1ZOTlhTcmgwSThPSlY1aWhvNUdtV0NzUDU3UnR5WUdSSUdhekZyU3ZzSlRQNGVXYUN6V2prN0ZxRElwSVBlejI3WG5qLS1yaW5uclAwRG14M2hjVDBTdw?oc=5",
-   "type": null,
-   "time": "2026-12-11T18:26:52Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "car-bomb-kills-three-senior-military-officers-in",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Une voiture piégée tue trois officiers supérieurs à Kyiv",
-   "summary": "Quatre personnes ont été tuées dans cette attaque apparemment ciblée à Kiev, rapporte le correspondant ukrainien Dan Johnson.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Une voiture piégée tue trois officiers supérieurs de l'armée à Kyiv."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qui est derrière tout ça ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Quatre personnes ont été tuées dans cette attaque apparemment ciblée à Kiev, rapporte le correspondant ukrainien Dan Johnson."
-    }
-   ],
-   "source": "Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmp0TGdBWTdOUzNXTGZoOTRxWlMyV2NMRWk4c3JLVUlVRk13d1M3UXVVUjZEUTlmY2hqYXFiMEpNVzhBNlhXTmtIRUxNZFJHUGdhdDdFWVU2S1ptOTVydEozNG04ay0yOWxYb2tTdl9RQzJ4REl2UnlpRU84Q3AtZWljRkE?oc=5",
-   "type": null,
-   "time": "2026-12-11T14:05:10Z",
-   "countries": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "pakistan-warns-u-s-of-threat-from-25-militant-gr",
-   "country": "Afghanistan",
-   "label": "AFGHANISTAN",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
+   "id": "exclusive-trump-to-hold-up-saudi-nuclear-deal-ov",
+   "country": "Israel",
+   "label": "ISRAËL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
    "severity": "high",
-   "category": "World",
-   "headline": "Le Pakistan met en garde les États-Unis contre la menace que représentent 25 groupes militants opérant depuis l'Afghanistan",
-   "summary": "Le Pakistan met en garde les États-Unis contre la menace que représentent 25 groupes militants opérant depuis l'Afghanistan",
+   "category": "Business",
+   "headline": "Exclusif | Trump va retarder l’accord sur le nucléaire saoudien en raison de la normalisation d’Israël",
+   "summary": "Exclusif | Trump va retarder l’accord sur le nucléaire saoudien en raison de la normalisation d’Israël",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le Pakistan met en garde les États-Unis contre la menace que représentent 25 groupes militants opérant depuis l'Afghanistan."
+     "text": "Exclusif | Trump va retarder l’accord sur le nucléaire saoudien en raison de la normalisation d’Israël."
     }
    ],
-   "source": "Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVhnSFcwUEtSdFIxRzdCV3JIMnlHZTBScVVwOTMtcEVkT0Z6anVhNEd2YmhsY3B3bDBaSW5ISmNnZ3RyZm9jVnhXVE8zLUdIVmlsWi1yb3VVNm1YU3RUdVBudUlMX3dfRjg3Wl9RcUN0NjdsOVEwUWZXVDhkWDRxbmVncHJQUGV3SFdiZTN4YjBvWWNFLTJCSWNyQWVFV3NwbUM5MGszS0ZuNnV4YXJRaDZyQzJEbXJYcE41WGN6cVBaZ1ZkZ3RGZUV1VzU1Zw?oc=5",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3BVVVBHWjhUTVB6aFg4aVZaZ05wOHNsQ29DQWJKTUEyTVpmczVMdEpqSll0T2VObUNuZ0pvMjZPMVlTTktyWklHV0w2Sl9TNVFJRVRGWEo0emFfZkR5Sy01VmlGNXk3UG9WQ25RbWtJZVZvT3NqN2s5Qk02XzBhYlI1UXRwTjF2LWNxX0MzU0RGc0V1REVXNTVEeXZzRW9XTUhPdy1sVDZhdw?oc=5",
    "type": null,
-   "time": "2026-12-11T20:40:20Z",
+   "time": "2026-12-11T20:49:00Z",
    "countries": [
-    "Afghanistan",
-    "Pakistan",
-    "United States of America"
+    "Israel",
+    "United States of America",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "pak-afghan-border-crossings-to-remain-closed-unt",
-   "country": "Afghanistan",
-   "label": "AFGHANISTAN",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
+   "id": "imf-approves-1-2bn-disbursement-for-pakistan-urg",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "markets",
    "category": "Tech",
-   "headline": "Les postes frontaliers pak-afghans resteront fermés jusqu'à ce que la sécurité s'améliore, a déclaré le ministre au Sénat",
-   "summary": "ISLAMABAD : le ministre des Affaires parlementaires, Tariq Fazal Chaudhry, a exclu vendredi la réouverture des postes frontières entre le Pakistan et l'Afghanistan à moins d'une amélioration de la situation sécuritaire, mais a reconnu que les fermetures avaient gravement affecté les relations bilatérales.",
+   "headline": "Le FMI approuve un décaissement de 1,2 milliard de dollars pour le Pakistan et appelle à un élan de réforme dans un contexte de risques économiques élevés",
+   "summary": "Le Fonds monétaire international (FMI) a annoncé samedi avoir approuvé le décaissement d'environ 1,2 milliard de dollars au Pakistan après avoir achevé l'examen de deux programmes de prêt, tout en avertissant que les risques pour les perspectives économiques du pays restaient élevés.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Les postes frontaliers pak-afghans resteront fermés jusqu'à ce que la sécurité s'améliore, a déclaré le ministre au Sénat."
+     "text": "Le FMI approuve un décaissement de 1,2 milliard de dollars pour le Pakistan et appelle à un élan de réforme dans un contexte de risques économiques élevés."
     },
     {
      "role": "COMMANDER",
@@ -145,124 +87,46 @@
     },
     {
      "role": "ANALYST",
-     "text": "ISLAMABAD : le ministre des Affaires parlementaires, Tariq Fazal Chaudhry, a exclu vendredi la réouverture des postes frontières entre le Pakistan et l'Afghanistan à moins d'une amélioration de la situation sécuritaire, mais a reconnu que les fermetures avaient gravement affecté les relations bilatérales."
+     "text": "Le Fonds monétaire international (FMI) a annoncé samedi avoir approuvé le décaissement d'environ 1,2 milliard de dollars au Pakistan après avoir achevé l'examen de deux programmes de prêt, tout en avertissant que les risques pour les perspectives économiques du pays restaient élevés."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
+   "url": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
    "type": null,
-   "time": "2026-12-11T12:58:37Z",
+   "time": "2026-12-12T03:45:27Z",
    "countries": [
-    "Afghanistan",
     "Pakistan"
    ]
   },
   {
-   "id": "oil-falls-after-us-house-vote-to-curb-iran-war-n",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
+   "id": "pakistan-warns-us-of-threat-from-25-militant-gro",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "high",
    "category": "World",
-   "headline": "Le pétrole chute après le vote de la Chambre des représentants des États-Unis pour freiner la guerre en Iran et l'éviction de Netanyahu",
-   "summary": "Le pétrole chute après le vote de la Chambre des représentants des États-Unis pour freiner la guerre en Iran et l'éviction de Netanyahu",
+   "headline": "Le Pakistan met en garde les États-Unis contre la menace que représentent 25 groupes militants opérant depuis l'Afghanistan - ABC News",
+   "summary": "Le Pakistan met en garde les États-Unis contre la menace que représentent 25 groupes militants opérant depuis l'Afghanistan - ABC News",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le pétrole chute après le vote de la Chambre des représentants des États-Unis pour freiner la guerre en Iran et l'éviction de Netanyahu."
+     "text": "Le Pakistan met en garde les États-Unis contre la menace de 25 groupes militants opérant depuis l'Afghanistan - ABC News."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUU5QVpVaUxiTXptLTFneFlHY2Z4Q2d0dkplZzgzem9MY2I1RWhqeFpYa2pwT2dYR2VTWHNBWWRJYVVXNWRreE0ydWY3RlBqT1dnX0VkX0dnb0ZiN0pES0FJdTY3OUhTcEtsZXNCT3EyTXBwcVpvbjNlSUJ0b2tNalNzS2wtR0lsNzgwb2N1Z2RnRjhubk5LbWhMY2NBWUZoZnNpTmxyTm00TlXSAbABQVVfeXFMTWRkdDVKWXFKN2R4T2J0Z3JIOUhlZHJOOEdZRWtPd3JXY1RsTW9sTnZvQVB2YVp1Y2stY1lfXzZpMm41aDRyYWZHc0RLemIyck5ud2ZGdzNhQTVDMUI2QnZlUVNwMkY4MUxVSlNEQU5zRVNldUJtRkFodmZjbVlXeEZoNkZscndzNndmRi1kaUtqN2RNRGN1a3FDRllUeDViR1NacFNQT0F5S0RoazUyWEY?oc=5",
    "type": null,
-   "time": "2026-12-11T17:28:47Z",
+   "time": "2026-12-11T19:16:37Z",
    "countries": [
-    "United States of America",
-    "Iran",
-    "Israel"
+    "Afghanistan",
+    "Pakistan",
+    "United States of America"
    ]
   },
   {
-   "id": "gop-rep-tells-reporter-to-drop-dead-over-iran-wa",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Un représentant du Parti républicain dit au journaliste de « tomber mort » face aux questions sur la guerre en Iran",
-   "summary": "Un représentant du Parti républicain dit au journaliste de « tomber mort » face aux questions sur la guerre en Iran",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le représentant du GOP dit au journaliste de « tomber mort » sur les questions de guerre en Iran."
-    }
-   ],
-   "source": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVkgyWW9VS3doS1ZOS3BzRVRoRUxQOGpENnRPNzIta3EwaExsVV9CeTJiTDNmaTNWaUhWbzc1UlJOa2JYc1NRcDRKYU9EMmJJM2dwUVY4eFpZLUhNR3p1M1pIVnN6V3NqaW5MWDN0WEx6THZjT3lTSkp0eWtOam4tRmcwLW9id9IBiwFBVV95cUxNVzBRWmVtQ0ltOFFNdGNWLUhSTzZvd1BHcmRSQ3ZyZzRBVngzSDExYnR3bF9TelRSM200OThJUVVZaWFoeFg2RHVDcW9tbzU3OWc5d0lwZE9CR2VBTlRVOEdIbnFUZHFGWWZOSDRMYl9mS1ZoWFo3SG53RHUzWTFsMVNYYkZWRlh4UTRv?oc=5",
-   "type": null,
-   "time": "2026-12-11T20:15:00Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-houthis-issue-fresh-attack-threats-in-hormu",
-   "country": "Iran",
-   "label": "DÉTROIT D'HORMUZ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "L’Iran et les Houthis lancent de nouvelles menaces d’attaque à Ormuz et en Arabie Saoudite",
-   "summary": "L’Iran et les Houthis lancent de nouvelles menaces d’attaque à Ormuz et en Arabie Saoudite",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L’Iran et les Houthis lancent de nouvelles menaces d’attaque à Ormuz et en Arabie Saoudite."
-    }
-   ],
-   "source": "www.rivieramm.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWW9ObzdwYmoyaDB0NjAta1pHZzM4NVZJOTJvNDRfUVJCX1FiM2JMOVQzX0k4TENadUNPQzgxNmpZcW5JTUJLQXFJM05kWWkwZXV3M0p3S3RZZnVnMGo1YXdxdGdDWGN3RXk0UWdTbEI2ZlBtWXFGNVgyemF3NGhsbW1NX0pKWXpwUlBtQVE4UGZiN2FOZG5GSHNzaGd2a09aUVJ2bDFxWW8wWGU3TFlNdHREdm1PUQ?oc=5",
-   "type": null,
-   "time": "2026-12-11T15:03:47Z",
-   "countries": [
-    "Iran",
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "oil-prices-drop-to-lowest-level-since-august-ami",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Les prix du pétrole chutent à leur plus bas niveau depuis août dans l’espoir d’une désescalade de la guerre en Iran",
-   "summary": "Les prix du pétrole chutent à leur plus bas niveau depuis août dans l’espoir d’une désescalade de la guerre en Iran",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les prix du pétrole chutent à leur plus bas niveau depuis août dans l’espoir d’une désescalade de la guerre en Iran."
-    }
-   ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
-   "type": null,
-   "time": "2026-12-11T17:42:00Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "inside-the-new-guggenheim-abu-dhabi-what-to-see-",
+   "id": "guggenheim-abu-dhabi-opens-its-doors-after-a-nea",
    "country": "United Arab Emirates",
    "label": "ÉMIRATS ARABES UNIS",
    "lat": 25.2,
@@ -270,212 +134,24 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "À l’intérieur du nouveau Guggenheim Abu Dhabi : que voir au dernier musée de Frank Gehry",
-   "summary": "À l’intérieur du nouveau Guggenheim Abu Dhabi : que voir au dernier musée de Frank Gehry",
+   "headline": "Le Guggenheim Abu Dhabi ouvre ses portes après près de deux décennies d'attente",
+   "summary": "Le Guggenheim Abu Dhabi ouvre ses portes après près de deux décennies d'attente",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "À l’intérieur du nouveau Guggenheim Abu Dhabi : que voir au dernier musée de Frank Gehry."
+     "text": "Le Guggenheim Abu Dhabi ouvre ses portes après près de deux décennies d'attente."
     }
    ],
-   "source": "AFAR",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdndWTHB2TENxX2hnRGpYTjBqbGVlV2pBMW94RmMtRS1XcjZkdUExLVRlcWhHeS1rVWhYLXNiRHNuMUU3QjIyNHNLUkJRUm8wNDFHb0J3dDlBVWdCV3JVWlg5akZ1U3djWENOT190VThUYWMzdXNic1FjbEhhaE1JaXl2MkxDTWMydWc?oc=5",
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTV5OW5pLWs5R21MWUZfTFg4aXpOTmd0ZVF1TXItSzBlenUwTzdIUFcxSzFTbEpHdUhsSzY1ZlFDQWNyblRmMjk3dno1TXNoeEdCZ2x6MHdOVXFGeXY1aUI2d3hXVkNyMzZndU5CYTVnLVdBekNrMjh0Y3dxeVhTNEgyTlVXMlBzMUdGZk9MYVJfaXFmNjFWTGdYbTVGdU5MSXVr?oc=5",
    "type": null,
-   "time": "2026-12-11T16:28:02Z",
+   "time": "2026-12-12T00:37:29Z",
    "countries": [
     "United Arab Emirates"
    ]
   },
   {
-   "id": "at-inaugural-political-dialogue-pakistan-uk-agre",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Lors du dialogue politique inaugural, le Pakistan et le Royaume-Uni conviennent de renforcer la coopération antiterroriste : FO",
-   "summary": "Le Pakistan et le Royaume-Uni ont convenu de renforcer davantage leur coopération bilatérale en matière de lutte contre le terrorisme alors que les deux pays ont tenu la veille le premier cycle du « dialogue politique bilatéral », a déclaré le ministère des Affaires étrangères (FO).",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Lors du dialogue politique inaugural, le Pakistan et le Royaume-Uni conviennent de renforcer la coopération antiterroriste : FO."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le Pakistan et le Royaume-Uni ont convenu de renforcer davantage leur coopération bilatérale en matière de lutte contre le terrorisme alors que les deux pays ont tenu la veille le premier cycle du « dialogue politique bilatéral », a déclaré le ministère des Affaires étrangères (FO)."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2050549/at-inaugural-political-dialogue-pakistan-uk-agree-to-strengthen-counter-terrorism-cooperation-fo",
-   "type": null,
-   "time": "2026-12-11T10:53:13Z",
-   "countries": [
-    "Pakistan",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "zelensky-condemns-insane-russian-strike-on-bus-a",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Zelensky condamne la frappe russe \"insensée\" contre un bus alors que les attaques font 29 morts en Ukraine",
-   "summary": "Au moins 25 personnes sont tuées dans des frappes contre des bus dans une ville, après la mort de trois hauts responsables militaires ukrainiens dans l'explosion d'une voiture à Kiev",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Zelensky condamne la frappe « insensée » russe contre un bus alors que les attaques font 29 morts en Ukraine."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qui est derrière tout ça ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Au moins 25 personnes sont tuées dans des frappes contre des bus dans une ville, après la mort de trois hauts responsables militaires ukrainiens dans l'explosion d'une voiture à Kiev"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-11T21:09:39Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "us-dems-make-last-minute-push-to-stop-iran-war-f",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Les Démocrates américains font des efforts de dernière minute pour arrêter le financement de la guerre en Iran dans l’impasse sur la fermeture",
-   "summary": "Avec la fermeture imminente du gouvernement, le Congrès semble prêt à adopter un projet de loi de financement provisoire sans les contraintes liées à la guerre en Iran.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les Démocrates américains font des efforts de dernière minute pour arrêter le financement de la guerre en Iran dans l’impasse sur la fermeture."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Avec la fermeture imminente du gouvernement, le Congrès semble prêt à adopter un projet de loi de financement provisoire sans les contraintes liées à la guerre en Iran."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-11T19:44:03Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "pakistan-reserves-the-right-to-self-defence-agai",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Le Pakistan se réserve le droit de se défendre contre le terrorisme transfrontalier en provenance d'Afghanistan, a déclaré l'envoyé au Conseil de sécurité de l'ONU.",
-   "summary": "NATIONS UNIES : Le Pakistan a averti qu'il se réservait le droit d'agir en légitime défense contre le terrorisme transfrontalier en provenance d'Afghanistan, accusant les talibans de permettre aux groupes terroristes d'opérer depuis le sol afghan et de déstabiliser la région.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan se réserve le droit de se défendre contre le terrorisme transfrontalier en provenance d'Afghanistan, a déclaré l'envoyé au Conseil de sécurité de l'ONU."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "NATIONS UNIES : Le Pakistan a averti qu'il se réservait le droit d'agir en légitime défense contre le terrorisme transfrontalier en provenance d'Afghanistan, accusant les talibans de permettre aux groupes terroristes d'opérer depuis le sol afghan et de déstabiliser la région."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2050525/pakistan-reserves-the-right-to-self-defence-against-cross-border-terrorism-from-afghanistan-envoy-tells-unsc",
-   "type": null,
-   "time": "2026-12-11T05:25:03Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "pakistan-us-hold-bilateral-talks-after-decade-fo",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Le Pakistan et les États-Unis tiennent des négociations bilatérales après une décennie, se concentrant sur le commerce et la sécurité",
-   "summary": "Le Pakistan et les États-Unis tiennent des négociations bilatérales après une décennie, se concentrant sur le commerce et la sécurité",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan et les États-Unis tiennent des pourparlers bilatéraux après une décennie, axés sur le commerce et la sécurité."
-    }
-   ],
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR29nX3lETEhmUUw3V2JTVEZrS2pQUTdJU3NDamFvNHVxeUlfaFNKOWZaRzBLNlFRMzkyRy1Ub2QzSFhpNENDdEptcUZkTUhMenpaY00xXzNWcFlKNVZqaVYtcExYaGloUkpKVWUtWEo3d2hzbUhVcE4wQlJNY3lYeG5Sb3ZLaVJ0YTMxdEMxM3B2VkxLdlVuVnF5RkkxTHpndW90SjRrNHVGVndsQTB6Z05oLXNDWnVyVG9ldXVJczR1WXI4a3hPcnRJZV8tU2N1bk44RNIB1AFBVV95cUxPR29nX3lETEhmUUw3V2JTVEZrS2pQUTdJU3NDamFvNHVxeUlfaFNKOWZaRzBLNlFRMzkyRy1Ub2QzSFhpNENDdEptcUZkTUhMenpaY00xXzNWcFlKNVZqaVYtcExYaGloUkpKVWUtWEo3d2hzbUhVcE4wQlJNY3lYeG5Sb3ZLaVJ0YTMxdEMxM3B2VkxLdlVuVnF5RkkxTHpndW90SjRrNHVGVndsQTB6Z05oLXNDWnVyVG9ldXVJczR1WXI4a3hPcnRJZV8tU2N1bk44RA?oc=5",
-   "type": null,
-   "time": "2026-12-11T13:58:11Z",
-   "countries": [
-    "Pakistan",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "us-markets-point-higher-as-oil-prices-tumble-aft",
-   "country": "Israel",
-   "label": "ISRAËL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Les marchés américains pointent vers le haut alors que les prix du pétrole chutent après le changement de pouvoir en Israël",
-   "summary": "Les marchés américains pointent vers le haut alors que les prix du pétrole chutent après le changement de pouvoir en Israël",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les marchés américains pointent vers le haut alors que les prix du pétrole chutent après le changement de pouvoir en Israël."
-    }
-   ],
-   "source": "Hartford Courant",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HNmp4TVF6eDc3b2JyNHMyWmFfdXhuUUFSUWR2SHpaQ3AtR0UzdjQ4cDRIWmp0WlNvYzN2TXB2LVdyQkF6MW5UVTFxR0UtSFJwOEdwMm9PSXRRbG51enRlLW5OeWRKdU4ybDl0UlBlU0JKZw?oc=5",
-   "type": null,
-   "time": "2026-12-11T13:41:35Z",
-   "countries": [
-    "Israel",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "saudi-arabia-s-mbs-to-skip-g20-in-miami",
+   "id": "why-saudi-arabia-is-struggling-to-stop-houthi-dr",
    "country": "Saudi Arabia",
    "label": "ARABIE SAOUDITE",
    "lat": 24.7,
@@ -483,24 +159,77 @@
    "flag": "🇸🇦",
    "severity": "info",
    "category": "Middle East",
-   "headline": "MBS d’Arabie Saoudite va sauter le G20 à Miami",
-   "summary": "MBS d’Arabie Saoudite va sauter le G20 à Miami",
+   "headline": "Pourquoi l'Arabie Saoudite a du mal à empêcher les drones Houthis de frapper l'horizon de Riyad",
+   "summary": "Pourquoi l'Arabie Saoudite a du mal à empêcher les drones Houthis de frapper l'horizon de Riyad",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "MBS d’Arabie Saoudite va sauter le G20 à Miami."
+     "text": "Pourquoi l'Arabie Saoudite a du mal à empêcher les drones Houthis de frapper l'horizon de Riyad."
     }
    ],
-   "source": "Semafor",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lajUtX3hPcGxUTnU5a3MwUUNJRGJfQzAwVUNSNWljemRrMW01NUtic0RQSTY0RWhnSjd4ZG1qZEF2aFctdE1ranFoaWNyQklXQ3NqaGhhamRYZXZ4NDI5VVlaTVdWeXp1emxRMnN6NjV0OENVYTlpRHhNaWJOZw?oc=5",
+   "source": "CBC",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTlJ0MWRyMnF5UC1kVU1QaG1TS1k2a1dYVWl1NVJvTWJxTlFoQVF4aVozOXk2eTRQTzdTbTJmSnhxZWF2RUhFUXZITGV6RkVXMGxZSWlJOUFuaGdubzQyNlh3cjdST0pSUGV6SnhMdVdmN1FmeW1iaVFhdDBrcXlIM0N0VFZJbFlxOHlid0ZDZw?oc=5",
    "type": null,
-   "time": "2026-12-11T13:21:00Z",
+   "time": "2026-12-12T09:04:09Z",
    "countries": [
-    "Saudi Arabia"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
-   "id": "uae-amends-tax-procedures-law-to-speed-up-audits",
+   "id": "iran-update-december-11-2026",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "Mise à jour sur l'Iran, 11 décembre 2026",
+   "summary": "Mise à jour sur l'Iran, 11 décembre 2026",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Mise à jour sur l’Iran, 11 décembre 2026."
+    }
+   ],
+   "source": "Institute for the Study of War",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzFtRlo4cldvdEFGaFNLSHZIRWhwNTJlY2JfWGstdzBZQ0ZkaXVtaTNNWU1WZHFNSTdiYzVKNFpWMmJ0SWNDSndEcG10MEtIME5rc0dTOC1wSThKQ2oyX25mbENpcGxSOVNkR3NYdmM3UkgySlM3Q01lVExBN2RVa1RqellCdw?oc=5",
+   "type": null,
+   "time": "2026-12-12T00:24:13Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "oil-falls-on-us-house-vote-to-curb-iran-war-neta",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Le pétrole chute suite au vote de la Chambre des représentants pour freiner la guerre en Iran et au départ de Netanyahu",
+   "summary": "Le pétrole chute suite au vote de la Chambre des représentants pour freiner la guerre en Iran et au départ de Netanyahu",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le pétrole chute suite au vote de la Chambre des représentants des États-Unis visant à freiner la guerre en Iran et au départ de Netanyahu."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "type": null,
+   "time": "2026-12-11T22:01:44Z",
+   "countries": [
+    "United States of America",
+    "Iran",
+    "Israel"
+   ]
+  },
+  {
+   "id": "mclaren-s-abu-dhabi-right-of-review-rejected",
    "country": "United Arab Emirates",
    "label": "ÉMIRATS ARABES UNIS",
    "lat": 25.2,
@@ -508,20 +237,273 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "Les Émirats arabes unis modifient la loi sur les procédures fiscales pour accélérer les audits et permettre le règlement des pénalités",
-   "summary": "Les Émirats arabes unis modifient la loi sur les procédures fiscales pour accélérer les audits et permettre le règlement des pénalités",
+   "headline": "Le droit de révision de McLaren à Abu Dhabi rejeté",
+   "summary": "Le droit de révision de McLaren à Abu Dhabi rejeté",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Les Émirats arabes unis modifient la loi sur les procédures fiscales pour accélérer les audits et autoriser le règlement des pénalités."
+     "text": "Le droit de révision de McLaren à Abu Dhabi a été rejeté."
     }
    ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWG92Zm9fMldwaGJaTTI0bFhqR01xQmRXdVJYOC15cWs3YkdNclJqa0xocVBQdjBlTEhWU1oyczJZcll1eVZpM29jUTFYaEF5NDRKQ21SbWJ2N3l0QmhrM0RMVmc5bWppaGc1aXNvVWJaeW0wWHh3RUlSS1A5QmVxTnp5azRYM1lPY0p4TTdNWXFSaXhKcXRWeVVCUTQ1cVlZWXpibFpkMjN0Z0xCUkt6UkxsbEFvWkptSlBXSkxOR0hIWXdfb1hpWUxRSlQtWmxIZUdwZGtn?oc=5",
+   "source": "Motorsport.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalRqTHpWSEJRWThXbkd4anBVbDJ2STFZejNnTlFsY1J0Qkw2b3lueTNFOW1hendqY2xjWURrZ3VmRm5rUjVzNlg1T1gzVzNRS2kzMF9sZ3ZxQi14Qk9wX3liRGRYZE1CZi1UUjhHbFlqdFZEalQ0ZlFFTnZ0Z2diSlotM3d6QjRrVTZaWkptcGN2Zw?oc=5",
    "type": null,
-   "time": "2026-12-11T12:33:20Z",
+   "time": "2026-12-12T09:01:47Z",
    "countries": [
     "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "oil-prices-plunge-to-four-month-lows-as-investor",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Les prix du pétrole chutent à leur plus bas niveau depuis quatre mois alors que les investisseurs parient sur une désescalade de la guerre en Iran",
+   "summary": "Les prix du pétrole chutent à leur plus bas niveau depuis quatre mois alors que les investisseurs parient sur une désescalade de la guerre en Iran",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les prix du pétrole chutent à leur plus bas niveau depuis quatre mois alors que les investisseurs parient sur une désescalade de la guerre en Iran."
+    }
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUg3anlYN0ltM0Q0SzNuWFl5RnFKLUgwMmRzT1hIcFJlVkVLTVVWRVFyU0QtYzBJbGFkMG5NQ241T2gybVVHU2ZjdkhiUE1LYXJONzJHQi1qQmJCRnU4LVNIQnhZb2dWTzN3MmU0SzVIMWd1Vm55cjV5cGZmZTlTYUU3dHdaaDhmT041ZngwS3RxdUhTVHg0OEpta2xfWlB5X2sxdEhB?oc=5",
+   "type": null,
+   "time": "2026-12-11T15:36:06Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "saudi-led-coalition-says-intercepted-two-houthi-",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "La coalition dirigée par l'Arabie saoudite affirme avoir intercepté deux missiles Houthis et des drones tirés sur Riyad",
+   "summary": "La coalition dirigée par l'Arabie saoudite affirme avoir intercepté deux missiles Houthis et des drones tirés sur Riyad",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La coalition dirigée par l'Arabie saoudite affirme avoir intercepté deux missiles Houthis et des drones tirés sur Riyad."
+    }
+   ],
+   "source": "The New Region",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nZGE1OHduUHhhRVFsYmZkQ2MwUHFUZUJZTXMzOVRBNWhnTmc5T2RFcEJadzY0ZHgxMHNBVExuZmk0LVFDNUhVZnQtZw?oc=5",
+   "type": null,
+   "time": "2026-12-12T07:16:48Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "pm-shehbaz-says-maritime-security-linked-to-econ",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Le Premier ministre Shehbaz affirme que la sécurité maritime est liée à la sécurité économique",
+   "summary": "Le Premier ministre Shehbaz Sharif a souligné samedi que la sécurité maritime était liée à la sécurité économique et faisait partie intégrante d'un Pakistan sûr, prospère et économiquement résilient.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Premier ministre Shehbaz affirme que la sécurité maritime est liée à la sécurité économique."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Des victimes ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le Premier ministre Shehbaz Sharif a souligné samedi que la sécurité maritime était liée à la sécurité économique et faisait partie intégrante d'un Pakistan sûr, prospère et économiquement résilient."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2050766/pm-shehbaz-says-maritime-security-linked-to-economic-security",
+   "type": null,
+   "time": "2026-12-12T11:07:37Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "oil-prices-fall-as-new-israeli-government-eases-",
+   "country": "Israel",
+   "label": "ISRAËL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Les prix du pétrole chutent alors que le nouveau gouvernement israélien atténue le risque d’attaque unilatérale de l’Iran",
+   "summary": "Les prix du pétrole chutent alors que le nouveau gouvernement israélien atténue le risque d’attaque unilatérale de l’Iran",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les prix du pétrole chutent alors que le nouveau gouvernement israélien atténue le risque d’attaque unilatérale de l’Iran."
+    }
+   ],
+   "source": "Haaretz",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5",
+   "type": null,
+   "time": "2026-12-12T06:55:00Z",
+   "countries": [
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "senate-passes-funding-bill-to-avert-us-governmen",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "Le Sénat adopte un projet de loi de financement pour éviter la fermeture du gouvernement américain",
+   "summary": "Le Sénat a voté en faveur d’une loi de dépenses déjà adoptée par la Chambre, envoyant le projet de loi au président Trump.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Sénat adopte un projet de loi de financement pour éviter la fermeture du gouvernement américain."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "D'accord, quoi d'autre ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le Sénat a voté en faveur d’une loi de dépenses déjà adoptée par la Chambre, envoyant le projet de loi au président Trump."
+    }
+   ],
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
+   "type": null,
+   "time": "2026-12-12T03:54:14Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-warns-un-of-threat-to-global-energy-sec",
+   "country": "Iran",
+   "label": "DÉTROIT D'HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "Le Pakistan met en garde l'ONU contre la menace que représente l'instabilité à Ormuz et en mer Rouge pour la sécurité énergétique mondiale",
+   "summary": "Le Pakistan met en garde l'ONU contre la menace que représente l'instabilité à Ormuz et en mer Rouge pour la sécurité énergétique mondiale",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Pakistan met en garde l'ONU contre la menace que représente l'instabilité à Ormuz, en mer Rouge, pour la sécurité énergétique mondiale."
+    }
+   ],
+   "source": "The Diplomatic Insight",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWER6REJZOWNlM25mV25tM0FQNUdOWERfektRaGU1dTBpbk00YnJ2RlpMQ1ZZaklNQTg2dG9qd0JfR2YxQjUzYnhSaTZ4NEp6SGpFMG9qMjBnMmtDLWpGYVA3VXRobk1SWTRVUFlORnBwMkllb0R1ZGhZUzZKSGNTdTZvVTJ0Y3ctUi1hc1d3ZVpGY1RRNHpraUxLUFhoVThRQ1RfRTJqRTNCUQ?oc=5",
+   "type": null,
+   "time": "2026-12-12T06:45:39Z",
+   "countries": [
+    "Iran",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "militants-attack-barrick-s-reko-diq-project-in-p",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Des militants attaquent le projet Reko Diq de Barrick au Pakistan et prennent des otages",
+   "summary": "Des militants attaquent le projet Reko Diq de Barrick au Pakistan et prennent des otages",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Des militants attaquent le projet Reko Diq de Barrick au Pakistan et prennent des otages."
+    }
+   ],
+   "source": "The Daily News | Texas' Oldest Newspaper",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPelJrWms2dmpIQ0x0cVJ1WkltS2tLcm5yTlEyc0M1UmlsamNxT0FpZkVnTERpN0E1WU0xd2VoOFBoSTllNTRoMWlmWE1OWnRJemE0VWsyMlZSNkxuV0x4elA0Y0lQa3Y0ZnRET085YWVja1JFNUdSUmQtVGNzQ09ZTVpORnBNQXR1WEs3VVl6ZUZVNzkwT1Z5eWJ6ZDd0Z2dic2dXU28wbDlNUU5BLXI3V1JoaHI5dy1DTGdsVlpLMGlTYUxEQ1FPVTFOalhMTHlqUGp0OVZjRVF6RXlpVHU3VDNJVHRZOG4weTloUmV1b3FQR0p4N2c?oc=5",
+   "type": null,
+   "time": "2026-12-12T06:33:35Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "pregnant-woman-and-husband-among-five-killed-in-",
+   "country": "Israel",
+   "label": "ISRAËL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Une femme enceinte et son mari parmi les cinq tués dans les attaques israéliennes sur Gaza",
+   "summary": "Les attaques israéliennes sur l’enclave se poursuivent au deuxième jour de la prise du pouvoir d’Eizenkot.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Femme enceinte et mari parmi les cinq tués dans les attaques israéliennes sur Gaza."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Que savons-nous jusqu’à présent ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Les attaques israéliennes sur l’enclave se poursuivent au deuxième jour de la prise du pouvoir d’Eizenkot."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-12T10:02:37Z",
+   "countries": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "death-toll-from-strike-on-houthi-run-prison-clim",
+   "country": "Yemen",
+   "label": "YÉMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Le bilan des frappes contre une prison dirigée par les Houthis s'élève à 41 morts, et plus d'informations sur le Moyen-Orient",
+   "summary": "Le bilan des frappes contre une prison dirigée par les Houthis s'élève à 41 morts, et plus d'informations sur le Moyen-Orient",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le bilan des frappes contre les prisons dirigées par les Houthis s'élève à 41 morts, et d'autres nouvelles au Moyen-Orient."
+    }
+   ],
+   "source": "WTOP News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFNuc2xoN3V1OXh2R3REMzU2Y1ZRVUl6MmtQSnRlTXpqeDM3X2poZHdOLVZWc0h2TVlXM19fNDdpOWxESEljYTF1Q2wxYWtYWk5oV1UwZTNkaUVYWjNidnlsVmhWR1FwUExGbG9TRnBfN3ZMbWVfVFkzTW5HcmFvZEVaYk94Rm0xVF9rUGJUWExjVE96RnhmdlhQNlBneVJhdXhsQUZTTGdzM3dmaXE0Qm5iTQ?oc=5",
+   "type": null,
+   "time": "2026-12-12T09:56:50Z",
+   "countries": [
+    "Yemen"
    ]
   }
  ]
