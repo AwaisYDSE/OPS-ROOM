@@ -1,337 +1,126 @@
 {
- "updated": "2026-12-14T08:19:15.869115Z",
+ "updated": "2026-12-15T05:43:39.735808Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "earthquake-in-northwest-china-kills-at-least-61-",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Earthquake in northwest China kills at least 61, damages thousands of houses",
-   "summary": "Quake in Gansu kills at least 59 in the province and two more in the neighbouring region of Ningxia, state media report.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Earthquake in northwest China kills at least 61, damages thousands of houses."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Quake in Gansu kills at least 59 in the province and two more in the neighbouring region of Ningxia, state media report."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
-   "type": null,
-   "time": "2026-12-14T05:34:19Z",
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "id": "an-endless-war",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "An endless war",
-   "summary": "IN many ways, the Iran war had become an unending ‘war’ that began long before the US-Israeli aggression was launched in February. The remote origins of the ‘war’ go back to the Iranian Revolution.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "An endless war."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Understood. Go on."
-    },
-    {
-     "role": "ANALYST",
-     "text": "IN many ways, the Iran war had become an unending ‘war’ that began long before the US-Israeli aggression was launched in February. The remote origins of the ‘war’ go back to the Iranian Revolution."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051075/an-endless-war",
-   "type": null,
-   "time": "2026-12-14T04:44:56Z",
-   "countries": [
-    "Iran",
-    "United States of America",
-    "Israel"
-   ]
-  },
-  {
-   "id": "oil-rebounds-from-4-month-lows-on-fear-of-more-h",
+   "id": "-disappointment-saudi-arabia-wants-help-against-",
    "country": "Yemen",
    "label": "YEMEN",
    "lat": 15.5,
    "lon": 48.0,
    "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Oil rebounds from 4-month lows on fear of more Houthi attacks",
-   "summary": "Oil rebounds from 4-month lows on fear of more Houthi attacks",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Oil rebounds from 4-month lows on fear of more Houthi attacks."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
-   "type": null,
-   "time": "2026-12-14T07:39:47Z",
-   "countries": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "oil-prices-rebound-after-reports-of-houthi-attac",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
-   "summary": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia."
-    }
-   ],
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0h0TjRvb3RqYXFFS2lxSlpUUTJ1NEl2T3JwRE41YnRDdmluampHQTVwRkVqMmpKa293bGZFR3RCMTVZcGZseldVMXc3SS1xN3dKUHhLc084cFBHZWNULUVUODdKNzVFNFpJSlFqd01WSGdLcjYwSXp2VWxhVE9YZk1wbkJwdmJBYmJocnBEZGd3a3c2R29SZ1dTcDVfaGJWaURyRHFlSzg4SkVlczhnQWhPcUtyNng4b3JPRUtHUdIBxAFBVV95cUxNSF9icHc1dGwtRVNlWGFRX09qTDdBQm91WWk4enM3MVBuTFlFR1ZuSG1xeU8zd25YQXJhVFZsbUM4RDAzdXl3VnVMeVpOTFYtU2tkVExKUzV0OGdad1BZN0hUaDVVMnB0RU9jMlZJd0tUcFh4MExHeEFMVWxxVC16VlE1SmFFT2NuRzFIWFhldmx2VDNvNlR0NUo3MUZtNngtZHUzT2tESUo1d0dEOEFrVWRYNHJmM3NMU1o5N08wT3RTb2JV?oc=5",
-   "type": null,
-   "time": "2026-12-14T05:50:00Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "trump-not-happy-with-houthi-targeting-of-saudi-a",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-   "summary": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-14T03:52:09Z",
-   "countries": [
-    "United States of America",
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "burnham-will-call-out-putin-if-he-joins-g20-via-",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "high",
-   "category": "World",
-   "headline": "Burnham will call out Putin if he joins G20 via video",
-   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Burnham will call out Putin if he joins G20 via video."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "How serious is it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-14T08:13:56Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "iran-claims-drone-attack-on-kuwaiti-airbase",
-   "country": "Kuwait",
-   "label": "KUWAIT",
-   "lat": 29.3,
-   "lon": 47.7,
-   "flag": "🇰🇼",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran claims drone attack on Kuwaiti airbase",
-   "summary": "Kuwait's Foreign Ministry condemns 'repeated, criminal Iranian attacks' on the country.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran claims drone attack on Kuwaiti airbase."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Kuwait's Foreign Ministry condemns 'repeated, criminal Iranian attacks' on the country."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-14T05:35:32Z",
-   "countries": [
-    "Kuwait",
-    "Iran"
-   ]
-  },
-  {
-   "id": "china-earthquake-kills-61-as-rescuers-search-for",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "critical",
-   "category": "World",
-   "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "China earthquake kills 61 as rescuers search for survivors in freezing weather."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-14T05:33:36Z",
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "id": "5-4-magnitude-earthquake-in-northwestern-china-k",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "critical",
-   "category": "World",
-   "headline": "5.4-magnitude earthquake in northwestern China kills 61, injures 121",
-   "summary": "An earthquake struck a mountainous area of northwestern China on Monday, killing at least 61 people and injuring 121, and triggering a rescue operation in snowy, subzero conditions.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "5.4-magnitude earthquake in northwestern China kills 61, injures 121."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "An earthquake struck a mountainous area of northwestern China on Monday, killing at least 61 people and injuring 121, and triggering a rescue operation in snowy, subzero conditions."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051146/54-magnitude-earthquake-in-northwestern-china-kills-61-injures-121",
-   "type": null,
-   "time": "2026-12-14T08:00:19Z",
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "id": "trump-again-urges-saudi-arabia-to-normalize-rela",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
    "severity": "info",
-   "category": "World",
-   "headline": "Trump again urges Saudi Arabia to normalize relations with Israel",
-   "summary": "Trump again urges Saudi Arabia to normalize relations with Israel",
+   "category": "Middle East",
+   "headline": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
+   "summary": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Trump again urges Saudi Arabia to normalize relations with Israel."
+     "text": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation."
     }
    ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFdfcEcyRlg4QWNySVFGUUpVbV9EajFLOW9haG5iTDF5RGpyQkpBVHM4a2tKZHprdmwwclE4dmtyZVlLTjI4dU5JMC11MXh5SXBGaUF4dFNDdmd3cXQyS2M4WXJzb1IyaVFNenRnWkh2eE1FTk53T29sbGJwLVlqd3lCb1E2dmRUME1lLUN2Rk5sODVQSHdzRzMwa1BSV1hEMEpOYl95aGZrZw?oc=5",
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2l1b3V3UWhwRkx0Mzd5TjJaNHdaUnNmaERyRVM3X1BrS2V2YS1aRkFCYnl4Rmstemk3YWl4aW5JdXJnS0pUZkFCckJsR0lKdEZMLWZjS095M2pqWElYRS1OaFVLenY3d3Z0OUh2LTFFZUJ5YkdrakRTN1dpQ2Uwdy1mNHpPZy01NFdPUFFYMDctb2d4eVczdk1xTUgtNVl1QkdDM19Gejh2TmI5MktPYkQ4RXVBWHhVM0VObE1JeFo2UQ?oc=5",
    "type": null,
-   "time": "2026-12-14T03:03:00Z",
+   "time": "2026-12-14T21:38:00Z",
    "countries": [
-    "United States of America",
+    "Yemen",
     "Saudi Arabia",
+    "United States of America",
     "Israel"
    ]
   },
   {
-   "id": "whatsapp-instagram-other-meta-products-hit-by-gl",
+   "id": "gunmen-kill-2-polio-workers-in-pakistan",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "WhatsApp, Instagram, other Meta products hit by global outage",
-   "summary": "Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday.",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Gunmen Kill 2 Polio Workers In Pakistan",
+   "summary": "Gunmen Kill 2 Polio Workers In Pakistan",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "WhatsApp, Instagram, other Meta products hit by global outage."
+     "text": "Gunmen Kill 2 Polio Workers In Pakistan."
+    }
+   ],
+   "source": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSHdBcUFBV2pOb2I1bjVWRmJVZURDUXAwV2pSWlpnT1VBbzRmUF9UMGthX3cyUEgxOWFBVjZOV3FjM0RTTVozWkRxWDhOTGFONjU2Nmtmakp4VTN3bTV6WndrMFRVX0lQdTdDdmFwZThNdVlwSTFlcXp5eG0xOEIyOU1LcjBQMTDSAY8BQVVfeXFMTjZHbE0tSmVxNDBjUXBhV1Y4RkZkajc5UTlzOVF0dmhXR2JWUF94eTZxN2xPT21rNG8zZFROUko5TURmRFkzSndaaXlwYUNXWnR6Q3BoOVhTUHlvUXUzTms4cjJIdHVXSGhudVhGSmljVGh2eGU5eWZnNHl3ZUN4am9ma2gwOTU2MzlhVWhwQjg?oc=5",
+   "type": null,
+   "time": "2026-12-15T03:28:16Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "european-leaders-at-g20-summit-confront-vladimir",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "watch",
+   "category": "World",
+   "headline": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+   "summary": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "European leaders at G20 summit confront Vladimir Putin over Ukraine."
+    }
+   ],
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbXdKcEZuN3BsSXl6aXVuQnRwMUs5dmFxaDdlaXFNMEFFcXJ3VWtUNEx1ZHI2dHpDVGN1dmxtNnMyYnFzT3hzV3pMX0lvdEdORHA4b0NOQmlnaG15M1Y0V3dGdnl5d05KT2tRUk80ZTdQY0F1dXhLQlc0a3hZVEtocDR6cW1ONENmWXdqNlUybjBYcGhMT1BndVZOTGRuMDBlU2ZHakJrT3BBR3J0cFhUSTZaSQ?oc=5",
+   "type": null,
+   "time": "2026-12-15T04:08:00Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "five-tankers-ablaze-in-strait-of-hormuz-iran-say",
+   "country": "Iran",
+   "label": "STRAIT OF HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+   "summary": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
+   "type": null,
+   "time": "2026-12-14T16:30:59Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "gold-golf-and-a-grilling-for-putin-takeaways-fro",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "markets",
+   "category": "Sports",
+   "headline": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida",
+   "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida."
     },
     {
      "role": "COMMANDER",
@@ -339,53 +128,20 @@
     },
     {
      "role": "ANALYST",
-     "text": "Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday."
+     "text": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051151/whatsapp-instagram-other-meta-products-hit-by-global-outage",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWg0UGhMN2RHTVFfbGlYVDlXTkhRaFRYTUMwYUNyUnJYdzFNQTJpQm1JRFhxSkk2Q3F6bHR2dW1jX1F0MFdQalpYbTBwYmZlNExQQmFDZV9NemRaN2t0bVlrUmQ4eU1aU0hkSWdMN1NIaGM5bkVIUHBHTnBlNDktVDkzOEZMZnB4SGhzejl0ZDFYYkVXZlVRUkViY3phMm1Wd05CMFZRVlBBWjdn?oc=5",
    "type": null,
-   "time": "2026-12-14T06:59:09Z",
+   "time": "2026-12-15T02:01:04Z",
    "countries": [
-    "Pakistan",
-    "United States of America"
+    "United States of America",
+    "Russia"
    ]
   },
   {
-   "id": "-no-personal-remarks-india-s-cricket-board-warns",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "Sports",
-   "headline": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
-   "summary": "BCCI sets out media guidelines for players and officials after Gautam Gambhir's attack on critics at news conference.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "BCCI sets out media guidelines for players and officials after Gautam Gambhir's attack on critics at news conference."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-14T06:54:14Z",
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "oil-price-today-brent-85-71-as-us-denies-iran-mi",
+   "id": "trump-hopes-to-send-us-oil-to-china-for-refineme",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
@@ -393,89 +149,38 @@
    "flag": "🇺🇸",
    "severity": "markets",
    "category": "Markets",
-   "headline": "Oil Price Today: Brent $85.71 as US Denies Iran Mine Claims",
-   "summary": "Oil Price Today: Brent $85.71 as US Denies Iran Mine Claims",
+   "headline": "Trump Hopes to Send US Oil to China for Refinement - United States Brent Oil Fund, LP ETV (ARCA:BNO)",
+   "summary": "Trump Hopes to Send US Oil to China for Refinement - United States Brent Oil Fund, LP ETV (ARCA:BNO)",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Oil Price Today: Brent $85.71 as US Denies Iran Mine Claims."
+     "text": "Trump Hopes to Send US Oil to China for Refinement - United States Brent Oil Fund, LP ETV (ARCA:BNO)."
     }
    ],
-   "source": "FinanceFeeds",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXQ2UVdBM19jaDlWUWpiSmE4b2RseWhEUmMxdEdsV3BmdmNJM21RWlJBZjU0RDBUUzVlSnA1ZHJzOGdudmFTT3UzQVZra3N3aDZZd0pTMTR0eXhxSk9tWDhtWUltWkoyY0s4Qkoxb0d6MXVCckRpd3NhandET19HU0dpMFpvU1dDR3lmOUtyQlV3TE42dUJwZGtBMDZkRWhHVG5GcHVn?oc=5",
+   "source": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONnZSYjBsRFlkTS13a1JZTFlJNm1PejdJZkJweUhrUjRNX3hmN1B6YTNZNTF2el9uVDJNM0dxZzJTQnYzcnd3NnBTSXZ6ZXhUYUpfWC1CR0EzWFZuZFVDZ0htN0R2Smc0UkU3ZVpubTZ5VnJEN2l5R2VHYUJqeTRmWGdCR0JON0I5V05PMUt6WGk0RmotQWYxX2NvWVRnQWdxdHFWdHNZc2h1bFk0SUxGcTZKZlpSaWJBNHp4cjZLZG9iUUg0cTE2MXFKUlZFeVFhY1E?oc=5",
    "type": null,
-   "time": "2026-12-14T06:51:55Z",
+   "time": "2026-12-15T04:48:15Z",
    "countries": [
     "United States of America",
-    "Iran"
+    "China"
    ]
   },
   {
-   "id": "iran-says-mines-hit-five-tankers-in-strait-of-ho",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
-   "summary": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
-   "type": null,
-   "time": "2026-12-14T01:27:21Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "sheikh-khaled-arrives-in-miami-to-lead-uae-deleg",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "watch",
-   "category": "UAE",
-   "headline": "Sheikh Khaled arrives in Miami to lead UAE delegation at G2O summit",
-   "summary": "Sheikh Khaled arrives in Miami to lead UAE delegation at G2O summit",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Sheikh Khaled arrives in Miami to lead UAE delegation at G2O summit."
-    }
-   ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONm1URWlEV2RvY2lydHZJM3hDREdRVW9SWllNaHJQTElwT0NTdTktTk8ybEQ1aWRLVmsxUlBfTE0wdzlXQkJudjVZeUdLWXJzaG1wcjhTd0hjRDVraVl3eEIxWWF0TjdqQ0U1cjZ4R0w5Z21zN0RnNEJDcjJzZGRvMG5HdGNkUDc2UzR2S0JmTWJXajFzc2dKcS1XaXQwUnJMaWlxN3FIeHgtNXlHa1h1bWVDcUFhTnlCX3dKXw?oc=5",
-   "type": null,
-   "time": "2026-12-14T05:58:14Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "looking-within",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "russia-confirms-christmas-and-new-year-ceasefire",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
    "severity": "high",
-   "category": "Pakistan",
-   "headline": "Looking within",
-   "summary": "PPP chairman Bilawal Bhutto-Zardari’s assertion that supporting a referendum on new provinces would be tantamount to “accepting a full-fledged dictatorship” does not seem quite so exaggerated when one considers the political history of the idea.",
+   "category": "World",
+   "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+   "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Looking within."
+     "text": "Russia confirms Christmas and New Year ceasefires in Ukraine."
     },
     {
      "role": "COMMANDER",
@@ -483,19 +188,209 @@
     },
     {
      "role": "ANALYST",
-     "text": "PPP chairman Bilawal Bhutto-Zardari’s assertion that supporting a referendum on new provinces would be tantamount to “accepting a full-fledged dictatorship” does not seem quite so exaggerated when one considers the political history of the idea."
+     "text": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051073/looking-within",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-14T05:52:34Z",
+   "time": "2026-12-14T16:23:19Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "iran-says-it-s-behind-a-drone-attack-on-air-base",
+   "country": "Kuwait",
+   "label": "KUWAIT",
+   "lat": 29.3,
+   "lon": 47.7,
+   "flag": "🇰🇼",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news",
+   "summary": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news."
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow?oc=5",
+   "type": null,
+   "time": "2026-12-14T22:54:00Z",
+   "countries": [
+    "Kuwait",
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "oil-slips-on-surplus-concerns-despite-saudi-arab",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Oil Slips on Surplus Concerns Despite Saudi Arabia Output Cuts",
+   "summary": "Oil Slips on Surplus Concerns Despite Saudi Arabia Output Cuts",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Oil Slips on Surplus Concerns Despite Saudi Arabia Output Cuts."
+    }
+   ],
+   "source": "Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3ZNdDdXdGIxdEJTay03cXJJZ1lCV0xZX182bHVXY2M4eWFFOVpFc1ZDNkd0MXowaWlZazRlbno4aEpYaHh4NHNqcXNYd05SSlE0UDRyTE01WmptUTFqUVNqZUtGeUhwS3hZbmlXWFV2M1liSk40cEZzME9FaVpYa3pTUFg1bkFFN2ExRGw2SDE3RGtEbjExbjdnN29odw?oc=5",
+   "type": null,
+   "time": "2026-12-15T02:42:04Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "saudi-arabia-urges-iran-deescalation-president-t",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Saudi Arabia Urges Iran Deescalation; President Trump Says Strikes Are ‘Up To’ Israel",
+   "summary": "Saudi Arabia Urges Iran Deescalation; President Trump Says Strikes Are ‘Up To’ Israel",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Saudi Arabia Urges Iran Deescalation; President Trump Says Strikes Are ‘Up To’ Israel."
+    }
+   ],
+   "source": "The Media Line",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdTRCeHFBZVlfb1hvWG50WFpMX3hxakJsSVVNQ2F1LURvRlRLUDY4dmlMeHluTmxPT2Vjd2tCSnpwUXJob2dvSmlvZXlsdzY4UHNkRjdJcDNvN2UyMHhOaU1YNHVlN2lKNWdSMFhjNGRlLW9iZlNpRTdINTVpNTNDa3htd3lvY0ZiSkZIREZDWm9memdCcVVsY2g2RVN4QTd0R2M2OXp3WmhZSzJtVFY1OEh2UVZhSjlzMUE?oc=5",
+   "type": null,
+   "time": "2026-12-14T14:38:38Z",
+   "countries": [
+    "Saudi Arabia",
+    "Iran",
+    "United States of America",
+    "Israel"
+   ]
+  },
+  {
+   "id": "uk-to-oppose-candidacy-of-uae-s-lana-nusseibeh-f",
+   "country": "United Kingdom",
+   "label": "UNITED KINGDOM",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
+   "severity": "info",
+   "category": "World",
+   "headline": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+   "summary": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general."
+    }
+   ],
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbU5uOXBtVUh0cG5LSVI1VjRWcVJ3YlBKM2lmN0ltaTRCWEdaaUVXaWZUVm5TTzRQNldIQzhIWWZ5SVpQMnh2MWhRbGNKRGxJYm1VSmh6SGFDbTJnMjRwSDBJaTZaZkpidlNuV1lrVFl1dVVDdy1OWWZBQXlpRkwwVmFackRfdXZrdU9JM0ZVTXRBZEJaak1kV2lmZi1YOThMczhSZXZ1NW9tSGkw?oc=5",
+   "type": null,
+   "time": "2026-12-15T02:30:00Z",
+   "countries": [
+    "United Kingdom",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "joby-marks-first-flight-between-dubai-vertiports",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "watch",
+   "category": "UAE",
+   "headline": "Joby marks first flight between Dubai vertiports as it eyes passenger operations",
+   "summary": "Joby marks first flight between Dubai vertiports as it eyes passenger operations",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Joby marks first flight between Dubai vertiports as it eyes passenger operations."
+    }
+   ],
+   "source": "Aerospace America",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVk8zdm9yQzUzS1NoNm5yVzQzaUVHQnFuZFZfRVVXODliYXR1RDZwTHdEZUVUa2lOcDZWcEZXTlY5VnpEczlyMW1WN0dFbHZzMUdfLUkxRlhZcXB0MVlCUTFrb2hEZEoydDRaODQ5ZVNtTzAxRktFdFJhRy1rVEp5TEozc0E3bXBzY1ZFMW5Yc3V4LXJFdzdUWXZpVGtTZUJVRzIwS2VjMVNCV0VaLW40N2dIYlVpZw?oc=5",
+   "type": null,
+   "time": "2026-12-14T16:52:15Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "exclusive-us-space-energy-and-patent-agencies-hi",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "summary": "A fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in Microsoft software, according",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "A fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in Microsoft software, according"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+   "type": null,
+   "time": "2026-12-15T03:26:39Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-central-bank-holds-key-interest-rate-at",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Pakistan central bank holds key interest rate at 12%",
+   "summary": "Pakistan central bank holds key interest rate at 12%",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan central bank holds key interest rate at 12%."
+    }
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHllWUZGaDU1REVrN25ZSnAxWFRnNWRJdTBzbUZrSWZINEdvQkR0T3M0dldpQ1BFYW9pV1VYZHJJbk8xWERMRmxXX1VRU20wTzI1X3doZnJUcGRSMVNLamxZS0VWaVdxTWhTd2JZbGZmUnRtYjktdm1oQXpFU3YxT1ZIYU5kdkFMZVhMRDI2Z21nMUdzQVVYUFFKdWU?oc=5",
+   "type": null,
+   "time": "2026-12-15T02:06:00Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "uae-announces-january-1-2027-new-year-holiday-fo",
+   "id": "joby-aviation-advances-dubai-air-taxi-launch-wit",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
@@ -503,37 +398,37 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "UAE announces January 1, 2027, New Year holiday for public and private sectors",
-   "summary": "UAE announces January 1, 2027, New Year holiday for public and private sectors",
+   "headline": "Joby Aviation Advances Dubai Air Taxi Launch with First Flights",
+   "summary": "Joby Aviation Advances Dubai Air Taxi Launch with First Flights",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "UAE announces January 1, 2027, New Year holiday for public and private sectors."
+     "text": "Joby Aviation Advances Dubai Air Taxi Launch with First Flights."
     }
    ],
-   "source": "People Matters Global",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONHNJZm1ZbU8tTTNCN1EzcmRRRWs0QU82NlphQVNxN01tR3hDLVRQLWM4YkxDLW5OS3dnQWRScmJzSnFHc19qRlV4WlZWemNyRmpGWTcwY1dVbC1Vc2t0Uy15MkVxVXc0S1F2ZjIySmNFMFdxdmFMMHhzWVIwckhCZTRFdDZ4V0Q3Qkk2UFR4QlVZcnZvdmFyYXNVSjFrQ2xkNW1ROWVRb21sOHVNV0hRdkg3SVZuT3htSWJhVTdHUENmbjdiR1R3QU5HZWxySHl0ckFz?oc=5",
+   "source": "AeroMorning.com",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQY1ZKOEhvWGpqMXc1dFZJMzJ3ckNwV1poM2VWcGNUQ1U5MVZrOXJzOUZEQVlKQklzZ3RJT010a1JjTGFwdENsbjFRNElMeExjTlVVWlNiM0ZQMFhqdF9QRXpFbXJRbjA2VXk3YXlwNlMxNFV0Sk9iOXhSZVQ4bk5UV3c1b2ZneXFJb0syUlR4azhhRW1tVTJPVG4tVVFjam9MMHROd3FnbDVaZzFhWGI1emJhSDY5d0MxdEg3d3R1bjJ6Yi1uWHVuRVViY09TX0ptSmlmdDNuaUhpY2x5NmVGWndoNWh0amp5M1E3SUVqaDNpRjJw?oc=5",
    "type": null,
-   "time": "2026-12-14T04:27:18Z",
+   "time": "2026-12-14T21:44:50Z",
    "countries": [
     "United Arab Emirates"
    ]
   },
   {
-   "id": "human-rights-violations-at-peak-claim-lawyers",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "pakistan-seven-other-countries-express-concern-o",
+   "country": "Sudan",
+   "label": "SUDAN",
+   "lat": 15.5,
+   "lon": 30.2,
+   "flag": "🇸🇩",
    "severity": "high",
-   "category": "Pakistan",
-   "headline": "Human rights violations at peak, claim lawyers",
-   "summary": "QUETTA: Human rights violations in Balochistan and across the country have reached their peak, All Pakistan Lawyers Action Committee Chairman Ali Ahmad Kurd and Rahib Buledi have claimed.",
+   "category": "Business",
+   "headline": "Pakistan, seven other countries express concern over military escalation in Sudan's Blue Nile region",
+   "summary": "Pakistan and seven other countries have expressed grave concern over the recent military escalation in Sudan, particularly in the Blue Nile region, and reports of military build-ups along the country’s eastern borders.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Human rights violations at peak, claim lawyers."
+     "text": "Pakistan, seven other countries express concern over military escalation in Sudan's Blue Nile region."
     },
     {
      "role": "COMMANDER",
@@ -541,15 +436,77 @@
     },
     {
      "role": "ANALYST",
-     "text": "QUETTA: Human rights violations in Balochistan and across the country have reached their peak, All Pakistan Lawyers Action Committee Chairman Ali Ahmad Kurd and Rahib Buledi have claimed."
+     "text": "Pakistan and seven other countries have expressed grave concern over the recent military escalation in Sudan, particularly in the Blue Nile region, and reports of military build-ups along the country’s eastern borders."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051103/human-rights-violations-at-peak-claim-lawyers",
+   "url": "https://www.dawn.com/news/2051377/pakistan-seven-other-countries-express-concern-over-military-escalation-in-sudans-blue-nile-region",
    "type": null,
-   "time": "2026-12-14T03:27:14Z",
+   "time": "2026-12-15T05:03:13Z",
    "countries": [
+    "Sudan",
     "Pakistan"
+   ]
+  },
+  {
+   "id": "overview-bws-dubai-2027-28",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Overview – BWS Dubai 2027/28",
+   "summary": "Overview – BWS Dubai 2027/28",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Overview – BWS Dubai 2027/28."
+    }
+   ],
+   "source": "Volleyball World",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemNzdzRoNFZtQVdnNjQ5M3Iyc0wwcDEzdTJwMmh5VEY0V1ZOYmRfZXcwQ2ExWkdJSWJsWUI1QnFaM0NGbXN4aFoyQjdHRTZXWkpoQXZLWTN0RDczSWdCaVdaYy1KLUhoVVg4TURvQnY5czV1WC1RQ0RuYnVGMzU3RGlsaU9WREJ5OVNndzZtbjVPOVphZ0tIREZ0b3ozaHFDUEJNQjhOX2k?oc=5",
+   "type": null,
+   "time": "2026-12-15T03:50:05Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "pakistan-3-regional-powers-step-up-afghan-diplom",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Pakistan, 3 regional powers step up Afghan diplomacy",
+   "summary": "PAKISTAN, Iran, Chi­na and Russia agreed on Monday to strengthen regional coordination and hold more frequent consultations on Afghanistan during a meeting of their special representatives in Tehran, amid heightened tensions between Islam­abad and Kabul, Arab",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan, 3 regional powers step up Afghan diplomacy."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "PAKISTAN, Iran, Chi­na and Russia agreed on Monday to strengthen regional coordination and hold more frequent consultations on Afghanistan during a meeting of their special representatives in Tehran, amid heightened tensions between Islam­abad and Kabul, Arab"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2051352/pakistan-3-regional-powers-step-up-afghan-diplomacy",
+   "type": null,
+   "time": "2026-12-15T02:40:01Z",
+   "countries": [
+    "Pakistan",
+    "Afghanistan",
+    "Iran",
+    "Russia"
    ]
   }
  ]
