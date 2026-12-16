@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-16T01:37:29.321690Z",
+ "updated": "2026-12-16T12:54:36.102530Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "russia-and-ukraine-begin-largest-prisoner-exchan",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
+   "id": "ukraine-and-russia-begin-second-day-of-biggest-p",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
    "severity": "critical",
    "category": "World",
-   "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "headline": "Ukraine and Russia begin second day of biggest prisoner swap",
+   "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Russia and Ukraine begin largest prisoner exchange of the war."
+     "text": "Ukraine and Russia begin second day of biggest prisoner swap."
     },
     {
      "role": "COMMANDER",
@@ -24,51 +24,50 @@
     },
     {
      "role": "ANALYST",
-     "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+     "text": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
    "type": null,
-   "time": "2026-12-15T21:32:38Z",
+   "time": "2026-12-16T11:55:00Z",
    "countries": [
-    "Russia",
     "Ukraine",
-    "United Arab Emirates"
+    "Russia"
    ]
   },
   {
-   "id": "who-s-in-control-of-the-strait-of-hormuz-",
-   "country": "Iran",
-   "label": "STRAIT OF HORMUZ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "Who’s in control of the Strait of Hormuz?",
-   "summary": "Both Iran and the US say they are in charge of the strategic waterway.",
+   "id": "as-g20-summit-ends-trump-blames-zelensky-for-ukr",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War",
+   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Who’s in control of the Strait of Hormuz?."
+     "text": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War."
     },
     {
      "role": "COMMANDER",
-     "text": "Understood. Go on."
+     "text": "What do we know so far?"
     },
     {
      "role": "ANALYST",
-     "text": "Both Iran and the US say they are in charge of the strategic waterway."
+     "text": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDJOa1dEZU5lSWxrOUQ2bGVWcGgteURtN2JJd1VIemZVVG9MYlZ0Q21mTW1Cd0hOTlhLME5ZZVFXek1SaUtLV0F1QU1vZEVxNk9wX053Y2luYU1QVXN4alFvQ3JBZjBQNXR1UTI1Q3JvRDUwZlI3aEU1SVUyMGkyVkxKcENNaE0?oc=5",
    "type": null,
-   "time": "2026-12-15T21:36:53Z",
+   "time": "2026-12-16T02:12:45Z",
    "countries": [
-    "Iran",
-    "United States of America"
+    "United States of America",
+    "Ukraine"
    ]
   },
   {
@@ -80,21 +79,71 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - ABC News",
-   "summary": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - ABC News",
+   "headline": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+   "summary": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - ABC News."
+     "text": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news."
     }
    ],
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXVFM3ptLVQtTGI2bmVQLWFwY1NXZF9xVmJPVllWVGxMQXRPYV9vY09DSmxtMnZNU282R2dOQzJxdUlaUV9Ka2dTT3VSWDBjQS1NV3lCczl4X3YtQXB6aFl2X1J0R2daUGhyRmZ6V01uRW5WRnFrMU9JWEJsWWU2elVlWHhEX3pmcnJFbHBPWkc0d3pGWDZBUFNhUlU2TF9yR0c0d2txeTZHZGljSnl2SE02cULSAboBQVVfeXFMUHJZaXZjbHZPX1FFVHE3eUkxV0hHb3FUTlRIMjJJQUFkTDdIbU1saXk4bE5LVkdfVjFxSEl6b2tpMEZRNTlYX0xqRXlHaEZRenJNYTd4SVJiWUotV2tkWV9XWnA2b1RkWV9IOU0wRHZuU2o2TTRnNHlfN3V1WS15anktTXUwZTQyM2xqdFQ1TlZXR3BVNUczbm9XTDVWMU1uLVp6bGRYN1E2VWszTWtSZjNraGlwaFZJdWZB?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
    "type": null,
-   "time": "2026-12-15T08:45:45Z",
+   "time": "2026-12-15T20:58:00Z",
    "countries": [
     "Saudi Arabia",
     "Yemen"
+   ]
+  },
+  {
+   "id": "militants-kill-10-civilians-soldier-in-pakistan-",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
+   "summary": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
+   "type": null,
+   "time": "2026-12-16T06:09:03Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "separatists-attack-highway-in-pakistan-s-balochi",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+   "summary": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians."
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHJka3ptcmFLa1BSQmNVcGpwNjNGR3RpU0xBRkpDSWZ3RS1zNlRmTG5pUWVsclkyN2xzWUNLNEVsc0RHbzVGaW5NaXgtWTJsYjNYR3JfcUVoQjJzQkluaHVFcXZ5Ymo4TFIxLUtxS3pqS0xrUmQ5Q0E2MDJvVW9VOEEyaFF5RUhIQzZVUVRaNUlkWmZKaEY2Q3MtTXhkRHVqR3lFSFZfb1VUREJaajRUUktCaWvSAboBQVVfeXFMUFhOa0Z4RXJRcjY3eFNIOWM0N3lCM3dCVXVxYXc1enJHMG02bENJbXlGNzNlWE5YLXpheldFVUVwUngxOUxPRzI1QzdmcXlqaGVwcGJIZXJtU0tnTjNicHpWUVB4bE1DX3NHaG1KNTVBSUNuQ2FQQ3REZ2Q1dmRER2NQa3RtSTZkT2NIQTRoV2NiMG55SWpMMG91bjVMdkpDOS1sSVhWV0JCbmRtenJtWGxaS1NQME1KVlpn?oc=5",
+   "type": null,
+   "time": "2026-12-16T02:18:45Z",
+   "countries": [
+    "Pakistan"
    ]
   },
   {
@@ -106,87 +155,120 @@
    "flag": "🇸🇦",
    "severity": "info",
    "category": "Middle East",
-   "headline": "Saudi Arabia Says It Will Host G20 in 2030",
-   "summary": "Saudi Arabia Says It Will Host G20 in 2030",
+   "headline": "Saudi Arabia says it will host G20 in 2030",
+   "summary": "Saudi Arabia says it will host G20 in 2030",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Saudi Arabia Says It Will Host G20 in 2030."
+     "text": "Saudi Arabia says it will host G20 in 2030."
     }
    ],
-   "source": "U.S. News & World Report",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQlZjemVxRFhsZU5UYnpQR3pVLXctUy1NaXNaYnQ3eVQwZlNjREJXRkRIRDNPRjdMdGdpZ1lCdk9kV1JhUjZhQ3pkOW1qNTdFcDBQcE02bGJUenJzOWlmVXBBOTloTnp2cTRPZkg3MXhOTm1ya2Z4cHhneFVWdy1EVUVOMDBMV1lXYXhDd2tmOWJvNEh4bXNFTUNoWlc?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJJNDRKYVpicVRGaGJZUi1JbFlvRngzajJJYk5ZZzFDU0pVeFZ2MVhxdmdHLUNsdlNuekxkS3VGOWZSQ0tNM29zR2wyOVJfdURYamxKeGEzcFBreUpQRmNWM255QlZibXNLWVZJdlBYc1o4azlyZXZBeHZ2ZENwR1lWLVIyYzRWNnFaTXhuN09zaUtrUGhYMQ?oc=5",
    "type": null,
-   "time": "2026-12-15T22:05:00Z",
+   "time": "2026-12-15T22:05:53Z",
    "countries": [
     "Saudi Arabia"
    ]
   },
   {
-   "id": "oil-prices-fall-on-surplus-concerns-even-as-saud",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "oil-prices-rebound-from-four-month-lows-as-us-cr",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "markets",
    "category": "Markets",
-   "headline": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
-   "summary": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
+   "headline": "Oil Prices Rebound From Four-Month Lows as US Crude Inventories Fall",
+   "summary": "Oil Prices Rebound From Four-Month Lows as US Crude Inventories Fall",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output."
+     "text": "Oil Prices Rebound From Four-Month Lows as US Crude Inventories Fall."
     }
    ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tYkNYdHpDbW5sdzBWYkZlVHN1MFBPeEdqYlFBdGZqY1ZCR2ZuRndrRzVHVWRweDlIZmFTYkVON3kxb0k5WUhNQy00VC1VU3VzWC14U1FiQkVqa1piVmRWdm1hNkVFdmhoODJ6alVTWk5ON3hwbU51UdIBfkFVX3lxTE14dkFwc0U5a0ZTZjNGOW5ZM1RFTnY5alhSdUxnaHdibkx5Nm80Yl9UZ2lvUVhYbXdNaGxicndEc1FSWGk3eHpVMUI3el9aYjUtS3FLOWw1SXcxRmtRQnV2eTVDcVRjU1dxM3VuQ1ZRNy1PTXQ5QWw0S1drcVNBZw?oc=5",
+   "source": "Coinpedia",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlZEY3lVUjl3Y0dacmpURFJqQmxseU0yZlg0b3luck5tNkk4NFVEU3hSaXBEVnJyQ0l5Rl96WW12S2VyY05qdVRiUnQ1Vl9PNXhTaHJ1bUwxY2NUd09OOHdhOGlyd0JRV01UN3RqYUJTSER3d1p2ZVFzZGxnZUdtRkZSa093R1BuMFdub29BMWtKVEQ2NXgybmJNTTRhMkVUcnV1RmN3d3pCVk5wS0t4WmZB0gGyAUFVX3lxTE12VkRjeVVSOXdjR1pyalREUmpCbGx5TTJmWDRveW5yTm02STg0VURTeFJpcERWcnJDSXlGX3pZbXZLZXJjTmp1VGJSdDVWX081eFNocnVtTDFjY1R3T044d2E4aXJ3QlFXTVQ3dGphQlNIRHd3WnZlUXNkbGdlR21GRlJrT3dHUG4wV25vb0Exa0pURDY1eDJuYk1NNGEyRVRydXVGY3d3ekJWTnBLS3haZkE?oc=5",
    "type": null,
-   "time": "2026-12-15T03:03:00Z",
+   "time": "2026-12-16T06:18:12Z",
    "countries": [
-    "Saudi Arabia"
+    "United States of America"
    ]
   },
   {
-   "id": "pakistan-balochistan-security-lapses-exposed-as-",
+   "id": "sbp-receives-1-2bn-disbursement-from-imf",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Pakistan: Balochistan security lapses exposed as 10 civilians, soldier killed in Pasni violence",
-   "summary": "Pakistan: Balochistan security lapses exposed as 10 civilians, soldier killed in Pasni violence",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "SBP receives $1.2bn disbursement from IMF",
+   "summary": "Pakistan has received special drawing rights (SDR) worth $1.2 billion from the International Monetary Fund (IMF) under its Extended Fund Facility (EFF) and Resilience and Sustainability Facility (RSF) programmes, the central bank said on Wednesday.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan: Balochistan security lapses exposed as 10 civilians, soldier killed in Pasni violence."
+     "text": "SBP receives $1.2bn disbursement from IMF."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Why the move?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Pakistan has received special drawing rights (SDR) worth $1.2 billion from the International Monetary Fund (IMF) under its Extended Fund Facility (EFF) and Resilience and Sustainability Facility (RSF) programmes, the central bank said on Wednesday."
     }
    ],
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWGoyWTR6cExXeVZGSndZTDFIVUh1Y0FaODZTZU42d25GbDREbDZfQnA0XzR2SFpwX2FfNGJvd1BCQVBRbk1nQTJXeG5oZ2xxZ1kwNWl1b3pwZ25SN3pLTnp3TUM1U2FLdGNqMlNXOFhqS3dxc1BsVDVRMjlnYzIyZHk3VG1tcDROZ0lWX3Y4SUNZNUhRdjJtellNbEJQZjVybzF2RlQ0VWVEbVFrUC1BZkt2cnVhQUt2aXVGdjZJekVyeXBHc2lkbTZYZUZTZmJaQ0txWEJkbVRWb3Z2WW12SnJ5LW44RTZfSTBxbVJRZ0VkUXVjaVhxSkpuVXB6OUdaVUpNWmlvdmzSAY4CQVVfeXFMTnN3WjB5Z2YyTGh3dHR3VWxJQjYyTWtaakdsNjhYV0dtNkJmS1RGeW9aeFpwVmtmZnFDMWJRbWxlNVdnNjdPY2JNWmNPQVVtWmVxTzRFMVpRSURMUzh3MXkyTjBRbTJ4NHpOMXQtN1RMQVZ4aS1vdEVTYWFEVWtxNElEOVRGOGYzWV9RVElKX2FiZXFXR0ZZTVh6a2JVZjNyM29BTnNwcU1QT2RXZVozVzRVY2VJb29IV3NROFppY0hMUUFyXzlSbWNQN0c4V0RlU3RYWlRURHkxYXFpZ2ZOLVhjLUVXa2FKQUxNVmwxUTVqYnVXLUYwMmZHV0RJQkYwVmZnbGR1WTJLdHhpMVJR?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2051644/sbp-receives-12bn-disbursement-from-imf",
    "type": null,
-   "time": "2026-12-16T01:19:42Z",
+   "time": "2026-12-16T10:59:32Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "at-least-two-killed-eight-injured-in-ied-explosi",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "At least two killed, eight injured in IED explosion outside Khairpur police station",
-   "summary": "At least two people were killed and eight injured in an improvised explosive device (IED) blast outside Akri police station in Sindh’s Khairpur district on Tuesday, a statement from the chief minister said.",
+   "id": "chevron-and-iraq-s-basra-oil-company-sign-term-s",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Chevron and Iraq's Basra Oil Company sign term sheet for West Qurna 2 field",
+   "summary": "Chevron and Iraq's Basra Oil Company sign term sheet for West Qurna 2 field",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "At least two killed, eight injured in IED explosion outside Khairpur police station."
+     "text": "Chevron and Iraq's Basra Oil Company sign term sheet for West Qurna 2 field."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkVHaVRPYzU1ZW9ncjVrcUVqSDYxRjZBTG1kSW1iM0l6bGtmSF92aGc4R3dOdmlwSmtrY1p1bTlKa2R6bDhSMkRGM2h5NnlveXp5NmhTNl9Qd0ZLcnpLeFlkeDduNUFVbUFtMU4yX1dPbC1hQzd4ZGdqWFYwVHBjNFlXVUZnYnY4VWZDbFlKME1LUVdMcDRDT0xhOFgzREpZZUp3VjQybE53T1Q3SWhoTUpJTWdrSGcyY0E?oc=5",
+   "type": null,
+   "time": "2026-12-16T12:32:08Z",
+   "countries": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "india-coal-mine-blast-death-toll-rises-to-18",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "critical",
+   "category": "World",
+   "headline": "India coal mine blast death toll rises to 18",
+   "summary": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "India coal mine blast death toll rises to 18."
     },
     {
      "role": "COMMANDER",
@@ -194,358 +276,236 @@
     },
     {
      "role": "ANALYST",
-     "text": "At least two people were killed and eight injured in an improvised explosive device (IED) blast outside Akri police station in Sindh’s Khairpur district on Tuesday, a statement from the chief minister said."
+     "text": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051388/at-least-two-killed-eight-injured-in-ied-explosion-outside-khairpur-police-station",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
    "type": null,
-   "time": "2026-12-15T15:41:10Z",
+   "time": "2026-12-16T06:55:11Z",
    "countries": [
-    "Pakistan"
+    "India"
    ]
   },
   {
-   "id": "us-government-presses-forward-with-deportations-",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "displaced-families-returning-to-iraq-s-al-awja-f",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
    "severity": "critical",
-   "category": "World",
-   "headline": "US government presses forward with deportations to Iran amid ongoing war",
-   "summary": "US government presses forward with deportations to Iran amid ongoing war",
+   "category": "Middle East",
+   "headline": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
+   "summary": "In the post-war ruins, al-Awja residents hope to rebuild their homes, reclaim memories, and restore their town.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "US government presses forward with deportations to Iran amid ongoing war."
+     "text": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "In the post-war ruins, al-Awja residents hope to rebuild their homes, reclaim memories, and restore their town."
     }
    ],
-   "source": "Santa Cruz Sentinel",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53TEhLLUE3U1dmYWZvZlBRRDFsNGlSSDhKYUVQT0syMDVkR19PenBlajFOYklfbV9OS0F4R3N6VDZ0N2wxbkFHN0x3V1ZVYXpKaGRyeEJXZ2tBU0R0S3pwRVdlYzUyR3l2Y2V4X3RDSmk?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
    "type": null,
-   "time": "2026-12-16T00:31:06Z",
+   "time": "2026-12-16T06:25:22Z",
    "countries": [
-    "United States of America",
+    "Iraq"
+   ]
+  },
+  {
+   "id": "oil-holds-near-four-month-low-as-hormuz-flows-re",
+   "country": "Iran",
+   "label": "STRAIT OF HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+   "summary": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient."
+    }
+   ],
+   "source": "Energy Connects",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNTNzQ0dmOUlTSXZ5Zy0yYkczck5iWDFwUnkwNE91eWducEFpdlp5TlhFRkQ5N3NaVlc4UkltcnV0SzU5dUtJYzZPby02WkFDUU42ZlJnaHpsTGFXMnRXQ0JHUG9CTFl6VXRlOThabGxyNTRpMlBjbjdLRExtLTFoNU5EZEJYMVdJTXRNcGZ6NmdvS3lhd3NrdlpHTlhMMVc3TWQ3RmFWaWFaN2pOYTFBeG44VEZpUXlk?oc=5",
+   "type": null,
+   "time": "2026-12-16T05:56:57Z",
+   "countries": [
     "Iran"
    ]
   },
   {
-   "id": "in-us-uae-mediated-exchange-ukraine-and-russia-s",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "info",
-   "category": "World",
-   "headline": "In US-UAE mediated exchange, Ukraine and Russia swap 500 prisoners each",
-   "summary": "In US-UAE mediated exchange, Ukraine and Russia swap 500 prisoners each",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "In US-UAE mediated exchange, Ukraine and Russia swap 500 prisoners each."
-    }
-   ],
-   "source": "The Arab Weekly",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmtLOWdYTFRzaGlySzZwZDhiY3ZYWC1SSGQ4NFdlXzZQVUtNdlNGdXV4WV9TekFFNjlwOENINlF6ejdUZ2tuZkxURE9EdkVZUV9KZGFtelhuUElQX2FzNUhmdnhJaTg4OHUzNUJZanNJTHdIWWxUUHRiRVhpZFlPYmdZVGVmM0Y3OEpiLTdIRmNRM2poMERhQg?oc=5",
-   "type": null,
-   "time": "2026-12-15T15:29:45Z",
-   "countries": [
-    "United States of America",
-    "United Arab Emirates",
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "iran-war-live-tehran-moves-to-break-us-blockade-",
+   "id": "iran-taking-concrete-steps-to-break-us-blockade-",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "critical",
+   "severity": "watch",
    "category": "Middle East",
-   "headline": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-   "summary": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
+   "headline": "Iran Taking Concrete Steps to Break US Blockade, Still Open to Talks - ASHARQ AL-AWSAT English",
+   "summary": "Iran Taking Concrete Steps to Break US Blockade, Still Open to Talks - ASHARQ AL-AWSAT English",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it."
+     "text": "Iran Taking Concrete Steps to Break US Blockade, Still Open to Talks - ASHARQ AL-AWSAT English."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+   "source": "ASHARQ AL-AWSAT English",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVNEX0dNT01EMFEza093YjZzdng3T3Y1bVBHTnVfMENvZXJpTF9SNnRHN21yZ05yY3ljdmlIZkx4MTJQN1B4UENFUnMwck1qRXR3d3d3b1RkRjVUdDBvOGhPQnN6b0dZWG1BaGgyWUdzOEdUX3doalZlNHFNd1pBS3hZUWdwVXZFTnNrSUl2T2MzTlRsSjZZblQ5akFxZThwM0ZyWA?oc=5",
    "type": null,
-   "time": "2026-12-16T00:00:00Z",
+   "time": "2026-12-16T10:26:40Z",
    "countries": [
     "Iran",
     "United States of America"
    ]
   },
   {
-   "id": "uae-has-concluded-more-than-40-cepas-as-non-oil-",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "UAE has concluded more than 40 Cepas as non-oil trade nears Dh3 trillion",
-   "summary": "UAE has concluded more than 40 Cepas as non-oil trade nears Dh3 trillion",
+   "id": "japan-s-november-oil-import-price-in-yen-hits-re",
+   "country": "Japan",
+   "label": "JAPAN",
+   "lat": 36.2,
+   "lon": 138.3,
+   "flag": "🇯🇵",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Japan's November oil import price in yen hits record as Iran war drags on",
+   "summary": "Japan's November oil import price in yen hits record as Iran war drags on",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "UAE has concluded more than 40 Cepas as non-oil trade nears Dh3 trillion."
+     "text": "Japan's November oil import price in yen hits record as Iran war drags on."
     }
    ],
-   "source": "www.thenationalnews.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZklPcjhSaFdGZjNrQUVuMEhjYmZqYnotY2czbkJOeEsxdXpCNUZ6OVFTU1kxYTk5bEdRX1dxVk5xdHdSTVZLODlqaVBOckNIcDhJa3B0TmdLbVpoRWxNaXVHUERldDBPMTRxcG9sZTBiX00yWTNEdDBfYmlNMmYwc2pFWGtwT0tFZWVCZm1jbWMzVEctcy1nM3pGZ0l6b2ZTTDFrcmlaWnh3UWJDVmNFTklFUVd0WGtMTHVJUjRVd3ZOc1U?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5",
    "type": null,
-   "time": "2026-12-15T23:05:07Z",
+   "time": "2026-12-16T04:30:09Z",
    "countries": [
-    "United Arab Emirates"
+    "Japan",
+    "Iran"
    ]
   },
   {
-   "id": "diplomacy-and-trump-branding-collide-at-g20-summ",
+   "id": "sri-lanka-s-matheesha-pathirana-breaks-ipl-aucti",
+   "country": "Sri Lanka",
+   "label": "SRI LANKA",
+   "lat": 7.9,
+   "lon": 80.8,
+   "flag": "🇱🇰",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "Sri Lanka's Matheesha Pathirana breaks IPL auction record, Kolkata sign Ben Stokes",
+   "summary": "Sri Lanka fast bowler Matheesha Pathirana became the most expensive player in Indian Premier League (IPL) auction history on Wednesday, after Mumbai Indians splashed out 280 million rupees ($3.04 million) to secure his services.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Sri Lanka's Matheesha Pathirana breaks IPL auction record, Kolkata sign Ben Stokes."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Sri Lanka fast bowler Matheesha Pathirana became the most expensive player in Indian Premier League (IPL) auction history on Wednesday, after Mumbai Indians splashed out 280 million rupees ($3.04 million) to secure his services."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2051655/sri-lankas-matheesha-pathirana-breaks-ipl-auction-record-kolkata-sign-ben-stokes",
+   "type": null,
+   "time": "2026-12-16T12:30:04Z",
+   "countries": [
+    "Sri Lanka",
+    "India"
+   ]
+  },
+  {
+   "id": "saudi-led-coalition-says-it-intercepted-houthi-c",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Saudi-led coalition says it intercepted Houthi cruise missile targeting Riyadh region",
+   "summary": "Saudi-led coalition says it intercepted Houthi cruise missile targeting Riyadh region",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Saudi-led coalition says it intercepted Houthi cruise missile targeting Riyadh region."
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbG1QWFp1RW01cDJFRERLeGZoMlhpUWVXRE9JQXhTME9zbGpOLS1wV1NSMllBT3d5OGxaemo3TUV2UDZ6VXMtWksyamdYb3ZwSVBUd19EelpfNTNheXlFMjRfWWEzT3Q4b2M3SXEwMG1GSk9leUlMS0tCdjlHc2JhdXo3Y2tlWkRBM2ZibW42NkRXTF9Fc0ZjYWhERDRxR29sektsV1ZjX0loVS1Kei1rSHl1N3pUQ3R5RHNyLV9Ec0cxdV95dmVUcGZEaw?oc=5",
+   "type": null,
+   "time": "2026-12-16T07:54:59Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "iran-army-officer-warns-of-pre-emptive-strikes-o",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
-   "severity": "watch",
-   "category": "Sports",
-   "headline": "Diplomacy and Trump branding collide at G20 summit",
-   "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Diplomacy and Trump branding collide at G20 summit."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay. Details?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-14T21:38:18Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "could-sudan-s-war-spill-into-a-wider-conflict-in",
-   "country": "Sudan",
-   "label": "SUDAN",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
    "severity": "critical",
    "category": "World",
-   "headline": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-   "summary": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake.",
+   "headline": "Iran army officer warns of pre-emptive strikes on US ships in Hormuz",
+   "summary": "Iran army officer warns of pre-emptive strikes on US ships in Hormuz",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake."
+     "text": "Iran army officer warns of pre-emptive strikes on US ships in Hormuz."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
+   "source": "DNE Africa",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ydGZMOHdhV0hSNmw0WUFkVVNET0hpa2RuM01TUmN1clFUODIxUERnYy1QQ3NUX25vbjhjbk5rM0h6QUR4eVRXMUJBNXpnMXJyUUVIeWk5ekpFZkJSWXhWSU42SFhnRGdhMGdTZVZ0UHlrXzZXSlE?oc=5",
    "type": null,
-   "time": "2026-12-15T21:24:55Z",
+   "time": "2026-12-16T11:50:42Z",
    "countries": [
-    "Sudan",
-    "Ethiopia",
-    "Egypt"
-   ]
-  },
-  {
-   "id": "psl-offers-have-rocked-foundations-says-england-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "high",
-   "category": "Sports",
-   "headline": "PSL offers have 'rocked foundations', says England Test coach Fleming",
-   "summary": "England Test coach Stephen Fleming said that the “foundations have been rocked” by the dizzying sums being offered to players to compete in the Pakistan Super League (PSL).",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "PSL offers have 'rocked foundations', says England Test coach Fleming."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Give me the details."
-    },
-    {
-     "role": "ANALYST",
-     "text": "England Test coach Stephen Fleming said that the “foundations have been rocked” by the dizzying sums being offered to players to compete in the Pakistan Super League (PSL)."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051432/psl-offers-have-rocked-foundations-says-england-test-coach-fleming",
-   "type": null,
-   "time": "2026-12-15T15:28:16Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "crowds-cross-border-in-major-ukraine-russia-pris",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "info",
-   "category": "World",
-   "headline": "Crowds cross border in major Ukraine-Russia prisoner swap",
-   "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Crowds cross border in major Ukraine-Russia prisoner swap."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Understood. Go on."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-   "type": "VIDEO",
-   "time": "2026-12-15T17:42:03Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "trump-releases-g20-declaration-running-3-000-wor",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Trump releases G20 declaration running 3,000 words long... with no mention of war in Ukraine or Iran",
-   "summary": "Trump releases G20 declaration running 3,000 words long... with no mention of war in Ukraine or Iran",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Trump releases G20 declaration running 3,000 words long... with no mention of war in Ukraine or Iran."
-    }
-   ],
-   "source": "The Independent",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNkZyWFJPVFUzQkZ5cFFPcG4zcTBiWTg5YzJCdFpJUlctY1Z6OWJ4UjdMTGs4VWJOeF9aOGREeFBPY1d5MHlPVzdEd0JlRWUxTnh3OEFrV1pTbFR5VWVFTDBqZVFoQmg1dFd2LW5rcV9YR3lNaXdtRUQ3SFkxYlVMd29aYWY2aEFUUzU4TU9UZ0RBYW00LUhGT2cyanNia3ZyNF9oOVFTa1JYQXVMRFJYRGxuX3FxQQ?oc=5",
-   "type": null,
-   "time": "2026-12-16T00:18:00Z",
-   "countries": [
-    "Ukraine",
     "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "how-is-sudan-s-war-testing-regional-alliances-",
-   "country": "Sudan",
-   "label": "SUDAN",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
+   "id": "tanker-attacked-at-iraqi-port-after-strikes-in-s",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
    "severity": "critical",
-   "category": "World",
-   "headline": "How is Sudan’s war testing regional alliances?",
-   "summary": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
+   "category": "Business",
+   "headline": "Tanker attacked at Iraqi port after strikes in Strait of Hormuz",
+   "summary": "Tanker attacked at Iraqi port after strikes in Strait of Hormuz",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "How is Sudan’s war testing regional alliances?."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options."
+     "text": "Tanker attacked at Iraqi port after strikes in Strait of Hormuz."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+   "source": "TradeWinds News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM0VKOGNDVGdSVDl4N1J4X2Faby1IcFMyVEFibGN4LV8tRVdSN1k5Ykh1c2RwR0dBU1lwMUJXR0dIUmttOFBCQnRlZkJhTGhHcVgyX3RtT0ppbVVqUVIzcUZ0QzNwSW9MdWpjZkFBVU1QSnV5UmEwM0Q3YmxzTk1LZnJ6SWRmS2szU1pON25VTlRxTmREYWVuckJyRkJEem1pcVctMFNLYkYySmpNY1NOMjJsN0R4SUc3?oc=5",
    "type": null,
-   "time": "2026-12-16T00:11:02Z",
+   "time": "2026-12-16T10:46:05Z",
    "countries": [
-    "Sudan",
-    "Ethiopia",
-    "Egypt"
-   ]
-  },
-  {
-   "id": "ukraine-ai-energy-security-dominate-final-day-of",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "watch",
-   "category": "Tech",
-   "headline": "Ukraine, AI, energy security dominate final day of G20 discussions",
-   "summary": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Ukraine, AI, energy security dominate final day of G20 discussions."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay. Details?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-15T23:24:19Z",
-   "countries": [
-    "Ukraine"
+    "Iraq"
    ]
   }
  ]
