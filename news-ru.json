@@ -1,108 +1,10 @@
 {
- "updated": "2026-12-17T15:51:44.488136Z",
+ "updated": "2026-12-17T20:37:07.695236Z",
  "generator": "rss",
  "lang": "ru",
  "stories": [
   {
-   "id": "saudi-arabia-qatar-uae-condemn-deadly-israeli-at",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Саудовская Аравия, Катар и ОАЭ осуждают смертоносное нападение Израиля на объект СООННР на юге Сирии",
-   "summary": "Саудовская Аравия, Катар и ОАЭ осуждают смертоносное нападение Израиля на объект СООННР на юге Сирии",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Саудовская Аравия, Катар и ОАЭ осуждают смертоносное нападение Израиля на объект СООННР на юге Сирии."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY0RPVU8xaE5ocHJtRmZtU0M4b083ZTMzZDhBVHcxdkF6NDMtc2YzR0JsSUJ4b0JXbjdkalVEQVhuZnEwTkRucExTMndtNG0zSVJldmY1cjFVMHpPeGVnQko0ekxTMXY4cDRKZHFrU3Y1VkV3a0c1MEVLbFhYZ0F2RkRBb3MwMC03ZmdWTm82bUVYSHJCMko3NVROa2lUZWJnOXZIR3h3RTVBVE5mcHBSSktySUVwTnFWdlk2T29xXzdqVkRTenNseGlR?oc=5",
-   "type": null,
-   "time": "2026-12-17T09:45:00Z",
-   "countries": [
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "Qatar",
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "russian-strikes-kill-8-in-ukraine-as-eu-responds",
-   "country": "Ukraine",
-   "label": "УКРАИНА",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "В результате российских ударов на Украине погибли восемь человек, поскольку ЕС ответил новыми санкциями",
-   "summary": "По словам властей, российские силы атаковали Харьковскую и Запорожскую области, убив одного ребенка и ранив двоих.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "В результате российских ударов на Украине погибли восемь человек, поскольку ЕС ответил новыми санкциями."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Есть жертвы?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "По словам властей, российские силы атаковали Харьковскую и Запорожскую области, убив одного ребенка и ранив двоих."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-17T12:30:24Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "nepal-demands-probe-into-israeli-strike-that-kil",
-   "country": "Israel",
-   "label": "ИЗРАИЛЬ",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Непал требует расследовать израильский удар, в результате которого погибли четверо миротворцев ООН в Сирии",
-   "summary": "Непал призвал провести расследование гибели четырех своих граждан, служивших в качестве миротворцев ООН на юге Сирии, которые погибли в результате попадания снаряда, выпущенного израильскими военными, в объект Организации Объединенных Наций в среду.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Непал требует расследования израильского удара, в результате которого погибли четыре миротворца ООН в Сирии."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Непал призвал провести расследование гибели четырех своих граждан, служивших в качестве миротворцев ООН на юге Сирии, которые погибли в результате попадания снаряда, выпущенного израильскими военными, в объект Организации Объединенных Наций в среду."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051847/nepal-demands-probe-into-israeli-strike-that-killed-4-of-its-un-peacekeepers-in-syria",
-   "type": null,
-   "time": "2026-12-17T08:51:40Z",
-   "countries": [
-    "Israel",
-    "Nepal",
-    "Syria"
-   ]
-  },
-  {
-   "id": "houthi-attack-on-saudi-power-plant-disrupts-elec",
+   "id": "saudi-led-coalition-says-it-shot-down-two-houthi",
    "country": "Saudi Arabia",
    "label": "САУДОВСКАЯ АРАВИЯ",
    "lat": 24.7,
@@ -110,25 +12,60 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Нападение хуситов на электростанцию в Саудовской Аравии нарушило подачу электроэнергии в Джазане",
-   "summary": "Нападение хуситов на электростанцию в Саудовской Аравии нарушило подачу электроэнергии в Джазане",
+   "headline": "Коалиция под руководством Саудовской Аравии заявила, что сбила две баллистические ракеты хуситов, выпущенные в сторону восточной части Саудовской Аравии",
+   "summary": "Коалиция под руководством Саудовской Аравии заявила, что сбила две баллистические ракеты хуситов, выпущенные в сторону восточной части Саудовской Аравии",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Нападение хуситов на электростанцию в Саудовской Аравии нарушает подачу электроэнергии в Джазан."
+     "text": "Коалиция, возглавляемая Саудовской Аравией, заявляет, что сбила две баллистические ракеты хуситов, выпущенные в сторону восточной части Саудовской Аравии."
     }
    ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTC1lZFJVbGtRbEhNRXFEbVJvaW56M1NYcVBvQ3NSbUpRM0JrMWlvVk9HYmtXaHNSdkUtY0JLaWl1UkF4QUk1cERzOUNLa2pkQzdkbjNKMHRTNS1pSTFWbUJXVHhfQk5PcWhJbjhCZGVPQUVjVHJHR0tPeGxJMUthQ3J4MjVGTnp5aG9tamFvYjc0am1vZVAwZkUxYzF6d0NraVd3dDdOSm9tdUk4djJ0ajk2bk54elhqblppbnUzQ2MtNEVLUzRIUWtVTllQdk9zOG13N1ktblNOSjk2X1V6TWNJRmtETWRqMWIzaGV6Y0xDY0U?oc=5",
    "type": "LIVE",
-   "time": "2026-12-17T08:05:43Z",
+   "time": "2026-12-17T18:07:09Z",
    "countries": [
     "Saudi Arabia",
     "Yemen"
    ]
   },
   {
-   "id": "what-could-iran-s-new-phase-for-the-strait-of-ho",
+   "id": "strike-on-un-peacekeepers-why-are-israeli-troops",
+   "country": "Syria",
+   "label": "СИРИЯ",
+   "lat": 35.0,
+   "lon": 38.5,
+   "flag": "🇸🇾",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Удар по миротворцам ООН: почему израильские войска в Сирии?",
+   "summary": "Израильский удар, в результате которого погибли четыре непальских миротворца ООН в Сирии, вызывает вопросы.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Удар по миротворцам ООН: почему израильские войска в Сирии?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Это подтверждено?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Израильский удар, в результате которого погибли четыре непальских миротворца ООН в Сирии, вызывает вопросы."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-17T17:37:09Z",
+   "countries": [
+    "Syria",
+    "Israel",
+    "Nepal"
+   ]
+  },
+  {
+   "id": "oil-prices-surge-4-as-iran-escalates-attacks-on-",
    "country": "Iran",
    "label": "ИРАН",
    "lat": 32.4,
@@ -136,95 +73,72 @@
    "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "Как может выглядеть «новая фаза» Ирана в Ормузском проливе?",
-   "summary": "«Новая фаза» Ирана намекает на стратегический сдвиг в управлении напряженностью на море в богатом нефтью регионе Персидского залива.",
+   "headline": "Цены на нефть выросли на 4% на фоне эскалации атак Ирана на ближневосточные танкеры",
+   "summary": "Цены на нефть выросли на 4% на фоне эскалации атак Ирана на ближневосточные танкеры",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Как может выглядеть «новая фаза» Ирана в Ормузском проливе?"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Почему этот шаг?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "«Новая фаза» Ирана намекает на стратегический сдвиг в управлении напряженностью на море в богатом нефтью регионе Персидского залива."
+     "text": "Цены на нефть выросли на 4% на фоне эскалации атак Ирана на ближневосточные танкеры."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
    "type": null,
-   "time": "2026-12-17T15:43:36Z",
+   "time": "2026-12-17T16:04:38Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "us-air-force-officer-first-to-be-discharged-for-",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "saudi-arabia-condemns-attack-on-un-facility-in-s",
+   "country": "Saudi Arabia",
+   "label": "САУДОВСКАЯ АРАВИЯ",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Саудовская Аравия осуждает нападение на объект ООН на юге Сирии - ASHARQ AL-AWSAT",
+   "summary": "Саудовская Аравия осуждает нападение на объект ООН на юге Сирии - ASHARQ AL-AWSAT",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Саудовская Аравия осуждает нападение на объект ООН на юге Сирии - ASHARQ AL-AWSAT English."
+    }
+   ],
+   "source": "ASHARQ AL-AWSAT English",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0FRemtWbkdQRmFzaEx4RWpIQVo3TldBOW5BbVNucW1ZNjZoZ09WSEdXTG40UnBDamtJTWJNaHozeW8xR3pPdHJibkVZNkQ3b0ZxNjNQczhCYXZabUpDbUlMOVNFMHEzR2N6SXlNWEtKX3JGVkpVaHBDOGRybWd1UmxkMjBwMl9tWWtHRVJZQm02S0t0WGVROEMxdw?oc=5",
+   "type": null,
+   "time": "2026-12-17T14:51:53Z",
+   "countries": [
+    "Saudi Arabia",
+    "Syria"
+   ]
+  },
+  {
+   "id": "israel-s-fm-lapid-makes-first-foreign-visit-to-u",
+   "country": "Israel",
+   "label": "ИЗРАИЛЬ",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
    "severity": "info",
-   "category": "World",
-   "headline": "Офицера ВВС США первым уволят за сопротивление войне с Ираном",
-   "summary": "Офицер ВВС стал первым известным военнослужащим США, который был с честью уволен за сопротивление войне с Ираном.",
+   "category": "Middle East",
+   "headline": "Министр иностранных дел Израиля Лапид совершил первый зарубежный визит в ОАЭ: что нужно знать - Al-Monitor",
+   "summary": "Министр иностранных дел Израиля Лапид совершил первый зарубежный визит в ОАЭ: что нужно знать - Al-Monitor",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Офицер ВВС США первым будет уволен за сопротивление войне с Ираном."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Хорошо, что еще?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Офицер ВВС стал первым известным военнослужащим США, который был с честью уволен за сопротивление войне с Ираном."
+     "text": "Министр иностранных дел Израиля Лапид совершает первый зарубежный визит в ОАЭ: что нужно знать - Al-Monitor."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlVJYTRPNzU5bXpicU51NzgydS0wM2FScnMtYXoyc2ZvMzF2T0pwMnFNRW81M2ZsQmlHaHo3aDdvWW5GdmFVUlBqQ0hHNlpDZVFDWUhwREt3N0VKRC1fVkt5VTBSWGpjN1ZUYVYtcllQREYtZFdOWDViOE54WW9vSHdDN2Zyc0lzZkJYRm9zd0g5Qjdsc3NaSUM5UmhNczktUEQ0?oc=5",
    "type": null,
-   "time": "2026-12-17T14:47:50Z",
+   "time": "2026-12-17T18:42:09Z",
    "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "crypto-oversight",
-   "country": "Pakistan",
-   "label": "ПАКИСТАН",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "Криптовалютный надзор",
-   "summary": "FBR сделал первый шаг к тому, чтобы увидеть, что люди хранят в криптовалюте. Он внесет поправки в Правила подоходного налога 2002 года, чтобы криптоактивы, электронные деньги и цифровые валюты центральных банков подпадали под действие Единого стандарта отчетности.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Крипто-надзор."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Почему этот шаг?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "FBR сделал первый шаг к тому, чтобы увидеть, что люди хранят в криптовалюте. Он внесет поправки в Правила подоходного налога 2002 года, чтобы криптоактивы, электронные деньги и цифровые валюты центральных банков подпадали под действие Единого стандарта отчетности."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051758/crypto-oversight",
-   "type": null,
-   "time": "2026-12-17T14:46:18Z",
-   "countries": [
-    "Pakistan"
+    "Israel",
+    "United Arab Emirates"
    ]
   },
   {
@@ -237,7 +151,7 @@
    "severity": "critical",
    "category": "Business",
    "headline": "Запрет на полеты индийских самолетов продлен до 24 января",
-   "summary": "Пакистан продлил запрет на использование воздушного пространства для индийских самолетов до 24 января, согласно Уведомлению для летчиков (Notam), выпущенному Управлением аэропортов Пакистана (PAA). Срок действия предыдущего продления запрета истекал 24 декабря.",
+   "summary": "Пакистан продлил запрет на использование воздушного пространства для индийских самолетов до 24 января, согласно Уведомлению для летчиков (Notam), выпущенному Управлением аэропортов Пакистана (PAA). Срок предыдущего продления запрета истекал 24 декабря.",
    "lines": [
     {
      "role": "OPERATOR",
@@ -245,11 +159,11 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Это подтверждено?"
+     "text": "Кто стоит за этим?"
     },
     {
      "role": "ANALYST",
-     "text": "Пакистан продлил запрет на использование воздушного пространства для индийских самолетов до 24 января, согласно Уведомлению для летчиков (Notam), выпущенному Управлением аэропортов Пакистана (PAA). Срок действия предыдущего продления запрета истекал 24 декабря."
+     "text": "Пакистан продлил запрет на использование воздушного пространства для индийских самолетов до 24 января, согласно Уведомлению для летчиков (Notam), выпущенному Управлением аэропортов Пакистана (PAA). Срок предыдущего продления запрета истекал 24 декабря."
     }
    ],
    "source": "dawn.com",
@@ -262,55 +176,187 @@
    ]
   },
   {
-   "id": "why-is-the-historic-india-eu-trade-deal-rattling",
+   "id": "the-best-music-of-2026",
+   "country": "Pakistan",
+   "label": "ПАКИСТАН",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Лучшая музыка 2026 года",
+   "summary": "СТЕНА отделяла Национальный музей Пакистана от Совета искусств Карачи. В музее прошла выставка, посвященная 150-летию со дня рождения Куэйд-и-Азама. В соседнем Совете по делам искусств в 2026 году состоялась 19-я конференция Аалми по урду.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Лучшая музыка 2026 года."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Хорошо, что еще?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "СТЕНА отделяла Национальный музей Пакистана от Совета искусств Карачи. В музее прошла выставка, посвященная 150-летию со дня рождения Куэйд-и-Азама. В соседнем Совете по делам искусств в 2026 году состоялась 19-я конференция Аалми по урду."
+    }
+   ],
+   "source": "Defector",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mZ2lrSTBFUTFvUHAxaXE1Um5Nc21vTmRwUzRXWDFuSUVQalBBQmU0RGFYcjJpTy1kSXRQUHUxUjRNNWZYWTJCR0ExR09SSWhyd0R0LWR3?oc=5",
+   "type": null,
+   "time": "2026-12-17T16:51:00Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "eu-adopts-new-russia-sanctions-package-targeting",
+   "country": "Russia",
+   "label": "РОССИЯ",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "ЕС принимает новый пакет санкций против России, направленный против спортсменов и криптовалют",
+   "summary": "FBR сделал первый шаг к тому, чтобы увидеть, что люди хранят в криптовалюте. Он внесет поправки в Правила подоходного налога 2002 года, чтобы криптоактивы, электронные деньги и цифровые валюты центральных банков подпадали под действие Единого стандарта отчетности.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ЕС принимает новый пакет санкций против России, направленный против спортсменов и криптовалют."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Почему этот шаг?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "FBR сделал первый шаг к тому, чтобы увидеть, что люди хранят в криптовалюте. Он внесет поправки в Правила подоходного налога 2002 года, чтобы криптоактивы, электронные деньги и цифровые валюты центральных банков подпадали под действие Единого стандарта отчетности."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
+   "type": null,
+   "time": "2026-12-17T18:15:56Z",
+   "countries": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "seven-missing-after-fire-breaks-out-on-tanker-of",
    "country": "India",
    "label": "ИНДИЯ",
    "lat": 22.0,
    "lon": 79.0,
    "flag": "🇮🇳",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Почему историческое торговое соглашение между Индией и ЕС вызывает беспокойство у Пакистана и Бангладеш?",
-   "summary": "Почему историческое торговое соглашение между Индией и ЕС вызывает беспокойство у Пакистана и Бангладеш?",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Семь человек пропали без вести после пожара на танкере у берегов Джибути",
+   "summary": "Джибути заявляет, что причина пожара на танкере неизвестна, но Индия заявляет, что он подвергся нападению, и среди пропавших без вести есть два индийских моряка.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Почему историческое торговое соглашение между Индией и ЕС вызывает беспокойство у Пакистана и Бангладеш?"
+     "text": "Семь человек пропали без вести после пожара на танкере у побережья Джибути."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Это подтверждено?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Джибути заявляет, что причина пожара на танкере неизвестна, но Индия заявляет, что он подвергся нападению, и среди пропавших без вести есть два индийских моряка."
     }
    ],
-   "source": "Outlook India",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOE5VTXlTSlpva0x3eVVNN0tzRUt6TmtKZXF6SjkwNlc5MldOMVpQa2hmNF9tVEE0RUFjY1JwTjBWTG45cFNhaU9Tam9kdkxvbHFmWVZRNEFfWFZFZEplV29UZnh5c25ucXRvOFQtVlJySGZJYUl6bENyNTAwWnVyTVRYNUxJZ2x6R3ZrcEZ3UXZsQVpLZVhiekwyTVY1T1JKWVhHb3hXYmF4MW93QVNNRNIBvgFBVV95cUxOQ1YyVDRTSFUzT3czd2hFVnl4OGZhV3RZaEpNTVI2ZEZqQzV6S3p1SGhDaWZIX3RzTFp6VU5xMXpJX2Y4dlFPMk1VZFJSNDBsaGl2Q1JYMGlNWjBiWVZYZjduQW8zWWRGSkJSTXc1RXlraGl0OVNUdzI1VXNYSmc5UDZLVmoxWU1QZGxsQnNVdHllNDNIcXAtMERBc1IzSmYyaEZ2a3Q3VDY4YV8xaTF6dnppa1VBSG9OcjJMZXdR?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-17T12:07:17Z",
+   "time": "2026-12-17T14:42:20Z",
    "countries": [
-    "India",
-    "Pakistan",
-    "Bangladesh"
+    "India"
    ]
   },
   {
-   "id": "iran-says-two-tankers-hit-mines-during-oil-trans",
-   "country": "Iran",
-   "label": "ИРАН",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "uk-maritime-agency-confirms-attack-on-vessels-of",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "Иран заявляет, что два танкера подорвались на минах во время перекачки нефти в рамках нового этапа управления Ормузом - ASHARQ AL-AWSAT Russian",
-   "summary": "Иран заявляет, что два танкера подорвались на минах во время перекачки нефти в рамках нового этапа управления Ормузом - ASHARQ AL-AWSAT Russian",
+   "category": "UAE",
+   "headline": "Морское агентство Великобритании подтвердило нападение на суда у берегов ОАЭ",
+   "summary": "Морское агентство Великобритании подтвердило нападение на суда у берегов ОАЭ",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Иран заявляет, что два танкера подорвались на минах во время перекачки нефти в рамках нового этапа управления Ормузом - ASHARQ AL-AWSAT English."
+     "text": "Морское агентство Великобритании подтверждает нападение на суда у берегов ОАЭ."
     }
    ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUmdLUkdhUWtuUVdGdUhVWjZ2UG12dU1oVjVEUzIzQ1ZKbFhoOGtLWWJSRDFLY1dlY3hidEgyV1RWNk14c1dETkgtZHBNMGxGMVBXcm03QXJXQWhnNHpraVlhXzg1dGUyMlRTX0tfN2toanFUUUpXSkw1bjA4TEo3NnBRNHd4UDZ4bl9ZX3I1SUpWT1FJN1BpTmxxbkthSHpCNFlxRUR5a2ZPZENRNHJfMUlIamgzX19tZ0hXOU9iVk5uQkZm?oc=5",
+   "source": "US Muslims",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1c5aUhldGVwcmtNeFpYUEo4SHN2dUx6R0Q0Umhpam1IdWNIT181RDdJWXYzVHJtRHpJamxILUFjOGpCXy03VXZEdTY4dnBMazZaR3BxMHY4YUdBcHFQZGJsZjNUOWNPVzFQVkFiYjd2S1BYako2Vmd5NzM5VG1yTXYtVXRXaTN5OUxBUTF1VEZmeU5VMTh5Rno4eEw2UdIBrgFBVV95cUxONHJmbFE3WnhnXzFpT29ZNC1reF9hbkNrTkxBTWpaZkVNZGo1cDV2dXVVVWNPRmNxVlFvNjhmTUlIQ0NtbWIyTnBiQVNvTk1FVE1Vb2dNUGdpZEtSVjVWeXhYODNoYWlVWjhZZDhWdHNILTFLNVZJc2hXel9CZDYyZmc0WHk5MC14dXJ5ZmhtS0R0WU9EVjNWaktMTnNRTDZBZEhfNURZYk5VZjZUMkE?oc=5",
    "type": null,
-   "time": "2026-12-17T15:43:29Z",
+   "time": "2026-12-17T17:34:31Z",
    "countries": [
+    "United Arab Emirates",
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "uae-residents-update-tanker-attacks-iran-warning",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Обновленная информация жителей ОАЭ: атаки танкеров, предупреждение Ирана и экономические последствия конфликта на Ближнем Востоке",
+   "summary": "Обновленная информация жителей ОАЭ: атаки танкеров, предупреждение Ирана и экономические последствия конфликта на Ближнем Востоке",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Новости жителей ОАЭ: атаки танкеров, предупреждение Ирана и экономические последствия конфликта на Ближнем Востоке."
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFh4MmNWWjJ3WFo2RTlST3VSbDZUeGdNVWFCYjZDQnpORXY2NUpCYWZQWWpDaWhFSjVfcmdVVVZlTVpPTGk4emZHeDNuRnljQWw5UUI4NkMtUlJpMUs0bDVxcGVyLXRvNjFlS0VVMVZER0xKa1YzS0FYYnRIWWZmLXpYZ3FhMVp2TzFBVmx0N2NuTm9EblhsM2Noem1HdzNhYjJQZlp2bFJ3SFVUdHdkUWxqYkpqdlRLTDdCQlJqRWVuLUI5X1M5cHZaTENzTVZnVVHSAeQBQVVfeXFMTl9FMEc2T2RYNE1IMURTeWJncGNuVmEwQmNTcEg1ZEVDWFltZWNaT2lNckR3ZTNRMmFSMVhsem5SR2VKblBKME43ZkxiZVJfSWo5X0F2U2NCUEM1N3lNNTJKN2p4Yl80UlgweDRlbFFSVVp0VHNwUjl1M2oxcTFDX3NoNl9NMk8zeHdjS0FPOEpldEZjOFpfRUlycl9TMTV6SzVuRDZNZkd2aWlhclVGdFg4SmFEMG5IVldzeUVQZDBBM2tsM0RseHNsamNoZXBjSHhRVlNIZXFocmstOUZQLTdQclBE?oc=5",
+   "type": null,
+   "time": "2026-12-17T16:18:59Z",
+   "countries": [
+    "United Arab Emirates",
     "Iran"
+   ]
+  },
+  {
+   "id": "epstein-files-live-updates-senate-votes-overwhel",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "Эпштейн подает текущие обновления: Сенат подавляющим большинством голосов проголосовал за отмену вето Трампа",
+   "summary": "Дональд Трамп наложил вето на законопроект, который заставил бы его администрацию опубликовать больше файлов Джеффри Эпштейна.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Эпштейн подает текущие обновления: Сенат подавляющим большинством голосов проголосовал за отмену вето Трампа."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Хорошо, что еще?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Дональд Трамп наложил вето на законопроект, который заставил бы его администрацию опубликовать больше файлов Джеффри Эпштейна."
+    }
+   ],
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZdEtDT1F6a1hpRGh0ZkEySmNKd3RyUXRtQllrQzR0T2pXUzg2OEJQRmk4V2NMM3Z1eF9mUUFrZVl2dVdlX0lRVlVQUjIxTUtGM3RlUmlFb29wZTl5MHd5cXozbXZrLUdRQ0JqX2thOHBXd25aQnFyT3dyME8?oc=5",
+   "type": null,
+   "time": "2026-12-17T18:48:10Z",
+   "countries": [
+    "United States of America"
    ]
   },
   {
@@ -347,20 +393,20 @@
    ]
   },
   {
-   "id": "seven-missing-after-fire-breaks-out-on-tanker-of",
-   "country": "India",
-   "label": "ИНДИЯ",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
+   "id": "police-say-sister-in-law-of-former-chief-justice",
+   "country": "Pakistan",
+   "label": "ПАКИСТАН",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "critical",
-   "category": "World",
-   "headline": "Семь человек пропали без вести после пожара на танкере у берегов Джибути",
-   "summary": "Джибути заявляет, что причина пожара на танкере неизвестна, но Индия заявляет, что он подвергся нападению, и среди пропавших без вести есть два индийских моряка.",
+   "category": "Pakistan",
+   "headline": "Полиция сообщает, что невестка бывшего главного судьи Гульзар Ахмеда найдена мертвой в Карачи",
+   "summary": "КАРАЧИ: Невестка бывшего главного судьи Пакистана была найдена мертвой в колонии Дели в Карачи в четверг, по словам заместителя генерального инспектора (DIG) Южного округа Сайеда Асада Разы.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Семь человек пропали без вести после пожара на танкере у побережья Джибути."
+     "text": "Полиция сообщает, что невестка бывшего главного судьи Гульзар Ахмеда найдена мертвой в Карачи."
     },
     {
      "role": "COMMANDER",
@@ -368,138 +414,47 @@
     },
     {
      "role": "ANALYST",
-     "text": "Джибути заявляет, что причина пожара на танкере неизвестна, но Индия заявляет, что он подвергся нападению, и среди пропавших без вести есть два индийских моряка."
+     "text": "КАРАЧИ: Невестка бывшего главного судьи Пакистана была найдена мертвой в колонии Дели в Карачи в четверг, по словам заместителя генерального инспектора (DIG) Южного округа Сайеда Асада Разы."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2051924/police-say-sister-in-law-of-former-chief-justice-gulzar-ahmed-found-dead-in-karachi",
    "type": null,
-   "time": "2026-12-17T14:42:20Z",
+   "time": "2026-12-17T18:47:16Z",
    "countries": [
+    "Pakistan",
     "India"
    ]
   },
   {
-   "id": "ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing",
-   "country": "Qatar",
-   "label": "КАТАР",
-   "lat": 25.3,
-   "lon": 51.2,
-   "flag": "🇶🇦",
+   "id": "why-is-the-historic-india-eu-trade-deal-rattling",
+   "country": "India",
+   "label": "ИНДИЯ",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
    "severity": "markets",
    "category": "Markets",
-   "headline": "Ogra уведомляет о снижении ставки RLNG на 8% из-за снижения цен на нефть",
-   "summary": "ИСЛАМАБАД: Управление по регулированию нефти и газа (Огра) в четверг уведомило о снижении примерно на восемь процентов цены на регазифицированный сжиженный природный газ (RLNG), продаваемый двумя газовыми компаниями Суй в декабре, в основном из-за смягчения международных цен на нефть.",
+   "headline": "Почему историческое торговое соглашение между Индией и ЕС вызывает беспокойство у Пакистана и Бангладеш?",
+   "summary": "Почему историческое торговое соглашение между Индией и ЕС вызывает беспокойство у Пакистана и Бангладеш?",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Ogra сообщает о снижении ставки RLNG на 8% из-за снижения цен на нефть."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Почему этот шаг?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ИСЛАМАБАД: Управление по регулированию нефти и газа (Огра) в четверг уведомило о снижении примерно на восемь процентов цены на регазифицированный сжиженный природный газ (RLNG), продаваемый двумя газовыми компаниями Суй в декабре, в основном из-за смягчения международных цен на нефть."
+     "text": "Почему историческое торговое соглашение между Индией и ЕС вызывает беспокойство у Пакистана и Бангладеш?"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices",
+   "source": "Outlook India",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOE5VTXlTSlpva0x3eVVNN0tzRUt6TmtKZXF6SjkwNlc5MldOMVpQa2hmNF9tVEE0RUFjY1JwTjBWTG45cFNhaU9Tam9kdkxvbHFmWVZRNEFfWFZFZEplV29UZnh5c25ucXRvOFQtVlJySGZJYUl6bENyNTAwWnVyTVRYNUxJZ2x6R3ZrcEZ3UXZsQVpLZVhiekwyTVY1T1JKWVhHb3hXYmF4MW93QVNNRNIBvgFBVV95cUxOQ1YyVDRTSFUzT3czd2hFVnl4OGZhV3RZaEpNTVI2ZEZqQzV6S3p1SGhDaWZIX3RzTFp6VU5xMXpJX2Y4dlFPMk1VZFJSNDBsaGl2Q1JYMGlNWjBiWVZYZjduQW8zWWRGSkJSTXc1RXlraGl0OVNUdzI1VXNYSmc5UDZLVmoxWU1QZGxsQnNVdHllNDNIcXAtMERBc1IzSmYyaEZ2a3Q3VDY4YV8xaTF6dnppa1VBSG9OcjJMZXdR?oc=5",
    "type": null,
-   "time": "2026-12-17T14:17:29Z",
+   "time": "2026-12-17T12:07:17Z",
    "countries": [
-    "Qatar",
-    "Pakistan"
+    "India",
+    "Pakistan",
+    "Bangladesh"
    ]
   },
   {
-   "id": "dubai-and-middle-east-flight-disruption-saudi-ar",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Сбои в полетах в Дубае и на Ближнем Востоке: Саудовская Аравия сталкивается с новыми нападениями, а DXB дает рекомендации пассажирам",
-   "summary": "Сбои в полетах в Дубае и на Ближнем Востоке: Саудовская Аравия сталкивается с новыми нападениями, а DXB дает рекомендации пассажирам",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Нарушение рейсов в Дубае и на Ближнем Востоке: Саудовская Аравия сталкивается с новыми нападениями, а DXB дает советы пассажирам."
-    }
-   ],
-   "source": "Condé Nast Traveller Middle East",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlM1YV9zQ25fUmxTRWlQQi1GbnRURkIyM2YzbGZ6QndPYWhvN3c4MzVDdkdYaWEtamxjcTdjUzhSejExbUFVY1RjOUFhMEVqLW1VZTdRVXRjWVcyeVB3ZlpZbEdJTURWcFZDbFhVMGpWSU0zczRyQTlGcF9TMldVWGNwSWdVcTg0bnNEeVhpTTFzMGhUclNqQ0pmeFY5YkZoZU9ZLVJZbm9wZzFiQjJSWUxGN3djekRMQjAtY1pyVDE0bUJSSjhYb1ZRRGhfeE5meFdBVndtaV9Ea0U?oc=5",
-   "type": null,
-   "time": "2026-12-17T09:18:12Z",
-   "countries": [
-    "United Arab Emirates",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "pakistan-stands-ready-to-provide-further-assista",
-   "country": "Pakistan",
-   "label": "ПАКИСТАН",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Пакистан готов предоставить дополнительную помощь, сообщил премьер-министр президенту Мальдив после циклона Каани",
-   "summary": "Премьер-министр Шехбаз Шариф провел телефонный разговор с президентом Мальдив д-ром Мохамедом Муиззу и выразил свои искренние соболезнования в связи с разрушениями, вызванными циклоном Каани.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Пакистан готов предоставить дополнительную помощь, сообщил премьер-министр президенту Мальдив после циклона Каани."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что это значит для цен?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Премьер-министр Шехбаз Шариф провел телефонный разговор с президентом Мальдив д-ром Мохамедом Муиззу и выразил свои искренние соболезнования в связи с разрушениями, вызванными циклоном Каани."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051854/pakistan-stands-ready-to-provide-further-assistance-pm-tells-maldives-president-in-wake-of-cyclone-kaani",
-   "type": null,
-   "time": "2026-12-17T12:25:44Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "the-documents-that-lead-from-a-dead-boy-in-sudan",
-   "country": "Sudan",
-   "label": "СУДАН",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Документы, ведущие от мертвого мальчика в Судане к начальнику шпионской сети в ОАЭ",
-   "summary": "Документы, ведущие от мертвого мальчика в Судане к начальнику шпионской сети в ОАЭ",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Документы, ведущие от мертвого мальчика в Судане к начальнику шпионской сети в ОАЭ."
-    }
-   ],
-   "source": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRnRicFMwT05rYXNQaDFDUGxjRERPRkdtUnVRSEZYblhuazB4NjRPLTRYYjBOVEZDZWVYeUU4a25OT3BBb0xQT0RLcU5tUXh2SndmYW1tS1ExLTdvMzg4RFhPZXRnX3MwNWJLQTlKV1VlVHdEY292VnBUVExJTml2UzhoUnY?oc=5",
-   "type": null,
-   "time": "2026-12-17T11:11:00Z",
-   "countries": [
-    "Sudan",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "iran-hits-at-least-eight-oil-tankers-in-a-day-so",
+   "id": "iran-attacks-most-tankers-in-single-day-since-st",
    "country": "Iran",
    "label": "ИРАН",
    "lat": 32.4,
@@ -507,55 +462,87 @@
    "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "Источники сообщают, что Иран за день обстрелял по меньшей мере восемь нефтяных танкеров",
-   "summary": "Источники сообщают, что Иран за день обстрелял по меньшей мере восемь нефтяных танкеров",
+   "headline": "Иран атаковал большинство танкеров за один день с начала войны",
+   "summary": "Шесть из восьми танкеров, пострадавших в Персидском заливе, перевозили сырую нефть.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "По данным источников, Иран за день атаковал по меньшей мере восемь нефтяных танкеров."
+     "text": "Иран атаковал большинство танкеров за один день с начала войны."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Что это значит для цен?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Шесть из восьми танкеров, пострадавших в Персидском заливе, перевозили сырую нефть."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
    "type": null,
-   "time": "2026-12-17T15:05:36Z",
+   "time": "2026-12-17T19:44:09Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "trump-saying-ukraine-doesn-t-want-peace-deal-is-",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "watch",
+   "id": "israeli-settlers-attempt-to-burn-down-mosque-in-",
+   "country": "Israel",
+   "label": "ИЗРАИЛЬ",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
    "category": "Business",
-   "headline": "Трамп заявил, что Украина не хочет мирного соглашения, - это \"нонсенс\", - Зеленский",
-   "summary": "Президент Украины заявил, что высказывания Трампа на саммите G20 в Майами показали, что он \"встает на сторону России\".",
+   "headline": "Израильские поселенцы пытаются сжечь мечеть на оккупированном Западном Берегу",
+   "summary": "Израильские поселенцы напали на мечеть в деревне Кур в мухафазе Тулькарем и подожгли стоявший неподалеку грузовик.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Заявление Трампа о том, что Украина не хочет мирного соглашения, — это «нонсенс», говорит Зеленский."
+     "text": "Израильские поселенцы пытаются сжечь мечеть на оккупированном Западном Берегу."
     },
     {
      "role": "COMMANDER",
-     "text": "Каков эффект?"
+     "text": "Кто стоит за этим?"
     },
     {
      "role": "ANALYST",
-     "text": "Президент Украины заявил, что высказывания Трампа на саммите G20 в Майами показали, что он \"встает на сторону России\"."
+     "text": "Израильские поселенцы напали на мечеть в деревне Кур в мухафазе Тулькарем и подожгли стоявший неподалеку грузовик."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
    "type": null,
-   "time": "2026-12-17T14:55:05Z",
+   "time": "2026-12-17T19:22:09Z",
    "countries": [
-    "United States of America",
-    "Ukraine",
-    "Russia"
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "crude-oil-prices-rally-as-attacks-against-tanker",
+   "country": "Iran",
+   "label": "ОРМУЗСКИЙ ПРОЛИВ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Цены на сырую нефть растут, поскольку нападения на танкеры продолжаются в Ормузском проливе, Персидский залив",
+   "summary": "Цены на сырую нефть растут, поскольку нападения на танкеры продолжаются в Ормузском проливе, Персидский залив",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Цены на сырую нефть растут из-за продолжающихся атак на танкеры в Ормузском проливе в Персидском заливе."
+    }
+   ],
+   "source": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT3BHYWlDckNQeTRaTzl2MXZoQjVxWDFnNkt2SmtGWEhTSFZlT1dfVTNqTGY2X1ZnUmdHTEZtX0xzRUpUNGJEZThsdTJJcG9pcG9GMUM3cVcxTkl1SS1iUXIybnU3OUUzVGVOS25DcjVHMTFhSWZNZW9odHlOY2JscWlPU1FtVXo4S1FzMURpSmFOS2ZpcHo0VGp3VnlOR1AtWktKdVI0bmE?oc=5",
+   "type": null,
+   "time": "2026-12-17T17:17:30Z",
+   "countries": [
+    "Iran"
    ]
   }
  ]

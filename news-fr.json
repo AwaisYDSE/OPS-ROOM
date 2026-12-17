@@ -1,108 +1,10 @@
 {
- "updated": "2026-12-17T15:51:44.488136Z",
+ "updated": "2026-12-17T20:37:07.695236Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
   {
-   "id": "saudi-arabia-qatar-uae-condemn-deadly-israeli-at",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "L'Arabie saoudite, le Qatar et les Émirats arabes unis condamnent l'attaque meurtrière israélienne contre les installations de la FNUOD dans le sud de la Syrie",
-   "summary": "L'Arabie saoudite, le Qatar et les Émirats arabes unis condamnent l'attaque meurtrière israélienne contre les installations de la FNUOD dans le sud de la Syrie",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L'Arabie saoudite, le Qatar et les Émirats arabes unis condamnent l'attaque meurtrière israélienne contre les installations de la FNUOD dans le sud de la Syrie."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY0RPVU8xaE5ocHJtRmZtU0M4b083ZTMzZDhBVHcxdkF6NDMtc2YzR0JsSUJ4b0JXbjdkalVEQVhuZnEwTkRucExTMndtNG0zSVJldmY1cjFVMHpPeGVnQko0ekxTMXY4cDRKZHFrU3Y1VkV3a0c1MEVLbFhYZ0F2RkRBb3MwMC03ZmdWTm82bUVYSHJCMko3NVROa2lUZWJnOXZIR3h3RTVBVE5mcHBSSktySUVwTnFWdlk2T29xXzdqVkRTenNseGlR?oc=5",
-   "type": null,
-   "time": "2026-12-17T09:45:00Z",
-   "countries": [
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "Qatar",
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "russian-strikes-kill-8-in-ukraine-as-eu-responds",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Les frappes russes font 8 morts en Ukraine alors que l'UE répond par de nouvelles sanctions",
-   "summary": "Les forces russes ciblent les régions de Kharkiv et de Zaporizhia, tuant un enfant et en blessant deux autres, selon les autorités.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les frappes russes font 8 morts en Ukraine alors que l'UE répond par de nouvelles sanctions."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Les forces russes ciblent les régions de Kharkiv et de Zaporizhia, tuant un enfant et en blessant deux autres, selon les autorités."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-17T12:30:24Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "nepal-demands-probe-into-israeli-strike-that-kil",
-   "country": "Israel",
-   "label": "ISRAËL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Le Népal demande une enquête sur la frappe israélienne qui a tué 4 de ses soldats de maintien de la paix de l'ONU en Syrie",
-   "summary": "Le Népal a demandé une enquête sur la mort de quatre de ses ressortissants servant comme soldats de maintien de la paix de l'ONU dans le sud de la Syrie, tués lorsqu'un obus tiré par l'armée israélienne a frappé mercredi une installation des Nations Unies.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Népal exige une enquête sur la frappe israélienne qui a tué quatre de ses soldats de maintien de la paix de l'ONU en Syrie."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le Népal a demandé une enquête sur la mort de quatre de ses ressortissants servant comme soldats de maintien de la paix de l'ONU dans le sud de la Syrie, tués lorsqu'un obus tiré par l'armée israélienne a frappé mercredi une installation des Nations Unies."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051847/nepal-demands-probe-into-israeli-strike-that-killed-4-of-its-un-peacekeepers-in-syria",
-   "type": null,
-   "time": "2026-12-17T08:51:40Z",
-   "countries": [
-    "Israel",
-    "Nepal",
-    "Syria"
-   ]
-  },
-  {
-   "id": "houthi-attack-on-saudi-power-plant-disrupts-elec",
+   "id": "saudi-led-coalition-says-it-shot-down-two-houthi",
    "country": "Saudi Arabia",
    "label": "ARABIE SAOUDITE",
    "lat": 24.7,
@@ -110,25 +12,60 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "L'attaque des Houthis contre une centrale électrique saoudienne perturbe l'approvisionnement en électricité à Jazan",
-   "summary": "L'attaque des Houthis contre une centrale électrique saoudienne perturbe l'approvisionnement en électricité à Jazan",
+   "headline": "La coalition dirigée par l'Arabie saoudite affirme avoir abattu deux missiles balistiques Houthis tirés vers l'est de l'Arabie saoudite",
+   "summary": "La coalition dirigée par l'Arabie saoudite affirme avoir abattu deux missiles balistiques Houthis tirés vers l'est de l'Arabie saoudite",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L'attaque des Houthis contre une centrale électrique saoudienne perturbe l'approvisionnement en électricité à Jazan."
+     "text": "La coalition dirigée par l'Arabie saoudite affirme avoir abattu deux missiles balistiques Houthis tirés vers l'est de l'Arabie saoudite."
     }
    ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTC1lZFJVbGtRbEhNRXFEbVJvaW56M1NYcVBvQ3NSbUpRM0JrMWlvVk9HYmtXaHNSdkUtY0JLaWl1UkF4QUk1cERzOUNLa2pkQzdkbjNKMHRTNS1pSTFWbUJXVHhfQk5PcWhJbjhCZGVPQUVjVHJHR0tPeGxJMUthQ3J4MjVGTnp5aG9tamFvYjc0am1vZVAwZkUxYzF6d0NraVd3dDdOSm9tdUk4djJ0ajk2bk54elhqblppbnUzQ2MtNEVLUzRIUWtVTllQdk9zOG13N1ktblNOSjk2X1V6TWNJRmtETWRqMWIzaGV6Y0xDY0U?oc=5",
    "type": "LIVE",
-   "time": "2026-12-17T08:05:43Z",
+   "time": "2026-12-17T18:07:09Z",
    "countries": [
     "Saudi Arabia",
     "Yemen"
    ]
   },
   {
-   "id": "what-could-iran-s-new-phase-for-the-strait-of-ho",
+   "id": "strike-on-un-peacekeepers-why-are-israeli-troops",
+   "country": "Syria",
+   "label": "SYRIE",
+   "lat": 35.0,
+   "lon": 38.5,
+   "flag": "🇸🇾",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Frappe contre les casques bleus de l’ONU : pourquoi les troupes israéliennes sont-elles en Syrie ?",
+   "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Strike on UN peacekeepers: Why are Israeli troops in Syria?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce confirmé ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-17T17:37:09Z",
+   "countries": [
+    "Syria",
+    "Israel",
+    "Nepal"
+   ]
+  },
+  {
+   "id": "oil-prices-surge-4-as-iran-escalates-attacks-on-",
    "country": "Iran",
    "label": "L'IRAN",
    "lat": 32.4,
@@ -136,95 +73,72 @@
    "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "À quoi pourrait ressembler la « nouvelle phase » iranienne pour le détroit d’Ormuz ?",
-   "summary": "La « nouvelle phase » de l'Iran laisse présager un changement stratégique dans la gestion des tensions maritimes dans la région riche en pétrole du Golfe.",
+   "headline": "Les prix du pétrole grimpent de 4% alors que l'Iran intensifie ses attaques contre les pétroliers du Moyen-Orient",
+   "summary": "Les prix du pétrole grimpent de 4% alors que l'Iran intensifie ses attaques contre les pétroliers du Moyen-Orient",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "À quoi pourrait ressembler la « nouvelle phase » iranienne pour le détroit d’Ormuz ?"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Pourquoi ce déménagement ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "La « nouvelle phase » de l'Iran laisse présager un changement stratégique dans la gestion des tensions maritimes dans la région riche en pétrole du Golfe."
+     "text": "Les prix du pétrole grimpent de 4 % alors que l’Iran intensifie ses attaques contre les pétroliers du Moyen-Orient."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
    "type": null,
-   "time": "2026-12-17T15:43:36Z",
+   "time": "2026-12-17T16:04:38Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "us-air-force-officer-first-to-be-discharged-for-",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "saudi-arabia-condemns-attack-on-un-facility-in-s",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "L'Arabie Saoudite condamne l'attaque contre les installations des Nations Unies dans le sud de la Syrie - ASHARQ AL-AWSAT",
+   "summary": "L'Arabie Saoudite condamne l'attaque contre les installations des Nations Unies dans le sud de la Syrie - ASHARQ AL-AWSAT",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Arabie Saoudite condamne l'attaque contre les installations des Nations Unies dans le sud de la Syrie - ASHARQ AL-AWSAT Anglais."
+    }
+   ],
+   "source": "ASHARQ AL-AWSAT English",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0FRemtWbkdQRmFzaEx4RWpIQVo3TldBOW5BbVNucW1ZNjZoZ09WSEdXTG40UnBDamtJTWJNaHozeW8xR3pPdHJibkVZNkQ3b0ZxNjNQczhCYXZabUpDbUlMOVNFMHEzR2N6SXlNWEtKX3JGVkpVaHBDOGRybWd1UmxkMjBwMl9tWWtHRVJZQm02S0t0WGVROEMxdw?oc=5",
+   "type": null,
+   "time": "2026-12-17T14:51:53Z",
+   "countries": [
+    "Saudi Arabia",
+    "Syria"
+   ]
+  },
+  {
+   "id": "israel-s-fm-lapid-makes-first-foreign-visit-to-u",
+   "country": "Israel",
+   "label": "ISRAËL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
    "severity": "info",
-   "category": "World",
-   "headline": "Un officier de l'US Air Force sera le premier à être démis de ses fonctions pour son opposition à la guerre en Iran",
-   "summary": "Un officier de l'armée de l'air est devenu le premier militaire américain connu à être libéré honorablement pour son opposition à la guerre en Iran.",
+   "category": "Middle East",
+   "headline": "Le ministre israélien des Affaires étrangères Lapid effectue sa première visite étrangère aux Émirats arabes unis : ce qu'il faut savoir - Al-Monitor",
+   "summary": "Le ministre israélien des Affaires étrangères Lapid effectue sa première visite étrangère aux Émirats arabes unis : ce qu'il faut savoir - Al-Monitor",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Un officier de l'US Air Force sera le premier à être démis de ses fonctions pour son opposition à la guerre en Iran."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "D'accord, quoi d'autre ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Un officier de l'armée de l'air est devenu le premier militaire américain connu à être libéré honorablement pour son opposition à la guerre en Iran."
+     "text": "Le ministre israélien des Affaires étrangères Lapid effectue sa première visite étrangère aux Émirats arabes unis : ce qu'il faut savoir - Al-Monitor."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlVJYTRPNzU5bXpicU51NzgydS0wM2FScnMtYXoyc2ZvMzF2T0pwMnFNRW81M2ZsQmlHaHo3aDdvWW5GdmFVUlBqQ0hHNlpDZVFDWUhwREt3N0VKRC1fVkt5VTBSWGpjN1ZUYVYtcllQREYtZFdOWDViOE54WW9vSHdDN2Zyc0lzZkJYRm9zd0g5Qjdsc3NaSUM5UmhNczktUEQ0?oc=5",
    "type": null,
-   "time": "2026-12-17T14:47:50Z",
+   "time": "2026-12-17T18:42:09Z",
    "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "crypto-oversight",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "Surveillance de la cryptographie",
-   "summary": "LE FBR a fait son premier pas pour voir ce que les gens détiennent en crypto. Il modifierait les règles de l’impôt sur le revenu de 2002 afin que les actifs cryptographiques, les produits de monnaie électronique et les monnaies numériques des banques centrales relèvent de la norme commune de déclaration.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Surveillance de la cryptographie."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Pourquoi ce déménagement ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "LE FBR a fait son premier pas pour voir ce que les gens détiennent en crypto. Il modifierait les règles de l’impôt sur le revenu de 2002 afin que les actifs cryptographiques, les produits de monnaie électronique et les monnaies numériques des banques centrales relèvent de la norme commune de déclaration."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051758/crypto-oversight",
-   "type": null,
-   "time": "2026-12-17T14:46:18Z",
-   "countries": [
-    "Pakistan"
+    "Israel",
+    "United Arab Emirates"
    ]
   },
   {
@@ -245,7 +159,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
+     "text": "Qui est derrière tout ça ?"
     },
     {
      "role": "ANALYST",
@@ -262,55 +176,187 @@
    ]
   },
   {
-   "id": "why-is-the-historic-india-eu-trade-deal-rattling",
+   "id": "the-best-music-of-2026",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "La meilleure musique de 2026",
+   "summary": "Un MUR séparait le Musée national du Pakistan du Conseil des arts de Karachi. Le musée a organisé une exposition pour commémorer le 150e anniversaire de la naissance de Quaid-i-Azam. Le Conseil des arts adjacent a accueilli la 19e Conférence Aalmi Urdu 2026.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La meilleure musique de 2026."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "D'accord, quoi d'autre ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Un MUR séparait le Musée national du Pakistan du Conseil des arts de Karachi. Le musée a organisé une exposition pour commémorer le 150e anniversaire de la naissance de Quaid-i-Azam. Le Conseil des arts adjacent a accueilli la 19e Conférence Aalmi Urdu 2026."
+    }
+   ],
+   "source": "Defector",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mZ2lrSTBFUTFvUHAxaXE1Um5Nc21vTmRwUzRXWDFuSUVQalBBQmU0RGFYcjJpTy1kSXRQUHUxUjRNNWZYWTJCR0ExR09SSWhyd0R0LWR3?oc=5",
+   "type": null,
+   "time": "2026-12-17T16:51:00Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "eu-adopts-new-russia-sanctions-package-targeting",
+   "country": "Russia",
+   "label": "RUSSIE",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "L’UE adopte un nouveau paquet de sanctions contre la Russie ciblant les athlètes et la cryptographie",
+   "summary": "LE FBR a fait son premier pas pour voir ce que les gens détiennent en crypto. Il modifierait les règles de l’impôt sur le revenu de 2002 afin que les actifs cryptographiques, les produits de monnaie électronique et les monnaies numériques des banques centrales relèvent de la norme commune de déclaration.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L’UE adopte un nouveau paquet de sanctions contre la Russie ciblant les athlètes et la cryptographie."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Pourquoi ce déménagement ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "LE FBR a fait son premier pas pour voir ce que les gens détiennent en crypto. Il modifierait les règles de l’impôt sur le revenu de 2002 afin que les actifs cryptographiques, les produits de monnaie électronique et les monnaies numériques des banques centrales relèvent de la norme commune de déclaration."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
+   "type": null,
+   "time": "2026-12-17T18:15:56Z",
+   "countries": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "seven-missing-after-fire-breaks-out-on-tanker-of",
    "country": "India",
    "label": "INDE",
    "lat": 22.0,
    "lon": 79.0,
    "flag": "🇮🇳",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Pourquoi l’accord commercial historique entre l’Inde et l’UE ébranle-t-il le Pakistan et le Bangladesh ?",
-   "summary": "Pourquoi l’accord commercial historique entre l’Inde et l’UE ébranle-t-il le Pakistan et le Bangladesh ?",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Sept disparus après l'incendie d'un pétrolier au large de Djibouti",
+   "summary": "Djibouti affirme que la cause de l'incendie du pétrolier est inconnue, mais l'Inde affirme qu'il a été attaqué et que deux marins indiens figurent parmi les disparus.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pourquoi l'accord commercial historique entre l'Inde et l'UE ébranle-t-il le Pakistan et le Bangladesh ?."
+     "text": "Sept disparus après l'incendie d'un pétrolier au large des côtes de Djibouti."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce confirmé ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Djibouti affirme que la cause de l'incendie du pétrolier est inconnue, mais l'Inde affirme qu'il a été attaqué et que deux marins indiens figurent parmi les disparus."
     }
    ],
-   "source": "Outlook India",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOE5VTXlTSlpva0x3eVVNN0tzRUt6TmtKZXF6SjkwNlc5MldOMVpQa2hmNF9tVEE0RUFjY1JwTjBWTG45cFNhaU9Tam9kdkxvbHFmWVZRNEFfWFZFZEplV29UZnh5c25ucXRvOFQtVlJySGZJYUl6bENyNTAwWnVyTVRYNUxJZ2x6R3ZrcEZ3UXZsQVpLZVhiekwyTVY1T1JKWVhHb3hXYmF4MW93QVNNRNIBvgFBVV95cUxOQ1YyVDRTSFUzT3czd2hFVnl4OGZhV3RZaEpNTVI2ZEZqQzV6S3p1SGhDaWZIX3RzTFp6VU5xMXpJX2Y4dlFPMk1VZFJSNDBsaGl2Q1JYMGlNWjBiWVZYZjduQW8zWWRGSkJSTXc1RXlraGl0OVNUdzI1VXNYSmc5UDZLVmoxWU1QZGxsQnNVdHllNDNIcXAtMERBc1IzSmYyaEZ2a3Q3VDY4YV8xaTF6dnppa1VBSG9OcjJMZXdR?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-17T12:07:17Z",
+   "time": "2026-12-17T14:42:20Z",
    "countries": [
-    "India",
-    "Pakistan",
-    "Bangladesh"
+    "India"
    ]
   },
   {
-   "id": "iran-says-two-tankers-hit-mines-during-oil-trans",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "uk-maritime-agency-confirms-attack-on-vessels-of",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "L'Iran déclare que deux pétroliers ont heurté des mines lors de transferts de pétrole dans le cadre de la nouvelle phase de gestion d'Ormuz - ASHARQ AL-AWSAT",
-   "summary": "L'Iran déclare que deux pétroliers ont heurté des mines lors de transferts de pétrole dans le cadre de la nouvelle phase de gestion d'Ormuz - ASHARQ AL-AWSAT",
+   "category": "UAE",
+   "headline": "L'agence maritime britannique confirme l'attaque contre des navires au large des côtes des Émirats arabes unis",
+   "summary": "L'agence maritime britannique confirme l'attaque contre des navires au large des côtes des Émirats arabes unis",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L'Iran déclare que deux pétroliers ont heurté des mines lors de transferts de pétrole dans le cadre de la nouvelle phase de gestion d'Ormuz - ASHARQ AL-AWSAT Anglais."
+     "text": "L'agence maritime britannique confirme l'attaque contre des navires au large des côtes des Émirats arabes unis."
     }
    ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUmdLUkdhUWtuUVdGdUhVWjZ2UG12dU1oVjVEUzIzQ1ZKbFhoOGtLWWJSRDFLY1dlY3hidEgyV1RWNk14c1dETkgtZHBNMGxGMVBXcm03QXJXQWhnNHpraVlhXzg1dGUyMlRTX0tfN2toanFUUUpXSkw1bjA4TEo3NnBRNHd4UDZ4bl9ZX3I1SUpWT1FJN1BpTmxxbkthSHpCNFlxRUR5a2ZPZENRNHJfMUlIamgzX19tZ0hXOU9iVk5uQkZm?oc=5",
+   "source": "US Muslims",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1c5aUhldGVwcmtNeFpYUEo4SHN2dUx6R0Q0Umhpam1IdWNIT181RDdJWXYzVHJtRHpJamxILUFjOGpCXy03VXZEdTY4dnBMazZaR3BxMHY4YUdBcHFQZGJsZjNUOWNPVzFQVkFiYjd2S1BYako2Vmd5NzM5VG1yTXYtVXRXaTN5OUxBUTF1VEZmeU5VMTh5Rno4eEw2UdIBrgFBVV95cUxONHJmbFE3WnhnXzFpT29ZNC1reF9hbkNrTkxBTWpaZkVNZGo1cDV2dXVVVWNPRmNxVlFvNjhmTUlIQ0NtbWIyTnBiQVNvTk1FVE1Vb2dNUGdpZEtSVjVWeXhYODNoYWlVWjhZZDhWdHNILTFLNVZJc2hXel9CZDYyZmc0WHk5MC14dXJ5ZmhtS0R0WU9EVjNWaktMTnNRTDZBZEhfNURZYk5VZjZUMkE?oc=5",
    "type": null,
-   "time": "2026-12-17T15:43:29Z",
+   "time": "2026-12-17T17:34:31Z",
    "countries": [
+    "United Arab Emirates",
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "uae-residents-update-tanker-attacks-iran-warning",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Le point sur les résidents des Émirats arabes unis : attaques de pétroliers, avertissement de l’Iran et impact économique du conflit au Moyen-Orient",
+   "summary": "Le point sur les résidents des Émirats arabes unis : attaques de pétroliers, avertissement de l’Iran et impact économique du conflit au Moyen-Orient",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le point sur les résidents des Émirats arabes unis : attaques de pétroliers, avertissement de l’Iran et impact économique du conflit au Moyen-Orient."
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFh4MmNWWjJ3WFo2RTlST3VSbDZUeGdNVWFCYjZDQnpORXY2NUpCYWZQWWpDaWhFSjVfcmdVVVZlTVpPTGk4emZHeDNuRnljQWw5UUI4NkMtUlJpMUs0bDVxcGVyLXRvNjFlS0VVMVZER0xKa1YzS0FYYnRIWWZmLXpYZ3FhMVp2TzFBVmx0N2NuTm9EblhsM2Noem1HdzNhYjJQZlp2bFJ3SFVUdHdkUWxqYkpqdlRLTDdCQlJqRWVuLUI5X1M5cHZaTENzTVZnVVHSAeQBQVVfeXFMTl9FMEc2T2RYNE1IMURTeWJncGNuVmEwQmNTcEg1ZEVDWFltZWNaT2lNckR3ZTNRMmFSMVhsem5SR2VKblBKME43ZkxiZVJfSWo5X0F2U2NCUEM1N3lNNTJKN2p4Yl80UlgweDRlbFFSVVp0VHNwUjl1M2oxcTFDX3NoNl9NMk8zeHdjS0FPOEpldEZjOFpfRUlycl9TMTV6SzVuRDZNZkd2aWlhclVGdFg4SmFEMG5IVldzeUVQZDBBM2tsM0RseHNsamNoZXBjSHhRVlNIZXFocmstOUZQLTdQclBE?oc=5",
+   "type": null,
+   "time": "2026-12-17T16:18:59Z",
+   "countries": [
+    "United Arab Emirates",
     "Iran"
+   ]
+  },
+  {
+   "id": "epstein-files-live-updates-senate-votes-overwhel",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "Epstein publie des mises à jour en direct : le Sénat vote massivement pour annuler le veto de Trump",
+   "summary": "Donald Trump a opposé son veto à un projet de loi qui aurait obligé son administration à divulguer davantage de dossiers sur Jeffrey Epstein.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Epstein publie des mises à jour en direct : le Sénat vote à une écrasante majorité pour annuler le veto de Trump."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "D'accord, quoi d'autre ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Donald Trump a opposé son veto à un projet de loi qui aurait obligé son administration à divulguer davantage de dossiers sur Jeffrey Epstein."
+    }
+   ],
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZdEtDT1F6a1hpRGh0ZkEySmNKd3RyUXRtQllrQzR0T2pXUzg2OEJQRmk4V2NMM3Z1eF9mUUFrZVl2dVdlX0lRVlVQUjIxTUtGM3RlUmlFb29wZTl5MHd5cXozbXZrLUdRQ0JqX2thOHBXd25aQnFyT3dyME8?oc=5",
+   "type": null,
+   "time": "2026-12-17T18:48:10Z",
+   "countries": [
+    "United States of America"
    ]
   },
   {
@@ -347,20 +393,20 @@
    ]
   },
   {
-   "id": "seven-missing-after-fire-breaks-out-on-tanker-of",
-   "country": "India",
-   "label": "INDE",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
+   "id": "police-say-sister-in-law-of-former-chief-justice",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "critical",
-   "category": "World",
-   "headline": "Sept disparus après l'incendie d'un pétrolier au large de Djibouti",
-   "summary": "Djibouti affirme que la cause de l'incendie du pétrolier est inconnue, mais l'Inde affirme qu'il a été attaqué et que deux marins indiens figurent parmi les disparus.",
+   "category": "Pakistan",
+   "headline": "La police déclare que la belle-sœur de l'ancien juge en chef Gulzar Ahmed a été retrouvée morte à Karachi",
+   "summary": "KARACHI : Une belle-sœur d'un ancien juge en chef du Pakistan a été retrouvée morte jeudi dans la colonie de Delhi à Karachi, selon l'inspecteur général adjoint (DIG) du district sud, Syed Asad Raza.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Sept disparus après l'incendie d'un pétrolier au large des côtes de Djibouti."
+     "text": "La police affirme que la belle-sœur de l'ancien juge en chef Gulzar Ahmed a été retrouvée morte à Karachi."
     },
     {
      "role": "COMMANDER",
@@ -368,138 +414,47 @@
     },
     {
      "role": "ANALYST",
-     "text": "Djibouti affirme que la cause de l'incendie du pétrolier est inconnue, mais l'Inde affirme qu'il a été attaqué et que deux marins indiens figurent parmi les disparus."
+     "text": "KARACHI : Une belle-sœur d'un ancien juge en chef du Pakistan a été retrouvée morte jeudi dans la colonie de Delhi à Karachi, selon l'inspecteur général adjoint (DIG) du district sud, Syed Asad Raza."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2051924/police-say-sister-in-law-of-former-chief-justice-gulzar-ahmed-found-dead-in-karachi",
    "type": null,
-   "time": "2026-12-17T14:42:20Z",
+   "time": "2026-12-17T18:47:16Z",
    "countries": [
+    "Pakistan",
     "India"
    ]
   },
   {
-   "id": "ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing",
-   "country": "Qatar",
-   "label": "QATAR",
-   "lat": 25.3,
-   "lon": 51.2,
-   "flag": "🇶🇦",
+   "id": "why-is-the-historic-india-eu-trade-deal-rattling",
+   "country": "India",
+   "label": "INDE",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
    "severity": "markets",
    "category": "Markets",
-   "headline": "Ogra notifie une réduction de 8 % du taux de RLNG en raison de la baisse des prix du pétrole",
-   "summary": "ISLAMABAD : L'Autorité de régulation du pétrole et du gaz (Ogra) a notifié jeudi une baisse d'environ huit pour cent du prix du gaz naturel liquéfié regazéifié (RLNG) à vendre par les deux sociétés gazières Sui pour décembre, principalement en raison de l'assouplissement du prix du pétrole brut international.",
+   "headline": "Pourquoi l’accord commercial historique entre l’Inde et l’UE ébranle-t-il le Pakistan et le Bangladesh ?",
+   "summary": "Pourquoi l’accord commercial historique entre l’Inde et l’UE ébranle-t-il le Pakistan et le Bangladesh ?",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Ogra notifie une réduction de 8 % du taux de RLNG en raison de la baisse des prix du pétrole."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Pourquoi ce déménagement ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ISLAMABAD : L'Autorité de régulation du pétrole et du gaz (Ogra) a notifié jeudi une baisse d'environ huit pour cent du prix du gaz naturel liquéfié regazéifié (RLNG) à vendre par les deux sociétés gazières Sui pour décembre, principalement en raison de l'assouplissement du prix du pétrole brut international."
+     "text": "Pourquoi l'accord commercial historique entre l'Inde et l'UE ébranle-t-il le Pakistan et le Bangladesh ?."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices",
+   "source": "Outlook India",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOE5VTXlTSlpva0x3eVVNN0tzRUt6TmtKZXF6SjkwNlc5MldOMVpQa2hmNF9tVEE0RUFjY1JwTjBWTG45cFNhaU9Tam9kdkxvbHFmWVZRNEFfWFZFZEplV29UZnh5c25ucXRvOFQtVlJySGZJYUl6bENyNTAwWnVyTVRYNUxJZ2x6R3ZrcEZ3UXZsQVpLZVhiekwyTVY1T1JKWVhHb3hXYmF4MW93QVNNRNIBvgFBVV95cUxOQ1YyVDRTSFUzT3czd2hFVnl4OGZhV3RZaEpNTVI2ZEZqQzV6S3p1SGhDaWZIX3RzTFp6VU5xMXpJX2Y4dlFPMk1VZFJSNDBsaGl2Q1JYMGlNWjBiWVZYZjduQW8zWWRGSkJSTXc1RXlraGl0OVNUdzI1VXNYSmc5UDZLVmoxWU1QZGxsQnNVdHllNDNIcXAtMERBc1IzSmYyaEZ2a3Q3VDY4YV8xaTF6dnppa1VBSG9OcjJMZXdR?oc=5",
    "type": null,
-   "time": "2026-12-17T14:17:29Z",
+   "time": "2026-12-17T12:07:17Z",
    "countries": [
-    "Qatar",
-    "Pakistan"
+    "India",
+    "Pakistan",
+    "Bangladesh"
    ]
   },
   {
-   "id": "dubai-and-middle-east-flight-disruption-saudi-ar",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Perturbation des vols à Dubaï et au Moyen-Orient : l'Arabie saoudite fait face à davantage d'attaques et DXB donne des conseils aux passagers",
-   "summary": "Perturbation des vols à Dubaï et au Moyen-Orient : l'Arabie saoudite fait face à davantage d'attaques et DXB donne des conseils aux passagers",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Perturbation des vols à Dubaï et au Moyen-Orient : l'Arabie saoudite est confrontée à davantage d'attaques et DXB donne des conseils aux passagers."
-    }
-   ],
-   "source": "Condé Nast Traveller Middle East",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlM1YV9zQ25fUmxTRWlQQi1GbnRURkIyM2YzbGZ6QndPYWhvN3c4MzVDdkdYaWEtamxjcTdjUzhSejExbUFVY1RjOUFhMEVqLW1VZTdRVXRjWVcyeVB3ZlpZbEdJTURWcFZDbFhVMGpWSU0zczRyQTlGcF9TMldVWGNwSWdVcTg0bnNEeVhpTTFzMGhUclNqQ0pmeFY5YkZoZU9ZLVJZbm9wZzFiQjJSWUxGN3djekRMQjAtY1pyVDE0bUJSSjhYb1ZRRGhfeE5meFdBVndtaV9Ea0U?oc=5",
-   "type": null,
-   "time": "2026-12-17T09:18:12Z",
-   "countries": [
-    "United Arab Emirates",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "pakistan-stands-ready-to-provide-further-assista",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Le Pakistan est prêt à fournir une aide supplémentaire, a déclaré le Premier ministre au président des Maldives à la suite du cyclone Kaani",
-   "summary": "Le Premier ministre Shehbaz Sharif a eu une conversation téléphonique avec le président des Maldives, le Dr Mohamed Muizzu, et lui a exprimé ses sincères condoléances pour les ravages causés par le cyclone Kaani.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan est prêt à fournir une aide supplémentaire, a déclaré le Premier ministre au président des Maldives à la suite du cyclone Kaani."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qu'est-ce que cela signifie pour les prix ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le Premier ministre Shehbaz Sharif a eu une conversation téléphonique avec le président des Maldives, le Dr Mohamed Muizzu, et lui a exprimé ses sincères condoléances pour les ravages causés par le cyclone Kaani."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051854/pakistan-stands-ready-to-provide-further-assistance-pm-tells-maldives-president-in-wake-of-cyclone-kaani",
-   "type": null,
-   "time": "2026-12-17T12:25:44Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "the-documents-that-lead-from-a-dead-boy-in-sudan",
-   "country": "Sudan",
-   "label": "SOUDAN",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Les documents qui mènent d'un garçon mort au Soudan à un maître espion aux Émirats arabes unis",
-   "summary": "Les documents qui mènent d'un garçon mort au Soudan à un maître espion aux Émirats arabes unis",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les documents qui mènent d'un garçon mort au Soudan à un maître espion aux Émirats arabes unis."
-    }
-   ],
-   "source": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRnRicFMwT05rYXNQaDFDUGxjRERPRkdtUnVRSEZYblhuazB4NjRPLTRYYjBOVEZDZWVYeUU4a25OT3BBb0xQT0RLcU5tUXh2SndmYW1tS1ExLTdvMzg4RFhPZXRnX3MwNWJLQTlKV1VlVHdEY292VnBUVExJTml2UzhoUnY?oc=5",
-   "type": null,
-   "time": "2026-12-17T11:11:00Z",
-   "countries": [
-    "Sudan",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "iran-hits-at-least-eight-oil-tankers-in-a-day-so",
+   "id": "iran-attacks-most-tankers-in-single-day-since-st",
    "country": "Iran",
    "label": "L'IRAN",
    "lat": 32.4,
@@ -507,55 +462,87 @@
    "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "L'Iran frappe au moins huit pétroliers en une journée, selon des sources",
-   "summary": "L'Iran frappe au moins huit pétroliers en une journée, selon des sources",
+   "headline": "L'Iran attaque la plupart des pétroliers en une seule journée depuis le début de la guerre",
+   "summary": "Six des huit pétroliers touchés dans le Golfe transportaient du pétrole brut.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L'Iran frappe au moins huit pétroliers par jour, selon des sources."
+     "text": "L'Iran attaque la plupart des pétroliers en une seule journée depuis le début de la guerre."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qu'est-ce que cela signifie pour les prix ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Six des huit pétroliers touchés dans le Golfe transportaient du pétrole brut."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
    "type": null,
-   "time": "2026-12-17T15:05:36Z",
+   "time": "2026-12-17T19:44:09Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "trump-saying-ukraine-doesn-t-want-peace-deal-is-",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "watch",
+   "id": "israeli-settlers-attempt-to-burn-down-mosque-in-",
+   "country": "Israel",
+   "label": "ISRAËL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
    "category": "Business",
-   "headline": "Trump disant que l'Ukraine ne veut pas d'accord de paix est un \"non-sens\", dit Zelensky",
-   "summary": "Le président ukrainien a déclaré que les remarques de Trump lors du sommet du G20 à Miami montraient qu'il \"prenait le parti de la Russie\".",
+   "headline": "Des colons israéliens tentent d’incendier une mosquée en Cisjordanie occupée",
+   "summary": "Des colons israéliens attaquent une mosquée dans le village de Kour dans le gouvernorat de Tulkarem et incendient un camion à proximité.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Trump disant que l’Ukraine ne veut pas d’accord de paix est un « non-sens », a déclaré Zelensky."
+     "text": "Des colons israéliens tentent d'incendier une mosquée en Cisjordanie occupée."
     },
     {
      "role": "COMMANDER",
-     "text": "Quel est l'impact ?"
+     "text": "Qui est derrière tout ça ?"
     },
     {
      "role": "ANALYST",
-     "text": "Le président ukrainien a déclaré que les remarques de Trump lors du sommet du G20 à Miami montraient qu'il \"prenait le parti de la Russie\"."
+     "text": "Des colons israéliens attaquent une mosquée dans le village de Kour dans le gouvernorat de Tulkarem et incendient un camion à proximité."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
    "type": null,
-   "time": "2026-12-17T14:55:05Z",
+   "time": "2026-12-17T19:22:09Z",
    "countries": [
-    "United States of America",
-    "Ukraine",
-    "Russia"
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "crude-oil-prices-rally-as-attacks-against-tanker",
+   "country": "Iran",
+   "label": "DÉTROIT D'HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Les prix du pétrole brut remontent alors que les attaques contre les pétroliers se poursuivent dans le détroit d'Ormuz, dans le golfe Persique.",
+   "summary": "Les prix du pétrole brut remontent alors que les attaques contre les pétroliers se poursuivent dans le détroit d'Ormuz, dans le golfe Persique.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les prix du pétrole brut remontent alors que les attaques contre les pétroliers se poursuivent dans le détroit d’Ormuz, dans le golfe Persique."
+    }
+   ],
+   "source": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT3BHYWlDckNQeTRaTzl2MXZoQjVxWDFnNkt2SmtGWEhTSFZlT1dfVTNqTGY2X1ZnUmdHTEZtX0xzRUpUNGJEZThsdTJJcG9pcG9GMUM3cVcxTkl1SS1iUXIybnU3OUUzVGVOS25DcjVHMTFhSWZNZW9odHlOY2JscWlPU1FtVXo4S1FzMURpSmFOS2ZpcHo0VGp3VnlOR1AtWktKdVI0bmE?oc=5",
+   "type": null,
+   "time": "2026-12-17T17:17:30Z",
+   "countries": [
+    "Iran"
    ]
   }
  ]
