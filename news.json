@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:30:34.361958Z",
+ "updated": "2026-12-17T08:55:53.267029Z",
  "generator": "rss",
  "stories": [
   {
@@ -22,14 +22,14 @@
    "source": "thekabultribune.com",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41NWluQ3JmTl9LY3pDNHFEUWhpbGtiQVpHU3ZSbEU0NzlKUm9hcmRZbUl3bzQwN19SV2NOWlFMTGM1ZE4wQWFnbFBUU2JIaWM?oc=5",
    "type": null,
-   "time": "2026-12-16T15:53:45Z",
+   "time": "2026-12-16T15:53:47Z",
    "countries": [
     "Pakistan",
     "Qatar"
    ]
   },
   {
-   "id": "pentagon-approves-first-conscientious-objector-d",
+   "id": "us-envoys-kushner-and-witkoff-attend-largest-ukr",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
@@ -37,12 +37,12 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "Pentagon approves first conscientious objector discharge of the Iran war",
-   "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+   "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pentagon approves first conscientious objector discharge of the Iran war."
+     "text": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap."
     },
     {
      "role": "COMMANDER",
@@ -50,33 +50,121 @@
     },
     {
      "role": "ANALYST",
-     "text": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began."
+     "text": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-16T21:04:10Z",
+   "time": "2026-12-16T14:22:58Z",
    "countries": [
     "United States of America",
-    "Iran"
+    "Ukraine",
+    "Russia"
    ]
   },
   {
-   "id": "exclusive-google-to-pay-1-billion-let-schools-op",
+   "id": "saudi-arabia-intercepts-2-ballistic-missiles-fir",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Saudi Arabia intercepts 2 ballistic missiles fired by Houthi rebels, and other Mideast news",
+   "summary": "Saudi Arabia intercepts 2 ballistic missiles fired by Houthi rebels, and other Mideast news",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Saudi Arabia intercepts 2 ballistic missiles fired by Houthi rebels, and other Mideast news."
+    }
+   ],
+   "source": "Star Beacon",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMWdsaGVPWVdjbWJLSUVHdVliUUw1UWc2ZnFCU1VIYkFmTHpZb09XY29kbVdaaGFOOE5wb1NvVkdDbk5XRUJIazNJWFN3TXpQTEc5VjBveGRNY0lYQl9DRmh6NnBJODUyZzRCTzNYUEJBazRfc1l2T3FfN09LMUFYNVUtdjI3Ql9RYnFGRl9qUUFIQnBMQmVDOERTbVFLNU1QSVhzUzZaYmIwMWxab0lUcW43dFRYdDQxS2pUeHFtVmlrcTZjWC1rMU5ISjBZcjJIQVV0NElQU3R2aFRySnZsTmdmVmxTMmFpVDdFTkpGekVqVVJfRVVXMGYxWGpKYWZtOGQ1cQ?oc=5",
+   "type": null,
+   "time": "2026-12-17T07:14:17Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "houthi-attack-on-saudi-power-plant-disrupts-elec",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+   "summary": "Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Houthi attack on Saudi power plant disrupts electricity supplies in Jazan."
+    }
+   ],
+   "source": "The National",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
+   "type": "LIVE",
+   "time": "2026-12-17T08:05:43Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "nepal-demands-probe-after-israeli-attack-kills-u",
+   "country": "Syria",
+   "label": "SYRIA",
+   "lat": 35.0,
+   "lon": 38.5,
+   "flag": "🇸🇾",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+   "summary": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-17T08:35:06Z",
+   "countries": [
+    "Syria",
+    "Nepal",
+    "Israel"
+   ]
+  },
+  {
+   "id": "trump-announces-veto-of-epstein-files-bill-minut",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
    "severity": "info",
-   "category": "Tech",
-   "headline": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-   "summary": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
+   "category": "World",
+   "headline": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement."
+     "text": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law."
     },
     {
      "role": "COMMANDER",
@@ -84,32 +172,32 @@
     },
     {
      "role": "ANALYST",
-     "text": "US regulator hails deal as a victory for parental control over how children interact with new technologies."
+     "text": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5",
    "type": null,
-   "time": "2026-12-16T22:11:43Z",
+   "time": "2026-12-17T06:08:48Z",
    "countries": [
     "United States of America"
    ]
   },
   {
-   "id": "ukraine-and-russia-swap-1-000-more-prisoners-und",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "four-un-troops-killed-after-accidental-israeli-s",
+   "country": "Syria",
+   "label": "SYRIA",
+   "lat": 35.0,
+   "lon": 38.5,
+   "flag": "🇸🇾",
    "severity": "critical",
-   "category": "World",
-   "headline": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
-   "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+   "category": "Middle East",
+   "headline": "Four UN troops killed after 'accidental' Israeli strike in Syria",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner."
+     "text": "Four UN troops killed after 'accidental' Israeli strike in Syria."
     },
     {
      "role": "COMMANDER",
@@ -117,70 +205,106 @@
     },
     {
      "role": "ANALYST",
-     "text": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+     "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+   "source": "Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNai1yZ3FQMDdHcFA5SXJrOW5PTVFmcTVibTMzNDB4OEdOSGNPcjJScGNlc01hV2djU1FmR19BQWFHakhodDg3bnBLYkd4bVhydU9KSl9vMUNtb2ZELWs5OHRybkNvYVM0UlFzSl9Sb0I1Nk40cDJBaHRTVlJyc3ktbzJiZXBlRHRKdWNwQUdkNDVMLTlFNkQ5ZkZDS25vMzI4dDhhZDJrdTlwcGhtZ0tiUjh1TFlvVWZfQmlsNEVpdw?oc=5",
    "type": null,
-   "time": "2026-12-16T18:26:21Z",
+   "time": "2026-12-17T04:20:58Z",
    "countries": [
-    "Ukraine",
-    "Russia"
+    "Syria",
+    "Israel",
+    "Nepal"
    ]
   },
   {
-   "id": "iran-steps-up-attacks-on-tankers-around-strait-o",
+   "id": "unidentified-projectile-strikes-outbound-tanker-",
    "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
+   "label": "STRAIT OF HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
    "flag": "🇮🇷",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-   "summary": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+   "category": "Middle East",
+   "headline": "Unidentified Projectile Strikes Outbound Tanker in Strait of Hormuz: how 7 outlets framed it",
+   "summary": "Unidentified Projectile Strikes Outbound Tanker in Strait of Hormuz: how 7 outlets framed it",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade."
+     "text": "Unidentified Projectile Strikes Outbound Tanker in Strait of Hormuz: how 7 outlets framed it."
     }
    ],
-   "source": "Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3FoOFNIU1U0VFdLbTBGanpzQ0taUk1PMnR2WW9WQmt6Mm9HbnhPemNGVndqLW0xSnRRUXJTcHhXOWlCZ2pwaElsR2k4dnJaTVpydS1VLXExaDB1Y3d4OS1pQkR1R0tneVhsRnNvV1MwbmQ4UnB4eTlNNWFZXzJCekZPYk4?oc=5",
+   "source": "NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzZXZ2ZuQ3l3YVl2UWZfbzJzZHNiUXlfQ3hkSU5hdFItM3ozZ1kxdk1VZXUtQzNYU0ZOU3N5aVZlcURITDVUaS1DWHdQRHdTcnNOX2dLOXF5M3Zfajczcmllb2pIZkk3cjc3Nm5iU3JSNWRVNjZqeHNHUjBFdV8wTk0wZWdDM3N1eERxdGhvektFNzRaZjRNam51OUlXWVRxdFp6QnREQ1QyRFk0WWJ0RnpFWDRFd21CTmEtQmIyaE9FbjR3enFDVmpYOW5UbGJTWnU3N2hzbTA?oc=5",
    "type": null,
-   "time": "2026-12-16T16:36:33Z",
+   "time": "2026-12-17T06:19:48Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "militants-kill-10-civilians-soldier-in-pakistan-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "us-house-rejects-1-15-trillion-defence-bill-for-",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month",
-   "summary": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month",
+   "category": "World",
+   "headline": "US House rejects $1.15 trillion defence bill for third time",
+   "summary": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month."
+     "text": "US House rejects $1.15 trillion defence bill for third time."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNzFNX2g0Njg0SXpnS1dQVno0ZU5uSmZfeHdLRDhCZ09KOE1QNlRWcXZaWVNONHptRG5GcUxHV29haWxyVnRFMHBvSGg5RUFUZkNldzFSUkdTdG5OTkhSbWhMODEtTlh2RjhKWUJlV2hwTVZqQmxQUVJ0OV9nOHNMY2xDa2ZEemxjb2U0NFpyVk9scjlnYzNueHNHa21KdVhwRE1BY18yai01bkNqSmlYVDdIbHlVZ1BOUWdJcGtPLXpWamdNR2t5elRR?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
    "type": null,
-   "time": "2026-12-16T21:37:43Z",
+   "time": "2026-12-17T08:28:33Z",
    "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "eu-india-trade-deal-signed-what-it-means-for-pak",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "EU-India Trade Deal Signed: What It Means for Pakistan – The Pakistan Daily",
+   "summary": "EU-India Trade Deal Signed: What It Means for Pakistan – The Pakistan Daily",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "EU-India Trade Deal Signed: What It Means for Pakistan – The Pakistan Daily."
+    }
+   ],
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1IaG15UXF6anA0cEFrRDM0VlQtNW5SbjFWdVFzZ2o4SGo1OWFpamtFWjR0eV84X2JOWTFV?oc=5",
+   "type": null,
+   "time": "2026-12-17T07:58:38Z",
+   "countries": [
+    "India",
     "Pakistan"
    ]
   },
   {
-   "id": "imf-says-pakistan-stable-despite-middle-east-hea",
+   "id": "wheat-prices-rise-in-pakistan-punjab-17-dec-2026",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -188,12 +312,70 @@
    "flag": "🇵🇰",
    "severity": "markets",
    "category": "Markets",
-   "headline": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures",
-   "summary": "Pakistan’s economy has proved stable despite headwinds from the Middle East war, the International Monetary Fund (IMF) said on Wednesday, but the global lender warned the country’s growth was failing to keep pace with an expanding population.",
+   "headline": "Wheat Prices Rise in Pakistan Punjab, 17 Dec 2026",
+   "summary": "Wheat Prices Rise in Pakistan Punjab, 17 Dec 2026",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures."
+     "text": "Wheat Prices Rise in Pakistan Punjab, 17 Dec 2026."
+    }
+   ],
+   "source": "CMB News",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYjV6c0p2NUpTVWc4ZEQ2c3lERXd1WVl5NjFYYzlRLXpyZjF2Z1U4QzVXNHh4SFc1OWUyeHlEeXNYdE5BbEFaQVVnYXM3UnZ2QkthT3NNRU1rWFhLM1VrbFNxRDkzYmxmRTZNcE5oX2xocGpjcGJTOVlwNHFzLThJd3l1UXR1eUpCbGc?oc=5",
+   "type": null,
+   "time": "2026-12-17T07:34:49Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "death-toll-rises-to-33-in-india-coal-mine-explos",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Death toll rises to 33 in India coal mine explosion",
+   "summary": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Death toll rises to 33 in India coal mine explosion."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-17T07:29:23Z",
+   "countries": [
+    "India"
+   ]
+  },
+  {
+   "id": "pakistan-stands-ready-to-provide-further-assista",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Pakistan stands ready to provide further assistance, PM tells Maldives president in wake of Cyclone Kaani",
+   "summary": "Prime Minister Shehbaz Sharif held a telephone conversation with Maldives President Dr Mohamed Muizzu and expressed his heartfelt sympathies over the devastation caused by Cyclone Kaani.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan stands ready to provide further assistance, PM tells Maldives president in wake of Cyclone Kaani."
     },
     {
      "role": "COMMANDER",
@@ -201,13 +383,13 @@
     },
     {
      "role": "ANALYST",
-     "text": "Pakistan’s economy has proved stable despite headwinds from the Middle East war, the International Monetary Fund (IMF) said on Wednesday, but the global lender warned the country’s growth was failing to keep pace with an expanding population."
+     "text": "Prime Minister Shehbaz Sharif held a telephone conversation with Maldives President Dr Mohamed Muizzu and expressed his heartfelt sympathies over the devastation caused by Cyclone Kaani."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051682/imf-says-pakistan-stable-despite-middle-east-headwinds-but-warns-of-population-pressures",
+   "url": "https://www.dawn.com/news/2051854/pakistan-stands-ready-to-provide-further-assistance-pm-tells-maldives-president-in-wake-of-cyclone-kaani",
    "type": null,
-   "time": "2026-12-16T16:43:30Z",
+   "time": "2026-12-17T07:23:36Z",
    "countries": [
     "Pakistan"
    ]
@@ -240,209 +422,86 @@
    ]
   },
   {
-   "id": "china-says-trump-vowed-to-cooperate-on-chips-at-",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
-   "summary": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner."
-    }
-   ],
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
-   "type": null,
-   "time": "2026-12-16T22:20:35Z",
-   "countries": [
-    "China",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "oil-extends-climb-on-iran-shipping-attacks-surpr",
+   "id": "-this-isn-t-what-i-want-to-be-a-part-of-air-forc",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Oil extends climb on Iran shipping attacks, surprise U.S. inventory draw",
-   "summary": "Oil extends climb on Iran shipping attacks, surprise U.S. inventory draw",
+   "category": "Middle East",
+   "headline": "‘This isn’t what I want to be a part of’: Air Force officer leaves military over Iran war",
+   "summary": "‘This isn’t what I want to be a part of’: Air Force officer leaves military over Iran war",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Oil extends climb on Iran shipping attacks, surprise U.S. inventory draw."
+     "text": "‘This isn’t what I want to be a part of’: Air Force officer leaves military over Iran war."
     }
    ],
-   "source": "Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVTE3MnJEbU85NkUxT3VqUF9aaHVqd1EzVkcxTWIzYlpzLXVjVHBWV1poTHhKYW5ELXcxblhjQm4tcWhOUXhPbXpCZHlLRXcwMHNVSXRJZEtzWVhtT05HT2ZmdFNqaW9xczlTYUVmTm93dWt6QzE1d0FkaHFBa1ZoQjRrUXRtTFpZV0szc3JRVEV3am03Tm1URmlSWVUyNVVfTEpkdjV3Z2lwVXZKMmVOM2xRSXdaSWJqZUEwd2d2ZnYwcVU?oc=5",
+   "source": "MS NOW",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9USW5hWlFFcTVhYVdvZGpUMHlkS3pJdXN4OHdYQlNBWE93UzFIbHpfT19RRzE2NnVsdEd4Q0dMOVQ3Sjc4bHNJSlFLSmhrSnREZEJPeTlkYWtxWHBzMi03REpSOWdGOWhHNG1ScC14dlR0Szg?oc=5",
    "type": null,
-   "time": "2026-12-17T00:26:17Z",
+   "time": "2026-12-17T04:06:00Z",
    "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "top-us-senate-republican-sees-no-path-for-iran-w",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
-   "summary": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Top US Senate Republican sees no path for Iran war restrictions in funding talks."
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdXNyekN2MGdYS3FIMTM0ZTJDcTVPNkRQOHVqRDRYQlRoY2JlWGF6NENQbW1QWEhsc2JyT3dYQXF0blMzU2w4NlhfNEczX0d4dV9wN0xOd0NNQXhla0JvSm5CelR6R1F0bnNEZ2h4R0c0aEdmZnpwTEQwaW1WRXJDbFFNcDI2M1huNk42dGtCSmFYN1VWdWdmYk9BMDZYaDU2eV84Q1ZmalNudUZseE8zakFMNzBSSmNlYXVMQ01lTVBSVmlX?oc=5",
-   "type": null,
-   "time": "2026-12-16T20:05:03Z",
-   "countries": [
-    "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "baghdad-s-balancing-act-iraq-targets-armed-group",
-   "country": "Iraq",
-   "label": "IRAQ",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-   "summary": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Why the move?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-17T01:02:48Z",
-   "countries": [
-    "Iraq",
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-war-live-houthi-attack-on-saudi-power-plant",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "iran-widens-strikes-to-hit-vessels-carrying-ever",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-   "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+   "headline": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+   "summary": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran war live: Houthi attack on Saudi power plant causes limited outage."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported."
+     "text": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5",
    "type": null,
-   "time": "2026-12-17T00:00:00Z",
+   "time": "2026-12-17T02:00:00Z",
    "countries": [
-    "Saudi Arabia",
-    "Iran",
-    "Yemen"
+    "Iran"
    ]
   },
   {
-   "id": "fresh-ship-attacks-rock-uae-fujairah-faces-new-t",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
+   "id": "jansen-marsh-pullouts-suggest-ipl-s-attraction-m",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
    "severity": "critical",
-   "category": "UAE",
-   "headline": "Fresh Ship Attacks Rock UAE! Fujairah Faces New Threat As Gulf Shipping Crisis Explodes",
-   "summary": "Fresh Ship Attacks Rock UAE! Fujairah Faces New Threat As Gulf Shipping Crisis Explodes",
+   "category": "Sports",
+   "headline": "Jansen, Marsh pullouts suggest IPL’s attraction may be waning",
+   "summary": "NEW DELHI: Cricket’s best players once made the Indian Premier League (IPL) the centre of their annual calendar. Now some of them are questioning the tournament’s allure.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Fresh Ship Attacks Rock UAE! Fujairah Faces New Threat As Gulf Shipping Crisis Explodes."
-    }
-   ],
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNmJhZEIycm96YkZCQzY4dUpWSGx1amQ3bHlzWHRrMUtXOENPOE9aU0FEZVplN0Z3SzFkU2ladDFYZmlYaXlRODR2WVNKRzNueFVzaUVDVElvdmVYVjFrM3J6LWxKZFBORDA1eThNZkdBVTVnR3R6QThUNGRRdUJSZTFFVWREdlJpWnAyQW1KdHEzTVczUkFxMlU3aWI2U3JfejNVTHk4bDAzMUtpWHpuejBGMk1WTjd1N0R6dGkyWEdEaGM3cWxvWnptRlZzWUgwUEhhTlRkcEl1dHViUVBPSlRzRDZuMEZVZlhudDROR2NIckJHeWt5VmtkONIBgAJBVV95cUxQRGsxMEY2TG5iUGg0Q3BiTFdQN2xESEdKc2ZWcTVPMTdYc1lkZFpOSGNLdWdGOTZ6Ul9VZE1QOUI4VHg2M2ZDdFZNODF4dnNCbnFMSmVlemIxaWwwekxTbkNJWi1IMHNnRTNGQm9GcVV6WmJaTC16RjN0OV9PTEVXRTNEVmt3MkZ3bmpwYW01ZG5Dd08teXJqR1c3VEsxUkwtbXo3Z2Rxb0NkRE5RNzNsdTM1OTU1QnZBeUpVN0lmajRULXlrZlhOZHdpbUVJNnFmUHFvOTFIYUNJclljVXlCbUcybHNvS0lkcUlyaVlsdi1tQVNCQnd4dGdLQTdfUEtT?oc=5",
-   "type": null,
-   "time": "2026-12-17T01:00:00Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "oil-tanker-sunk-four-crew-missing-after-attack-o",
-   "country": "United Kingdom",
-   "label": "UNITED KINGDOM",
-   "lat": 52.5,
-   "lon": -1.5,
-   "flag": "🇬🇧",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Oil tanker sunk, four crew missing after attack off Djibouti",
-   "summary": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Oil tanker sunk, four crew missing after attack off Djibouti."
+     "text": "Jansen, Marsh pullouts suggest IPL’s attraction may be waning."
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "Who is behind it?"
     },
     {
      "role": "ANALYST",
-     "text": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway."
+     "text": "NEW DELHI: Cricket’s best players once made the Indian Premier League (IPL) the centre of their annual calendar. Now some of them are questioning the tournament’s allure."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2051780/jansen-marsh-pullouts-suggest-ipls-attraction-may-be-waning",
    "type": null,
-   "time": "2026-12-16T23:57:32Z",
+   "time": "2026-12-17T05:16:29Z",
    "countries": [
-    "United Kingdom"
+    "India"
    ]
   },
   {
@@ -468,76 +527,6 @@
    "time": "2026-12-17T01:04:40Z",
    "countries": [
     "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "four-un-peacekeepers-killed-by-israeli-artillery",
-   "country": "Israel",
-   "label": "ISRAEL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-17T01:00:52Z",
-   "countries": [
-    "Israel",
-    "Syria",
-    "Nepal"
-   ]
-  },
-  {
-   "id": "outrage-after-israeli-strike-on-un-facility-in-s",
-   "country": "Syria",
-   "label": "SYRIA",
-   "lat": 35.0,
-   "lon": 38.5,
-   "flag": "🇸🇾",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Outrage after Israeli strike on UN facility in Syria kills four",
-   "summary": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Outrage after Israeli strike on UN facility in Syria kills four."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-17T00:21:08Z",
-   "countries": [
-    "Syria",
-    "Israel",
-    "Nepal"
    ]
   }
  ]
