@@ -1,122 +1,158 @@
 {
- "updated": "2026-12-17T20:37:07.695236Z",
+ "updated": "2026-12-18T05:32:55.665843Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
   {
-   "id": "saudi-led-coalition-says-it-shot-down-two-houthi",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "沙特领导的联军称击落了两枚胡塞武装向沙特阿拉伯东部发射的弹道导弹",
-   "summary": "沙特领导的联军称击落了两枚胡塞武装向沙特阿拉伯东部发射的弹道导弹",
+   "id": "pakistan-china-agree-to-deepen-maritime-cooperat",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "巴基斯坦和中国同意深化海上合作",
+   "summary": "伊斯兰堡：巴基斯坦和中国周四同意进一步深化在印度洋的海上战略合作，将港口发展、海上安全、能源和技术确定为重点领域。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "沙特领导的联军表示击落了两枚胡塞武装向沙特阿拉伯东部发射的弹道导弹。"
-    }
-   ],
-   "source": "i24NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTC1lZFJVbGtRbEhNRXFEbVJvaW56M1NYcVBvQ3NSbUpRM0JrMWlvVk9HYmtXaHNSdkUtY0JLaWl1UkF4QUk1cERzOUNLa2pkQzdkbjNKMHRTNS1pSTFWbUJXVHhfQk5PcWhJbjhCZGVPQUVjVHJHR0tPeGxJMUthQ3J4MjVGTnp5aG9tamFvYjc0am1vZVAwZkUxYzF6d0NraVd3dDdOSm9tdUk4djJ0ajk2bk54elhqblppbnUzQ2MtNEVLUzRIUWtVTllQdk9zOG13N1ktblNOSjk2X1V6TWNJRmtETWRqMWIzaGV6Y0xDY0U?oc=5",
-   "type": "LIVE",
-   "time": "2026-12-17T18:07:09Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "strike-on-un-peacekeepers-why-are-israeli-troops",
-   "country": "Syria",
-   "label": "叙利亚",
-   "lat": 35.0,
-   "lon": 38.5,
-   "flag": "🇸🇾",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "袭击联合国维和人员：以色列为何驻扎在叙利亚？",
-   "summary": "以色列在叙利亚发动的袭击造成四名尼泊尔联合国维和人员死亡，这引发了人们的质疑。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "袭击联合国维和人员：以色列为何驻扎在叙利亚？"
+     "text": "巴基斯坦和中国同意深化海上合作。"
     },
     {
      "role": "COMMANDER",
-     "text": "确认了吗？"
+     "text": "这对价格意味着什么？"
     },
     {
      "role": "ANALYST",
-     "text": "以色列在叙利亚发动的袭击造成四名尼泊尔联合国维和人员死亡，这引发了人们的质疑。"
+     "text": "伊斯兰堡：巴基斯坦和中国周四同意进一步深化在印度洋的海上战略合作，将港口发展、海上安全、能源和技术确定为重点领域。"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation",
    "type": null,
-   "time": "2026-12-17T17:37:09Z",
+   "time": "2026-12-18T02:18:03Z",
    "countries": [
-    "Syria",
-    "Israel",
-    "Nepal"
+    "Pakistan",
+    "China",
+    "India"
    ]
   },
   {
-   "id": "oil-prices-surge-4-as-iran-escalates-attacks-on-",
+   "id": "houthi-saudi-attacks-escalate",
+   "country": "Yemen",
+   "label": "也门",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "胡塞武装和沙特的袭击升级",
+   "summary": "胡塞武装和沙特的袭击升级",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "胡塞武装和沙特的袭击升级。"
+    }
+   ],
+   "source": "China Daily Global Edition",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc2ZldWRKZWhaM3VMMFgxdHVfbF9aUXUtbm5oMk5wRi03bTJIcGhmX014Q0MzUXV6cEhPSWxpeEpWaVNKdWF3dGRMcXN1VzFmZXZEUkVnWGpHMXpvY3hhX1NJdFA5b1puNk1ITEltSHBMei1laUEtemZjSHAyekVSWFNB?oc=5",
+   "type": null,
+   "time": "2026-12-18T01:20:53Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "iran-says-4-oil-tankers-struck-mines-near-strait",
    "country": "Iran",
    "label": "伊朗",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "伊朗升级对中东油轮的袭击 油价飙升4%",
-   "summary": "伊朗升级对中东油轮的袭击 油价飙升4%",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "伊朗称霍尔木兹海峡附近一天内有4艘油轮触雷",
+   "summary": "伊朗称霍尔木兹海峡附近一天内有4艘油轮触雷",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "随着伊朗升级对中东油轮的袭击，油价飙升 4%。"
+     "text": "伊朗称，一天内就有 4 艘油轮在霍尔木兹海峡附近触雷。"
     }
    ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXUtMGxpTFc1QURpQU1Xel9QcEVycWlHU2ZhSGdOOHM1dmdnc1pQdmlPSXhlZVZLWXRQdlFaSGJlcmFMMlE0ZHVYSC1PVEJDMFMxUmI3aUdFLThZX18xMlRlbW5ZUTRfc0lQcXdJS0JBdGthNzd4aUIzdVdUQmloU3NVdzVfMzMzWU5rc25EYTNWTGVsRHVTaEtUczNMbmZORTlrcmR5a0hycTBhV2Y0M1luLTkyUUQzdWpwZVpXbw?oc=5",
    "type": null,
-   "time": "2026-12-17T16:04:38Z",
+   "time": "2026-12-17T20:40:09Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "saudi-arabia-condemns-attack-on-un-facility-in-s",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "iran-attacks-most-tankers-in-single-day-since-st",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "沙特阿拉伯谴责对叙利亚南部联合国设施的袭击 - ASSHARQ AL-AWSAT Chinese",
-   "summary": "沙特阿拉伯谴责对叙利亚南部联合国设施的袭击 - ASSHARQ AL-AWSAT Chinese",
+   "headline": "自战争开始以来，伊朗在一天内袭击了大多数油轮",
+   "summary": "伊朗在 24 小时内袭击了至少 8 艘油轮，创下美以战争爆发以来的单日记录。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "沙特阿拉伯谴责对叙利亚南部联合国设施的袭击 - ASSHARQ AL-AWSAT English。"
+     "text": "自战争开始以来，伊朗在一天内袭击了大多数油轮。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有人员伤亡吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "伊朗在 24 小时内袭击了至少 8 艘油轮，创下美以战争爆发以来的单日记录。"
     }
    ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0FRemtWbkdQRmFzaEx4RWpIQVo3TldBOW5BbVNucW1ZNjZoZ09WSEdXTG40UnBDamtJTWJNaHozeW8xR3pPdHJibkVZNkQ3b0ZxNjNQczhCYXZabUpDbUlMOVNFMHEzR2N6SXlNWEtKX3JGVkpVaHBDOGRybWd1UmxkMjBwMl9tWWtHRVJZQm02S0t0WGVROEMxdw?oc=5",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
    "type": null,
-   "time": "2026-12-17T14:51:53Z",
+   "time": "2026-12-17T19:48:29Z",
    "countries": [
-    "Saudi Arabia",
-    "Syria"
+    "Iran",
+    "United States of America",
+    "Israel"
    ]
   },
   {
-   "id": "israel-s-fm-lapid-makes-first-foreign-visit-to-u",
+   "id": "iran-strikes-eight-tankers-in-one-day-hitting-ir",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "伊朗一天内袭击八艘油轮，袭击伊拉克和阿联酋石油转运中心",
+   "summary": "伊朗一天内袭击八艘油轮，袭击伊拉克和阿联酋石油转运中心",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "伊朗一天内袭击了八艘油轮，袭击了伊拉克和阿联酋的石油转运中心。"
+    }
+   ],
+   "source": "The SOFX Report",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM21TWDhYWE8ycUFrWHZETGlZU2lNQ1pvX3YxbF9ZdUJvb09GbFQ1WE5EOFA1NTR0ZW55aFFkS040STVlaTRVS2JqUTdaelBwVTN6OGE1ajI0cnhCNzJNU1FXZ3RfLVZNeWtVR090R05CU1F0LWR5QzVObmkwRUlyRnhDZ1NSSHlkcWdTcUZvMzZHRFdta0U5aFU3cEFHbXM?oc=5",
+   "type": null,
+   "time": "2026-12-18T04:46:51Z",
+   "countries": [
+    "Iran",
+    "Iraq",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "israeli-fm-lapid-makes-unannounced-visit-to-uae",
    "country": "Israel",
    "label": "以色列",
    "lat": 31.4,
@@ -124,138 +160,71 @@
    "flag": "🇮🇱",
    "severity": "info",
    "category": "Middle East",
-   "headline": "以色列外长拉皮德首次出访阿联酋：需要了解什么 - Al-Monitor",
-   "summary": "以色列外长拉皮德首次出访阿联酋：需要了解什么 - Al-Monitor",
+   "headline": "以色列外长拉皮德对阿联酋进行暗访",
+   "summary": "以色列外长拉皮德对阿联酋进行暗访",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "以色列外长拉皮德首次出访阿联酋：须知 - Al-Monitor。"
+     "text": "以色列外长拉皮德对阿联酋进行突击访问。"
     }
    ],
-   "source": "Al-Monitor",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlVJYTRPNzU5bXpicU51NzgydS0wM2FScnMtYXoyc2ZvMzF2T0pwMnFNRW81M2ZsQmlHaHo3aDdvWW5GdmFVUlBqQ0hHNlpDZVFDWUhwREt3N0VKRC1fVkt5VTBSWGpjN1ZUYVYtcllQREYtZFdOWDViOE54WW9vSHdDN2Zyc0lzZkJYRm9zd0g5Qjdsc3NaSUM5UmhNczktUEQ0?oc=5",
+   "source": "Jewish Insider",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QTjlxNTVhVHo4eEZ0YklHZmVRZWN6QUtxeGE4TXgwY1JSS3owV3NsMlRMWkZydG12YTJQa2ZQLWdVTjZPOFZKb1JXM08yVkx6M2NweTlFNDN1OE00YU9hTWJKRTkyTXZrVmJTeXFpVjZjbHZyWFE?oc=5",
    "type": null,
-   "time": "2026-12-17T18:42:09Z",
+   "time": "2026-12-18T01:06:32Z",
    "countries": [
     "Israel",
     "United Arab Emirates"
    ]
   },
   {
-   "id": "airspace-ban-on-indian-aircraft-extended-till-ja",
-   "country": "India",
-   "label": "印度",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
+   "id": "new-epstein-files-bill-becomes-law-after-us-cong",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Business",
-   "headline": "印度飞机空域禁令延长至1月24日",
-   "summary": "Pakistan has extended its airspace ban on Indian aircraft until Jan 24, according to a Notice to Airmen (Notam) issued by the Pakistan Airports Authority (PAA).之前的禁令延期将于 12 月 24 日到期。",
+   "category": "World",
+   "headline": "美国国会推翻特朗普否决后，新爱泼斯坦提交的法案成为法律",
+   "summary": "特朗普罕见地谴责该法案，数小时后他否决了该法案，称该法案将受害者的隐私置于危险之中，并使官员面临法律“攻击”。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "印度飞机的空域禁令延长至1月24日。"
+     "text": "美国国会推翻特朗普否决后，爱泼斯坦提出的新法案成为法律。"
     },
     {
      "role": "COMMANDER",
-     "text": "Who is behind it?"
+     "text": "到目前为止我们知道什么？"
     },
     {
      "role": "ANALYST",
-     "text": "Pakistan has extended its airspace ban on Indian aircraft until Jan 24, according to a Notice to Airmen (Notam) issued by the Pakistan Airports Authority (PAA).之前的禁令延期将于 12 月 24 日到期。"
+     "text": "特朗普罕见地谴责该法案，数小时后他否决了该法案，称该法案将受害者的隐私置于危险之中，并使官员面临法律“攻击”。"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051862/airspace-ban-on-indian-aircraft-extended-till-jan-24",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-17T09:43:12Z",
+   "time": "2026-12-17T23:57:19Z",
    "countries": [
-    "India",
-    "Pakistan"
+    "United States of America"
    ]
   },
   {
-   "id": "the-best-music-of-2026",
+   "id": "development-hoax",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "2026 年最佳音乐",
-   "summary": "一堵墙将巴基斯坦国家博物馆与卡拉奇艺术委员会隔开。博物馆举办了纪念奎德·阿扎姆诞辰 150 周年的展览。相邻的艺术委员会主办了 2026 年第 19 届阿尔米乌尔都语会议。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "2026 年最佳音乐。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "好吧，还有什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "一堵墙将巴基斯坦国家博物馆与卡拉奇艺术委员会隔​​开。博物馆举办了纪念奎德·阿扎姆诞辰 150 周年的展览。相邻的艺术委员会主办了 2026 年第 19 届阿尔米乌尔都语会议。"
-    }
-   ],
-   "source": "Defector",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mZ2lrSTBFUTFvUHAxaXE1Um5Nc21vTmRwUzRXWDFuSUVQalBBQmU0RGFYcjJpTy1kSXRQUHUxUjRNNWZYWTJCR0ExR09SSWhyd0R0LWR3?oc=5",
-   "type": null,
-   "time": "2026-12-17T16:51:00Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "eu-adopts-new-russia-sanctions-package-targeting",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "欧盟通过针对运动员和加密货币的新俄罗斯制裁方案",
-   "summary": "FBR 已迈出了了解人们持有加密货币的第一步。它将修订 2002 年所得税规则，使加密资产、电子货币产品和央行数字货币纳入通用报告标准。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "欧盟针对运动员和加密货币采取了新的俄罗斯制裁方案。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "为什么要搬家？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "FBR 已迈出了了解人们持有加密货币的第一步。它将修订 2002 年所得税规则，使加密资产、电子货币产品和央行数字货币纳入通用报告标准。"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
-   "type": null,
-   "time": "2026-12-17T18:15:56Z",
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "seven-missing-after-fire-breaks-out-on-tanker-of",
-   "country": "India",
-   "label": "印度",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
    "severity": "critical",
-   "category": "World",
-   "headline": "吉布提海岸油轮起火七人失踪",
-   "summary": "吉布提称油轮起火原因尚不清楚，但印度称油轮遭到袭击，失踪者中有两名印度海员。",
+   "category": "Pakistan",
+   "headline": "发展骗局",
+   "summary": "这些数字是令人震惊的。巴基斯坦百分之四十的儿童发育迟缓。 2500 万儿童失学。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "吉布提海岸附近一艘油轮起火，七人失踪。"
+     "text": "发展骗局。"
     },
     {
      "role": "COMMANDER",
@@ -263,41 +232,48 @@
     },
     {
      "role": "ANALYST",
-     "text": "吉布提称油轮起火原因尚不清楚，但印度称油轮遭到袭击，失踪者中有两名印度海员。"
+     "text": "这些数字是令人震惊的。巴基斯坦百分之四十的儿童发育迟缓。 2500 万儿童失学。"
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052028/development-hoax",
    "type": null,
-   "time": "2026-12-17T14:42:20Z",
+   "time": "2026-12-18T03:27:17Z",
    "countries": [
-    "India"
+    "Pakistan"
    ]
   },
   {
-   "id": "uk-maritime-agency-confirms-attack-on-vessels-of",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
+   "id": "us-most-likely-broke-war-laws-hiding-troops-in-g",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "UAE",
-   "headline": "英国海事机构证实阿联酋海岸附近的船只遭到袭击",
-   "summary": "英国海事机构证实阿联酋海岸附近的船只遭到袭击",
+   "category": "World",
+   "headline": "美国“最有可能”违反了战争法，在海湾酒店隐藏军队：报告",
+   "summary": "国际特赦组织的报告调查了美国军事人员如何从基地转移到海湾各地的酒店。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "英国海事机构证实阿联酋海岸附近的船只遭到袭击。"
+     "text": "报告称，美国“最有可能”违反了战争法，将军队隐藏在海湾酒店中。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "背后是谁？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "国际特赦组织的报告调查了美国军事人员如何从基地转移到海湾各地的酒店。"
     }
    ],
-   "source": "US Muslims",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1c5aUhldGVwcmtNeFpYUEo4SHN2dUx6R0Q0Umhpam1IdWNIT181RDdJWXYzVHJtRHpJamxILUFjOGpCXy03VXZEdTY4dnBMazZaR3BxMHY4YUdBcHFQZGJsZjNUOWNPVzFQVkFiYjd2S1BYako2Vmd5NzM5VG1yTXYtVXRXaTN5OUxBUTF1VEZmeU5VMTh5Rno4eEw2UdIBrgFBVV95cUxONHJmbFE3WnhnXzFpT29ZNC1reF9hbkNrTkxBTWpaZkVNZGo1cDV2dXVVVWNPRmNxVlFvNjhmTUlIQ0NtbWIyTnBiQVNvTk1FVE1Vb2dNUGdpZEtSVjVWeXhYODNoYWlVWjhZZDhWdHNILTFLNVZJc2hXel9CZDYyZmc0WHk5MC14dXJ5ZmhtS0R0WU9EVjNWaktMTnNRTDZBZEhfNURZYk5VZjZUMkE?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
    "type": null,
-   "time": "2026-12-17T17:34:31Z",
+   "time": "2026-12-17T20:27:04Z",
    "countries": [
-    "United Arab Emirates",
-    "United Kingdom"
+    "United States of America"
    ]
   },
   {
@@ -327,86 +303,71 @@
    ]
   },
   {
-   "id": "epstein-files-live-updates-senate-votes-overwhel",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "bangladesh-is-ahead-of-pakistan",
+   "country": "Bangladesh",
+   "label": "孟加拉国",
+   "lat": 23.7,
+   "lon": 90.4,
+   "flag": "🇧🇩",
    "severity": "info",
    "category": "World",
-   "headline": "爱泼斯坦提交实时更新：参议院以压倒性多数投票推翻特朗普的否决",
-   "summary": "唐纳德·特朗普否决了一项迫使其政府公布更多杰弗里·爱泼斯坦文件的法案。",
+   "headline": "孟加拉国领先于巴基斯坦",
+   "summary": "孟加拉国领先于巴基斯坦",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "爱泼斯坦提交实时更新：参议院以压倒性多数投票推翻特朗普的否决。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "好吧，还有什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "唐纳德·特朗普否决了一项迫使其政府公布更多杰弗里·爱泼斯坦文件的法案。"
+     "text": "孟加拉国领先于巴基斯坦。"
     }
    ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZdEtDT1F6a1hpRGh0ZkEySmNKd3RyUXRtQllrQzR0T2pXUzg2OEJQRmk4V2NMM3Z1eF9mUUFrZVl2dVdlX0lRVlVQUjIxTUtGM3RlUmlFb29wZTl5MHd5cXozbXZrLUdRQ0JqX2thOHBXd25aQnFyT3dyME8?oc=5",
+   "source": "The Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FRGxZb3psZWd5TV9QTDJmQUhhUE9kZ2NqQWFxaTZNUDBVR2R1UVExdUhBczdxVUF5TUxTMDBCdk5wdXdTNmdyak9Md296cFAzQVphNXB0MkdNMWpCdjFDR1Y2RnA?oc=5",
    "type": null,
-   "time": "2026-12-17T18:48:10Z",
+   "time": "2026-12-17T21:46:38Z",
    "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "unga-adopts-pakistan-led-resolution-on-peoples-r",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "high",
-   "category": "Pakistan",
-   "headline": "联合国大会通过巴基斯坦主导的关于人民（包括外国占领下的人民）自决权的决议",
-   "summary": "外交部表示，联合国大会（UNGA）一致通过了巴基斯坦发起的一项决议，重申“不可剥夺”的自决权，包括遭受殖民、外国和外国占领的人民的自决权。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "联合国大会通过了巴基斯坦主导的关于人民（包括外国占领下的人民）自决权的决议。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "现在情况如何？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "外交部表示，联合国大会（UNGA）一致通过了巴基斯坦发起的一项决议，重申“不可剥夺”的自决权，包括遭受殖民、外国和外国占领的人民的自决权。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051877/unga-adopts-pakistan-led-resolution-on-peoples-right-to-self-determination-including-those-under-foreign-occupation",
-   "type": null,
-   "time": "2026-12-17T11:59:25Z",
-   "countries": [
+    "Bangladesh",
     "Pakistan"
    ]
   },
   {
-   "id": "police-say-sister-in-law-of-former-chief-justice",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "警方称前首席大法官古尔扎尔·艾哈迈德的嫂子在卡拉奇被发现死亡",
-   "summary": "卡拉奇：据南区副监察长（DIG）赛义德·阿萨德·拉扎（Syed Asad Raza）称，巴基斯坦前首席大法官的嫂子周四在卡拉奇德里殖民地被发现死亡。",
+   "id": "qualifier-2-n-international-league-t20-at-sharja",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "预选赛 2（中），国际联赛 T20，沙迦，2026 年 12 月 18 日",
+   "summary": "预选赛 2（中），国际联赛 T20，沙迦，2026 年 12 月 18 日",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "警方称，前首席大法官古尔扎尔·艾哈迈德的嫂子在卡拉奇被发现死亡。"
+     "text": "预选赛 2（中），国际联赛 T20，沙迦，2026 年 12 月 18 日。"
+    }
+   ],
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVWJKeWJnOGtYOGNpb2FTN1BqRUVZUUlCOWtYWEtFeEFVX181Vm5MQ3lMVHFVQUNKSGNreUMzR2FMX2dLRGstdGJrRm0ycUhSblp1Ny0xNk50WXdKY3NMNGdmZVp6aTU0NWlVQ3p6ZWo4TEUtRXN2Q2JCZXNlaVRHQ0JqMTdzUVhmR3ZwRGNUcXdrQjFsbDhHTEtYQnN6Q3RBalNWMGpfc05adzdwZGM1Ti1TNFlYOEFpMlFKeC10SU9ZWHhkSW1Fcw?oc=5",
+   "type": null,
+   "time": "2026-12-17T21:45:53Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "canada-suggests-iran-link-to-toronto-shootings-o",
+   "country": "Canada",
+   "label": "加拿大",
+   "lat": 56.1,
+   "lon": -106.3,
+   "flag": "🇨🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "加拿大暗示伊朗与多伦多枪击事件有关，但提供的细节很少",
+   "summary": "间谍负责人表示，袭击带有“伊朗间谍活动的特征”，但没有直接指责德黑兰。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "加拿大暗示伊朗与多伦多枪击事件有关，但提供的细节很少。"
     },
     {
      "role": "COMMANDER",
@@ -414,93 +375,66 @@
     },
     {
      "role": "ANALYST",
-     "text": "卡拉奇：据南区副监察长（DIG）赛义德·阿萨德·拉扎（Syed Asad Raza）称，巴基斯坦前首席大法官的嫂子周四在卡拉奇德里殖民地被发现死亡。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051924/police-say-sister-in-law-of-former-chief-justice-gulzar-ahmed-found-dead-in-karachi",
-   "type": null,
-   "time": "2026-12-17T18:47:16Z",
-   "countries": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "why-is-the-historic-india-eu-trade-deal-rattling",
-   "country": "India",
-   "label": "印度",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "为什么历史性的印度与欧盟贸易协议令巴基斯坦和孟加拉国感到不安？",
-   "summary": "为什么历史性的印度与欧盟贸易协议令巴基斯坦和孟加拉国感到不安？",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "为什么历史性的印度与欧盟贸易协议令巴基斯坦和孟加拉国感到不安？"
-    }
-   ],
-   "source": "Outlook India",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOE5VTXlTSlpva0x3eVVNN0tzRUt6TmtKZXF6SjkwNlc5MldOMVpQa2hmNF9tVEE0RUFjY1JwTjBWTG45cFNhaU9Tam9kdkxvbHFmWVZRNEFfWFZFZEplV29UZnh5c25ucXRvOFQtVlJySGZJYUl6bENyNTAwWnVyTVRYNUxJZ2x6R3ZrcEZ3UXZsQVpLZVhiekwyTVY1T1JKWVhHb3hXYmF4MW93QVNNRNIBvgFBVV95cUxOQ1YyVDRTSFUzT3czd2hFVnl4OGZhV3RZaEpNTVI2ZEZqQzV6S3p1SGhDaWZIX3RzTFp6VU5xMXpJX2Y4dlFPMk1VZFJSNDBsaGl2Q1JYMGlNWjBiWVZYZjduQW8zWWRGSkJSTXc1RXlraGl0OVNUdzI1VXNYSmc5UDZLVmoxWU1QZGxsQnNVdHllNDNIcXAtMERBc1IzSmYyaEZ2a3Q3VDY4YV8xaTF6dnppa1VBSG9OcjJMZXdR?oc=5",
-   "type": null,
-   "time": "2026-12-17T12:07:17Z",
-   "countries": [
-    "India",
-    "Pakistan",
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "iran-attacks-most-tankers-in-single-day-since-st",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "自战争开始以来，伊朗在一天内袭击了大多数油轮",
-   "summary": "海湾地区遭遇袭击的八艘油轮中有六艘载有原油。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "自战争开始以来，伊朗在一天内袭击了大多数油轮。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "这对价格意味着什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "海湾地区遭遇袭击的八艘油轮中有六艘载有原油。"
+     "text": "间谍负责人表示，袭击带有“伊朗间谍活动的特征”，但没有直接指责德黑兰。"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
    "type": null,
-   "time": "2026-12-17T19:44:09Z",
+   "time": "2026-12-18T01:28:51Z",
    "countries": [
+    "Canada",
     "Iran"
    ]
   },
   {
-   "id": "israeli-settlers-attempt-to-burn-down-mosque-in-",
-   "country": "Israel",
-   "label": "以色列",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
+   "id": "rules-for-support-to-terror-victims-notified-ihc",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "critical",
-   "category": "Business",
-   "headline": "以色列定居者试图烧毁被占领的约旦河西岸的清真寺",
-   "summary": "以色列定居者袭击了图勒凯尔姆省库尔村的一座清真寺，并放火烧毁了附近的一辆卡车。",
+   "category": "Pakistan",
+   "headline": "IHC 表示，已通知支持恐怖受害者的规则",
+   "summary": "伊斯兰堡：内政部已通知伊斯兰堡高等法院（IHC），联邦政府已通知一项政策框架，为在恐怖主义相关事件中殉难或受伤的人提供一揽子支持。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "以色列定居者试图烧毁被占领的约旦河西岸的清真寺。"
+     "text": "IHC 表示，已通知支持恐怖受害者的规则。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "确认了吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "伊斯兰堡：内政部已通知伊斯兰堡高等法院（IHC），联邦政府已通知一项政策框架，为在恐怖主义相关事件中殉难或受伤的人提供一揽子支持。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052046/rules-for-support-to-terror-victims-notified-ihc-told",
+   "type": null,
+   "time": "2026-12-18T02:47:48Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "dpm-dar-ed-miliband-discuss-next-un-chief-select",
+   "country": "United Kingdom",
+   "label": "英国",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "副总理达尔和埃德·米利班德讨论下一任联合国主席的选择",
+   "summary": "伊斯兰堡：副总理兼外交部长伊沙克·达尔和英国外交大臣埃德·米利班德周四讨论了下一任联合国秘书长的选举问题，因为安理会在选择联合国秘书长问题上持续陷入僵局。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "达尔副总理和埃德·米利班德讨论下一任联合国秘书长的选择。"
     },
     {
      "role": "COMMANDER",
@@ -508,41 +442,117 @@
     },
     {
      "role": "ANALYST",
-     "text": "以色列定居者袭击了图勒凯尔姆省库尔村的一座清真寺，并放火烧毁了附近的一辆卡车。"
+     "text": "伊斯兰堡：副总理兼外交部长伊沙克·达尔和英国外交大臣埃德·米利班德周四讨论了下一任联合国秘书长的选举问题，因为安理会在选择联合国秘书长问题上持续陷入僵局。"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052050/dpm-dar-ed-miliband-discuss-next-un-chief-selection",
    "type": null,
-   "time": "2026-12-17T19:22:09Z",
+   "time": "2026-12-18T02:40:21Z",
    "countries": [
-    "Israel",
-    "Palestine"
+    "United Kingdom",
+    "Pakistan"
    ]
   },
   {
-   "id": "crude-oil-prices-rally-as-attacks-against-tanker",
-   "country": "Iran",
-   "label": "霍尔木兹海峡",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "阿拉伯湾霍尔木兹海峡油轮遇袭事件持续，原油价格上涨",
-   "summary": "阿拉伯湾霍尔木兹海峡油轮遇袭事件持续，原油价格上涨",
+   "id": "un-envoys-demand-israeli-withdrawal-from-syria-a",
+   "country": "Syria",
+   "label": "叙利亚",
+   "lat": 35.0,
+   "lon": 38.5,
+   "flag": "🇸🇾",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "联合国特使在维和人员遇难后要求以色列从叙利亚撤军",
+   "summary": "联合国安理会延长观察员部队的任务期限，呼吁以色列军队撤离叙利亚南部。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "随着阿拉伯湾霍尔木兹海峡油轮袭击事件持续发生，原油价格上涨。"
+     "text": "维和人员遇害后，联合国特使要求以色列从叙利亚撤军。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有人员伤亡吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "联合国安理会延长观察员部队的任务期限，呼吁以色列军队撤离叙利亚南部。"
     }
    ],
-   "source": "Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT3BHYWlDckNQeTRaTzl2MXZoQjVxWDFnNkt2SmtGWEhTSFZlT1dfVTNqTGY2X1ZnUmdHTEZtX0xzRUpUNGJEZThsdTJJcG9pcG9GMUM3cVcxTkl1SS1iUXIybnU3OUUzVGVOS25DcjVHMTFhSWZNZW9odHlOY2JscWlPU1FtVXo4S1FzMURpSmFOS2ZpcHo0VGp3VnlOR1AtWktKdVI0bmE?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
    "type": null,
-   "time": "2026-12-17T17:17:30Z",
+   "time": "2026-12-17T20:39:15Z",
    "countries": [
-    "Iran"
+    "Syria",
+    "Israel"
+   ]
+  },
+  {
+   "id": "cuba-strengthens-defences-as-us-military-pressur",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "随着美国军事压力的加大，古巴加强防御",
+   "summary": "哈瓦那表示，由于古巴立法者警告美国不要进行军事干预，该国已更新了可能进行空袭的计划。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "随着美国军事压力的加大，古巴加强了防御。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "哈瓦那表示，由于古巴立法者警告美国不要进行军事干预，该国已更新了可能进行空袭的计划。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-18T03:46:28Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "state-bank-governor-stresses-reforms-for-foreign",
+   "country": "China",
+   "label": "中国",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "国家银行行长强调外国直接投资改革",
+   "summary": "卡拉奇：巴基斯坦国家银行行长贾米尔·艾哈迈德强调，随着吸引外国直接投资（FDI）的全球竞争加剧，需要进行结构性改革。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "国家银行行长强调外国直接投资改革。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "为什么要搬家？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "卡拉奇：巴基斯坦国家银行行长贾米尔·艾哈迈德强调，随着吸引外国直接投资（FDI）的全球竞争加剧，需要进行结构性改革。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052032/state-bank-governor-stresses-reforms-for-foreign-direct-investment",
+   "type": null,
+   "time": "2026-12-18T02:27:56Z",
+   "countries": [
+    "China",
+    "Pakistan"
    ]
   }
  ]

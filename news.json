@@ -1,54 +1,89 @@
 {
- "updated": "2026-12-17T23:56:05.295210Z",
+ "updated": "2026-12-18T05:32:55.665843Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "saudi-led-coalition-says-it-shot-down-two-houthi",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Saudi-led coalition says it shot down two Houthi ballistic missiles fired toward eastern Saudi Arabia",
-   "summary": "Saudi-led coalition says it shot down two Houthi ballistic missiles fired toward eastern Saudi Arabia",
+   "id": "pakistan-china-agree-to-deepen-maritime-cooperat",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "Pakistan, China agree to deepen maritime cooperation",
+   "summary": "ISLAMABAD: Pakis­tan and China agreed on Thu­rsday to further deepen their strategic maritime cooperation in the Indian Ocean, identifying port development, maritime sec­urity, energy and technology as the areas of focus.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Saudi-led coalition says it shot down two Houthi ballistic missiles fired toward eastern Saudi Arabia."
+     "text": "Pakistan, China agree to deepen maritime cooperation."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What does it mean for prices?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ISLAMABAD: Pakis­tan and China agreed on Thu­rsday to further deepen their strategic maritime cooperation in the Indian Ocean, identifying port development, maritime sec­urity, energy and technology as the areas of focus."
     }
    ],
-   "source": "i24NEWS",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTC1lZFJVbGtRbEhNRXFEbVJvaW56M1NYcVBvQ3NSbUpRM0JrMWlvVk9HYmtXaHNSdkUtY0JLaWl1UkF4QUk1cERzOUNLa2pkQzdkbjNKMHRTNS1pSTFWbUJXVHhfQk5PcWhJbjhCZGVPQUVjVHJHR0tPeGxJMUthQ3J4MjVGTnp5aG9tamFvYjc0am1vZVAwZkUxYzF6d0NraVd3dDdOSm9tdUk4djJ0ajk2bk54elhqblppbnUzQ2MtNEVLUzRIUWtVTllQdk9zOG13N1ktblNOSjk2X1V6TWNJRmtETWRqMWIzaGV6Y0xDY0U?oc=5",
-   "type": "LIVE",
-   "time": "2026-12-17T21:48:57Z",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation",
+   "type": null,
+   "time": "2026-12-18T02:18:03Z",
    "countries": [
-    "Saudi Arabia",
-    "Yemen"
+    "Pakistan",
+    "China",
+    "India"
    ]
   },
   {
-   "id": "oil-prices-surge-4-as-iran-escalates-attacks-on-",
+   "id": "houthi-saudi-attacks-escalate",
+   "country": "Yemen",
+   "label": "YEMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Houthi-Saudi attacks escalate",
+   "summary": "Houthi-Saudi attacks escalate",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Houthi-Saudi attacks escalate."
+    }
+   ],
+   "source": "China Daily Global Edition",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc2ZldWRKZWhaM3VMMFgxdHVfbF9aUXUtbm5oMk5wRi03bTJIcGhmX014Q0MzUXV6cEhPSWxpeEpWaVNKdWF3dGRMcXN1VzFmZXZEUkVnWGpHMXpvY3hhX1NJdFA5b1puNk1ITEltSHBMei1laUEtemZjSHAyekVSWFNB?oc=5",
+   "type": null,
+   "time": "2026-12-18T01:20:53Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "iran-says-4-oil-tankers-struck-mines-near-strait",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-   "summary": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran says 4 oil tankers struck mines near Strait of Hormuz in a single day",
+   "summary": "Iran says 4 oil tankers struck mines near Strait of Hormuz in a single day",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers."
+     "text": "Iran says 4 oil tankers struck mines near Strait of Hormuz in a single day."
     }
    ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXUtMGxpTFc1QURpQU1Xel9QcEVycWlHU2ZhSGdOOHM1dmdnc1pQdmlPSXhlZVZLWXRQdlFaSGJlcmFMMlE0ZHVYSC1PVEJDMFMxUmI3aUdFLThZX18xMlRlbW5ZUTRfc0lQcXdJS0JBdGthNzd4aUIzdVdUQmloU3NVdzVfMzMzWU5rc25EYTNWTGVsRHVTaEtUczNMbmZORTlrcmR5a0hycTBhV2Y0M1luLTkyUUQzdWpwZVpXbw?oc=5",
    "type": null,
-   "time": "2026-12-17T16:04:38Z",
+   "time": "2026-12-17T20:40:09Z",
    "countries": [
     "Iran"
    ]
@@ -60,10 +95,10 @@
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
+   "severity": "critical",
+   "category": "Middle East",
    "headline": "Iran attacks most tankers in single day since start of war",
-   "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+   "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
    "lines": [
     {
      "role": "OPERATOR",
@@ -71,11 +106,11 @@
     },
     {
      "role": "COMMANDER",
-     "text": "What does it mean for prices?"
+     "text": "Any casualties?"
     },
     {
      "role": "ANALYST",
-     "text": "Six ​of the eight tankers struck across the Gulf were carrying crude oil."
+     "text": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began."
     }
    ],
    "source": "Al Jazeera",
@@ -83,36 +118,40 @@
    "type": null,
    "time": "2026-12-17T19:48:29Z",
    "countries": [
-    "Iran"
+    "Iran",
+    "United States of America",
+    "Israel"
    ]
   },
   {
-   "id": "oil-prices-climb-as-iran-s-tanker-attacks-fuel-m",
+   "id": "iran-strikes-eight-tankers-in-one-day-hitting-ir",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Oil prices CLIMB as Iran's tanker attacks fuel market uncertainty",
-   "summary": "Oil prices CLIMB as Iran's tanker attacks fuel market uncertainty",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran Strikes Eight Tankers in One Day, Hitting Iraq and UAE Oil Transfer Hubs",
+   "summary": "Iran Strikes Eight Tankers in One Day, Hitting Iraq and UAE Oil Transfer Hubs",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Oil prices CLIMB as Iran's tanker attacks fuel market uncertainty."
+     "text": "Iran Strikes Eight Tankers in One Day, Hitting Iraq and UAE Oil Transfer Hubs."
     }
    ],
-   "source": "Fox Business",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HOHBmNFJwcTBHclZzUEpTUVprc3cyMkpYLTJQdnB5cFVjTGprRldiZmlqQ2JqLUVTdUhfSVdLd19MTG11R3lrem0xWXFxZ0MwY3BleHBQeE1NTVU?oc=5",
+   "source": "The SOFX Report",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM21TWDhYWE8ycUFrWHZETGlZU2lNQ1pvX3YxbF9ZdUJvb09GbFQ1WE5EOFA1NTR0ZW55aFFkS040STVlaTRVS2JqUTdaelBwVTN6OGE1ajI0cnhCNzJNU1FXZ3RfLVZNeWtVR090R05CU1F0LWR5QzVObmkwRUlyRnhDZ1NSSHlkcWdTcUZvMzZHRFdta0U5aFU3cEFHbXM?oc=5",
    "type": null,
-   "time": "2026-12-17T22:53:35Z",
+   "time": "2026-12-18T04:46:51Z",
    "countries": [
-    "Iran"
+    "Iran",
+    "Iraq",
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "israel-s-fm-lapid-makes-first-foreign-visit-to-u",
+   "id": "israeli-fm-lapid-makes-unannounced-visit-to-uae",
    "country": "Israel",
    "label": "ISRAEL",
    "lat": 31.4,
@@ -120,47 +159,21 @@
    "flag": "🇮🇱",
    "severity": "info",
    "category": "Middle East",
-   "headline": "Israel's FM Lapid makes first foreign visit to UAE: What to know - Al-Monitor",
-   "summary": "Israel's FM Lapid makes first foreign visit to UAE: What to know - Al-Monitor",
+   "headline": "Israeli FM Lapid makes unannounced visit to UAE",
+   "summary": "Israeli FM Lapid makes unannounced visit to UAE",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Israel's FM Lapid makes first foreign visit to UAE: What to know - Al-Monitor."
+     "text": "Israeli FM Lapid makes unannounced visit to UAE."
     }
    ],
-   "source": "Al-Monitor",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlVJYTRPNzU5bXpicU51NzgydS0wM2FScnMtYXoyc2ZvMzF2T0pwMnFNRW81M2ZsQmlHaHo3aDdvWW5GdmFVUlBqQ0hHNlpDZVFDWUhwREt3N0VKRC1fVkt5VTBSWGpjN1ZUYVYtcllQREYtZFdOWDViOE54WW9vSHdDN2Zyc0lzZkJYRm9zd0g5Qjdsc3NaSUM5UmhNczktUEQ0?oc=5",
+   "source": "Jewish Insider",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QTjlxNTVhVHo4eEZ0YklHZmVRZWN6QUtxeGE4TXgwY1JSS3owV3NsMlRMWkZydG12YTJQa2ZQLWdVTjZPOFZKb1JXM08yVkx6M2NweTlFNDN1OE00YU9hTWJKRTkyTXZrVmJTeXFpVjZjbHZyWFE?oc=5",
    "type": null,
-   "time": "2026-12-17T18:42:09Z",
+   "time": "2026-12-18T01:06:32Z",
    "countries": [
     "Israel",
     "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "saudi-arabia-condemns-attack-on-un-facility-in-s",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Saudi Arabia Condemns Attack on UN Facility in Southern Syria - ASHARQ AL-AWSAT English",
-   "summary": "Saudi Arabia Condemns Attack on UN Facility in Southern Syria - ASHARQ AL-AWSAT English",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Saudi Arabia Condemns Attack on UN Facility in Southern Syria - ASHARQ AL-AWSAT English."
-    }
-   ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0FRemtWbkdQRmFzaEx4RWpIQVo3TldBOW5BbVNucW1ZNjZoZ09WSEdXTG40UnBDamtJTWJNaHozeW8xR3pPdHJibkVZNkQ3b0ZxNjNQczhCYXZabUpDbUlMOVNFMHEzR2N6SXlNWEtKX3JGVkpVaHBDOGRybWd1UmxkMjBwMl9tWWtHRVJZQm02S0t0WGVROEMxdw?oc=5",
-   "type": null,
-   "time": "2026-12-17T18:13:25Z",
-   "countries": [
-    "Saudi Arabia",
-    "Syria"
    ]
   },
   {
@@ -181,7 +194,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "What do we know so far?"
     },
     {
      "role": "ANALYST",
@@ -191,102 +204,41 @@
    "source": "bbc.co.uk",
    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-17T23:45:51Z",
+   "time": "2026-12-17T23:57:19Z",
    "countries": [
     "United States of America"
    ]
   },
   {
-   "id": "un-envoys-demand-israeli-withdrawal-from-syria-a",
-   "country": "Syria",
-   "label": "SYRIA",
-   "lat": 35.0,
-   "lon": 38.5,
-   "flag": "🇸🇾",
+   "id": "development-hoax",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-   "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+   "category": "Pakistan",
+   "headline": "Development hoax",
+   "summary": "THE figures are damning. Forty per cent of all children in Pakistan suffer from stunting. Twenty-five million children are out of school.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed."
+     "text": "Development hoax."
     },
     {
      "role": "COMMANDER",
-     "text": "Who is behind it?"
+     "text": "Is it confirmed?"
     },
     {
      "role": "ANALYST",
-     "text": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-17T20:39:15Z",
-   "countries": [
-    "Syria",
-    "Israel"
-   ]
-  },
-  {
-   "id": "us-sanctioned-iran-linked-oil-tanker-exits-strai",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "US-sanctioned Iran-linked oil tanker exits Strait of Hormuz",
-   "summary": "US-sanctioned Iran-linked oil tanker exits Strait of Hormuz",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US-sanctioned Iran-linked oil tanker exits Strait of Hormuz."
-    }
-   ],
-   "source": "Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6d2hJVDA0aTZiRmFOaDBHTk55ZjFfcEItWWZpMmNjYWRaSXVFU3NzbUFJckhxR0k2Ql8zQzB5THNpWV9KVm93bFR5VmpTZFJDQ0E?oc=5",
-   "type": null,
-   "time": "2026-12-17T22:51:04Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "airspace-ban-on-indian-aircraft-extended-till-ja",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Airspace ban on Indian aircraft extended till Jan 24",
-   "summary": "Pakistan has extended its airspace ban on Indian aircraft until Jan 24, according to a Notice to Airmen (Notam) issued by the Pakistan Airports Authority (PAA). The previous extension of the ban was set to expire on Dec 24.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Airspace ban on Indian aircraft extended till Jan 24."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Pakistan has extended its airspace ban on Indian aircraft until Jan 24, according to a Notice to Airmen (Notam) issued by the Pakistan Airports Authority (PAA). The previous extension of the ban was set to expire on Dec 24."
+     "text": "THE figures are damning. Forty per cent of all children in Pakistan suffer from stunting. Twenty-five million children are out of school."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051862/airspace-ban-on-indian-aircraft-extended-till-jan-24",
+   "url": "https://www.dawn.com/news/2052028/development-hoax",
    "type": null,
-   "time": "2026-12-17T09:43:12Z",
+   "time": "2026-12-18T03:27:17Z",
    "countries": [
-    "India",
     "Pakistan"
    ]
   },
@@ -308,7 +260,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "Who is behind it?"
     },
     {
      "role": "ANALYST",
@@ -324,174 +276,97 @@
    ]
   },
   {
-   "id": "why-is-the-historic-india-eu-trade-deal-rattling",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Why Is The Historic India-EU Trade Deal Rattling Pakistan & Bangladesh?",
-   "summary": "Why Is The Historic India-EU Trade Deal Rattling Pakistan & Bangladesh?",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Why Is The Historic India-EU Trade Deal Rattling Pakistan & Bangladesh?."
-    }
-   ],
-   "source": "Outlook India",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOE5VTXlTSlpva0x3eVVNN0tzRUt6TmtKZXF6SjkwNlc5MldOMVpQa2hmNF9tVEE0RUFjY1JwTjBWTG45cFNhaU9Tam9kdkxvbHFmWVZRNEFfWFZFZEplV29UZnh5c25ucXRvOFQtVlJySGZJYUl6bENyNTAwWnVyTVRYNUxJZ2x6R3ZrcEZ3UXZsQVpLZVhiekwyTVY1T1JKWVhHb3hXYmF4MW93QVNNRNIBvgFBVV95cUxOQ1YyVDRTSFUzT3czd2hFVnl4OGZhV3RZaEpNTVI2ZEZqQzV6S3p1SGhDaWZIX3RzTFp6VU5xMXpJX2Y4dlFPMk1VZFJSNDBsaGl2Q1JYMGlNWjBiWVZYZjduQW8zWWRGSkJSTXc1RXlraGl0OVNUdzI1VXNYSmc5UDZLVmoxWU1QZGxsQnNVdHllNDNIcXAtMERBc1IzSmYyaEZ2a3Q3VDY4YV8xaTF6dnppa1VBSG9OcjJMZXdR?oc=5",
-   "type": null,
-   "time": "2026-12-17T12:07:17Z",
-   "countries": [
-    "India",
-    "Pakistan",
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "strike-on-un-peacekeepers-why-are-israeli-troops",
-   "country": "Syria",
-   "label": "SYRIA",
-   "lat": 35.0,
-   "lon": 38.5,
-   "flag": "🇸🇾",
+   "id": "uae-residents-update-tanker-attacks-iran-warning",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-   "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+   "category": "UAE",
+   "headline": "UAE residents’ update: Tanker attacks, Iran warning and economic impact of Middle East conflict",
+   "summary": "UAE residents’ update: Tanker attacks, Iran warning and economic impact of Middle East conflict",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Strike on UN peacekeepers: Why are Israeli troops in Syria?."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions."
+     "text": "UAE residents’ update: Tanker attacks, Iran warning and economic impact of Middle East conflict."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFh4MmNWWjJ3WFo2RTlST3VSbDZUeGdNVWFCYjZDQnpORXY2NUpCYWZQWWpDaWhFSjVfcmdVVVZlTVpPTGk4emZHeDNuRnljQWw5UUI4NkMtUlJpMUs0bDVxcGVyLXRvNjFlS0VVMVZER0xKa1YzS0FYYnRIWWZmLXpYZ3FhMVp2TzFBVmx0N2NuTm9EblhsM2Noem1HdzNhYjJQZlp2bFJ3SFVUdHdkUWxqYkpqdlRLTDdCQlJqRWVuLUI5X1M5cHZaTENzTVZnVVHSAeQBQVVfeXFMTl9FMEc2T2RYNE1IMURTeWJncGNuVmEwQmNTcEg1ZEVDWFltZWNaT2lNckR3ZTNRMmFSMVhsem5SR2VKblBKME43ZkxiZVJfSWo5X0F2U2NCUEM1N3lNNTJKN2p4Yl80UlgweDRlbFFSVVp0VHNwUjl1M2oxcTFDX3NoNl9NMk8zeHdjS0FPOEpldEZjOFpfRUlycl9TMTV6SzVuRDZNZkd2aWlhclVGdFg4SmFEMG5IVldzeUVQZDBBM2tsM0RseHNsamNoZXBjSHhRVlNIZXFocmstOUZQLTdQclBE?oc=5",
    "type": null,
-   "time": "2026-12-17T17:37:09Z",
+   "time": "2026-12-17T16:18:59Z",
    "countries": [
-    "Syria",
-    "Israel",
-    "Nepal"
+    "United Arab Emirates",
+    "Iran"
    ]
   },
   {
-   "id": "wheat-prices-rise-in-pakistan-punjab-17-dec-2026",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Wheat Prices Rise in Pakistan Punjab, 17 Dec 2026",
-   "summary": "Wheat Prices Rise in Pakistan Punjab, 17 Dec 2026",
+   "id": "bangladesh-is-ahead-of-pakistan",
+   "country": "Bangladesh",
+   "label": "BANGLADESH",
+   "lat": 23.7,
+   "lon": 90.4,
+   "flag": "🇧🇩",
+   "severity": "info",
+   "category": "World",
+   "headline": "Bangladesh is ahead of Pakistan",
+   "summary": "Bangladesh is ahead of Pakistan",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Wheat Prices Rise in Pakistan Punjab, 17 Dec 2026."
+     "text": "Bangladesh is ahead of Pakistan."
     }
    ],
-   "source": "CMB News",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYjV6c0p2NUpTVWc4ZEQ2c3lERXd1WVl5NjFYYzlRLXpyZjF2Z1U4QzVXNHh4SFc1OWUyeHlEeXNYdE5BbEFaQVVnYXM3UnZ2QkthT3NNRU1rWFhLM1VrbFNxRDkzYmxmRTZNcE5oX2xocGpjcGJTOVlwNHFzLThJd3l1UXR1eUpCbGc?oc=5",
+   "source": "The Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FRGxZb3psZWd5TV9QTDJmQUhhUE9kZ2NqQWFxaTZNUDBVR2R1UVExdUhBczdxVUF5TUxTMDBCdk5wdXdTNmdyak9Md296cFAzQVphNXB0MkdNMWpCdjFDR1Y2RnA?oc=5",
    "type": null,
-   "time": "2026-12-17T07:34:49Z",
+   "time": "2026-12-17T21:46:38Z",
    "countries": [
+    "Bangladesh",
     "Pakistan"
    ]
   },
   {
-   "id": "police-say-sister-in-law-of-former-chief-justice",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Police say sister-in-law of former chief justice Gulzar Ahmed found dead in Karachi",
-   "summary": "KARACHI: A sister-in-law of a former chief justice of Pakistan was found dead in Karachi’s Delhi Colony on Thursday, according to the deputy inspector general (DIG) for District South, Syed Asad Raza.",
+   "id": "qualifier-2-n-international-league-t20-at-sharja",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "Qualifier 2 (N), International League T20 at Sharjah, Dec 18 2026",
+   "summary": "Qualifier 2 (N), International League T20 at Sharjah, Dec 18 2026",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Police say sister-in-law of former chief justice Gulzar Ahmed found dead in Karachi."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "KARACHI: A sister-in-law of a former chief justice of Pakistan was found dead in Karachi’s Delhi Colony on Thursday, according to the deputy inspector general (DIG) for District South, Syed Asad Raza."
+     "text": "Qualifier 2 (N), International League T20 at Sharjah, Dec 18 2026."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051924/police-say-sister-in-law-of-former-chief-justice-gulzar-ahmed-found-dead-in-karachi",
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVWJKeWJnOGtYOGNpb2FTN1BqRUVZUUlCOWtYWEtFeEFVX181Vm5MQ3lMVHFVQUNKSGNreUMzR2FMX2dLRGstdGJrRm0ycUhSblp1Ny0xNk50WXdKY3NMNGdmZVp6aTU0NWlVQ3p6ZWo4TEUtRXN2Q2JCZXNlaVRHQ0JqMTdzUVhmR3ZwRGNUcXdrQjFsbDhHTEtYQnN6Q3RBalNWMGpfc05adzdwZGM1Ti1TNFlYOEFpMlFKeC10SU9ZWHhkSW1Fcw?oc=5",
    "type": null,
-   "time": "2026-12-17T18:47:16Z",
+   "time": "2026-12-17T21:45:53Z",
    "countries": [
-    "Pakistan",
-    "India"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "crypto-oversight",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "Crypto oversight",
-   "summary": "THE FBR has taken its first step towards seeing what people hold in crypto. It would amend the Income Tax Rules, 2002 so that crypto assets, electronic money products and central bank digital currencies fall under the Common Reporting Standard.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Crypto oversight."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Why the move?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "THE FBR has taken its first step towards seeing what people hold in crypto. It would amend the Income Tax Rules, 2002 so that crypto assets, electronic money products and central bank digital currencies fall under the Common Reporting Standard."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2051758/crypto-oversight",
-   "type": null,
-   "time": "2026-12-17T14:46:18Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "seven-missing-after-fire-breaks-out-on-tanker-of",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
+   "id": "canada-suggests-iran-link-to-toronto-shootings-o",
+   "country": "Canada",
+   "label": "CANADA",
+   "lat": 56.1,
+   "lon": -106.3,
+   "flag": "🇨🇦",
    "severity": "critical",
    "category": "World",
-   "headline": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-   "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+   "headline": "Canada suggests Iran link to Toronto shootings, offers few details",
+   "summary": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Seven missing after fire breaks out on tanker off Djibouti's coast."
+     "text": "Canada suggests Iran link to Toronto shootings, offers few details."
     },
     {
      "role": "COMMANDER",
@@ -499,32 +374,66 @@
     },
     {
      "role": "ANALYST",
-     "text": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing."
+     "text": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
    "type": null,
-   "time": "2026-12-17T14:42:20Z",
+   "time": "2026-12-18T01:28:51Z",
    "countries": [
-    "India"
+    "Canada",
+    "Iran"
    ]
   },
   {
-   "id": "al-jazeera-film-on-hind-rajab-s-killing-makes-os",
-   "country": "Palestine",
-   "label": "PALESTINE",
-   "lat": 31.6,
-   "lon": 34.6,
-   "flag": "🇵🇸",
+   "id": "rules-for-support-to-terror-victims-notified-ihc",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
-   "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+   "category": "Pakistan",
+   "headline": "Rules for support to terror victims notified, IHC told",
+   "summary": "ISLAMABAD: The federal government has notified a policy framework for providing a support package to people martyred or injured in terrorism-related incidents, the Ministry of Interior has informed the Islamabad High Court (IHC).",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist."
+     "text": "Rules for support to terror victims notified, IHC told."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ISLAMABAD: The federal government has notified a policy framework for providing a support package to people martyred or injured in terrorism-related incidents, the Ministry of Interior has informed the Islamabad High Court (IHC)."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052046/rules-for-support-to-terror-victims-notified-ihc-told",
+   "type": null,
+   "time": "2026-12-18T02:47:48Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "dpm-dar-ed-miliband-discuss-next-un-chief-select",
+   "country": "United Kingdom",
+   "label": "UNITED KINGDOM",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "DPM Dar, Ed Miliband discuss next UN chief selection",
+   "summary": "ISLAMABAD: Deputy Prime Minister and Foreign Minister Ishaq Dar and British Foreign Secretary Ed Miliband on Thursday discussed the election of the next United Nations secretary general amid a continuing deadlock in the Security Council over the selection of a",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "DPM Dar, Ed Miliband discuss next UN chief selection."
     },
     {
      "role": "COMMANDER",
@@ -532,16 +441,117 @@
     },
     {
      "role": "ANALYST",
-     "text": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024."
+     "text": "ISLAMABAD: Deputy Prime Minister and Foreign Minister Ishaq Dar and British Foreign Secretary Ed Miliband on Thursday discussed the election of the next United Nations secretary general amid a continuing deadlock in the Security Council over the selection of a"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052050/dpm-dar-ed-miliband-discuss-next-un-chief-selection",
+   "type": null,
+   "time": "2026-12-18T02:40:21Z",
+   "countries": [
+    "United Kingdom",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "un-envoys-demand-israeli-withdrawal-from-syria-a",
+   "country": "Syria",
+   "label": "SYRIA",
+   "lat": 35.0,
+   "lon": 38.5,
+   "flag": "🇸🇾",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
    "type": null,
-   "time": "2026-12-17T22:31:11Z",
+   "time": "2026-12-17T20:39:15Z",
    "countries": [
-    "Palestine",
+    "Syria",
     "Israel"
+   ]
+  },
+  {
+   "id": "cuba-strengthens-defences-as-us-military-pressur",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Cuba strengthens defences as US military pressure mounts",
+   "summary": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Cuba strengthens defences as US military pressure mounts."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-18T03:46:28Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "state-bank-governor-stresses-reforms-for-foreign",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "State Bank governor stresses reforms for foreign direct investment",
+   "summary": "KARACHI: State Bank of Pakistan Governor Jameel Ahmad stressed the need for structural reforms as global competition to attract foreign direct investment (FDI) intensifies.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "State Bank governor stresses reforms for foreign direct investment."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Why the move?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "KARACHI: State Bank of Pakistan Governor Jameel Ahmad stressed the need for structural reforms as global competition to attract foreign direct investment (FDI) intensifies."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052032/state-bank-governor-stresses-reforms-for-foreign-direct-investment",
+   "type": null,
+   "time": "2026-12-18T02:27:56Z",
+   "countries": [
+    "China",
+    "Pakistan"
    ]
   }
  ]
