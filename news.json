@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T11:38:55.004857Z",
+ "updated": "2026-12-18T16:57:03.318222Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "ukraine-strikes-key-bridge-that-connects-russia-",
+   "id": "ukraine-strikes-russian-bridge-to-crimea-russia-",
    "country": "Ukraine",
    "label": "UKRAINE",
    "lat": 49.0,
@@ -11,12 +11,12 @@
    "flag": "🇺🇦",
    "severity": "critical",
    "category": "World",
-   "headline": "Ukraine strikes key bridge that connects Russia with Crimea",
-   "summary": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
+   "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Ukraine strikes key bridge that connects Russia with Crimea."
+     "text": "Ukraine strikes Russian bridge to Crimea, Russia says."
     },
     {
      "role": "COMMANDER",
@@ -24,33 +24,120 @@
     },
     {
      "role": "ANALYST",
-     "text": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight."
+     "text": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-18T10:34:43Z",
+   "time": "2026-12-18T15:16:26Z",
    "countries": [
     "Ukraine",
     "Russia"
    ]
   },
   {
-   "id": "ukraine-attacks-crimean-bridge-moscow-installed-",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "iran-backed-houthi-rebels-say-airstrike-in-yemen",
+   "country": "Yemen",
+   "label": "YEMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
    "severity": "critical",
-   "category": "World",
-   "headline": "Ukraine attacks Crimean Bridge, Moscow-installed official says",
-   "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+   "category": "Middle East",
+   "headline": "Iran-backed Houthi rebels say airstrike in Yemen kills 2 children, and other Mideast news - Jacksonville Journal-Courier",
+   "summary": "Iran-backed Houthi rebels say airstrike in Yemen kills 2 children, and other Mideast news - Jacksonville Journal-Courier",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Ukraine attacks Crimean Bridge, Moscow-installed official says."
+     "text": "Iran-backed Houthi rebels say airstrike in Yemen kills 2 children, and other Mideast news - Jacksonville Journal-Courier."
+    }
+   ],
+   "source": "Jacksonville Journal-Courier",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM2xYaWNIQ2NTNWd3OVpzSU1hVTV1TEpFcHZxOGFleVFZQ0phUkk0dkgwYUJibGFPUmlONlZCa1d1dU9OXzl1bHhsRlh6dlNZWEhUWlRGR1dFWjMzRy1Vc2xEdXNMVmdUX2xfWnJZMHZTMTV1dW10bU5vUV9GbmlaZFVxbURGSzFFNFRrUllUX0ZlTW82SnpSbmVTX1R4SHhQZk5BN0t6NFdGS1FFSEVySA?oc=5",
+   "type": null,
+   "time": "2026-12-18T12:49:17Z",
+   "countries": [
+    "Yemen",
+    "Iran"
+   ]
+  },
+  {
+   "id": "why-iran-is-demanding-compensation-from-five-ara",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "summary": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Why Iran is demanding compensation from five Arab countries over Iran war."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-18T13:38:16Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "uae-stocks-slide-as-iran-strikes-oil-tankers-and",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks",
+   "summary": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
+   "type": null,
+   "time": "2026-12-18T13:34:39Z",
+   "countries": [
+    "United Arab Emirates",
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-turkiye-egypt-and-saudi-arabia-undersco",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "Pakistan, Turkiye, Egypt and Saudi Arabia underscore importance of dialogue, coordination to promote regional stability",
+   "summary": "The quadrilateral bloc of Pakistan, Turkiye, Egypt and Saudi Arabia on Friday reaffirmed the importance of sustained dialogue and coordination in addressing common challenges and promoting peace, security and stability in the region.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan, Turkiye, Egypt and Saudi Arabia underscore importance of dialogue, coordination to promote regional stability."
     },
     {
      "role": "COMMANDER",
@@ -58,41 +145,160 @@
     },
     {
      "role": "ANALYST",
-     "text": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear."
+     "text": "The quadrilateral bloc of Pakistan, Turkiye, Egypt and Saudi Arabia on Friday reaffirmed the importance of sustained dialogue and coordination in addressing common challenges and promoting peace, security and stability in the region."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-underscore-importance-of-dialogue-coordination-to-promote-regional-stability",
    "type": null,
-   "time": "2026-12-18T07:50:32Z",
+   "time": "2026-12-18T15:39:22Z",
    "countries": [
-    "Ukraine",
-    "Russia"
+    "Pakistan",
+    "Egypt",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "oil-prices-surge-4-as-iran-escalates-attacks-on-",
+   "id": "british-groom-killed-during-wedding-celebrations",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "British groom killed during wedding celebrations in Pakistan",
+   "summary": "British groom killed during wedding celebrations in Pakistan",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "British groom killed during wedding celebrations in Pakistan."
+    }
+   ],
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tY0lfRkZjeDdWT1BqX0dWOHNOU1pEUzFUSy1TcnI1X2ZGeFFHeVVudVVtMDg1Mnd6SG1Ub2s0dFVYNEJCdVdYa0pnVXJ4R2xRYVcwRTlhQWpnREE?oc=5",
+   "type": null,
+   "time": "2026-12-18T10:54:09Z",
+   "countries": [
+    "Pakistan",
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "fo-calls-on-world-to-move-from-concern-to-concre",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "FO calls on world to move from concern to 'concrete action' against Afghan terror threat",
+   "summary": "Foreign Office spokesperson Sajjad Haider Khan on Friday called on the international community to move from concern towards “concrete action” against the Afghan Taliban’s continued failure to stop terrorism emanating from its borders.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "FO calls on world to move from concern to 'concrete action' against Afghan terror threat."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Foreign Office spokesperson Sajjad Haider Khan on Friday called on the international community to move from concern towards “concrete action” against the Afghan Taliban’s continued failure to stop terrorism emanating from its borders."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052167/fo-calls-on-world-to-move-from-concern-to-concrete-action-against-afghan-terror-threat",
+   "type": null,
+   "time": "2026-12-18T16:33:45Z",
+   "countries": [
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "eight-oil-tankers-have-been-hit-as-iran-steps-up",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-   "summary": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Eight oil tankers have been hit as Iran steps up its attacks across the Middle East",
+   "summary": "Eight oil tankers have been hit as Iran steps up its attacks across the Middle East",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers."
+     "text": "Eight oil tankers have been hit as Iran steps up its attacks across the Middle East."
     }
    ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
+   "source": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUxwTGVRdnRWLWRsU1ZFVmlqeVBsUmFWNGdIVkVaY3RIak5la3liUDZjWGFSa1laTzV3X3lPSWc3cEFOUFhYSWt5WF9pemJsU2hWdUZyelpUOVBHZG5NSktDV2M1WjBEVFhYQ3pKMUhtdWpUbTg0aDBtT0t5VHFSWk9kTzlzSWFyZV9IbDNOZmdRcTl3V2lrQlg2SExhVE93M1E?oc=5",
    "type": null,
-   "time": "2026-12-17T16:04:38Z",
+   "time": "2026-12-18T15:44:00Z",
    "countries": [
     "Iran"
+   ]
+  },
+  {
+   "id": "iran-strikes-eight-vessels-in-strait-of-hormuz",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran Strikes Eight Vessels in Strait of Hormuz",
+   "summary": "Iran Strikes Eight Vessels in Strait of Hormuz",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran Strikes Eight Vessels in Strait of Hormuz."
+    }
+   ],
+   "source": "Democracy Now!",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcU1vaDdZaFBYRk5tU3p3YUgwLWlRcDRHZDBnUkVlUE43RWlpVV9CQzNjNUtRdkZrTDNfREtkX1g1eFJUT0dtVXFhYmZSWktoWF9QUldRcUoyQlh0d2dGUWJmbHlOUzRwRGZmMy1CSnQza2JUXzFDNWJUbmp6bHJNVkhJSFVQTlp1djc3NFptUFMxX2JDWlRWUy1hbmE?oc=5",
+   "type": null,
+   "time": "2026-12-18T15:35:04Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "petty-behaviour",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "high",
+   "category": "Sports",
+   "headline": "Petty behaviour",
+   "summary": "THE Indian Premier League is feeling the heat from the Pakistan Super League. And it’s more obvious than ever, with the Board of Control for Cricket in India threatening life bans for those withdrawing from the IPL in favour of the PSL.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Petty behaviour."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "How serious is it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "THE Indian Premier League is feeling the heat from the Pakistan Super League. And it’s more obvious than ever, with the Board of Control for Cricket in India threatening life bans for those withdrawing from the IPL in favour of the PSL."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052035/petty-behaviour",
+   "type": null,
+   "time": "2026-12-18T13:22:32Z",
+   "countries": [
+    "Pakistan",
+    "India"
    ]
   },
   {
@@ -123,92 +329,74 @@
    ]
   },
   {
-   "id": "pakistan-china-agree-to-deepen-maritime-cooperat",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "Pakistan, China agree to deepen maritime cooperation",
-   "summary": "ISLAMABAD: Pakis­tan and China agreed on Thu­rsday to further deepen their strategic maritime cooperation in the Indian Ocean, identifying port development, maritime sec­urity, energy and technology as the areas of focus.",
+   "id": "egypt-pakistan-call-for-breaking-deadlock-in-us-",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Egypt, Pakistan call for breaking deadlock in US-Iran negotiations",
+   "summary": "Egypt, Pakistan call for breaking deadlock in US-Iran negotiations",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan, China agree to deepen maritime cooperation."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What does it mean for prices?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ISLAMABAD: Pakis­tan and China agreed on Thu­rsday to further deepen their strategic maritime cooperation in the Indian Ocean, identifying port development, maritime sec­urity, energy and technology as the areas of focus."
+     "text": "Egypt, Pakistan call for breaking deadlock in US-Iran negotiations."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjZaelNYMlVHMUFBRU9Pekg3ems2bGhYT2liZlFHODFVdURlQTVqQXU0bGRrY01Da284U3owem8xTWVMRWt0TndvZ0V6dWJUaWJGSmFkSU5LUU12Q1JTSEt2eGN4ZjlCRGp4cTd5UlZoS2lPSlZkTnZFLUlXajAxYzQyUXJoa3p6ZHpMYklVOGhaeF81QVc3Y2JJcEN6Z3BZTlV0ZU9LSVgyUQ?oc=5",
    "type": null,
-   "time": "2026-12-18T02:18:03Z",
+   "time": "2026-12-18T16:36:55Z",
    "countries": [
+    "United States of America",
+    "Egypt",
     "Pakistan",
+    "Iran"
+   ]
+  },
+  {
+   "id": "chinese-indian-refiners-seek-to-loosen-terms-in-",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
+   "summary": "Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Chinese, Indian refiners seek to loosen terms in Gulf oil contracts."
+    }
+   ],
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaVlvLWRhOGQwS1FWYzd5ZkhOblhrc1VGUHFTWFY2RTNSYjhkZjQwQ2dTUDM2dFoxT0lQa200dlIwQlY1bTMtVXNZMTBUb1BhWGtIMWM1ajBvNWRmN0dCY1BocHkzS0VmX2ZadHFvOGRYaURaNG01UzNCTDI2ZUNDa0RZcU5remt1TzZCenZtbnBxWUNDUzY3QnpKQjI1alM0VUhYbi1lem9ZdWp1S3RnaWsxYUo0UUQ3Y3FHOU1wdjU?oc=5",
+   "type": null,
+   "time": "2026-12-18T11:51:01Z",
+   "countries": [
     "China",
     "India"
    ]
   },
   {
-   "id": "pakistan-turkiye-egypt-and-saudi-arabia-to-meet-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Pakistan, Turkiye, Egypt and Saudi Arabia to meet European partners today on US-Iran impasse",
-   "summary": "The quadrilateral bloc of Pakistan, Turkiye, Egypt and Saudi Arabia will meet as a group as well as with its four European partners on Friday to explore ways of breaking the impasse in the US-Iran process, besides discussing the broader security situation in t",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan, Turkiye, Egypt and Saudi Arabia to meet European partners today on US-Iran impasse."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Why the move?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The quadrilateral bloc of Pakistan, Turkiye, Egypt and Saudi Arabia will meet as a group as well as with its four European partners on Friday to explore ways of breaking the impasse in the US-Iran process, besides discussing the broader security situation in t"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-to-meet-european-partners-today-on-us-iran-impasse",
-   "type": null,
-   "time": "2026-12-18T07:06:35Z",
-   "countries": [
-    "Pakistan",
-    "Egypt",
-    "Saudi Arabia",
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "how-long-can-us-hold-out-in-hormuz-as-iran-pushe",
-   "country": "Iran",
-   "label": "STRAIT OF HORMUZ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
+   "id": "uk-mosques-warned-to-stay-vigilant-after-bomb-th",
+   "country": "United Kingdom",
+   "label": "UNITED KINGDOM",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-   "summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+   "category": "World",
+   "headline": "UK mosques warned to stay vigilant after bomb threats: What we know",
+   "summary": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "How long can US hold out in Hormuz as Iran pushes back against blockade?."
+     "text": "UK mosques warned to stay vigilant after bomb threats: What we know."
     },
     {
      "role": "COMMANDER",
@@ -216,144 +404,32 @@
     },
     {
      "role": "ANALYST",
-     "text": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last."
+     "text": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\"."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
    "type": null,
-   "time": "2026-12-18T10:35:35Z",
+   "time": "2026-12-18T16:34:30Z",
    "countries": [
-    "Iran",
-    "United States of America"
+    "United Kingdom"
    ]
   },
   {
-   "id": "india-mine-blast-exposes-safety-lapses-as-death-",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
+   "id": "at-least-15-migrants-dead-as-dinghy-hits-rocks-o",
+   "country": "Italy",
+   "label": "ITALY",
+   "lat": 41.9,
+   "lon": 12.6,
+   "flag": "🇮🇹",
    "severity": "critical",
    "category": "World",
-   "headline": "India mine blast exposes safety lapses as death toll climbs",
-   "summary": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
+   "headline": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+   "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "India mine blast exposes safety lapses as death toll climbs."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-18T09:45:03Z",
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "houthi-attack-on-saudi-power-plant-disrupts-elec",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
-   "summary": "Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Houthi attack on Saudi power plant disrupts electricity supplies in Jazan."
-    }
-   ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
-   "type": "LIVE",
-   "time": "2026-12-18T08:48:14Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "india-and-pakistan-wage-war-over-soaps-and-water",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "India and Pakistan Wage War Over Soaps and Water",
-   "summary": "India and Pakistan Wage War Over Soaps and Water",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "India and Pakistan Wage War Over Soaps and Water."
-    }
-   ],
-   "source": "globalpost.com",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUhRTlpvamdEa092WDc4ZFpYTXg4NEdPanllRlRFdlVCMm9haFdQd3kzRktfc2RuaUFrWUlYVmtRQllkWVpnenhJZ0ZUbDk4cXhWQkpndUhFeUJIcm5Ecm95UXNtTzN4Q0ZmWXcxTHpjWGdvMkFmNmd1X2cwWmtJNWJmcDhCYUtXaHpR?oc=5",
-   "type": null,
-   "time": "2026-12-18T10:03:03Z",
-   "countries": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "goldman-sachs-predicts-oil-shipping-costs-will-r",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Goldman Sachs predicts oil shipping costs will remain high amid U.S.-Iran war",
-   "summary": "Goldman Sachs predicts oil shipping costs will remain high amid U.S.-Iran war",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Goldman Sachs predicts oil shipping costs will remain high amid U.S.-Iran war."
-    }
-   ],
-   "source": "سانا",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZQmhfNXFucEVTb01xN2FRUmE3R0xXeURDTzNWSU1hSnFnTTFRQWJtRW5hR2R4ZVdSXzFERTJVcm92Um9QVXJxem94YV8?oc=5",
-   "type": null,
-   "time": "2026-12-18T09:05:13Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "trump-says-he-has-nothing-to-hide-after-congress",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto."
+     "text": "At least 15 migrants dead as dinghy hits rocks off Italian island."
     },
     {
      "role": "COMMANDER",
@@ -361,151 +437,32 @@
     },
     {
      "role": "ANALYST",
-     "text": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+     "text": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing."
     }
    ],
    "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-18T10:44:25Z",
+   "time": "2026-12-18T16:24:32Z",
    "countries": [
-    "United States of America"
+    "Italy"
    ]
   },
   {
-   "id": "how-indiana-will-beat-byu-in-the-college-footbal",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "How Indiana Will Beat BYU in the College Football Playoff",
-   "summary": "How Indiana Will Beat BYU in the College Football Playoff",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "How Indiana Will Beat BYU in the College Football Playoff."
-    }
-   ],
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYS15c0pCbjJzQlhYSklrU0lJWjlsel9YWDB5X3AtRzBnTl80YmpyUjhJTjZPWjZlU181a2RHU1luSWJnVUsxU2RkSkV3MGJoVVFWTW9LdTJkdG9tYWtuZ1ZkSFBUajRmdEJEZEJKekhwblpuejZyeGI2c2F2aTA5Q01SYWV5QmtCQzJjeHVJM2lzRG5wYjliWHRR?oc=5",
-   "type": null,
-   "time": "2026-12-18T08:26:01Z",
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "us-military-strike-on-boat-in-the-caribbean-kill",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "russian-strike-sets-wooden-ukrainian-church-abla",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "US military strike on boat in the Caribbean kills three people",
-   "summary": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
+   "headline": "Russian strike sets wooden Ukrainian church ablaze",
+   "summary": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "US military strike on boat in the Caribbean kills three people."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
-   "type": null,
-   "time": "2026-12-18T07:36:55Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "at-unsc-pakistan-warns-israeli-settlements-in-we",
-   "country": "Palestine",
-   "label": "PALESTINE",
-   "lat": 31.6,
-   "lon": 34.6,
-   "flag": "🇵🇸",
-   "severity": "info",
-   "category": "Business",
-   "headline": "At UNSC, Pakistan warns Israeli settlements in West Bank are making two-state solution a 'geographical impossibility'",
-   "summary": "UNITED NATIONS: Pakistan has warned that the expansion of Israeli settlements and the displacement of Palestinians in the occupied West Bank are making the two-state solution “a geographical impossibility” and called for an immediate halt to settlement activit",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "At UNSC, Pakistan warns Israeli settlements in West Bank are making two-state solution a 'geographical impossibility'."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "UNITED NATIONS: Pakistan has warned that the expansion of Israeli settlements and the displacement of Palestinians in the occupied West Bank are making the two-state solution “a geographical impossibility” and called for an immediate halt to settlement activit"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052110/at-unsc-pakistan-warns-israeli-settlements-in-west-bank-are-making-two-state-solution-a-geographical-impossibility",
-   "type": null,
-   "time": "2026-12-18T09:42:25Z",
-   "countries": [
-    "Palestine",
-    "Pakistan",
-    "Israel"
-   ]
-  },
-  {
-   "id": "houthi-attacks-raise-new-concerns-over-saudi-ara",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Houthi Attacks Raise New Concerns Over Saudi Arabia’s Economy and Investment Climate",
-   "summary": "Houthi Attacks Raise New Concerns Over Saudi Arabia’s Economy and Investment Climate",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Houthi Attacks Raise New Concerns Over Saudi Arabia’s Economy and Investment Climate."
-    }
-   ],
-   "source": "Modern Diplomacy",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1JlMVB6VndPOFJRZEhuMmNDY3BLdVloUDhTaHBYOXluWGRySURES2VFVzd1NVdReFBFOXZDYTA1eXZKMV9aQnF5SEZMaUVYR3ZxZzFGQk1PYjNjXzVCZ05ZTm9xclZvUF9UZlhwVmFqVFp0QVFvUHZldU83RzN3c2xQU1hXc0ZzZXZiamRKMFZ2SFJYcDVnc0k0cFVEb05EUllhSl8wa0RCX2dtYjR1WlRFQWNXamp5TXUzQ090OA?oc=5",
-   "type": null,
-   "time": "2026-12-18T11:20:52Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "-i-want-my-brother-back-families-of-missing-indi",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "World",
-   "headline": "‘I want my brother back’: Families of missing Indian coal miners despair",
-   "summary": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "‘I want my brother back’: Families of missing Indian coal miners despair."
+     "text": "Russian strike sets wooden Ukrainian church ablaze."
     },
     {
      "role": "COMMANDER",
@@ -513,32 +470,33 @@
     },
     {
      "role": "ANALYST",
-     "text": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast."
+     "text": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
    "type": null,
-   "time": "2026-12-18T10:32:27Z",
+   "time": "2026-12-18T16:17:39Z",
    "countries": [
-    "India"
+    "Russia",
+    "Ukraine"
    ]
   },
   {
-   "id": "what-is-the-eu-civil-protection-mechanism-activa",
-   "country": "Serbia",
-   "label": "SERBIA",
-   "lat": 44.0,
-   "lon": 20.9,
-   "flag": "🇷🇸",
+   "id": "argentine-lawmaker-tears-uk-flag-during-falkland",
+   "country": "United Kingdom",
+   "label": "UNITED KINGDOM",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
    "severity": "critical",
    "category": "World",
-   "headline": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
-   "summary": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
+   "headline": "Argentine lawmaker tears UK flag during Falklands debate",
+   "summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?."
+     "text": "Argentine lawmaker tears UK flag during Falklands debate."
     },
     {
      "role": "COMMANDER",
@@ -546,15 +504,49 @@
     },
     {
      "role": "ANALYST",
-     "text": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works."
+     "text": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
    "type": null,
-   "time": "2026-12-18T07:47:21Z",
+   "time": "2026-12-18T15:38:16Z",
    "countries": [
-    "Serbia"
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "israel-strike-on-peacekeepers-in-syria-what-the-",
+   "country": "Syria",
+   "label": "SYRIA",
+   "lat": 35.0,
+   "lon": 38.5,
+   "flag": "🇸🇾",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+   "summary": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Israel strike on peacekeepers in Syria: What the investigation shows so far."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-18T13:45:57Z",
+   "countries": [
+    "Syria",
+    "Israel"
    ]
   }
  ]
