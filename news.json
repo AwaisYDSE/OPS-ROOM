@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T11:04:46.516301Z",
+ "updated": "2026-12-19T15:56:27.048864Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "saudi-arabia-says-missile-strike-on-jazan-power-",
+   "id": "uae-condemns-houthi-attack-on-power-plant-in-sau",
    "country": "Saudi Arabia",
    "label": "SAUDI ARABIA",
    "lat": 24.7,
@@ -11,20 +11,261 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Saudi Arabia says Missile Strike on Jazan Power Station, No Casualties",
-   "summary": "Saudi Arabia says Missile Strike on Jazan Power Station, No Casualties",
+   "headline": "UAE condemns Houthi attack on power plant in Saudi Arabia's Jazan",
+   "summary": "UAE condemns Houthi attack on power plant in Saudi Arabia's Jazan",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Saudi Arabia says Missile Strike on Jazan Power Station, No Casualties."
+     "text": "UAE condemns Houthi attack on power plant in Saudi Arabia's Jazan."
     }
    ],
-   "source": "Kurdistan24",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNVhaMElaY2VmYS15Um9pUEIyQThfYV8ybVBSYkhKNTJ6dHFRNXF3a1NSYkpkbEpWemt6czgwbWdlZWZ5YTR6V1gtQUVVeVpMeHlkQUZBUmVfdC1uLXRXUjNKejloWFlDekhIX3NraDM3R2hJZ1JnZGEzSWh1Z2E3dGR4STJMSzAyelBMcDNnbjg0U2pNaWZjM0lES3QtOENKdHlwWmx3UTdldzlpaW5aVDV4RQ?oc=5",
+   "source": "Yemen Online",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rcWt5bFN1d0ZxSTFsNjVUS1A2VzZEc3ZPalZtVFI3UjhONWlUYndGTjNrcmdjRkFENWdVbGZpVnVSbENsY3FjaXN5dW9fY2pB?oc=5",
    "type": null,
-   "time": "2026-12-19T06:19:22Z",
+   "time": "2026-12-19T15:26:34Z",
    "countries": [
-    "Saudi Arabia"
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "yemen-s-houthis-say-they-hit-power-stations-in-s",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+   "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+   "type": null,
+   "time": "2026-12-19T14:17:35Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "russian-strike-kills-a-child-in-ukraine-s-zapori",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "summary": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russian strike kills a child in Ukraine’s Zaporizhzhia."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-19T14:07:34Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "-unsubstantiated-allegations-fo-condemns-unprovo",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "'Unsubstantiated allegations': FO condemns 'unprovoked' firing by India's BSF that killed Pakistani farmer",
+   "summary": "Pakistan on Saturday strongly condemned the Indian Border Security Force’s (BSF) “unprovoked firing” along the Kasur border, which resulted in the death of a Pakistani citizen, and called on the Indian government to conduct an immediate, transparent and impart",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "'Unsubstantiated allegations': FO condemns 'unprovoked' firing by India's BSF that killed Pakistani farmer."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Pakistan on Saturday strongly condemned the Indian Border Security Force’s (BSF) “unprovoked firing” along the Kasur border, which resulted in the death of a Pakistani citizen, and called on the Indian government to conduct an immediate, transparent and impart"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052345/unsubstantiated-allegations-fo-condemns-unprovoked-firing-by-indias-bsf-that-killed-pakistani-farmer",
+   "type": null,
+   "time": "2026-12-19T11:09:14Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "two-tankers-catch-fire-in-hormuz-as-irgc-claims-",
+   "country": "Iran",
+   "label": "STRAIT OF HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Two Tankers Catch Fire in Hormuz as IRGC Claims Mine Strikes: 10 outlets compared",
+   "summary": "Two Tankers Catch Fire in Hormuz as IRGC Claims Mine Strikes: 10 outlets compared",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Two Tankers Catch Fire in Hormuz as IRGC Claims Mine Strikes: 10 outlets compared."
+    }
+   ],
+   "source": "NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTFRfeDZFMlFMVDRlRmpNTkR6Yjg4Uko4UG54N3hmbi0zMDYtd0ZLUHo2c1lTck1XbjdfV3BVdnhaSHFNajUtYW5zMkdJQ2V5YUU2QUdObXhIaDBIa0Q3VlQxeVhNdDBDM1diNFkzS1UxR2d2bGdqbzRxZVBWME05aktGV0RRM01oWHM1V2lnR3YtVG5UVlJBTXB3bUlYSkhieXNaSldkZV9LWUVDdmRNQkFCLXdQR014dHk1cTRxZmZzQzN3Tk5rMFlFTWI5YW8?oc=5",
+   "type": null,
+   "time": "2026-12-19T12:43:23Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "pakistan-dispatches-100-tonnes-of-humanitarian-a",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "high",
+   "category": "Pakistan",
+   "headline": "Pakistan dispatches 100 tonnes of humanitarian aid to Maldives in wake of Cyclone Kaani",
+   "summary": "Pakistan has dispatched a special cargo flight carrying 100 tonnes of humanitarian aid for communities affected by Cyclone Kaani in the Maldives, the Foreign Office (FO) said on Saturday.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan dispatches 100 tonnes of humanitarian aid to Maldives in wake of Cyclone Kaani."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "How serious is it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Pakistan has dispatched a special cargo flight carrying 100 tonnes of humanitarian aid for communities affected by Cyclone Kaani in the Maldives, the Foreign Office (FO) said on Saturday."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
+   "type": null,
+   "time": "2026-12-19T12:38:52Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "trump-says-he-ll-meet-with-kim-jong-un-sometime-",
+   "country": "South Korea",
+   "label": "SOUTH KOREA",
+   "lat": 36.5,
+   "lon": 127.8,
+   "flag": "🇰🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea",
+   "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What does it mean for prices?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs."
+    }
+   ],
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2xGb0l4eGliOWFJYnBqNkdFYjRUQlJ3cl9Dd0tZbl9FZHIybm9VZ2d4V0ZMQmtyQjNTRFZzVmMwSW5IWWJoOWU0VDVBbXhKbktVQVJPQmVsMnhxaFU0ckxZZXlpYTJ0Q2RDVE9kc2p1VnZKY0F0R2E4T3NUSUhOeloyRjNHRE1tNWpEZGtURERLek9pWG9NbmkwNVE2ejByZERVX3VzTlc2NWhXelJsenUxRFRRRU9DaHdQeTU0TTc?oc=5",
+   "type": null,
+   "time": "2026-12-19T09:33:27Z",
+   "countries": [
+    "South Korea",
+    "United States of America",
+    "North Korea"
+   ]
+  },
+  {
+   "id": "china-pulls-first-screenings-of-dune-part-three-",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "World",
+   "headline": "China pulls first screenings of ‘Dune: Part Three’",
+   "summary": "China pulls first screenings of ‘Dune: Part Three’",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "China pulls first screenings of ‘Dune: Part Three’."
+    }
+   ],
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQUlocE9wVWxaOTZvb0NHRE1LekRESWltbnZETmVQME9MMnVMYjRsc05yM2RRcGVVQ2hHcHplUGs1Q25tT3dMYTVKZzVwZkNhN19lcVBXMVFMVmFQMjBkVkY2Z2FwdU9zUTd1bkRPX05YNUhFQWwxYlNob3A5R0hkOENDTmc?oc=5",
+   "type": null,
+   "time": "2026-12-19T11:39:02Z",
+   "countries": [
+    "China"
+   ]
+  },
+  {
+   "id": "pakistan-reiterates-support-for-saudi-arabia-s-s",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Pakistan reiterates support for Saudi Arabia’s sovereignty amid increasing Houthi attacks",
+   "summary": "Pakistan reiterates support for Saudi Arabia’s sovereignty amid increasing Houthi attacks",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan reiterates support for Saudi Arabia’s sovereignty amid increasing Houthi attacks."
+    }
+   ],
+   "source": "Arab News PK",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZURhQ0lIYVJkZktMMmRuZjhDYVBpVG9ENmdRcjJXcHBXZ3R5RnNZNWZONjk5TkNmdWxjQlVOYmpaY0ZzOS1fSy1uMXpLNEtaUVZoaklqSkNnQUFVSVJLZTUzdWNtQnl1SkltRTVWVmUzelBYdFpCRUI2c2VGWF82Y19wUEhIVkJCTkE5MEhIYmphZGpzUG9DOWp6cV81TkhtTHVTME5ueWpPVmFaWTFhdVpnVjFNQ2dGd3ZubEJTRlB1ZDEzV2NPcQ?oc=5",
+   "type": null,
+   "time": "2026-12-19T04:41:48Z",
+   "countries": [
+    "Pakistan",
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
@@ -45,7 +286,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "What do we know so far?"
     },
     {
      "role": "ANALYST",
@@ -62,78 +303,7 @@
    ]
   },
   {
-   "id": "-unsubstantiated-allegations-fo-condemns-unprovo",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "'Unsubstantiated allegations': FO condemns 'unprovoked' BSF firing that killed Pakistani farmer",
-   "summary": "Pakistan on Saturday strongly condemned the Indian Border Security Force’s (BSF) “unprovoked firing” along the Kasur border, which resulted in the death of a Pakistani citizen, and called on the Indian government to conduct an immediate, transparent and impart",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "'Unsubstantiated allegations': FO condemns 'unprovoked' BSF firing that killed Pakistani farmer."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Pakistan on Saturday strongly condemned the Indian Border Security Force’s (BSF) “unprovoked firing” along the Kasur border, which resulted in the death of a Pakistani citizen, and called on the Indian government to conduct an immediate, transparent and impart"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052345/unsubstantiated-allegations-fo-condemns-unprovoked-bsf-firing-that-killed-pakistani-farmer",
-   "type": null,
-   "time": "2026-12-19T09:36:18Z",
-   "countries": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "islamabad-riyadh-hail-special-bond-as-dar-meets-",
-   "country": "Germany",
-   "label": "GERMANY",
-   "lat": 51.2,
-   "lon": 10.4,
-   "flag": "🇩🇪",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Islamabad, Riyadh hail ‘special bond’ as Dar meets Saudi, British, French FMs in Berlin",
-   "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Islamabad, Riyadh hail ‘special bond’ as Dar meets Saudi, British, French FMs in Berlin."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-as-dar-meets-saudi-british-french-fms-in-berlin",
-   "type": null,
-   "time": "2026-12-19T09:11:53Z",
-   "countries": [
-    "Germany",
-    "Pakistan",
-    "Saudi Arabia",
-    "United Kingdom",
-    "France"
-   ]
-  },
-  {
-   "id": "iran-says-2-oil-tankers-catch-fire-after-hitting",
+   "id": "senate-will-probe-how-trump-took-u-s-to-war-in-i",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
@@ -141,293 +311,131 @@
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz",
-   "summary": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz",
+   "headline": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
+   "summary": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz."
+     "text": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says."
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2RqSFhyZ2lGMlN0Rnprd3NYdkNxYVVjUDQ5Nm1MZTNwWTE4Y1RXT0I3dDE1ai1DOWhOMkgtZXZnZTEtWmFUSGR5UlRyc2d2SS10eDg3WUNLa2JIZF9IRDRuT050OFhNb1ZLRXo5dzgyWmwtdm5IRG9FdWZ2ZmtERHdwQVo1bnJVVGhBcUhDd2QzSjZmSmtpMXFlV0RVdXJfSFl3UGUyOU5idWtaREk4TWUwOENLUEhFeFBlYjRLdXVsdlE?oc=5",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mVTNRVTJoYUk0R1dyaDhkazRnOFJIWEtDOGthbm12MEFKZ0dLRmkxUEMwakpteXNveW5xQzkwMlVDNTRNVVU1YUMxYmlRZ1JOOGxBYTVsX1gxMEkwOGE5MGNab2NGaWg3QmFqX0V5X0pJUzloN3FzMnBGdW7SAYIBQVVfeXFMTW5zZW5pSGs1bzJ6Qmw3TnNVOVh6eW96ZTl2c051SnQxN09QYU9ybHdBTlV1MzlIWUg0VkprSlZkWURRZFZOUmdXVW5mX3lTcjZCaUJxajFaam1uQ3dsbTFCY0hSbHhmNVAyNnlTSXdRX2tKLUdUd3Q1RlFwUHNKQ0RLQQ?oc=5",
    "type": null,
-   "time": "2026-12-19T08:17:02Z",
+   "time": "2026-12-19T12:20:21Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "iran-expands-attacks-beyond-the-strait-of-hormuz",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+   "summary": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies."
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
+   "type": null,
+   "time": "2026-12-19T05:01:21Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "trump-says-he-ll-meet-next-year-with-kim-jong-un",
-   "country": "South Korea",
-   "label": "SOUTH KOREA",
-   "lat": 36.5,
-   "lon": 127.8,
-   "flag": "🇰🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-   "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What does it mean for prices?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
-   "type": null,
-   "time": "2026-12-18T21:48:05Z",
-   "countries": [
-    "South Korea",
-    "United States of America",
-    "North Korea"
-   ]
-  },
-  {
-   "id": "chinese-premiere-of-dune-part-three-cancelled",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "info",
+   "id": "romania-accuses-russia-of-attacking-three-cargo-",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
    "category": "World",
-   "headline": "Chinese premiere of Dune: Part Three cancelled",
-   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Chinese premiere of Dune: Part Three cancelled."
+     "text": "Romania accuses Russia of attacking three cargo ships in Nato country's waters."
     },
     {
      "role": "COMMANDER",
-     "text": "Understood. Go on."
+     "text": "What do we know so far?"
     },
     {
      "role": "ANALYST",
-     "text": "Cinemas in several Chinese cities have also pulled advance screenings."
+     "text": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine."
     }
    ],
    "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-19T08:04:25Z",
+   "time": "2026-12-19T15:05:05Z",
    "countries": [
-    "China"
+    "Russia",
+    "Ukraine"
    ]
   },
   {
-   "id": "at-berlin-summit-pakistan-reaffirms-full-support",
-   "country": "Germany",
-   "label": "GERMANY",
-   "lat": 51.2,
-   "lon": 10.4,
-   "flag": "🇩🇪",
-   "severity": "critical",
-   "category": "World",
-   "headline": "At Berlin summit, Pakistan reaffirms ‘full support' for Saudi sovereignty amid Houthi attacks",
-   "summary": "At Berlin summit, Pakistan reaffirms ‘full support' for Saudi sovereignty amid Houthi attacks",
+   "id": "taiwan-to-investigate-firms-sanctioned-by-us-ove",
+   "country": "Taiwan",
+   "label": "TAIWAN",
+   "lat": 23.7,
+   "lon": 121.0,
+   "flag": "🇹🇼",
+   "severity": "high",
+   "category": "Tech",
+   "headline": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
+   "summary": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "At Berlin summit, Pakistan reaffirms ‘full support' for Saudi sovereignty amid Houthi attacks."
+     "text": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion."
     }
    ],
-   "source": "Geo News",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdFpXb19lYWM0N2VkdjlnWGxHWGtNc2JQNmk4Ulkza2NpMWJZRXBlbTlhVEVpT0NYZFZmRjNnbmRxNEEydEV2OGdEX0FQT2VITWpCbUxPMDM3aDd0enpLdnY2OGdCVkprNkczRVpPWDZIZmdSMEFPMlB2RFlpd1ZpSmtnejdzNVh4aGxjdDc2VjM4ZzJCSHJQN1ZZa2Y0NXVVbHgtdnFDcUNnWWROMXg5VHJMam9PdHV4bFY4dnVYRVk?oc=5",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
    "type": null,
-   "time": "2026-12-19T08:10:00Z",
+   "time": "2026-12-19T13:17:31Z",
    "countries": [
-    "Germany",
-    "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
+    "Taiwan",
+    "United States of America"
    ]
   },
   {
-   "id": "democrats-first-100-hour-to-do-list-medicaid-ira",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "what-went-wrong-for-indiana-football-in-season-e",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
    "severity": "info",
-   "category": "Business",
-   "headline": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
-   "summary": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs."
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmVvdkROczNYaW45dDJmNkd1Q3dsT3BTTGJQTnNQY3l1MDVudG5JcHMyT1NBVTVxYjh5amNEN2h5bkFXUEtRc1ViMlU2NDcxNks2NG9hRnBQNk01TVFtaDEyM1BTWE5kRnF4QmJ1blROZTRYc1RSTmFheDNvbGluM19pQQ?oc=5",
-   "type": null,
-   "time": "2026-12-19T00:01:43Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "pakistan-agrees-to-five-new-imf-benchmarks",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Pakistan agrees to five new IMF benchmarks",
-   "summary": "ISLAMABAD: Pak­is­tan has committed to five new or modified structural benchmarks (SBs) with the Inter­national Mone­tary Fund (IMF), including add­itional tax measures in the event of revenue shortfalls by the end of this month, streamlining the development p",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan agrees to five new IMF benchmarks."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ISLAMABAD: Pak­is­tan has committed to five new or modified structural benchmarks (SBs) with the Inter­national Mone­tary Fund (IMF), including add­itional tax measures in the event of revenue shortfalls by the end of this month, streamlining the development p"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
-   "type": null,
-   "time": "2026-12-19T03:52:06Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "balochistan-cm-bugti-reviews-security-situation-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
    "category": "Sports",
-   "headline": "Balochistan CM Bugti reviews security situation during Pasni visit",
-   "summary": "GWADAR: Balochistan Chief Minister Sarfraz Bugti, accompanied by senior officials, visited the outskirts of Pasni on Saturday to assess the ground situation, geographical conditions and overall law and order in the region.",
+   "headline": "What Went Wrong for Indiana Football in Season-Ending College Football Playoff Loss to BYU?",
+   "summary": "What Went Wrong for Indiana Football in Season-Ending College Football Playoff Loss to BYU?",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Balochistan CM Bugti reviews security situation during Pasni visit."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "GWADAR: Balochistan Chief Minister Sarfraz Bugti, accompanied by senior officials, visited the outskirts of Pasni on Saturday to assess the ground situation, geographical conditions and overall law and order in the region."
+     "text": "What Went Wrong for Indiana Football in Season-Ending College Football Playoff Loss to BYU?."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052343/balochistan-cm-bugti-reviews-security-situation-during-pasni-visit",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX3NxcmVBa0RZdUhHcnNtR05GN1hDazBiMzFmYkJNX3R6ci1pc2hpV1Nud1pCbl8tZnpKSGZwWEhhZ1YwTHJuaDVad0pNVnNDOTVIbFJIbDJXVlYxeTd0YXgyYjUtZWdMTVlWcElubWlWMTRWVGJyZDZ2QzJCdmFweFNUVk1TbjRFeDhnQnJ4V3hJSWpWbHVtMENCTGQ3SmY1bURZckpYd2ZDWktqMGxCSFVtMFNNaTlESEZteHNBVGtfa1ZhSTg5Ty1uVnJrams?oc=5",
    "type": null,
-   "time": "2026-12-19T10:40:36Z",
+   "time": "2026-12-19T12:30:00Z",
    "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "shafaq-news-irgc-two-tankers-hit-mines-in-hormuz",
-   "country": "Iran",
-   "label": "STRAIT OF HORMUZ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Shafaq News..IRGC: Two tankers hit mines in Hormuz",
-   "summary": "Shafaq News..IRGC: Two tankers hit mines in Hormuz",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Shafaq News..IRGC: Two tankers hit mines in Hormuz."
-    }
-   ],
-   "source": "شفق نيوز",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtTTdQTFNNRlBpdC1LaEdCZm9mZ1JTcU9GcHF0WHBYM0FPQ0I3dFpKZWIxMVF5TXRjYkNQMUFFTGE3ZlRSSDI2U0Q1dk8wZVliQ3UzQjE2TzhhNmdUdjRXRGRUSUJPNjEzUmFSWFhhSmtTTmM5cjhCWXpn?oc=5",
-   "type": null,
-   "time": "2026-12-19T09:28:24Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "egypt-pakistan-call-for-breaking-deadlock-in-us-",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Egypt, Pakistan call for breaking deadlock in US-Iran negotiations",
-   "summary": "Egypt, Pakistan call for breaking deadlock in US-Iran negotiations",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Egypt, Pakistan call for breaking deadlock in US-Iran negotiations."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjZaelNYMlVHMUFBRU9Pekg3ems2bGhYT2liZlFHODFVdURlQTVqQXU0bGRrY01Da284U3owem8xTWVMRWt0TndvZ0V6dWJUaWJGSmFkSU5LUU12Q1JTSEt2eGN4ZjlCRGp4cTd5UlZoS2lPSlZkTnZFLUlXajAxYzQyUXJoa3p6ZHpMYklVOGhaeF81QVc3Y2JJcEN6Z3BZTlV0ZU9LSVgyUQ?oc=5",
-   "type": null,
-   "time": "2026-12-18T16:36:55Z",
-   "countries": [
-    "United States of America",
-    "Egypt",
-    "Pakistan",
-    "Iran"
-   ]
-  },
-  {
-   "id": "amid-the-rubble-gaza-s-red-gold-strawberries-gro",
-   "country": "Palestine",
-   "label": "PALESTINE",
-   "lat": 31.6,
-   "lon": 34.6,
-   "flag": "🇵🇸",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-   "summary": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-19T08:11:10Z",
-   "countries": [
-    "Palestine"
+    "India"
    ]
   },
   {
@@ -487,56 +495,41 @@
    ]
   },
   {
-   "id": "uae-stocks-slide-as-iran-strikes-oil-tankers-and",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks",
-   "summary": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
-   "type": null,
-   "time": "2026-12-18T13:34:39Z",
-   "countries": [
-    "United Arab Emirates",
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "yemen-s-houthis-say-they-targeted-energy-facilit",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "islamabad-riyadh-hail-special-bond-in-berlin-mee",
+   "country": "Germany",
+   "label": "GERMANY",
+   "lat": 51.2,
+   "lon": 10.4,
+   "flag": "🇩🇪",
    "severity": "info",
-   "category": "Middle East",
-   "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
-   "summary": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+   "category": "Business",
+   "headline": "Islamabad, Riyadh hail ‘special bond’ in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy",
+   "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia."
+     "text": "Islamabad, Riyadh hail ‘special bond’ in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Okay, what else?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin."
     }
    ],
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZnZPTmdsVTRqb1QyaWs3TWxHajJvci02bzg2WUYwa0NzdktJSk9weTdONzk4U0tzc0xIaU9IRHBWZjZIcWsySkhOdDZoUUIyQmxjVTcwQXBwNG9HRzVJc0JFMkVWUDU2V1k5SUdiTXdSVHJjbTNNOG9zOFJYcEhkRS1nVzM5RVZ6VzMxUEE2ZHo2ZVdmZVlCUkdWLVUtUkxXTFZQU211LUpndl9tLVdyQWJrQzhpSzNlSDdLRHlpZUMzYkZZZGphSXRmTEdod2vSAdYBQVVfeXFMTmlsY21yZGthYmFZZmY0MW1saWk4eHdMSVpJWVF2NmhqRkVod2V3ZmwzZVVWVFZieHBDX0pzNEstUG10c0ZiWWFCRTNDMGx2Yzk0VmluLXZWcmJ1dU1fVG9qZGQ5WUEyVmMxR1dHb2FOd0h5TEhraGFEYzJkOGd5SV81WmVOV3B4eXozMnlLQVlYX1AyaDloY0l4bXdfMzlvRnJWQWV4eDIza09fUnBTdWpvbHhRLTU4d0wzcEJuOGhBc3N0RHVONnFsWHBET1RwcElIRzhXQQ?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-in-berlin-meeting-dar-also-meets-foreign-ministers-of-uk-france-italy",
    "type": null,
-   "time": "2026-12-19T05:09:37Z",
+   "time": "2026-12-19T11:53:50Z",
    "countries": [
+    "Germany",
+    "Pakistan",
     "Saudi Arabia",
-    "Yemen"
+    "United Kingdom",
+    "France",
+    "Italy"
    ]
   }
  ]
