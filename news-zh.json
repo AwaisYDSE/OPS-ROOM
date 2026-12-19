@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T11:04:46.516301Z",
+ "updated": "2026-12-19T19:52:21.430178Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
   {
-   "id": "saudi-arabia-says-missile-strike-on-jazan-power-",
+   "id": "uae-condemns-houthi-attack-on-power-plant-in-sau",
    "country": "Saudi Arabia",
    "label": "沙特阿拉伯",
    "lat": 24.7,
@@ -12,20 +12,141 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "沙特阿拉伯称吉赞发电站遭受导弹袭击，没有造成人员伤亡",
-   "summary": "沙特阿拉伯称吉赞发电站遭受导弹袭击，没有造成人员伤亡",
+   "headline": "阿联酋谴责胡塞武装袭击沙特阿拉伯吉赞发电厂",
+   "summary": "阿联酋谴责胡塞武装袭击沙特阿拉伯吉赞发电厂",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "沙特阿拉伯称吉赞发电站遭受导弹袭击，没有造成人员伤亡。"
+     "text": "阿联酋谴责胡塞武装袭击沙特阿拉伯吉赞发电厂。"
     }
    ],
-   "source": "Kurdistan24",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNVhaMElaY2VmYS15Um9pUEIyQThfYV8ybVBSYkhKNTJ6dHFRNXF3a1NSYkpkbEpWemt6czgwbWdlZWZ5YTR6V1gtQUVVeVpMeHlkQUZBUmVfdC1uLXRXUjNKejloWFlDekhIX3NraDM3R2hJZ1JnZGEzSWh1Z2E3dGR4STJMSzAyelBMcDNnbjg0U2pNaWZjM0lES3QtOENKdHlwWmx3UTdldzlpaW5aVDV4RQ?oc=5",
+   "source": "Yemen Online",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rcWt5bFN1d0ZxSTFsNjVUS1A2VzZEc3ZPalZtVFI3UjhONWlUYndGTjNrcmdjRkFENWdVbGZpVnVSbENsY3FjaXN5dW9fY2pB?oc=5",
    "type": null,
-   "time": "2026-12-19T06:19:22Z",
+   "time": "2026-12-19T15:26:34Z",
    "countries": [
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "saudi-led-strikes-hit-sanaa-as-houthis-target-sa",
+   "country": "Yemen",
+   "label": "也门",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "胡塞武装袭击沙特发电站，沙特领导的空袭袭击了萨那",
+   "summary": "据胡塞媒体报道，沙特领导的空袭袭击了也门首都萨那的多个地点，其中包括天然气设施。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "胡塞武装袭击沙特发电站，沙特领导的空袭袭击了萨那。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "确认了吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "据胡塞媒体报道，沙特领导的空袭袭击了也门首都萨那的多个地点，其中包括天然气设施。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-19T17:19:35Z",
+   "countries": [
+    "Yemen",
     "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "pakistan-reiterates-support-for-saudi-arabia-s-s",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "在胡塞武装袭击不断增加的情况下，巴基斯坦重申支持沙特阿拉伯的主权",
+   "summary": "在胡塞武装袭击不断增加的情况下，巴基斯坦重申支持沙特阿拉伯的主权",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "在胡塞武装袭击不断增加的情况下，巴基斯坦重申支持沙特阿拉伯的主权。"
+    }
+   ],
+   "source": "Arab News PK",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZURhQ0lIYVJkZktMMmRuZjhDYVBpVG9ENmdRcjJXcHBXZ3R5RnNZNWZONjk5TkNmdWxjQlVOYmpaY0ZzOS1fSy1uMXpLNEtaUVZoaklqSkNnQUFVSVJLZTUzdWNtQnl1SkltRTVWVmUzelBYdFpCRUI2c2VGWF82Y19wUEhIVkJCTkE5MEhIYmphZGpzUG9DOWp6cV81TkhtTHVTME5ueWpPVmFaWTFhdVpnVjFNQ2dGd3ZubEJTRlB1ZDEzV2NPcQ?oc=5",
+   "type": null,
+   "time": "2026-12-19T04:41:48Z",
+   "countries": [
+    "Pakistan",
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "pakistan-dispatches-100-tonnes-of-humanitarian-a",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "high",
+   "category": "Pakistan",
+   "headline": "受热带气旋卡尼影响，巴基斯坦向马尔代夫运送了 100 吨人道主义援助物资",
+   "summary": "巴基斯坦外交部周六表示，巴基斯坦已派出一架特殊货运航班，为马尔代夫受飓风卡尼影响的社区运送 100 吨人道主义援助物资。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "在卡尼飓风过后，巴基斯坦向马尔代夫运送了 100 吨人道主义援助物资。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "给我详细信息。"
+    },
+    {
+     "role": "ANALYST",
+     "text": "巴基斯坦外交部周六表示，巴基斯坦已派出一架特殊货运航班，为马尔代夫受飓风卡尼影响的社区运送 100 吨人道主义援助物资。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
+   "type": null,
+   "time": "2026-12-19T12:38:52Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "2-more-oil-tankers-rocked-by-explosions-in-easte",
+   "country": "Iran",
+   "label": "霍尔木兹海峡",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "伊朗：霍尔木兹海峡东部又有两艘油轮发生爆炸",
+   "summary": "伊朗：霍尔木兹海峡东部又有两艘油轮发生爆炸",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "霍尔木兹海峡东部又有两艘油轮发生爆炸：伊朗。"
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU03aXp1R3dseXUxWDl2QktUdmdPX1dwYmlkX1ZZeUNsSGhUcnpJNkVHcjBtbkZSSU5rbnh1ZTNhd25RMGFDblMwWnZUTTNWM1M1MHEweHpiOEtfMFFfSE90Y1l5ZHRzLW1kaWdtc2J3d0xTQjJ5RTQtMTRndVZNaXFVZ21xUHh2OW5qZkFlUjFoem5BbDVkT2V0Mm9fOEluQnRjS1hsdU1FbEZ0T1pmWkdJbw?oc=5",
+   "type": null,
+   "time": "2026-12-19T17:15:32Z",
+   "countries": [
+    "Iran"
    ]
   },
   {
@@ -63,20 +184,20 @@
    ]
   },
   {
-   "id": "-unsubstantiated-allegations-fo-condemns-unprovo",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "romania-accuses-russia-of-attacking-three-cargo-",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
    "severity": "critical",
-   "category": "Pakistan",
-   "headline": "“未经证实的指控”：FO谴责BSF“无端”解雇导致巴基斯坦农民死亡的事件",
-   "summary": "巴基斯坦周六强烈谴责印度边境安全部队（BSF）在卡苏尔边境“无端开火”，导致一名巴基斯坦公民死亡，并呼吁印度政府立即、透明和公正地调查此事。",
+   "category": "World",
+   "headline": "罗马尼亚指责俄罗斯在北约国家水域袭击三艘货船",
+   "summary": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动日益担忧。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "“未经证实的指控”：《FO》谴责BSF“无端”开火导致巴基斯坦农民死亡。"
+     "text": "罗马尼亚指责俄罗斯在北约国家水域袭击了三艘货船。"
     },
     {
      "role": "COMMANDER",
@@ -84,57 +205,163 @@
     },
     {
      "role": "ANALYST",
-     "text": "巴基斯坦周六强烈谴责印度边境安全部队（BSF）在卡苏尔边境“无端开火”，导致一名巴基斯坦公民死亡，并呼吁印度政府立即、透明和公正地调查此事。"
+     "text": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动日益担忧。"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052345/unsubstantiated-allegations-fo-condemns-unprovoked-bsf-firing-that-killed-pakistani-farmer",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-19T09:36:18Z",
+   "time": "2026-12-19T17:22:40Z",
    "countries": [
-    "Pakistan",
-    "India"
+    "Russia",
+    "Ukraine"
    ]
   },
   {
-   "id": "islamabad-riyadh-hail-special-bond-as-dar-meets-",
-   "country": "Germany",
-   "label": "德国",
-   "lat": 51.2,
-   "lon": 10.4,
-   "flag": "🇩🇪",
+   "id": "ukraine-says-it-has-identified-suspect-in-kyiv-c",
+   "country": "Ukraine",
+   "label": "乌克兰",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
    "severity": "critical",
-   "category": "Business",
-   "headline": "达尔在柏林会见沙特、英国、法国外长时，伊斯兰堡和利雅得欢呼“特殊纽带”",
-   "summary": "周六，副首相兼外交部长伊沙克·达尔和沙特外交大臣费萨尔·本·法尔汉·阿勒沙特亲王在柏林举行的 R4+E4 部长级会议期间会面，两位领导人强调了两国之间的特殊纽带。",
+   "category": "World",
+   "headline": "乌克兰表示已确定基辅汽车炸弹袭击事件的嫌疑人，导致高级将军死亡",
+   "summary": "乌克兰官员尚未公布他们想要缺席指控的恐怖主义罪名男子的姓名。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "达尔在柏林会见沙特、英国、法国外长时，伊斯兰堡和利雅得欢呼“特殊纽带”。"
+     "text": "乌克兰表示，已经确定了导致高级将军死亡的基辅汽车炸弹袭击事件的嫌疑人。"
     },
     {
      "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
+     "text": "到目前为止我们知道什么？"
     },
     {
      "role": "ANALYST",
-     "text": "周六，副首相兼外交部长伊沙克·达尔和沙特外交大臣费萨尔·本·法尔汉·阿勒沙特亲王在柏林举行的 R4+E4 部长级会议期间会面，两位领导人强调了两国之间的特殊纽带。"
+     "text": "乌克兰官员尚未公布他们想要缺席指控的恐怖主义罪名男子的姓名。"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-as-dar-meets-saudi-british-french-fms-in-berlin",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-19T09:11:53Z",
+   "time": "2026-12-19T15:59:59Z",
    "countries": [
-    "Germany",
-    "Pakistan",
-    "Saudi Arabia",
-    "United Kingdom",
-    "France"
+    "Ukraine"
    ]
   },
   {
-   "id": "iran-says-2-oil-tankers-catch-fire-after-hitting",
+   "id": "princess-eugenie-and-jack-brooksbank-very-excite",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "尤金妮公主和杰克·布鲁克斯班克确认搬到迪拜后非常兴奋 - “这是有道理的”",
+   "summary": "尤金妮公主和杰克·布鲁克斯班克确认搬到迪拜后非常兴奋 - “这是有道理的”",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "尤金妮公主和杰克·布鲁克斯班克得知搬到迪拜后非常兴奋 - “这是有道理的”。"
+    }
+   ],
+   "source": "HELLO!",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUzU3QTlnall2UEZ0QXprSEQ1NlVmNDdxTUJqSWtMajEzVmw5Y01fU09XZ01uRmlSc2ZCbmViNFFlcWU1NUw0eFAxYVlvSWlwRVdhb0JWY2N1UWE1bWx0RlJYOTNuWTNnU2dKTWRaWGJNM0RzaERaUWdFb21KQWdQdFF0azhEUHBfY2YyVzBuVWZ5UTJ5UE9xb0RXcw?oc=5",
+   "type": null,
+   "time": "2026-12-19T11:48:58Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "pakistan-condemns-killing-of-civilian-by-bsf",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "巴基斯坦谴责BSF杀害“平民”",
+   "summary": "巴基斯坦谴责BSF杀害“平民”",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "巴基斯坦谴责 BSF 杀害“平民”的行为。"
+    }
+   ],
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVVKT243MzVEU0JVZUtyY0tZVkFLQU5WLU0yUTZHbkZ5X0xORVNGSUIxZWQtTVBNN0tIY2RGVEJIaUlzcDA1ZHdOY3B3YVA0LUtKZ0VJZlY0bEpkTzlLdmU5UEFyZU9jM1hkYjVsbmstTlRLVzNjNFpvR19uQXdTM0xieV9aVkFSRmQwTjlaV2tzSlNyV0F5OTZma1dQc0ZfT0FpZHlNN0xTUkRV0gGzAUFVX3lxTE96a2pwaGk2ZnB1VnJKaHU4LUNMZTRwWlEtVVRVeVB3R3ptelg5dF9HMF8wYmJXVVhfbzBGQzNTN0NCVFdacVFqN1hDYkdST0JSazRDZXdOeEtHLWliWDR2NTV0OHRFWm9adlFLZzBRWWVHek9CWjVOZ01ocl9kWGdoQldMQmdva3BVVnB1UHpTcFFFcUtlTnIwSFF4R3N6eTdoUFhuYmlWT2pzS1Y0OFdLTWJv?oc=5",
+   "type": null,
+   "time": "2026-12-19T11:41:55Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russian-strike-kills-a-child-in-ukraine-s-zapori",
+   "country": "Ukraine",
+   "label": "乌克兰",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "俄罗斯空袭导致乌克兰扎波罗热一名儿童死亡",
+   "summary": "乌克兰无人机夜间袭击造成俄罗斯罗斯托夫地区数人受伤，电线受损。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "俄罗斯的空袭导致乌克兰扎波罗热的一名儿童死亡。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "乌克兰无人机夜间袭击造成俄罗斯罗斯托夫地区数人受伤，电线受损。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-19T14:07:34Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "continued-houthi-attacks-on-civilian-facilities-",
+   "country": "Yemen",
+   "label": "也门",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "胡塞武装持续袭击沙特阿拉伯王国民用设施，构成犯罪和恐怖行为，事态严重升级，威胁地区安全稳定",
+   "summary": "胡塞武装持续袭击沙特阿拉伯王国民用设施，构成犯罪和恐怖行为，事态严重升级，威胁地区安全稳定",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "胡塞武装对沙特阿拉伯王国民用设施的持续袭击构成犯罪和恐怖行为，严重升级威胁地区安全与稳定。"
+    }
+   ],
+   "source": "الأمانة العامة لمجلس التعاون لدول الخليج العربية",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxSUVHdUFENFFUVWxOVDlETmJwcVB5TzdvN3ZqMFBYMWswV24wQ3ctWUZJYlpOMHZLR1drNk5NQmJmX2pwMzh6TXo4Sll3UjBPQ29ha2d4dDQzbEY4UnBleFZfMDMwOVM5bTM5SWlKWFhaZkRaMmFqUUNUdw?oc=5",
+   "type": null,
+   "time": "2026-12-19T13:03:32Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "senate-will-probe-how-trump-took-u-s-to-war-in-i",
    "country": "Iran",
    "label": "伊朗",
    "lat": 32.4,
@@ -142,59 +369,50 @@
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "伊朗称两艘油轮在霍尔木兹海峡触雷后起火",
-   "summary": "伊朗称两艘油轮在霍尔木兹海峡触雷后起火",
+   "headline": "资深议员表示，参议院将调查特朗普如何带领美国对伊朗发动战争",
+   "summary": "资深议员表示，参议院将调查特朗普如何带领美国对伊朗发动战争",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "伊朗称两艘油轮在霍尔木兹海峡触雷后起火。"
+     "text": "资深议员表示，参议院将调查特朗普如何带领美国对伊朗发动战争。"
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2RqSFhyZ2lGMlN0Rnprd3NYdkNxYVVjUDQ5Nm1MZTNwWTE4Y1RXT0I3dDE1ai1DOWhOMkgtZXZnZTEtWmFUSGR5UlRyc2d2SS10eDg3WUNLa2JIZF9IRDRuT050OFhNb1ZLRXo5dzgyWmwtdm5IRG9FdWZ2ZmtERHdwQVo1bnJVVGhBcUhDd2QzSjZmSmtpMXFlV0RVdXJfSFl3UGUyOU5idWtaREk4TWUwOENLUEhFeFBlYjRLdXVsdlE?oc=5",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mVTNRVTJoYUk0R1dyaDhkazRnOFJIWEtDOGthbm12MEFKZ0dLRmkxUEMwakpteXNveW5xQzkwMlVDNTRNVVU1YUMxYmlRZ1JOOGxBYTVsX1gxMEkwOGE5MGNab2NGaWg3QmFqX0V5X0pJUzloN3FzMnBGdW7SAYIBQVVfeXFMTW5zZW5pSGs1bzJ6Qmw3TnNVOVh6eW96ZTl2c051SnQxN09QYU9ybHdBTlV1MzlIWUg0VkprSlZkWURRZFZOUmdXVW5mX3lTcjZCaUJxajFaam1uQ3dsbTFCY0hSbHhmNVAyNnlTSXdRX2tKLUdUd3Q1RlFwUHNKQ0RLQQ?oc=5",
    "type": null,
-   "time": "2026-12-19T08:17:02Z",
+   "time": "2026-12-19T12:20:21Z",
    "countries": [
-    "Iran"
+    "Iran",
+    "United States of America"
    ]
   },
   {
-   "id": "trump-says-he-ll-meet-next-year-with-kim-jong-un",
-   "country": "South Korea",
-   "label": "韩国",
-   "lat": 36.5,
-   "lon": 127.8,
-   "flag": "🇰🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "特朗普称明年将与金正恩会面，同时威胁要从韩国撤军",
-   "summary": "美国总统表示，除非两国能够就贸易和军事成本达成协议，否则他将撤军。",
+   "id": "sheikh-hamdan-wins-world-endurance-title-for-sec",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "谢赫·哈姆丹第二次夺得世界耐力赛冠军，带领阿联酋夺得团体金牌",
+   "summary": "谢赫·哈姆丹第二次夺得世界耐力赛冠军，带领阿联酋夺得团体金牌",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "特朗普表示，他将于明年与金正恩会面，同时威胁要从韩国撤军。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "这对价格意味着什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "美国总统表示，除非两国能够就贸易和军事成本达成协议，否则他将撤军。"
+     "text": "谢赫·哈姆丹第二次赢得世界耐力赛冠军，带领阿联酋夺得团体金牌。"
     }
    ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0I1U3hMY2RIOExfQ29NdXN0am9GOV9aVmJDdExVeHp1OWVKUFREb0V0cElGY082azB6SXEtNDdRVmJFOWEtbHY5V2FqOGJsVzBKZExkY1hfc1lfSzJUOFhaaklTa3hqQmtteDVYeFJYUjZKamg3Zkh6QkNuRVh4cXQyQktsUWdmcEZfN3RaLUozS2g4cXJlUXBhS3dwanJSYkVYQ0w3S0g0aVJWS2pfMnVrSDFMaWRrR2g5eG9aVlc1d9IB0gFBVV95cUxQV3ZXZnZfbXB5a0NqaDlsQmZ0T25xSGpHY1NCeW5aQUpSOFdnQmtrWGhvVVpiY3dQaDNIZThWTFJkUGoydEg5Q0NOUlIwMmc4SUxQOWdpOGxqSlMtNXFBdm4xMFUtTmxrSjhjeFR0ZVBiRUs2R0d6SmV6c1RydldZcU1aT2ttbWZsbXRNNGtDd1FBQVhpTHhFN1dkYlVqWXhZdTFNVVFKVHYtckxCVXVveWE2WU4tWDctQzE0Q2Q5Tzl0WW9tMHlBNExhRmx4MHZxanc?oc=5",
    "type": null,
-   "time": "2026-12-18T21:48:05Z",
+   "time": "2026-12-19T14:35:13Z",
    "countries": [
-    "South Korea",
-    "United States of America",
-    "North Korea"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "chinese-premiere-of-dune-part-three-cancelled",
+   "id": "china-scraps-dune-premiere-amid-dalai-lama-inspi",
    "country": "China",
    "label": "中国",
    "lat": 35.0,
@@ -202,16 +420,74 @@
    "flag": "🇨🇳",
    "severity": "info",
    "category": "World",
-   "headline": "《沙丘：第三部》中国首映取消",
-   "summary": "中国多个城市的电影院也取消了提前放映。",
+   "headline": "达赖喇嘛服装引发争议，中国取消《沙丘》首映",
+   "summary": "尽管取消了提前放映，但该电影在全国上映的门票仍在销售。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "《沙丘：第三部》中国首映被取消。"
+     "text": "由于达赖喇嘛风格的服装引发争议，中国取消了《沙丘》的首映。"
     },
     {
      "role": "COMMANDER",
      "text": "明白了。继续。"
+    },
+    {
+     "role": "ANALYST",
+     "text": "尽管取消了提前放映，但该电影在全国上映的门票仍在销售。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-19T18:04:30Z",
+   "countries": [
+    "China"
+   ]
+  },
+  {
+   "id": "romanian-president-blames-russia-for-drone-attac",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "罗马尼亚总统指责俄罗斯无人机袭击黑海三艘船只 - ABC News",
+   "summary": "罗马尼亚总统指责俄罗斯无人机袭击黑海三艘船只 - ABC News",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "罗马尼亚总统指责俄罗斯无人机袭击了黑海的 3 艘船只 - ABC 新闻。"
+    }
+   ],
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQanFaWUMzR0lJd1ZRVEZnMVlTZWMzajNtSnBWT3Z5NWo2YURzTHU5c1hvMzVwNFpEMVljZmNwOXN1WHU2TjljY19EYm50UmFXZHlXbU12b2RsMk1aNW9XN2xpWTcwdElJUW1mUEJUeVBIalJ2VUVnQWlKLTFJVnNycUFseFBBZV9xbWZIaDBvWDZRSFR0Nk9TSjNxSUNSOF9hMXJwczRSVzY1OXpj0gGyAUFVX3lxTFBKNDZvS1dHOHJwWDAta1lyNkdlOXpDZzlueDZyMmhKNXFGWU51OWhYZ1dtM1VDdWJoMnFlcFQwUDFBdjN5MGpRa3A0anc4QVd2NlJaNVM2ZkNId0RDRHBoNEZnVmhVdEw3WGF0UG5ONEJ2QWhlNm5OQmphTFptbG5iRUl3Si15Tmtld0VHanhxcy1UYlVHelp3eEdTUC1lZmdXOFNWR1JzbjA0Z0hMR3FpV2c?oc=5",
+   "type": null,
+   "time": "2026-12-19T17:52:24Z",
+   "countries": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "dune-distributor-apologises-for-costume-designer",
+   "country": "China",
+   "label": "中国",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "World",
+   "headline": "中国首映取消后，《沙丘》发行商为服装设计师的言论道歉",
+   "summary": "中国多个城市的电影院也取消了提前放映。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "中国首映取消后，《沙丘》发行商为服装设计师的言论道歉。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "好吧，还有什么？"
     },
     {
      "role": "ANALYST",
@@ -221,214 +497,9 @@
    "source": "bbc.co.uk",
    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-19T08:04:25Z",
+   "time": "2026-12-19T12:37:58Z",
    "countries": [
     "China"
-   ]
-  },
-  {
-   "id": "at-berlin-summit-pakistan-reaffirms-full-support",
-   "country": "Germany",
-   "label": "德国",
-   "lat": 51.2,
-   "lon": 10.4,
-   "flag": "🇩🇪",
-   "severity": "critical",
-   "category": "World",
-   "headline": "在柏林峰会上，巴基斯坦重申在胡塞武装袭击中“全力支持”沙特主权",
-   "summary": "在柏林峰会上，巴基斯坦重申在胡塞武装袭击中“全力支持”沙特主权",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "在柏林峰会上，巴基斯坦重申在胡塞武装袭击中“全力支持”沙特主权。"
-    }
-   ],
-   "source": "Geo News",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdFpXb19lYWM0N2VkdjlnWGxHWGtNc2JQNmk4Ulkza2NpMWJZRXBlbTlhVEVpT0NYZFZmRjNnbmRxNEEydEV2OGdEX0FQT2VITWpCbUxPMDM3aDd0enpLdnY2OGdCVkprNkczRVpPWDZIZmdSMEFPMlB2RFlpd1ZpSmtnejdzNVh4aGxjdDc2VjM4ZzJCSHJQN1ZZa2Y0NXVVbHgtdnFDcUNnWWROMXg5VHJMam9PdHV4bFY4dnVYRVk?oc=5",
-   "type": null,
-   "time": "2026-12-19T08:10:00Z",
-   "countries": [
-    "Germany",
-    "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "democrats-first-100-hour-to-do-list-medicaid-ira",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Business",
-   "headline": "民主党首个 100 小时待办事项清单：医疗补助、伊朗和关税",
-   "summary": "民主党首个 100 小时待办事项清单：医疗补助、伊朗和关税",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "民主党的第一个 100 小时待办事项清单：医疗补助、伊朗和关税。"
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmVvdkROczNYaW45dDJmNkd1Q3dsT3BTTGJQTnNQY3l1MDVudG5JcHMyT1NBVTVxYjh5amNEN2h5bkFXUEtRc1ViMlU2NDcxNks2NG9hRnBQNk01TVFtaDEyM1BTWE5kRnF4QmJ1blROZTRYc1RSTmFheDNvbGluM19pQQ?oc=5",
-   "type": null,
-   "time": "2026-12-19T00:01:43Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "pakistan-agrees-to-five-new-imf-benchmarks",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "巴基斯坦同意国际货币基金组织五项新基准",
-   "summary": "伊斯兰堡：巴基斯坦已承诺与国际货币基金组织（IMF）制定五项新的或修改的结构基准（SB），包括在本月底之前出现收入短缺的情况下采取额外的税收措施，简化发展计划",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "巴基斯坦同意国际货币基金组织的五项新基准。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "背后是谁？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "伊斯兰堡：巴基斯坦已承诺与国际货币基金组织（IMF）制定五项新的或修改的结构基准（SB），包括在本月底之前出现收入短缺的情况下采取额外的税收措施，简化发展计划"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
-   "type": null,
-   "time": "2026-12-19T03:52:06Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "balochistan-cm-bugti-reviews-security-situation-",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Sports",
-   "headline": "俾路支省首席部长布格蒂在帕斯尼访问期间回顾安全局势",
-   "summary": "瓜达尔：俾路支省首席部长萨弗拉兹·布格蒂在高级官员的陪同下，周六访问了帕斯尼郊区，评估该地区的地面情况、地理条件和整体法律和秩序。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "俾路支省首席部长布格蒂在帕斯尼访问期间回顾了安全局势。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "瓜达尔：俾路支省首席部长萨弗拉兹·布格蒂在高级官员的陪同下，周六访问了帕斯尼郊区，评估该地区的地面情况、地理条件和整体法律和秩序。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052343/balochistan-cm-bugti-reviews-security-situation-during-pasni-visit",
-   "type": null,
-   "time": "2026-12-19T10:40:36Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "shafaq-news-irgc-two-tankers-hit-mines-in-hormuz",
-   "country": "Iran",
-   "label": "霍尔木兹海峡",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Shafaq News..IRGC：两艘油轮在霍尔木兹触雷",
-   "summary": "Shafaq News..IRGC：两艘油轮在霍尔木兹触雷",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Shafaq News..IRGC：两艘油轮在霍尔木兹触雷。"
-    }
-   ],
-   "source": "شفق نيوز",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtTTdQTFNNRlBpdC1LaEdCZm9mZ1JTcU9GcHF0WHBYM0FPQ0I3dFpKZWIxMVF5TXRjYkNQMUFFTGE3ZlRSSDI2U0Q1dk8wZVliQ3UzQjE2TzhhNmdUdjRXRGRUSUJPNjEzUmFSWFhhSmtTTmM5cjhCWXpn?oc=5",
-   "type": null,
-   "time": "2026-12-19T09:28:24Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "egypt-pakistan-call-for-breaking-deadlock-in-us-",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "埃及和巴基斯坦呼吁打破美伊谈判僵局",
-   "summary": "埃及和巴基斯坦呼吁打破美伊谈判僵局",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "埃及、巴基斯坦呼吁打破美伊谈判僵局。"
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjZaelNYMlVHMUFBRU9Pekg3ems2bGhYT2liZlFHODFVdURlQTVqQXU0bGRrY01Da284U3owem8xTWVMRWt0TndvZ0V6dWJUaWJGSmFkSU5LUU12Q1JTSEt2eGN4ZjlCRGp4cTd5UlZoS2lPSlZkTnZFLUlXajAxYzQyUXJoa3p6ZHpMYklVOGhaeF81QVc3Y2JJcEN6Z3BZTlV0ZU9LSVgyUQ?oc=5",
-   "type": null,
-   "time": "2026-12-18T16:36:55Z",
-   "countries": [
-    "United States of America",
-    "Egypt",
-    "Pakistan",
-    "Iran"
-   ]
-  },
-  {
-   "id": "amid-the-rubble-gaza-s-red-gold-strawberries-gro",
-   "country": "Palestine",
-   "label": "巴勒斯坦",
-   "lat": 31.6,
-   "lon": 34.6,
-   "flag": "🇵🇸",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "在废墟中，加沙的“红金”草莓再次生长",
-   "summary": "哈希姆·胡代尔 (Hashem Khudair) 的草莓农场规模不大，力求在遭受多年战争破坏后重振加沙的农业精神。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "在废墟中，加沙的“红金”草莓再次生长。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "哈希姆·胡代尔 (Hashem Khudair) 的草莓农场规模不大，力求在遭受多年战争破坏后重振加沙的农业精神。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-19T08:11:10Z",
-   "countries": [
-    "Palestine"
    ]
   },
   {
@@ -459,85 +530,6 @@
     "United Arab Emirates",
     "Pakistan",
     "Iran"
-   ]
-  },
-  {
-   "id": "houthis-claim-attacks-on-two-saudi-oil-refinerie",
-   "country": "Yemen",
-   "label": "也门",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "胡塞武装宣称袭击了沙特两家炼油厂",
-   "summary": "胡塞武装宣称袭击了沙特两家炼油厂",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "胡塞武装声称袭击了沙特两家炼油厂。"
-    }
-   ],
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc19QTVRmWGJLYjNKTi1iMDhWUW1YQkRHUklpeW9WM3lKeEg0SmVsOVkybUJRV1I1TnhFcU9qd3hjbmYwVXdmaU5fSXRKUEZmVFFrUUItbjZVOG42RWY5dFd0d0hJbUo3MHAzT0FrRGdibEU1YnZUSjh1VVl5NTRMT2Y3X2RkQWdvQUdYZ0FKdHhheERaOUdEWkFPVzcwTjMxdC1mN040bXHSAa4BQVVfeXFMTnVkQ0c0VUVJVVA1V3g4OFBmNUsxWXJtYVplS1o4OUNaVXpqQWJKOEFIWEJTV3N3d3RQRHBrTjlaUnRxN2o1ZDZKZGNxZE5EUU1KaEdmd2hzZ3FENDBwUFFpWHVwcE1Rd3B1LWxBR2xxVW9WMTRVSmNYR0xpTUN5RVFWLXFvTm1xWHhNUnF2WngxcktRdlBwNjlOOHhVNlB2ZUpibVpoUUwtQVVIX3pB?oc=5",
-   "type": null,
-   "time": "2026-12-18T21:30:00Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "uae-stocks-slide-as-iran-strikes-oil-tankers-and",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "伊朗袭击油轮并否认美国严肃会谈，阿联酋股市下跌",
-   "summary": "伊朗袭击油轮并否认美国严肃会谈，阿联酋股市下跌",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "由于伊朗袭击油轮并否认美国的认真谈判，阿联酋股市下跌。"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
-   "type": null,
-   "time": "2026-12-18T13:34:39Z",
-   "countries": [
-    "United Arab Emirates",
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "yemen-s-houthis-say-they-targeted-energy-facilit",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "也门胡塞武装称他们的目标是沙特阿拉伯各地的能源设施",
-   "summary": "也门胡塞武装称他们的目标是沙特阿拉伯各地的能源设施",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "也门胡塞武装表示，他们的目标是沙特阿拉伯各地的能源设施。"
-    }
-   ],
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZnZPTmdsVTRqb1QyaWs3TWxHajJvci02bzg2WUYwa0NzdktJSk9weTdONzk4U0tzc0xIaU9IRHBWZjZIcWsySkhOdDZoUUIyQmxjVTcwQXBwNG9HRzVJc0JFMkVWUDU2V1k5SUdiTXdSVHJjbTNNOG9zOFJYcEhkRS1nVzM5RVZ6VzMxUEE2ZHo2ZVdmZVlCUkdWLVUtUkxXTFZQU211LUpndl9tLVdyQWJrQzhpSzNlSDdLRHlpZUMzYkZZZGphSXRmTEdod2vSAdYBQVVfeXFMTmlsY21yZGthYmFZZmY0MW1saWk4eHdMSVpJWVF2NmhqRkVod2V3ZmwzZVVWVFZieHBDX0pzNEstUG10c0ZiWWFCRTNDMGx2Yzk0VmluLXZWcmJ1dU1fVG9qZGQ5WUEyVmMxR1dHb2FOd0h5TEhraGFEYzJkOGd5SV81WmVOV3B4eXozMnlLQVlYX1AyaDloY0l4bXdfMzlvRnJWQWV4eDIza09fUnBTdWpvbHhRLTU4d0wzcEJuOGhBc3N0RHVONnFsWHBET1RwcElIRzhXQQ?oc=5",
-   "type": null,
-   "time": "2026-12-19T05:09:37Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
    ]
   }
  ]
