@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T11:38:55.004857Z",
+ "updated": "2026-12-19T00:39:36.710592Z",
  "generator": "rss",
  "lang": "ru",
  "stories": [
   {
-   "id": "ukraine-strikes-key-bridge-that-connects-russia-",
+   "id": "ukraine-strikes-crimea-s-kerch-bridge-again-as-z",
    "country": "Ukraine",
    "label": "УКРАИНА",
    "lat": 49.0,
@@ -12,12 +12,12 @@
    "flag": "🇺🇦",
    "severity": "critical",
    "category": "World",
-   "headline": "Украина нанесла удар по ключевому мосту, соединяющему Россию с Крымом",
-   "summary": "Керченский мост снова пострадал: Россия заявляет, что средства ПВО за ночь перехватили 341 украинский беспилотник.",
+   "headline": "Украина снова нанесла удар по Керченскому мосту в Крыму, а Зеленский призывает продлить прекращение огня",
+   "summary": "По сообщению Минтранса России, движение поездов было временно приостановлено, но масштабы ущерба неясны.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Украина наносит удар по ключевому мосту, соединяющему Россию с Крымом."
+     "text": "Украина снова наносит удар по Керченскому мосту в Крыму, а Зеленский призывает к продлению прекращения огня."
     },
     {
      "role": "COMMANDER",
@@ -25,102 +25,290 @@
     },
     {
      "role": "ANALYST",
-     "text": "Керченский мост снова пострадал: Россия заявляет, что средства ПВО за ночь перехватили 341 украинский беспилотник."
+     "text": "По сообщению Минтранса России, движение поездов было временно приостановлено, но масштабы ущерба неясны."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
    "type": null,
-   "time": "2026-12-18T10:34:43Z",
+   "time": "2026-12-18T18:17:00Z",
    "countries": [
     "Ukraine",
     "Russia"
    ]
   },
   {
-   "id": "ukraine-attacks-crimean-bridge-moscow-installed-",
+   "id": "egypt-pakistan-call-for-breaking-deadlock-in-us-",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Египет и Пакистан призывают выйти из тупика в переговорах между США и Ираном",
+   "summary": "Египет и Пакистан призывают выйти из тупика в переговорах между США и Ираном",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Египет и Пакистан призывают выйти из тупика в переговорах между США и Ираном."
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjZaelNYMlVHMUFBRU9Pekg3ems2bGhYT2liZlFHODFVdURlQTVqQXU0bGRrY01Da284U3owem8xTWVMRWt0TndvZ0V6dWJUaWJGSmFkSU5LUU12Q1JTSEt2eGN4ZjlCRGp4cTd5UlZoS2lPSlZkTnZFLUlXajAxYzQyUXJoa3p6ZHpMYklVOGhaeF81QVc3Y2JJcEN6Z3BZTlV0ZU9LSVgyUQ?oc=5",
+   "type": null,
+   "time": "2026-12-18T16:36:55Z",
+   "countries": [
+    "United States of America",
+    "Egypt",
+    "Pakistan",
+    "Iran"
+   ]
+  },
+  {
+   "id": "guggenheim-museum-lays-off-14-percent-of-staff-d",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Музей Гуггенхайма увольняет 14 процентов сотрудников через несколько дней после открытия музея в Абу-Даби",
+   "summary": "Музей Гуггенхайма увольняет 14 процентов сотрудников через несколько дней после открытия музея в Абу-Даби",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Музей Гуггенхайма увольняет 14 процентов сотрудников через несколько дней после открытия музея в Абу-Даби."
+    }
+   ],
+   "source": "ARTnews.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3p3Qmw1eURweHJxR3lNRWVzemtvb1FOMTVrM3kxNTkzSER0d2hhRU9qNkJtTUxXZGZRbnkta0U1RlgtanlsakNUbkhXVFprTWN5Z3FOaUVGV08zcTlNVzloQ1kxeXVQb2YtNTVyTHlfektrek1STXdZRFEyNXY1QndpRnV5Zk9HRzdwUWhlOTF5U3haQUU2Uw?oc=5",
+   "type": null,
+   "time": "2026-12-18T18:19:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "oil-gains-more-than-5-this-week-as-iranian-tanke",
+   "country": "Iran",
+   "label": "ИРАН",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Нефть подорожала более чем на 5% на этой неделе, поскольку атаки иранских танкеров распространились за пределы Ормузского пролива",
+   "summary": "Нефть подорожала более чем на 5% на этой неделе, поскольку атаки иранских танкеров распространились за пределы Ормузского пролива",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Нефть подорожала более чем на 5% на этой неделе, поскольку атаки иранских танкеров распространились за пределы Ормузского пролива."
+    }
+   ],
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5",
+   "type": null,
+   "time": "2026-12-18T09:54:53Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "uae-stocks-slide-as-iran-strikes-oil-tankers-and",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Акции ОАЭ падают, поскольку Иран наносит удары по нефтяным танкерам и отрицает серьезные переговоры с США",
+   "summary": "Акции ОАЭ падают, поскольку Иран наносит удары по нефтяным танкерам и отрицает серьезные переговоры с США",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Акции ОАЭ падают, поскольку Иран наносит удары по нефтяным танкерам и отрицает серьезные переговоры с США."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
+   "type": null,
+   "time": "2026-12-18T13:34:39Z",
+   "countries": [
+    "United Arab Emirates",
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-adb-sign-two-programme-loan-agreements-",
+   "country": "Pakistan",
+   "label": "ПАКИСТАН",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Пакистан и АБР подписали два соглашения о программном кредите на сумму 750 миллионов долларов США",
+   "summary": "ИСЛАМАБАД: Пакистан и Азиатский банк развития (АБР) в пятницу подписали два соглашения о программном кредите на сумму 750 миллионов долларов для пенсионных реформ государственного сектора и государственно-частного партнерства (ГЧП).",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Пакистан и АБР подписывают два соглашения о программном кредите на сумму 750 миллионов долларов США."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Понял. Продолжать."
+    },
+    {
+     "role": "ANALYST",
+     "text": "ИСЛАМАБАД: Пакистан и Азиатский банк развития (АБР) в пятницу подписали два соглашения о программном кредите на сумму 750 миллионов долларов для пенсионных реформ государственного сектора и государственно-частного партнерства (ГЧП)."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052159/pakistan-adb-sign-two-programme-loan-agreements-worth-750-million",
+   "type": null,
+   "time": "2026-12-18T14:13:09Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "iran-backed-houthi-rebels-say-an-airstrike-in-ye",
+   "country": "Yemen",
+   "label": "ЙЕМЕН",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Поддерживаемые Ираном повстанцы-хуситы заявляют, что в результате авиаудара в Йемене погибли двое детей, и другие новости Ближнего Востока",
+   "summary": "Поддерживаемые Ираном повстанцы-хуситы заявляют, что в результате авиаудара в Йемене погибли двое детей, и другие новости Ближнего Востока",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Поддерживаемые Ираном повстанцы-хуситы заявляют, что в результате авиаудара в Йемене погибли двое детей, и другие новости Ближнего Востока."
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5",
+   "type": null,
+   "time": "2026-12-18T19:24:00Z",
+   "countries": [
+    "Yemen",
+    "Iran"
+   ]
+  },
+  {
+   "id": "iran-says-4-tankers-hit-mines-in-hormuz-uae-won-",
+   "country": "Iran",
+   "label": "ОРМУЗСКИЙ ПРОЛИВ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Иран заявляет, что 4 танкера подорвались на минах в Ормузе; ОАЭ не будут реагировать на оскорбления: ключевые новости сегодняшнего дня",
+   "summary": "Иран заявляет, что 4 танкера подорвались на минах в Ормузе; ОАЭ не будут реагировать на оскорбления: ключевые новости сегодняшнего дня",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Иран заявляет, что 4 танкера подорвались на минах в Ормузе; ОАЭ не будут отвечать на оскорбления: ключевые новости сегодняшнего дня."
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOazI0dDYzNng4cGwtZFlrQ0w1dHJHem5sS3cyYVRMZWNlaDFZdUc4dTRwLXVCd2JBMEtuR3dac1NxaDE3YXFIM1M5Ulc3d251TFNQZ2U0dTI0MVhOTHFSemxGUWhpb3czaXRuVlVEY2paLXdPWjJJdFdOU2VGVTBRcGZOUVVvV1luX3kzT083NDFsQlVMU1RUS2tqeVE4azVYalRsQlVobEwweHVGM1dkM1R4b0RqUkh5ZnBWVGNyR1rSAdABQVVfeXFMTjlUZmtHRFVuekswS0VWMC1IVUxHYmdzUjQ3ZzlzSWRLaEpkaTRHOXpzd1g5a0xEQ0JFSXJmcXRHT3ZoRWZFNzU4N0lRQVF2QXBvVndVcmxlTUl3Um5IV3VJT1JwQ2NSdURPdzFQRFMtR1YzdTM3OGx5Zl9Ga2FKcVpFdWZZbVJ4MlcyN3JGQURBRG80Zjd2YlFpT19iRG9XTElaSW5QMklwRXhoTjZoemdnMU1JY3VucXoxczRWVm9lc1R3X1JnRmFWaHpBZThEag?oc=5",
+   "type": null,
+   "time": "2026-12-18T15:23:33Z",
+   "countries": [
+    "Iran",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "drones-hit-three-ships-off-romania-leaving-one-c",
    "country": "Ukraine",
    "label": "УКРАИНА",
    "lat": 49.0,
    "lon": 31.4,
    "flag": "🇺🇦",
    "severity": "critical",
-   "category": "World",
-   "headline": "Украина атаковала Крымский мост, заявил назначенный Москвой чиновник",
-   "summary": "После забастовок движение поездов было временно приостановлено, но масштабы ущерба неясны.",
+   "category": "Business",
+   "headline": "Дроны сбили три корабля у берегов Румынии, один капитан пропал без вести",
+   "summary": "Атаки происходят двумя волнами возле румынского порта Сулина, недалеко от украинской границы.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Украина атакует Крымский мост, заявил назначенный Москвой чиновник."
+     "text": "Дроны сбили три корабля у берегов Румынии, в результате чего один капитан пропал без вести."
     },
     {
      "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
+     "text": "Есть жертвы?"
     },
     {
      "role": "ANALYST",
-     "text": "После забастовок движение поездов было временно приостановлено, но масштабы ущерба неясны."
+     "text": "Атаки происходят двумя волнами возле румынского порта Сулина, недалеко от украинской границы."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
    "type": null,
-   "time": "2026-12-18T07:50:32Z",
+   "time": "2026-12-18T23:24:58Z",
    "countries": [
-    "Ukraine",
-    "Russia"
+    "Ukraine"
    ]
   },
   {
-   "id": "oil-prices-surge-4-as-iran-escalates-attacks-on-",
+   "id": "exiting-sen-joni-ernst-blasts-pete-hegseth-s-blu",
    "country": "Iran",
    "label": "ИРАН",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Цены на нефть выросли на 4% на фоне эскалации атак Ирана на ближневосточные танкеры",
-   "summary": "Цены на нефть выросли на 4% на фоне эскалации атак Ирана на ближневосточные танкеры",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Уходящий сенатор Джони Эрнст раскритиковал «ошибки» Пита Хегсета в войне с Ираном",
+   "summary": "Уходящий сенатор Джони Эрнст раскритиковал «ошибки» Пита Хегсета в войне с Ираном",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Цены на нефть выросли на 4% на фоне эскалации атак Ирана на ближневосточные танкеры."
+     "text": "Уходящий сенатор Джони Эрнст критикует «ошибки» Пита Хегсета в войне с Ираном."
     }
    ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
+   "source": "The Des Moines Register",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORndMdmZ6eURzWW91Q3ZubnFGSXJoVC01a3pLaVAtWXBLMjRWOHZna2hhOFQzUnBqS1pPOFh3UDd1Rzlxd0FiUjMzMEF4N1VYcm9ORnJyVzZnbEk2M1d6SV96M2FnX29WV24zeDVsQm5TU1d6aWJmMGpvRVprcXRhbkRTem40M1RKazhtd0FwWko4SFVBSHc0WXBkYjZURkxyMXpiMDBrSlpQQkVPSi00cjZkcUN3bzJ3VHNtZVoyeTk?oc=5",
    "type": null,
-   "time": "2026-12-17T16:04:38Z",
+   "time": "2026-12-18T21:08:00Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "iran-war-caused-157m-in-damage-to-us-diplomatic-",
-   "country": "Iraq",
-   "label": "ИРАК",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
+   "id": "houthis-strike-power-grid-in-saudi-arabia-s-west",
+   "country": "Saudi Arabia",
+   "label": "САУДОВСКАЯ АРАВИЯ",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Война с Ираном нанесла ущерб дипломатическим объектам США в Ираке на 157 миллионов долларов: отчет",
-   "summary": "Война с Ираном нанесла ущерб дипломатическим объектам США в Ираке на 157 миллионов долларов: отчет",
+   "headline": "Хуситы нанесли удар по электросети на западе Саудовской Аравии",
+   "summary": "Хуситы нанесли удар по электросети на западе Саудовской Аравии",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Война с Ираном нанесла ущерб дипломатическим объектам США в Ираке на 157 миллионов долларов: отчет."
+     "text": "Хуситы нанесли удар по электросети на западе Саудовской Аравии."
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMlN3SjhDTmxLeE1VWjR6dzRnVUdwYi16VEtFbGMxTUxHS0lHNm1KZEZ2OEpYWjZJaUc3YVJGOXIyRldNVEVjQ29aUkplbzlkT0VQSHEtOVM4SFQyUm5QWHFBcTJTTTVERllKQWFUOFdXRkl4Qmh4NU9uOUswQ3lXeWNUQWdEcUFISWVjZUtDX0pfc090U1RsenNocFowUVhGUl82RU5hbGVjdy03VTluQ1lPWUU?oc=5",
+   "source": "Breakingthenews.net",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkk4c3Z1TVhtZHFXakhUQ3RvLW5kNERIY2EzRllfU285MEN0U204YXE2RnRYWnZubUZuMUJNMWlDLUxqVGdhMzhTRFRHbE9yUWMyOHd0SHZMb3AwdGEyLWU1RHBYeUFINjlHcVVPbUtxWUNnZjZqVldZXzZuSWpZODYwVThBV2c4SVlUaTFrYkQtcmt1eXNLZA?oc=5",
    "type": null,
-   "time": "2026-12-18T05:29:09Z",
+   "time": "2026-12-18T19:12:00Z",
    "countries": [
-    "Iraq",
-    "Iran",
-    "United States of America"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
@@ -141,7 +329,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Что это значит для цен?"
+     "text": "Почему этот шаг?"
     },
     {
      "role": "ANALYST",
@@ -159,403 +347,173 @@
    ]
   },
   {
-   "id": "pakistan-turkiye-egypt-and-saudi-arabia-to-meet-",
-   "country": "Pakistan",
-   "label": "ПАКИСТАН",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "r4-bloc-european-powers-call-for-end-to-attacks-",
+   "country": "Germany",
+   "label": "ГЕРМАНИЯ",
+   "lat": 51.2,
+   "lon": 10.4,
+   "flag": "🇩🇪",
    "severity": "markets",
-   "category": "Markets",
-   "headline": "Пакистан, Турция, Египет и Саудовская Аравия сегодня встретятся с европейскими партнерами по вопросу тупика между США и Ираном",
-   "summary": "Четырехсторонний блок Пакистана, Турции, Египта и Саудовской Аравии в пятницу встретится как группа, а также со своими четырьмя европейскими партнерами, чтобы изучить пути выхода из тупика в американо-иранском процессе, а также обсудить более широкую ситуацию с безопасностью в регионе.",
+   "category": "Sports",
+   "headline": "Блок R4 и европейские державы призывают положить конец атакам на коммерческое судоходство на переговорах в Берлине",
+   "summary": "Блоки R4 и E4 заявили в пятницу, что нарушение морских путей угрожает безопасности и процветанию всех стран, блокируя глобальные цепочки поставок и потоки энергии.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Пакистан, Турция, Египет и Саудовская Аравия встретятся сегодня с европейскими партнерами по тупиковой ситуации между США и Ираном."
+     "text": "Блок R4, европейские державы призывают прекратить нападения на коммерческое судоходство на переговорах в Берлине."
     },
     {
      "role": "COMMANDER",
-     "text": "Почему этот шаг?"
+     "text": "Что это значит для цен?"
     },
     {
      "role": "ANALYST",
-     "text": "Четырехсторонний блок Пакистана, Турции, Египта и Саудовской Аравии в пятницу встретится как группа, а также со своими четырьмя европейскими партнерами, чтобы изучить пути выхода из тупика в американо-иранском процессе, а также обсудить более широкую ситуацию с безопасностью в регионе."
+     "text": "Блоки R4 и E4 заявили в пятницу, что нарушение морских путей угрожает безопасности и процветанию всех стран, блокируя глобальные цепочки поставок и потоки энергии."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-to-meet-european-partners-today-on-us-iran-impasse",
+   "url": "https://www.dawn.com/news/2052106/r4-bloc-european-powers-call-for-end-to-attacks-on-commercial-shipping-in-berlin-talks",
    "type": null,
-   "time": "2026-12-18T07:06:35Z",
+   "time": "2026-12-18T17:54:39Z",
    "countries": [
-    "Pakistan",
-    "Egypt",
-    "Saudi Arabia",
-    "United States of America",
-    "Iran"
+    "Germany"
    ]
   },
   {
-   "id": "how-long-can-us-hold-out-in-hormuz-as-iran-pushe",
-   "country": "Iran",
-   "label": "ОРМУЗСКИЙ ПРОЛИВ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
+   "id": "houthis-claim-attacks-on-two-saudi-oil-refinerie",
+   "country": "Yemen",
+   "label": "ЙЕМЕН",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Как долго США смогут продержаться в Ормузе, пока Иран сопротивляется блокаде?",
-   "summary": "Всплеск ударов по танкерам и удержание американского авианосца в море поднимают вопросы о том, как долго США смогут продержаться.",
+   "headline": "Хуситы заявили об атаках на два саудовских нефтеперерабатывающих завода",
+   "summary": "Хуситы заявили об атаках на два саудовских нефтеперерабатывающих завода",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Как долго США смогут продержаться в Ормузе, пока Иран сопротивляется блокаде?"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Это подтверждено?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Всплеск ударов по танкерам и удержание американского авианосца в море поднимают вопросы о том, как долго США смогут продержаться."
+     "text": "Хуситы заявили об атаках на два саудовских нефтеперерабатывающих завода."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc19QTVRmWGJLYjNKTi1iMDhWUW1YQkRHUklpeW9WM3lKeEg0SmVsOVkybUJRV1I1TnhFcU9qd3hjbmYwVXdmaU5fSXRKUEZmVFFrUUItbjZVOG42RWY5dFd0d0hJbUo3MHAzT0FrRGdibEU1YnZUSjh1VVl5NTRMT2Y3X2RkQWdvQUdYZ0FKdHhheERaOUdEWkFPVzcwTjMxdC1mN040bXHSAa4BQVVfeXFMTnVkQ0c0VUVJVVA1V3g4OFBmNUsxWXJtYVplS1o4OUNaVXpqQWJKOEFIWEJTV3N3d3RQRHBrTjlaUnRxN2o1ZDZKZGNxZE5EUU1KaEdmd2hzZ3FENDBwUFFpWHVwcE1Rd3B1LWxBR2xxVW9WMTRVSmNYR0xpTUN5RVFWLXFvTm1xWHhNUnF2WngxcktRdlBwNjlOOHhVNlB2ZUpibVpoUUwtQVVIX3pB?oc=5",
    "type": null,
-   "time": "2026-12-18T10:35:35Z",
+   "time": "2026-12-18T21:30:00Z",
    "countries": [
-    "Iran",
-    "United States of America"
+    "Yemen",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "india-mine-blast-exposes-safety-lapses-as-death-",
-   "country": "India",
-   "label": "ИНДИЯ",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Взрыв на мине в Индии выявил упущения в безопасности, поскольку число погибших растет",
-   "summary": "Через шесть дней после взрыва угольной шахты на востоке Индии число погибших возросло до 42.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Взрыв на шахте в Индии выявил упущения в безопасности по мере роста числа погибших."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Кто стоит за этим?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Через шесть дней после взрыва угольной шахты на востоке Индии число погибших возросло до 42."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-18T09:45:03Z",
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "houthi-attack-on-saudi-power-plant-disrupts-elec",
-   "country": "Saudi Arabia",
-   "label": "САУДОВСКАЯ АРАВИЯ",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Нападение хуситов на электростанцию в Саудовской Аравии нарушило подачу электроэнергии в Джазане",
-   "summary": "Нападение хуситов на электростанцию в Саудовской Аравии нарушило подачу электроэнергии в Джазане",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Нападение хуситов на электростанцию в Саудовской Аравии нарушает подачу электроэнергии в Джазан."
-    }
-   ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
-   "type": "LIVE",
-   "time": "2026-12-18T08:48:14Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "india-and-pakistan-wage-war-over-soaps-and-water",
+   "id": "petty-behaviour",
    "country": "Pakistan",
    "label": "ПАКИСТАН",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Индия и Пакистан ведут войну из-за мыла и воды",
-   "summary": "Индия и Пакистан ведут войну из-за мыла и воды",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Индия и Пакистан ведут войну из-за мыла и воды."
-    }
-   ],
-   "source": "globalpost.com",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUhRTlpvamdEa092WDc4ZFpYTXg4NEdPanllRlRFdlVCMm9haFdQd3kzRktfc2RuaUFrWUlYVmtRQllkWVpnenhJZ0ZUbDk4cXhWQkpndUhFeUJIcm5Ecm95UXNtTzN4Q0ZmWXcxTHpjWGdvMkFmNmd1X2cwWmtJNWJmcDhCYUtXaHpR?oc=5",
-   "type": null,
-   "time": "2026-12-18T10:03:03Z",
-   "countries": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "goldman-sachs-predicts-oil-shipping-costs-will-r",
-   "country": "Iran",
-   "label": "ИРАН",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Goldman Sachs прогнозирует, что стоимость транспортировки нефти останется высокой на фоне войны между США и Ираном",
-   "summary": "Goldman Sachs прогнозирует, что стоимость транспортировки нефти останется высокой на фоне войны между США и Ираном",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Goldman Sachs прогнозирует, что стоимость транспортировки нефти останется высокой на фоне войны между США и Ираном."
-    }
-   ],
-   "source": "سانا",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZQmhfNXFucEVTb01xN2FRUmE3R0xXeURDTzNWSU1hSnFnTTFRQWJtRW5hR2R4ZVdSXzFERTJVcm92Um9QVXJxem94YV8?oc=5",
-   "type": null,
-   "time": "2026-12-18T09:05:13Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "trump-says-he-has-nothing-to-hide-after-congress",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Трамп говорит, что ему «нечего скрывать» после того, как Конгресс преодолел вето на файлы Эпштейна",
-   "summary": "Редкий упрек в адрес Трампа прозвучал через несколько часов после того, как он наложил вето на законопроект, утверждая, что он ставит под угрозу конфиденциальность жертв и открывает чиновникам возможность юридических «атак».",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Трамп говорит, что ему «нечего скрывать» после того, как Конгресс преодолел вето на файлы Эпштейна."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Есть жертвы?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Редкий упрек в адрес Трампа прозвучал через несколько часов после того, как он наложил вето на законопроект, утверждая, что он ставит под угрозу конфиденциальность жертв и открывает чиновникам возможность юридических «атак»."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-18T10:44:25Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "how-indiana-will-beat-byu-in-the-college-footbal",
-   "country": "India",
-   "label": "ИНДИЯ",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "info",
+   "severity": "high",
    "category": "Sports",
-   "headline": "Как Индиана обыграет BYU в плей-офф студенческого футбола",
-   "summary": "Как Индиана обыграет BYU в плей-офф студенческого футбола",
+   "headline": "Мелкое поведение",
+   "summary": "Индийская Премьер-лига испытывает накал страстей со стороны Пакистанской Суперлиги. И это более очевидно, чем когда-либо, когда Совет по контролю за крикетом в Индии угрожает пожизненной дисквалификацией тем, кто выйдет из IPL в пользу PSL.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Как Индиана победит BYU в плей-офф студенческого футбола."
-    }
-   ],
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYS15c0pCbjJzQlhYSklrU0lJWjlsel9YWDB5X3AtRzBnTl80YmpyUjhJTjZPWjZlU181a2RHU1luSWJnVUsxU2RkSkV3MGJoVVFWTW9LdTJkdG9tYWtuZ1ZkSFBUajRmdEJEZEJKekhwblpuejZyeGI2c2F2aTA5Q01SYWV5QmtCQzJjeHVJM2lzRG5wYjliWHRR?oc=5",
-   "type": null,
-   "time": "2026-12-18T08:26:01Z",
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "us-military-strike-on-boat-in-the-caribbean-kill",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Военный удар США по судну в Карибском море убил трех человек",
-   "summary": "Это четвертый такой удар за три недели: администрация Трампа убила на судах более 250 человек.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Военный удар США по судну в Карибском море убил трех человек."
+     "text": "Мелкое поведение."
     },
     {
      "role": "COMMANDER",
-     "text": "Кто стоит за этим?"
+     "text": "Какова ситуация сейчас?"
     },
     {
      "role": "ANALYST",
-     "text": "Это четвертый такой удар за три недели: администрация Трампа убила на судах более 250 человек."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
-   "type": null,
-   "time": "2026-12-18T07:36:55Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "at-unsc-pakistan-warns-israeli-settlements-in-we",
-   "country": "Palestine",
-   "label": "ПАЛЕСТИНА",
-   "lat": 31.6,
-   "lon": 34.6,
-   "flag": "🇵🇸",
-   "severity": "info",
-   "category": "Business",
-   "headline": "В СБ ООН Пакистан предупреждает, что израильские поселения на Западном Берегу делают решение о создании двух государств «географической невозможностью»",
-   "summary": "ОРГАНИЗАЦИЯ ОБЪЕДИНЕННЫХ НАЦИЙ: Пакистан предупредил, что расширение израильских поселений и перемещение палестинцев на оккупированном Западном Берегу делают решение о создании двух государств «географической невозможностью», и призвал к немедленному прекращению поселенческой деятельности",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "В СБ ООН Пакистан предупреждает, что израильские поселения на Западном берегу делают решение о создании двух государств «географической невозможностью»."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Хорошо, что еще?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ОРГАНИЗАЦИЯ ОБЪЕДИНЕННЫХ НАЦИЙ: Пакистан предупредил, что расширение израильских поселений и перемещение палестинцев на оккупированном Западном Берегу делают решение о создании двух государств «географической невозможностью», и призвал к немедленному прекращению поселенческой деятельности"
+     "text": "Индийская Премьер-лига испытывает накал страстей со стороны Пакистанской Суперлиги. И это более очевидно, чем когда-либо, когда Совет по контролю за крикетом в Индии угрожает пожизненной дисквалификацией тем, кто выйдет из IPL в пользу PSL."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052110/at-unsc-pakistan-warns-israeli-settlements-in-west-bank-are-making-two-state-solution-a-geographical-impossibility",
+   "url": "https://www.dawn.com/news/2052035/petty-behaviour",
    "type": null,
-   "time": "2026-12-18T09:42:25Z",
+   "time": "2026-12-18T13:22:32Z",
    "countries": [
-    "Palestine",
     "Pakistan",
-    "Israel"
+    "India"
    ]
   },
   {
-   "id": "houthi-attacks-raise-new-concerns-over-saudi-ara",
+   "id": "houthis-claim-string-of-strikes-on-saudi-arabia-",
    "country": "Saudi Arabia",
    "label": "САУДОВСКАЯ АРАВИЯ",
    "lat": 24.7,
    "lon": 46.7,
    "flag": "🇸🇦",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Нападения хуситов вызывают новые опасения по поводу экономики и инвестиционного климата Саудовской Аравии",
-   "summary": "Нападения хуситов вызывают новые опасения по поводу экономики и инвестиционного климата Саудовской Аравии",
+   "category": "Middle East",
+   "headline": "Хуситы заявили о серии ударов по Саудовской Аравии и Йемену",
+   "summary": "Хуситы заявили о серии ударов по Саудовской Аравии и Йемену",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Нападения хуситов вызывают новые опасения по поводу экономики и инвестиционного климата Саудовской Аравии."
+     "text": "Хуситы заявили о серии ударов по Саудовской Аравии и Йемену."
     }
    ],
-   "source": "Modern Diplomacy",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1JlMVB6VndPOFJRZEhuMmNDY3BLdVloUDhTaHBYOXluWGRySURES2VFVzd1NVdReFBFOXZDYTA1eXZKMV9aQnF5SEZMaUVYR3ZxZzFGQk1PYjNjXzVCZ05ZTm9xclZvUF9UZlhwVmFqVFp0QVFvUHZldU83RzN3c2xQU1hXc0ZzZXZiamRKMFZ2SFJYcDVnc0k0cFVEb05EUllhSl8wa0RCX2dtYjR1WlRFQWNXamp5TXUzQ090OA?oc=5",
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU3JQclktbGpnNnFrVjREY2piVTN1NGZ6T1NiOGhpRXRzVm04Z2tqUkZPeW45U0RuYnp2RF95MngzTm5ZMlplSmVsNEpmOEFLcHMyS2Rma0VqYjNiNXdEakdaSFVyYVZueUdNUEZIelVzWFliX21mQWJPbEV6QVdMN3hFSG1CNmJmc3AyNjgtbHpJQW9mcFdwejROSVoyMEY0ekRYMEdFQkptWGct?oc=5",
    "type": null,
-   "time": "2026-12-18T11:20:52Z",
+   "time": "2026-12-18T15:14:00Z",
    "countries": [
     "Saudi Arabia",
     "Yemen"
    ]
   },
   {
-   "id": "-i-want-my-brother-back-families-of-missing-indi",
-   "country": "India",
-   "label": "ИНДИЯ",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "World",
-   "headline": "«Я хочу вернуть своего брата»: семьи пропавших без вести индийских угольщиков в отчаянии",
-   "summary": "Семьи продолжают мучительно дежурить за баррикадой безопасности, поскольку число погибших после взрыва возросло до 42.",
+   "id": "del-toro-will-lead-uae-at-the-giro",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Дель Торо возглавит ОАЭ на Джиро",
+   "summary": "Дель Торо возглавит ОАЭ на Джиро",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "«Я хочу вернуть своего брата»: семьи пропавших без вести индийских угольщиков в отчаянии."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Это подтверждено?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Семьи продолжают мучительно дежурить за баррикадой безопасности, поскольку число погибших после взрыва возросло до 42."
+     "text": "Дель Торо возглавит ОАЭ на Джиро."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+   "source": "Escape Collective",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kZTZwbjJqUlZLMS1Cd0VqMmFkUnlvU3JydTBoT0tOVjNycXBscVdFVWxqUzNxRnRZalVQNGI2Q3B2NWdlMkYtUmFTRXNxSC1xRWQ4WnA5dWdObEtuVm51VlltYThvYW45bzNjajJ0cmZxZw?oc=5",
    "type": null,
-   "time": "2026-12-18T10:32:27Z",
+   "time": "2026-12-18T18:58:52Z",
    "countries": [
-    "India"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "what-is-the-eu-civil-protection-mechanism-activa",
-   "country": "Serbia",
-   "label": "СЕРБИЯ",
-   "lat": 44.0,
-   "lon": 20.9,
-   "flag": "🇷🇸",
+   "id": "abu-dhabi-royal-s-firm-eyes-untapped-potential-i",
+   "country": "Venezuela",
+   "label": "ВЕНЕСУЭЛА",
+   "lat": 6.4,
+   "lon": -66.6,
+   "flag": "🇻🇪",
    "severity": "critical",
    "category": "World",
-   "headline": "Какой механизм гражданской защиты ЕС активирован в связи с взрывом в Сербии?",
-   "summary": "Европейские эксперты прибывают в Сербию после смертельных взрывов. Вот как работает механизм ЕС по оказанию помощи при стихийных бедствиях.",
+   "headline": "Фирма Abu Dhabi Royal видит «неиспользованный потенциал» золотых рудников Венесуэлы",
+   "summary": "Фирма Abu Dhabi Royal видит «неиспользованный потенциал» золотых рудников Венесуэлы",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Какой механизм гражданской защиты ЕС активирован в связи с взрывом в Сербии?"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Есть жертвы?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Европейские эксперты прибывают в Сербию после смертельных взрывов. Вот как работает механизм ЕС по оказанию помощи при стихийных бедствиях."
+     "text": "Компания Abu Dhabi Royal видит «неиспользованный потенциал» золотых рудников Венесуэлы."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc25Vc3NxUU5lZkRKYVRkTzdYaVhrRTdORVFCRWp1VWRLS2RtN21EV01qWF9ad2lwS0hMTDl1QlRnUGlCV093R0ZZOFU2UmJLcEdxbHN6b3RuUzlQTWlHcUNCdnFxQzZJRWluTGQyNHVNeG40b1dqZ3JnUHVUcVFvYWFrZE0ycjdza25XbW5HS2ZYUmlvWTBZd1gyVTVWVWkxVHZwSlJYSzZDSjBBN2R2aDQxdGpMYS1WdjMxWW93?oc=5",
    "type": null,
-   "time": "2026-12-18T07:47:21Z",
+   "time": "2026-12-18T18:20:23Z",
    "countries": [
-    "Serbia"
+    "Venezuela",
+    "United Arab Emirates"
    ]
   }
  ]
