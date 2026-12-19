@@ -1,10 +1,153 @@
 {
- "updated": "2026-12-19T19:52:21.430178Z",
+ "updated": "2026-12-19T23:09:17.068677Z",
  "generator": "rss",
  "lang": "ar",
  "stories": [
   {
-   "id": "uae-condemns-houthi-attack-on-power-plant-in-sau",
+   "id": "yemen-s-houthis-say-they-hit-power-stations-in-s",
+   "country": "Saudi Arabia",
+   "label": "المملكة العربية السعودية",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "ويقول الحوثيون في اليمن إنهم ضربوا محطات كهرباء في منطقة جازان بالمملكة العربية السعودية",
+   "summary": "ويقول الحوثيون في اليمن إنهم ضربوا محطات كهرباء في منطقة جازان بالمملكة العربية السعودية",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ويقول الحوثيون في اليمن إنهم ضربوا محطات كهرباء في منطقة جازان بالمملكة العربية السعودية."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+   "type": null,
+   "time": "2026-12-19T14:17:35Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "houthis-claim-strikes-on-saudi-power-stations-ur",
+   "country": "Saudi Arabia",
+   "label": "المملكة العربية السعودية",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "الحوثيون يزعمون أنهم ضربوا محطات كهرباء سعودية ويحثون على إخلاء الموانئ",
+   "summary": "وتلقي وسائل الإعلام التي يديرها الحوثيون باللوم على المملكة العربية السعودية في الهجمات القاتلة على العاصمة اليمنية مع اشتداد القتال.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "الحوثيون يزعمون أنهم ضربوا محطات كهرباء سعودية ويحثون على إخلاء الموانئ."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ماذا نعرف حتى الآن؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "وتلقي وسائل الإعلام التي يديرها الحوثيون باللوم على المملكة العربية السعودية في الهجمات القاتلة على العاصمة اليمنية مع اشتداد القتال."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-19T20:02:06Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "china-scraps-dune-premiere-amid-dalai-lama-inspi",
+   "country": "China",
+   "label": "الصين",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "World",
+   "headline": "الصين تلغي العرض الأول لفيلم \"Dune\" وسط جدل حول الأزياء المستوحاة من الدالاي لاما",
+   "summary": "تظل التذاكر معروضة للبيع لإصدار الفيلم على مستوى البلاد على الرغم من إلغاء العروض المسبقة.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "الصين تلغي العرض الأول لفيلم \"Dune\" وسط جدل حول الأزياء المستوحاة من الدالاي لاما"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "مفهوم. استمر."
+    },
+    {
+     "role": "ANALYST",
+     "text": "تظل التذاكر معروضة للبيع لإصدار الفيلم على مستوى البلاد على الرغم من إلغاء العروض المسبقة."
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTBkRkZtaFBoS2tqRUp3QWZqVDNpemFiblhYcXlNMFdWVXRsMHdXMDdSQUtjemU4SWhtSGFVOU9yRWFjMnVEZzRvMUlZQlNhRzFfZFROQUJ6NldSSmdJeVJvM3pVRVlXMzJjdDVFMUtCc25QaGxuUTFkRnZ4VlJWNFZibl9HejBMUGtBWVd0amFaVjR4M3U3TUVhUUQ5c1ZxTzRHZUMwNzl5QVM3aVZkVFNqSdIBuAFBVV95cUxNa3NJdGl6N0EtZzVKQzhYS19WZ2NuUHVBc1NwdFBpcWVBelFPSVhsRGdRRDF3MVREdWI4Vkw2U3R5UzJ2MDFqcUZpZjRiWjNOOXNFcnRVMlV6YUt5VXRxNC14N0VKcnNoenBwN2xNMENNUmtZR1M1eEJTQUF3MGNKSXlxSkQ0cE93d0prZUtkU1Q2QmltemFOZ0FqN3gxVDZORDhqVWU4M0NGV21iZ3NmWDQxMFhHSXow?oc=5",
+   "type": null,
+   "time": "2026-12-19T19:51:04Z",
+   "countries": [
+    "China"
+   ]
+  },
+  {
+   "id": "2-more-oil-tankers-rocked-by-explosions-in-easte",
+   "country": "Iran",
+   "label": "مضيق هرمز",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "انفجار ناقلتين نفطيتين أخريين في مضيق هرمز الشرقي: إيران",
+   "summary": "انفجار ناقلتين نفطيتين أخريين في مضيق هرمز الشرقي: إيران",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "انفجار ناقلتين نفطيتين أخريين في مضيق هرمز الشرقي: إيران."
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU03aXp1R3dseXUxWDl2QktUdmdPX1dwYmlkX1ZZeUNsSGhUcnpJNkVHcjBtbkZSSU5rbnh1ZTNhd25RMGFDblMwWnZUTTNWM1M1MHEweHpiOEtfMFFfSE90Y1l5ZHRzLW1kaWdtc2J3d0xTQjJ5RTQtMTRndVZNaXFVZ21xUHh2OW5qZkFlUjFoem5BbDVkT2V0Mm9fOEluQnRjS1hsdU1FbEZ0T1pmWkdJbw?oc=5",
+   "type": null,
+   "time": "2026-12-19T17:15:32Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "princess-eugenie-and-her-family-are-leaving-the-",
+   "country": "United Arab Emirates",
+   "label": "الإمارات العربية المتحدة",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "الأميرة يوجيني وعائلتها يغادرون المملكة المتحدة متوجهين إلى دبي وسط فضائح تحيط بالأمير السابق أندرو",
+   "summary": "الأميرة يوجيني وعائلتها يغادرون المملكة المتحدة متوجهين إلى دبي وسط فضائح تحيط بالأمير السابق أندرو",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "تغادر الأميرة يوجيني وعائلتها المملكة المتحدة متوجهين إلى دبي وسط فضائح تحيط بالأمير السابق أندرو."
+    }
+   ],
+   "source": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORzNCS29pblZjV1ZZanc4dWMxNUN6RG53UTZBRjNwdXJDdW15b1djLTRQdDBncFpJLVphUllLQS1vYk9IeWFyM3F6cENpQkE4Z0pMR1RXa3RuT2xLbU0xRGpKZ05ab3pfd2lvaHBhVjFHVGkzR21DdWhpTDFLeEp6emRKV3V0N285MVZmRE5EUjQtVEZCUWpzRTdRajNoZGVCV0tFVl9FZHp4YzlsYW84NmRGZllXZw?oc=5",
+   "type": null,
+   "time": "2026-12-19T15:18:33Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "gcc-condemns-houthi-attack-on-power-distribution",
    "country": "Saudi Arabia",
    "label": "المملكة العربية السعودية",
    "lat": 24.7,
@@ -12,81 +155,19 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "الإمارات تدين الهجوم الحوثي على محطة كهرباء بجازان بالمملكة العربية السعودية",
-   "summary": "الإمارات تدين الهجوم الحوثي على محطة كهرباء بجازان بالمملكة العربية السعودية",
+   "headline": "مجلس التعاون يدين هجوم الحوثيين على محطة توزيع الكهرباء بجازان السعودية - فانا نيوز -",
+   "summary": "مجلس التعاون يدين هجوم الحوثيين على محطة توزيع الكهرباء بجازان السعودية - فانا نيوز -",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "الإمارات تدين الهجوم الحوثي على محطة كهرباء بجازان بالمملكة العربية السعودية."
+     "text": "مجلس التعاون يدين هجوم الحوثيين على محطة توزيع الكهرباء بجازان بالمملكة العربية السعودية - فانا نيوز -."
     }
    ],
-   "source": "Yemen Online",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rcWt5bFN1d0ZxSTFsNjVUS1A2VzZEc3ZPalZtVFI3UjhONWlUYndGTjNrcmdjRkFENWdVbGZpVnVSbENsY3FjaXN5dW9fY2pB?oc=5",
+   "source": "Fana News -",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFBBU0VpV2Z4VVNEVFkyQ3dzaGd3UTRQRFlOX3RCbndORFhTR1RZS3hCUjhBZjE4eGY2SWV5RjA5YkJqTEdhT0dUdktsV0l0V3d6RmlxZnYzTFZHVWl0dklYSE1zeVZTelhMSHJ6ZEhibG1jSmlxMHJLcmd0THVoX25WWUlKSzNWdjZMeDV1UVNUSndlVHBCVnZBc0FuNk9EcGs1b29xTUswSU9DeHJ0MkY3WndRdzVXYjlCRQ?oc=5",
    "type": null,
-   "time": "2026-12-19T15:26:34Z",
+   "time": "2026-12-19T17:22:00Z",
    "countries": [
-    "Saudi Arabia",
-    "United Arab Emirates",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "saudi-led-strikes-hit-sanaa-as-houthis-target-sa",
-   "country": "Yemen",
-   "label": "اليمن",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "ضربت ضربات جوية بقيادة السعودية صنعاء فيما استهدف الحوثيون محطات كهرباء سعودية",
-   "summary": "قصفت الغارات الجوية التي تقودها السعودية مواقع في العاصمة اليمنية صنعاء، بما في ذلك منشآت الغاز، بحسب وسائل إعلام تابعة للحوثيين.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ضربت ضربات جوية بقيادة السعودية صنعاء فيما استهدف الحوثيون محطات كهرباء سعودية."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "هل تم تأكيد ذلك؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "قصفت الغارات الجوية التي تقودها السعودية مواقع في العاصمة اليمنية صنعاء، بما في ذلك منشآت الغاز، بحسب وسائل إعلام تابعة للحوثيين."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-19T17:19:35Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "pakistan-reiterates-support-for-saudi-arabia-s-s",
-   "country": "Pakistan",
-   "label": "باكستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "تكرر باكستان دعمها لسيادة المملكة العربية السعودية وسط تزايد هجمات الحوثيين",
-   "summary": "تكرر باكستان دعمها لسيادة المملكة العربية السعودية وسط تزايد هجمات الحوثيين",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "تكرر باكستان دعمها لسيادة المملكة العربية السعودية وسط تزايد هجمات الحوثيين."
-    }
-   ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZURhQ0lIYVJkZktMMmRuZjhDYVBpVG9ENmdRcjJXcHBXZ3R5RnNZNWZONjk5TkNmdWxjQlVOYmpaY0ZzOS1fSy1uMXpLNEtaUVZoaklqSkNnQUFVSVJLZTUzdWNtQnl1SkltRTVWVmUzelBYdFpCRUI2c2VGWF82Y19wUEhIVkJCTkE5MEhIYmphZGpzUG9DOWp6cV81TkhtTHVTME5ueWpPVmFaWTFhdVpnVjFNQ2dGd3ZubEJTRlB1ZDEzV2NPcQ?oc=5",
-   "type": null,
-   "time": "2026-12-19T04:41:48Z",
-   "countries": [
-    "Pakistan",
     "Saudi Arabia",
     "Yemen"
    ]
@@ -125,99 +206,6 @@
    ]
   },
   {
-   "id": "2-more-oil-tankers-rocked-by-explosions-in-easte",
-   "country": "Iran",
-   "label": "مضيق هرمز",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "انفجار ناقلتين نفطيتين أخريين في مضيق هرمز الشرقي: إيران",
-   "summary": "انفجار ناقلتين نفطيتين أخريين في مضيق هرمز الشرقي: إيران",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "انفجار ناقلتين نفطيتين أخريين في مضيق هرمز الشرقي: إيران."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU03aXp1R3dseXUxWDl2QktUdmdPX1dwYmlkX1ZZeUNsSGhUcnpJNkVHcjBtbkZSSU5rbnh1ZTNhd25RMGFDblMwWnZUTTNWM1M1MHEweHpiOEtfMFFfSE90Y1l5ZHRzLW1kaWdtc2J3d0xTQjJ5RTQtMTRndVZNaXFVZ21xUHh2OW5qZkFlUjFoem5BbDVkT2V0Mm9fOEluQnRjS1hsdU1FbEZ0T1pmWkdJbw?oc=5",
-   "type": null,
-   "time": "2026-12-19T17:15:32Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "ukraine-strikes-russian-bridge-to-crimea-russia-",
-   "country": "Ukraine",
-   "label": "أوكرانيا",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "أوكرانيا تقصف الجسر الروسي المؤدي إلى شبه جزيرة القرم، بحسب روسيا",
-   "summary": "وقالت وزارة النقل الروسية إن خدمات القطارات توقفت مؤقتا، لكن حجم الأضرار غير واضح.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "أوكرانيا تقصف الجسر الروسي المؤدي إلى شبه جزيرة القرم، بحسب روسيا."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "هل تم تأكيد ذلك؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "وقالت وزارة النقل الروسية إن خدمات القطارات توقفت مؤقتا، لكن حجم الأضرار غير واضح."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-19T05:13:33Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "romania-accuses-russia-of-attacking-three-cargo-",
-   "country": "Russia",
-   "label": "روسيا",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "تتهم رومانيا روسيا بمهاجمة ثلاث سفن شحن في مياه دولة الناتو",
-   "summary": "ويتزايد القلق في أنحاء أوروبا بشأن التحركات الروسية ضد الدول التي تدعم أوكرانيا.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "وتتهم رومانيا روسيا بمهاجمة ثلاث سفن شحن في المياه الإقليمية لدول حلف شمال الأطلسي."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "من يقف وراء ذلك؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ويتزايد القلق في أنحاء أوروبا بشأن التحركات الروسية ضد الدول التي تدعم أوكرانيا."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-19T17:22:40Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
    "id": "ukraine-says-it-has-identified-suspect-in-kyiv-c",
    "country": "Ukraine",
    "label": "أوكرانيا",
@@ -235,7 +223,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "ماذا نعرف حتى الآن؟"
+     "text": "هل هناك ضحايا؟"
     },
     {
      "role": "ANALYST",
@@ -248,31 +236,6 @@
    "time": "2026-12-19T15:59:59Z",
    "countries": [
     "Ukraine"
-   ]
-  },
-  {
-   "id": "princess-eugenie-and-jack-brooksbank-very-excite",
-   "country": "United Arab Emirates",
-   "label": "الإمارات العربية المتحدة",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "الأميرة يوجيني وجاك بروكسبانك متحمسان جدًا لتأكيد الانتقال إلى دبي - \"إنه أمر منطقي\"",
-   "summary": "الأميرة يوجيني وجاك بروكسبانك متحمسان جدًا لتأكيد الانتقال إلى دبي - \"إنه أمر منطقي\"",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "الأميرة يوجيني وجاك بروكسبانك متحمسان جدًا لتأكيد الانتقال إلى دبي - \"إنه أمر منطقي\"."
-    }
-   ],
-   "source": "HELLO!",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUzU3QTlnall2UEZ0QXprSEQ1NlVmNDdxTUJqSWtMajEzVmw5Y01fU09XZ01uRmlSc2ZCbmViNFFlcWU1NUw0eFAxYVlvSWlwRVdhb0JWY2N1UWE1bWx0RlJYOTNuWTNnU2dKTWRaWGJNM0RzaERaUWdFb21KQWdQdFF0azhEUHBfY2YyVzBuVWZ5UTJ5UE9xb0RXcw?oc=5",
-   "type": null,
-   "time": "2026-12-19T11:48:58Z",
-   "countries": [
-    "United Arab Emirates"
    ]
   },
   {
@@ -301,6 +264,32 @@
    ]
   },
   {
+   "id": "uae-president-israeli-pm-discuss-bilateral-ties-",
+   "country": "United Arab Emirates",
+   "label": "الإمارات العربية المتحدة",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "رئيس الإمارات ورئيس الوزراء الإسرائيلي يبحثان في اتصال هاتفي العلاقات الثنائية",
+   "summary": "رئيس الإمارات ورئيس الوزراء الإسرائيلي يبحثان في اتصال هاتفي العلاقات الثنائية",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "رئيس الإمارات ورئيس الوزراء الإسرائيلي يبحثان خلال اتصال هاتفي العلاقات الثنائية."
+    }
+   ],
+   "source": "Wichita Eagle",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SemlVQ3JPb1pvb3llektELVRpcEpIT2t5TTM0Vnp6eWpqVExPSFFxSzNfMTRhc1JLa042dXk0OWJlV2hEa1dQMmM0bGV5aWFrb25OaGtyX0c2WEpTLWFReUVWaGNydklmaWxjeC02MVZMbXkyNVJN?oc=5",
+   "type": null,
+   "time": "2026-12-19T21:24:06Z",
+   "countries": [
+    "United Arab Emirates",
+    "Israel"
+   ]
+  },
+  {
    "id": "russian-strike-kills-a-child-in-ukraine-s-zapori",
    "country": "Ukraine",
    "label": "أوكرانيا",
@@ -310,19 +299,11 @@
    "severity": "critical",
    "category": "World",
    "headline": "غارة روسية تقتل طفلاً في زابوريزهيا بأوكرانيا",
-   "summary": "أدت هجمات الطائرات بدون طيار الأوكرانية خلال الليل إلى إصابة عدة أشخاص في منطقة روستوف الروسية وإلحاق أضرار بخطوط الكهرباء.",
+   "summary": "غارة روسية تقتل طفلاً في زابوريزهيا بأوكرانيا",
    "lines": [
     {
      "role": "OPERATOR",
      "text": "غارة روسية تقتل طفلاً في زابوريزهيا بأوكرانيا."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ماذا نعرف حتى الآن؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "أدت هجمات الطائرات بدون طيار الأوكرانية خلال الليل إلى إصابة عدة أشخاص في منطقة روستوف الروسية وإلحاق أضرار بخطوط الكهرباء."
     }
    ],
    "source": "aljazeera.com",
@@ -332,6 +313,117 @@
    "countries": [
     "Ukraine",
     "Russia"
+   ]
+  },
+  {
+   "id": "ukraine-strikes-russian-bridge-to-crimea-russia-",
+   "country": "Ukraine",
+   "label": "أوكرانيا",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "أوكرانيا تقصف الجسر الروسي المؤدي إلى شبه جزيرة القرم، بحسب روسيا",
+   "summary": "وقالت وزارة النقل الروسية إن خدمات القطارات توقفت مؤقتا، لكن حجم الأضرار غير واضح.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "أوكرانيا تقصف الجسر الروسي المؤدي إلى شبه جزيرة القرم، بحسب روسيا."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "هل هناك ضحايا؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "وقالت وزارة النقل الروسية إن خدمات القطارات توقفت مؤقتا، لكن حجم الأضرار غير واضح."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-19T05:13:33Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "pakistan-urged-to-tap-us-market",
+   "country": "Pakistan",
+   "label": "باكستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "حثت باكستان على الاستفادة من السوق الأمريكية",
+   "summary": "حثت باكستان على الاستفادة من السوق الأمريكية",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "حثت باكستان على الاستفادة من السوق الأمريكية."
+    }
+   ],
+   "source": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBybnRqeWpNZThGdzBUMXdOS0hvZHFfYjZmMlhWLXA1X2xCUVlBbmlSVWI3X3hmbjg3Z2hKOVVuRjlkSGpVS1ZKMHI2VG1JRWVmb242b1BzaHFPVmF5ZXBFY2VmZjFfWHZQWEpYcy00aDZNbUNlYW130gF_QVVfeXFMUGF6bHB4OFM2X2ZtUHBWQUl2QUxyOVlNSUZ3cWd1dmpWRS00RTk1bkV0SkxLdVdIVG9lTEpRWFdER0Mwd0ZDSGo5SXNiNXNhNkU3RFFBb2RQUW9ZMUVzaGxGNlJibjJuWUZYblU5X1VVV1VaNXFVb01SajZ4c21Lcw?oc=5",
+   "type": null,
+   "time": "2026-12-19T20:37:21Z",
+   "countries": [
+    "Pakistan",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "jeffries-slams-arms-sales-to-israel-uae",
+   "country": "United Arab Emirates",
+   "label": "الإمارات العربية المتحدة",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "جيفريز ينتقد مبيعات الأسلحة لإسرائيل والإمارات العربية المتحدة",
+   "summary": "جيفريز ينتقد مبيعات الأسلحة لإسرائيل والإمارات العربية المتحدة",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "جيفريز ينتقد مبيعات الأسلحة لإسرائيل والإمارات العربية المتحدة."
+    }
+   ],
+   "source": "Breakingthenews.net",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZWRDcTc2TGFEM2plU3daLWdkSWdsU1RXMGZzZFZKa1V5LTVrdlBiSWpUTzRmRFQtRFlScjNxMWFQeFpDbU5PbEpPdEJmeWVGYnJ2YnJEWmxkWjJCXzRSNUpSMFcta0dlckNSbnFHTlhPWVBsVDhNbW1neTVNMEdFX214cC1fdlJ3WGJOaw?oc=5",
+   "type": null,
+   "time": "2026-12-19T22:27:00Z",
+   "countries": [
+    "United Arab Emirates",
+    "Israel"
+   ]
+  },
+  {
+   "id": "iran-expands-attacks-beyond-the-strait-of-hormuz",
+   "country": "Iran",
+   "label": "إيران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "وتوسع إيران هجماتها إلى ما وراء مضيق هرمز، مما يهدد بخنق إمدادات النفط",
+   "summary": "وتوسع إيران هجماتها إلى ما وراء مضيق هرمز، مما يهدد بخنق إمدادات النفط",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "وتوسع إيران هجماتها إلى ما وراء مضيق هرمز، مما يهدد بخنق إمدادات النفط."
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
+   "type": null,
+   "time": "2026-12-19T05:01:21Z",
+   "countries": [
+    "Iran"
    ]
   },
   {
@@ -361,87 +453,36 @@
    ]
   },
   {
-   "id": "senate-will-probe-how-trump-took-u-s-to-war-in-i",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "cuba-s-leader-warns-of-hell-on-earth-if-attacked",
+   "country": "United States of America",
+   "label": "الولايات المتحدة",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "يقول أحد كبار المشرعين إن مجلس الشيوخ سيحقق في كيفية قيام ترامب بقيادة الولايات المتحدة إلى الحرب في إيران",
-   "summary": "يقول أحد كبار المشرعين إن مجلس الشيوخ سيحقق في كيفية قيام ترامب بقيادة الولايات المتحدة إلى الحرب في إيران",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "يقول أحد كبار المشرعين إن مجلس الشيوخ سيحقق في كيفية قيام ترامب بقيادة الولايات المتحدة إلى الحرب في إيران."
-    }
-   ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mVTNRVTJoYUk0R1dyaDhkazRnOFJIWEtDOGthbm12MEFKZ0dLRmkxUEMwakpteXNveW5xQzkwMlVDNTRNVVU1YUMxYmlRZ1JOOGxBYTVsX1gxMEkwOGE5MGNab2NGaWg3QmFqX0V5X0pJUzloN3FzMnBGdW7SAYIBQVVfeXFMTW5zZW5pSGs1bzJ6Qmw3TnNVOVh6eW96ZTl2c051SnQxN09QYU9ybHdBTlV1MzlIWUg0VkprSlZkWURRZFZOUmdXVW5mX3lTcjZCaUJxajFaam1uQ3dsbTFCY0hSbHhmNVAyNnlTSXdRX2tKLUdUd3Q1RlFwUHNKQ0RLQQ?oc=5",
-   "type": null,
-   "time": "2026-12-19T12:20:21Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "sheikh-hamdan-wins-world-endurance-title-for-sec",
-   "country": "United Arab Emirates",
-   "label": "الإمارات العربية المتحدة",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "الشيخ حمدان يفوز بلقب بطولة العالم للتحمل للمرة الثانية ويقود الإمارات إلى الميدالية الذهبية للفرق",
-   "summary": "الشيخ حمدان يفوز بلقب بطولة العالم للتحمل للمرة الثانية ويقود الإمارات إلى الميدالية الذهبية للفرق",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "الشيخ حمدان يفوز بلقب بطولة العالم للتحمل للمرة الثانية ويقود الإمارات إلى الميدالية الذهبية للفرق."
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0I1U3hMY2RIOExfQ29NdXN0am9GOV9aVmJDdExVeHp1OWVKUFREb0V0cElGY082azB6SXEtNDdRVmJFOWEtbHY5V2FqOGJsVzBKZExkY1hfc1lfSzJUOFhaaklTa3hqQmtteDVYeFJYUjZKamg3Zkh6QkNuRVh4cXQyQktsUWdmcEZfN3RaLUozS2g4cXJlUXBhS3dwanJSYkVYQ0w3S0g0aVJWS2pfMnVrSDFMaWRrR2g5eG9aVlc1d9IB0gFBVV95cUxQV3ZXZnZfbXB5a0NqaDlsQmZ0T25xSGpHY1NCeW5aQUpSOFdnQmtrWGhvVVpiY3dQaDNIZThWTFJkUGoydEg5Q0NOUlIwMmc4SUxQOWdpOGxqSlMtNXFBdm4xMFUtTmxrSjhjeFR0ZVBiRUs2R0d6SmV6c1RydldZcU1aT2ttbWZsbXRNNGtDd1FBQVhpTHhFN1dkYlVqWXhZdTFNVVFKVHYtckxCVXVveWE2WU4tWDctQzE0Q2Q5Tzl0WW9tMHlBNExhRmx4MHZxanc?oc=5",
-   "type": null,
-   "time": "2026-12-19T14:35:13Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "china-scraps-dune-premiere-amid-dalai-lama-inspi",
-   "country": "China",
-   "label": "الصين",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "info",
    "category": "World",
-   "headline": "الصين تلغي العرض الأول لفيلم \"Dune\" وسط جدل حول الأزياء المستوحاة من الدالاي لاما",
-   "summary": "تظل التذاكر معروضة للبيع لإصدار الفيلم على مستوى البلاد على الرغم من إلغاء العروض المسبقة.",
+   "headline": "الزعيم الكوبي يحذر من \"الجحيم على الأرض\" إذا تعرض لهجوم مع تصاعد التوترات مع الولايات المتحدة",
+   "summary": "وقال ميغيل دياز كانيل إن هافانا لا تسعى إلى الحرب مع الولايات المتحدة لكنها ستدافع عن نفسها.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "الصين تلغي العرض الأول لفيلم \"Dune\" وسط جدل حول الأزياء المستوحاة من الدالاي لاما"
+     "text": "الزعيم الكوبي يحذر من \"الجحيم على الأرض\" إذا تعرض لهجوم مع تصاعد التوترات مع الولايات المتحدة."
     },
     {
      "role": "COMMANDER",
-     "text": "مفهوم. استمر."
+     "text": "ماذا نعرف حتى الآن؟"
     },
     {
      "role": "ANALYST",
-     "text": "تظل التذاكر معروضة للبيع لإصدار الفيلم على مستوى البلاد على الرغم من إلغاء العروض المسبقة."
+     "text": "وقال ميغيل دياز كانيل إن هافانا لا تسعى إلى الحرب مع الولايات المتحدة لكنها ستدافع عن نفسها."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5",
    "type": null,
-   "time": "2026-12-19T18:04:30Z",
+   "time": "2026-12-19T20:59:12Z",
    "countries": [
-    "China"
+    "United States of America"
    ]
   },
   {
@@ -453,83 +494,20 @@
    "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "الرئيس الروماني يلوم روسيا على هجمات الطائرات بدون طيار ضد 3 سفن في البحر الأسود – ABC News",
-   "summary": "الرئيس الروماني يلوم روسيا على هجمات الطائرات بدون طيار ضد 3 سفن في البحر الأسود – ABC News",
+   "headline": "الرئيس الروماني يلوم روسيا على هجمات الطائرات بدون طيار على 3 سفن في البحر الأسود – ABC News",
+   "summary": "الرئيس الروماني يلوم روسيا على هجمات الطائرات بدون طيار على 3 سفن في البحر الأسود – ABC News",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "الرئيس الروماني يلوم روسيا على هجمات الطائرات بدون طيار ضد 3 سفن في البحر الأسود – ABC News."
+     "text": "الرئيس الروماني يلوم روسيا على هجمات الطائرات بدون طيار على 3 سفن في البحر الأسود – ABC News."
     }
    ],
    "source": "ABC News - Breaking News, Latest News and Videos",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQanFaWUMzR0lJd1ZRVEZnMVlTZWMzajNtSnBWT3Z5NWo2YURzTHU5c1hvMzVwNFpEMVljZmNwOXN1WHU2TjljY19EYm50UmFXZHlXbU12b2RsMk1aNW9XN2xpWTcwdElJUW1mUEJUeVBIalJ2VUVnQWlKLTFJVnNycUFseFBBZV9xbWZIaDBvWDZRSFR0Nk9TSjNxSUNSOF9hMXJwczRSVzY1OXpj0gGyAUFVX3lxTFBKNDZvS1dHOHJwWDAta1lyNkdlOXpDZzlueDZyMmhKNXFGWU51OWhYZ1dtM1VDdWJoMnFlcFQwUDFBdjN5MGpRa3A0anc4QVd2NlJaNVM2ZkNId0RDRHBoNEZnVmhVdEw3WGF0UG5ONEJ2QWhlNm5OQmphTFptbG5iRUl3Si15Tmtld0VHanhxcy1UYlVHelp3eEdTUC1lZmdXOFNWR1JzbjA0Z0hMR3FpV2c?oc=5",
    "type": null,
-   "time": "2026-12-19T17:52:24Z",
+   "time": "2026-12-19T20:07:30Z",
    "countries": [
     "Russia"
-   ]
-  },
-  {
-   "id": "dune-distributor-apologises-for-costume-designer",
-   "country": "China",
-   "label": "الصين",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "info",
-   "category": "World",
-   "headline": "يعتذر موزع Dune عن تعليقات مصمم الأزياء بعد إلغاء العرض الأول في الصين",
-   "summary": "كما قامت دور السينما في العديد من المدن الصينية بسحب العروض المسبقة.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "يعتذر موزع Dune عن تعليقات مصمم الأزياء بعد إلغاء العرض الأول في الصين."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "حسنًا، ماذا أيضًا؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "كما قامت دور السينما في العديد من المدن الصينية بسحب العروض المسبقة."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-19T12:37:58Z",
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "id": "us-sanctions-firms-in-china-india-uae-pakistan-o",
-   "country": "China",
-   "label": "الصين",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "تفرض الولايات المتحدة عقوبات على شركات في الصين والهند والإمارات العربية المتحدة وباكستان بسبب تجارة النفط الإيرانية",
-   "summary": "تفرض الولايات المتحدة عقوبات على شركات في الصين والهند والإمارات العربية المتحدة وباكستان بسبب تجارة النفط الإيرانية",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "تفرض الولايات المتحدة عقوبات على شركات في الصين والهند والإمارات العربية المتحدة وباكستان بسبب تجارة النفط الإيرانية."
-    }
-   ],
-   "source": "Daily Finland",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTMzWnBaY2x4SGJ2YUJiSUVOVUFhZXhNUF9GbmNoOHFUUi10SmhZMzFuc2hzSkNlU24wMTVOdGtkckVQYmt5dndsbDM4RFVDbi1Vdml4R1g2dFZqdklkTzRTMXpwRnA1UmlaVk00TVVjMVlCSzVxd29HUHA0Qlp3TklPb0VMZmh6UkZCZWl3amtkenBzRkxTY3dxUjZOTF9SeXctV2hkV2sxcDhGYzdXcUZmWQ?oc=5",
-   "type": null,
-   "time": "2026-12-19T02:14:44Z",
-   "countries": [
-    "China",
-    "United States of America",
-    "India",
-    "United Arab Emirates",
-    "Pakistan",
-    "Iran"
    ]
   }
  ]

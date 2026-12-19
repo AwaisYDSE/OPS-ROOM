@@ -1,10 +1,153 @@
 {
- "updated": "2026-12-19T19:52:21.430178Z",
+ "updated": "2026-12-19T23:09:17.068677Z",
  "generator": "rss",
  "lang": "hi",
  "stories": [
   {
-   "id": "uae-condemns-houthi-attack-on-power-plant-in-sau",
+   "id": "yemen-s-houthis-say-they-hit-power-stations-in-s",
+   "country": "Saudi Arabia",
+   "label": "सऊदी अरब",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "यमन के हौथियों का कहना है कि उन्होंने सऊदी अरब के जाज़ान क्षेत्र में बिजली स्टेशनों पर हमला किया",
+   "summary": "यमन के हौथियों का कहना है कि उन्होंने सऊदी अरब के जाज़ान क्षेत्र में बिजली स्टेशनों पर हमला किया",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "यमन के हौथियों का कहना है कि उन्होंने सऊदी अरब के जाज़ान क्षेत्र में बिजली स्टेशनों पर हमला किया।"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+   "type": null,
+   "time": "2026-12-19T14:17:35Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "houthis-claim-strikes-on-saudi-power-stations-ur",
+   "country": "Saudi Arabia",
+   "label": "सऊदी अरब",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "हौथिस ने सऊदी बिजली स्टेशनों पर हमले का दावा किया, बंदरगाह खाली करने का आग्रह किया",
+   "summary": "लड़ाई तेज होने के कारण हौथी संचालित मीडिया यमन की राजधानी पर घातक हमलों के लिए सऊदी अरब को दोषी ठहराता है।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "हौथिस ने सऊदी बिजली स्टेशनों पर हमले का दावा किया, बंदरगाह खाली करने का आग्रह किया।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "हम अब तक क्या जानते हैं?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "लड़ाई तेज होने के कारण हौथी संचालित मीडिया यमन की राजधानी पर घातक हमलों के लिए सऊदी अरब को दोषी ठहराता है।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-19T20:02:06Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "china-scraps-dune-premiere-amid-dalai-lama-inspi",
+   "country": "China",
+   "label": "चीन",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "World",
+   "headline": "दलाई लामा से प्रेरित पोशाक विवाद के बीच चीन ने 'ड्यून' का प्रीमियर रद्द कर दिया",
+   "summary": "अग्रिम स्क्रीनिंग रद्द होने के बावजूद फिल्म की राष्ट्रव्यापी रिलीज के लिए टिकटों की बिक्री जारी है।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "दलाई लामा से प्रेरित पोशाक विवाद के बीच चीन ने 'ड्यून' का प्रीमियर रद्द कर दिया।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "समझा। जारी रखें।"
+    },
+    {
+     "role": "ANALYST",
+     "text": "अग्रिम स्क्रीनिंग रद्द होने के बावजूद फिल्म की राष्ट्रव्यापी रिलीज के लिए टिकटों की बिक्री जारी है।"
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTBkRkZtaFBoS2tqRUp3QWZqVDNpemFiblhYcXlNMFdWVXRsMHdXMDdSQUtjemU4SWhtSGFVOU9yRWFjMnVEZzRvMUlZQlNhRzFfZFROQUJ6NldSSmdJeVJvM3pVRVlXMzJjdDVFMUtCc25QaGxuUTFkRnZ4VlJWNFZibl9HejBMUGtBWVd0amFaVjR4M3U3TUVhUUQ5c1ZxTzRHZUMwNzl5QVM3aVZkVFNqSdIBuAFBVV95cUxNa3NJdGl6N0EtZzVKQzhYS19WZ2NuUHVBc1NwdFBpcWVBelFPSVhsRGdRRDF3MVREdWI4Vkw2U3R5UzJ2MDFqcUZpZjRiWjNOOXNFcnRVMlV6YUt5VXRxNC14N0VKcnNoenBwN2xNMENNUmtZR1M1eEJTQUF3MGNKSXlxSkQ0cE93d0prZUtkU1Q2QmltemFOZ0FqN3gxVDZORDhqVWU4M0NGV21iZ3NmWDQxMFhHSXow?oc=5",
+   "type": null,
+   "time": "2026-12-19T19:51:04Z",
+   "countries": [
+    "China"
+   ]
+  },
+  {
+   "id": "2-more-oil-tankers-rocked-by-explosions-in-easte",
+   "country": "Iran",
+   "label": "होर्मुज़ जलडमरूमध्य",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए: ईरान",
+   "summary": "पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए: ईरान",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए: ईरान।"
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU03aXp1R3dseXUxWDl2QktUdmdPX1dwYmlkX1ZZeUNsSGhUcnpJNkVHcjBtbkZSSU5rbnh1ZTNhd25RMGFDblMwWnZUTTNWM1M1MHEweHpiOEtfMFFfSE90Y1l5ZHRzLW1kaWdtc2J3d0xTQjJ5RTQtMTRndVZNaXFVZ21xUHh2OW5qZkFlUjFoem5BbDVkT2V0Mm9fOEluQnRjS1hsdU1FbEZ0T1pmWkdJbw?oc=5",
+   "type": null,
+   "time": "2026-12-19T17:15:32Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "princess-eugenie-and-her-family-are-leaving-the-",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "पूर्व प्रिंस एंड्रयू से जुड़े घोटालों के बीच राजकुमारी यूजिनी और उनका परिवार ब्रिटेन छोड़कर दुबई जा रहे हैं",
+   "summary": "पूर्व प्रिंस एंड्रयू से जुड़े घोटालों के बीच राजकुमारी यूजिनी और उनका परिवार ब्रिटेन छोड़कर दुबई जा रहे हैं",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पूर्व प्रिंस एंड्रयू से जुड़े घोटालों के बीच राजकुमारी यूजिनी और उनका परिवार ब्रिटेन छोड़कर दुबई जा रहे हैं।"
+    }
+   ],
+   "source": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORzNCS29pblZjV1ZZanc4dWMxNUN6RG53UTZBRjNwdXJDdW15b1djLTRQdDBncFpJLVphUllLQS1vYk9IeWFyM3F6cENpQkE4Z0pMR1RXa3RuT2xLbU0xRGpKZ05ab3pfd2lvaHBhVjFHVGkzR21DdWhpTDFLeEp6emRKV3V0N285MVZmRE5EUjQtVEZCUWpzRTdRajNoZGVCV0tFVl9FZHp4YzlsYW84NmRGZllXZw?oc=5",
+   "type": null,
+   "time": "2026-12-19T15:18:33Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "gcc-condemns-houthi-attack-on-power-distribution",
    "country": "Saudi Arabia",
    "label": "सऊदी अरब",
    "lat": 24.7,
@@ -12,81 +155,19 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "यूएई ने सऊदी अरब के जाज़ान में बिजली संयंत्र पर हौथी हमले की निंदा की",
-   "summary": "यूएई ने सऊदी अरब के जाज़ान में बिजली संयंत्र पर हौथी हमले की निंदा की",
+   "headline": "जीसीसी ने सऊदी अरब के जाज़ान में बिजली वितरण सबस्टेशन पर हौथी हमले की निंदा की - फ़ना न्यूज़ -",
+   "summary": "जीसीसी ने सऊदी अरब के जाज़ान में बिजली वितरण सबस्टेशन पर हौथी हमले की निंदा की - फ़ना न्यूज़ -",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "यूएई ने सऊदी अरब के जाज़ान में बिजली संयंत्र पर हौथी हमले की निंदा की।"
+     "text": "जीसीसी ने सऊदी अरब के जाज़ान में बिजली वितरण सबस्टेशन पर हौथी हमले की निंदा की - फ़ना न्यूज़ -।"
     }
    ],
-   "source": "Yemen Online",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rcWt5bFN1d0ZxSTFsNjVUS1A2VzZEc3ZPalZtVFI3UjhONWlUYndGTjNrcmdjRkFENWdVbGZpVnVSbENsY3FjaXN5dW9fY2pB?oc=5",
+   "source": "Fana News -",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFBBU0VpV2Z4VVNEVFkyQ3dzaGd3UTRQRFlOX3RCbndORFhTR1RZS3hCUjhBZjE4eGY2SWV5RjA5YkJqTEdhT0dUdktsV0l0V3d6RmlxZnYzTFZHVWl0dklYSE1zeVZTelhMSHJ6ZEhibG1jSmlxMHJLcmd0THVoX25WWUlKSzNWdjZMeDV1UVNUSndlVHBCVnZBc0FuNk9EcGs1b29xTUswSU9DeHJ0MkY3WndRdzVXYjlCRQ?oc=5",
    "type": null,
-   "time": "2026-12-19T15:26:34Z",
+   "time": "2026-12-19T17:22:00Z",
    "countries": [
-    "Saudi Arabia",
-    "United Arab Emirates",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "saudi-led-strikes-hit-sanaa-as-houthis-target-sa",
-   "country": "Yemen",
-   "label": "यमन",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "सऊदी के नेतृत्व वाले हमलों ने सना को प्रभावित किया क्योंकि हौथियों ने सऊदी बिजली स्टेशनों को निशाना बनाया",
-   "summary": "हौथी मीडिया के अनुसार, सऊदी के नेतृत्व वाले हवाई हमलों ने यमन की राजधानी सना में गैस सुविधाओं सहित साइटों को निशाना बनाया।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "सऊदी के नेतृत्व वाले हमलों ने सना को प्रभावित किया क्योंकि हौथियों ने सऊदी बिजली स्टेशनों को निशाना बनाया।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "क्या इसकी पुष्टि हो गई है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "हौथी मीडिया के अनुसार, सऊदी के नेतृत्व वाले हवाई हमलों ने यमन की राजधानी सना में गैस सुविधाओं सहित साइटों को निशाना बनाया।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-19T17:19:35Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "pakistan-reiterates-support-for-saudi-arabia-s-s",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "बढ़ते हौथी हमलों के बीच पाकिस्तान ने सऊदी अरब की संप्रभुता के लिए समर्थन दोहराया",
-   "summary": "बढ़ते हौथी हमलों के बीच पाकिस्तान ने सऊदी अरब की संप्रभुता के लिए समर्थन दोहराया",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "बढ़ते हौथी हमलों के बीच पाकिस्तान ने सऊदी अरब की संप्रभुता के लिए समर्थन दोहराया।"
-    }
-   ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZURhQ0lIYVJkZktMMmRuZjhDYVBpVG9ENmdRcjJXcHBXZ3R5RnNZNWZONjk5TkNmdWxjQlVOYmpaY0ZzOS1fSy1uMXpLNEtaUVZoaklqSkNnQUFVSVJLZTUzdWNtQnl1SkltRTVWVmUzelBYdFpCRUI2c2VGWF82Y19wUEhIVkJCTkE5MEhIYmphZGpzUG9DOWp6cV81TkhtTHVTME5ueWpPVmFaWTFhdVpnVjFNQ2dGd3ZubEJTRlB1ZDEzV2NPcQ?oc=5",
-   "type": null,
-   "time": "2026-12-19T04:41:48Z",
-   "countries": [
-    "Pakistan",
     "Saudi Arabia",
     "Yemen"
    ]
@@ -125,99 +206,6 @@
    ]
   },
   {
-   "id": "2-more-oil-tankers-rocked-by-explosions-in-easte",
-   "country": "Iran",
-   "label": "होर्मुज़ जलडमरूमध्य",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए: ईरान",
-   "summary": "पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए: ईरान",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए: ईरान।"
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU03aXp1R3dseXUxWDl2QktUdmdPX1dwYmlkX1ZZeUNsSGhUcnpJNkVHcjBtbkZSSU5rbnh1ZTNhd25RMGFDblMwWnZUTTNWM1M1MHEweHpiOEtfMFFfSE90Y1l5ZHRzLW1kaWdtc2J3d0xTQjJ5RTQtMTRndVZNaXFVZ21xUHh2OW5qZkFlUjFoem5BbDVkT2V0Mm9fOEluQnRjS1hsdU1FbEZ0T1pmWkdJbw?oc=5",
-   "type": null,
-   "time": "2026-12-19T17:15:32Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "ukraine-strikes-russian-bridge-to-crimea-russia-",
-   "country": "Ukraine",
-   "label": "यूक्रेन",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "रूस ने कहा, यूक्रेन ने क्रीमिया पर रूसी पुल पर हमला किया",
-   "summary": "रूस के परिवहन मंत्रालय ने कहा, ट्रेन सेवाएं अस्थायी रूप से निलंबित कर दी गईं, लेकिन नुकसान की सीमा स्पष्ट नहीं है।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "रूस ने कहा, यूक्रेन ने क्रीमिया पर रूसी पुल पर हमला किया।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "क्या इसकी पुष्टि हो गई है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "रूस के परिवहन मंत्रालय ने कहा, ट्रेन सेवाएं अस्थायी रूप से निलंबित कर दी गईं, लेकिन नुकसान की सीमा स्पष्ट नहीं है।"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-19T05:13:33Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "romania-accuses-russia-of-attacking-three-cargo-",
-   "country": "Russia",
-   "label": "रूस",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "रोमानिया ने रूस पर नाटो देश के जलक्षेत्र में तीन मालवाहक जहाजों पर हमला करने का आरोप लगाया है",
-   "summary": "यूक्रेन का समर्थन करने वाले देशों के खिलाफ रूस के कदमों को लेकर पूरे यूरोप में चिंता बढ़ रही है।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "रोमानिया ने रूस पर नाटो देश के जलक्षेत्र में तीन मालवाहक जहाजों पर हमला करने का आरोप लगाया है."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "इसके पीछे कौन है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "यूक्रेन का समर्थन करने वाले देशों के खिलाफ रूस के कदमों को लेकर पूरे यूरोप में चिंता बढ़ रही है।"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-19T17:22:40Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
    "id": "ukraine-says-it-has-identified-suspect-in-kyiv-c",
    "country": "Ukraine",
    "label": "यूक्रेन",
@@ -235,7 +223,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "हम अब तक क्या जानते हैं?"
+     "text": "कोई हताहत?"
     },
     {
      "role": "ANALYST",
@@ -248,31 +236,6 @@
    "time": "2026-12-19T15:59:59Z",
    "countries": [
     "Ukraine"
-   ]
-  },
-  {
-   "id": "princess-eugenie-and-jack-brooksbank-very-excite",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "दुबई जाने की पुष्टि होने पर प्रिंसेस यूजिनी और जैक ब्रूक्सबैंक बहुत उत्साहित हैं - 'यह समझ में आता है'",
-   "summary": "दुबई जाने की पुष्टि होने पर प्रिंसेस यूजिनी और जैक ब्रूक्सबैंक बहुत उत्साहित हैं - 'यह समझ में आता है'",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "दुबई जाने की पुष्टि होने पर प्रिंसेस यूजिनी और जैक ब्रूक्सबैंक बहुत उत्साहित हैं - 'यह समझ में आता है।'"
-    }
-   ],
-   "source": "HELLO!",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUzU3QTlnall2UEZ0QXprSEQ1NlVmNDdxTUJqSWtMajEzVmw5Y01fU09XZ01uRmlSc2ZCbmViNFFlcWU1NUw0eFAxYVlvSWlwRVdhb0JWY2N1UWE1bWx0RlJYOTNuWTNnU2dKTWRaWGJNM0RzaERaUWdFb21KQWdQdFF0azhEUHBfY2YyVzBuVWZ5UTJ5UE9xb0RXcw?oc=5",
-   "type": null,
-   "time": "2026-12-19T11:48:58Z",
-   "countries": [
-    "United Arab Emirates"
    ]
   },
   {
@@ -301,6 +264,32 @@
    ]
   },
   {
+   "id": "uae-president-israeli-pm-discuss-bilateral-ties-",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "यूएई के राष्ट्रपति, इजरायली पीएम ने फोन पर द्विपक्षीय संबंधों पर चर्चा की",
+   "summary": "यूएई के राष्ट्रपति, इजरायली पीएम ने फोन पर द्विपक्षीय संबंधों पर चर्चा की",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "यूएई के राष्ट्रपति, इजरायली पीएम ने फोन पर द्विपक्षीय संबंधों पर चर्चा की।"
+    }
+   ],
+   "source": "Wichita Eagle",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SemlVQ3JPb1pvb3llektELVRpcEpIT2t5TTM0Vnp6eWpqVExPSFFxSzNfMTRhc1JLa042dXk0OWJlV2hEa1dQMmM0bGV5aWFrb25OaGtyX0c2WEpTLWFReUVWaGNydklmaWxjeC02MVZMbXkyNVJN?oc=5",
+   "type": null,
+   "time": "2026-12-19T21:24:06Z",
+   "countries": [
+    "United Arab Emirates",
+    "Israel"
+   ]
+  },
+  {
    "id": "russian-strike-kills-a-child-in-ukraine-s-zapori",
    "country": "Ukraine",
    "label": "यूक्रेन",
@@ -310,19 +299,11 @@
    "severity": "critical",
    "category": "World",
    "headline": "यूक्रेन के ज़ापोरिज्जिया में रूसी हमले में एक बच्चे की मौत",
-   "summary": "रात भर यूक्रेनी ड्रोन हमलों ने रूस के रोस्तोव क्षेत्र में कई लोगों को घायल कर दिया और बिजली लाइनों को क्षतिग्रस्त कर दिया।",
+   "summary": "यूक्रेन के ज़ापोरिज्जिया में रूसी हमले में एक बच्चे की मौत",
    "lines": [
     {
      "role": "OPERATOR",
      "text": "यूक्रेन के ज़ापोरीज़िया में रूसी हमले में एक बच्चे की मौत।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "हम अब तक क्या जानते हैं?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "रात भर यूक्रेनी ड्रोन हमलों ने रूस के रोस्तोव क्षेत्र में कई लोगों को घायल कर दिया और बिजली लाइनों को क्षतिग्रस्त कर दिया।"
     }
    ],
    "source": "aljazeera.com",
@@ -332,6 +313,117 @@
    "countries": [
     "Ukraine",
     "Russia"
+   ]
+  },
+  {
+   "id": "ukraine-strikes-russian-bridge-to-crimea-russia-",
+   "country": "Ukraine",
+   "label": "यूक्रेन",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "रूस ने कहा, यूक्रेन ने क्रीमिया पर रूसी पुल पर हमला किया",
+   "summary": "रूस के परिवहन मंत्रालय ने कहा, ट्रेन सेवाएं अस्थायी रूप से निलंबित कर दी गईं, लेकिन नुकसान की सीमा स्पष्ट नहीं है।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "रूस ने कहा, यूक्रेन ने क्रीमिया पर रूसी पुल पर हमला किया।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "कोई हताहत?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "रूस के परिवहन मंत्रालय ने कहा, ट्रेन सेवाएं अस्थायी रूप से निलंबित कर दी गईं, लेकिन नुकसान की सीमा स्पष्ट नहीं है।"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-19T05:13:33Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "pakistan-urged-to-tap-us-market",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "पाकिस्तान ने अमेरिकी बाजार का दोहन करने का आग्रह किया",
+   "summary": "पाकिस्तान ने अमेरिकी बाजार का दोहन करने का आग्रह किया",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पाकिस्तान ने अमेरिकी बाजार का दोहन करने का आग्रह किया।"
+    }
+   ],
+   "source": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBybnRqeWpNZThGdzBUMXdOS0hvZHFfYjZmMlhWLXA1X2xCUVlBbmlSVWI3X3hmbjg3Z2hKOVVuRjlkSGpVS1ZKMHI2VG1JRWVmb242b1BzaHFPVmF5ZXBFY2VmZjFfWHZQWEpYcy00aDZNbUNlYW130gF_QVVfeXFMUGF6bHB4OFM2X2ZtUHBWQUl2QUxyOVlNSUZ3cWd1dmpWRS00RTk1bkV0SkxLdVdIVG9lTEpRWFdER0Mwd0ZDSGo5SXNiNXNhNkU3RFFBb2RQUW9ZMUVzaGxGNlJibjJuWUZYblU5X1VVV1VaNXFVb01SajZ4c21Lcw?oc=5",
+   "type": null,
+   "time": "2026-12-19T20:37:21Z",
+   "countries": [
+    "Pakistan",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "jeffries-slams-arms-sales-to-israel-uae",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "जेफ़्रीज़ ने इज़राइल, यूएई को हथियार बेचने की आलोचना की",
+   "summary": "जेफ़्रीज़ ने इज़राइल, यूएई को हथियार बेचने की आलोचना की",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "जेफ़्रीज़ ने इज़राइल, यूएई को हथियार बेचने की आलोचना की।"
+    }
+   ],
+   "source": "Breakingthenews.net",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZWRDcTc2TGFEM2plU3daLWdkSWdsU1RXMGZzZFZKa1V5LTVrdlBiSWpUTzRmRFQtRFlScjNxMWFQeFpDbU5PbEpPdEJmeWVGYnJ2YnJEWmxkWjJCXzRSNUpSMFcta0dlckNSbnFHTlhPWVBsVDhNbW1neTVNMEdFX214cC1fdlJ3WGJOaw?oc=5",
+   "type": null,
+   "time": "2026-12-19T22:27:00Z",
+   "countries": [
+    "United Arab Emirates",
+    "Israel"
+   ]
+  },
+  {
+   "id": "iran-expands-attacks-beyond-the-strait-of-hormuz",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "ईरान ने होर्मुज जलडमरूमध्य से परे हमले बढ़ाए हैं, जिससे तेल आपूर्ति बाधित होने का खतरा है",
+   "summary": "ईरान ने होर्मुज जलडमरूमध्य से परे हमले बढ़ाए हैं, जिससे तेल आपूर्ति बाधित होने का खतरा है",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ईरान ने होर्मुज जलडमरूमध्य से परे हमले बढ़ाए हैं, जिससे तेल आपूर्ति बाधित होने का खतरा है।"
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
+   "type": null,
+   "time": "2026-12-19T05:01:21Z",
+   "countries": [
+    "Iran"
    ]
   },
   {
@@ -361,87 +453,36 @@
    ]
   },
   {
-   "id": "senate-will-probe-how-trump-took-u-s-to-war-in-i",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "cuba-s-leader-warns-of-hell-on-earth-if-attacked",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "वरिष्ठ सांसद का कहना है कि सीनेट इस बात की जांच करेगी कि ट्रम्प ने अमेरिका को ईरान में युद्ध के लिए कैसे उकसाया",
-   "summary": "वरिष्ठ सांसद का कहना है कि सीनेट इस बात की जांच करेगी कि ट्रम्प ने अमेरिका को ईरान में युद्ध के लिए कैसे उकसाया",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "वरिष्ठ सांसद का कहना है कि सीनेट इस बात की जांच करेगी कि ट्रम्प ने अमेरिका को ईरान में युद्ध के लिए कैसे उकसाया।"
-    }
-   ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mVTNRVTJoYUk0R1dyaDhkazRnOFJIWEtDOGthbm12MEFKZ0dLRmkxUEMwakpteXNveW5xQzkwMlVDNTRNVVU1YUMxYmlRZ1JOOGxBYTVsX1gxMEkwOGE5MGNab2NGaWg3QmFqX0V5X0pJUzloN3FzMnBGdW7SAYIBQVVfeXFMTW5zZW5pSGs1bzJ6Qmw3TnNVOVh6eW96ZTl2c051SnQxN09QYU9ybHdBTlV1MzlIWUg0VkprSlZkWURRZFZOUmdXVW5mX3lTcjZCaUJxajFaam1uQ3dsbTFCY0hSbHhmNVAyNnlTSXdRX2tKLUdUd3Q1RlFwUHNKQ0RLQQ?oc=5",
-   "type": null,
-   "time": "2026-12-19T12:20:21Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "sheikh-hamdan-wins-world-endurance-title-for-sec",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "शेख हमदान ने दूसरी बार विश्व धीरज खिताब जीता, यूएई को टीम स्वर्ण दिलाया",
-   "summary": "शेख हमदान ने दूसरी बार विश्व धीरज खिताब जीता, यूएई को टीम स्वर्ण दिलाया",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "शेख हमदान ने दूसरी बार विश्व धीरज खिताब जीता, यूएई को टीम स्वर्ण दिलाया।"
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0I1U3hMY2RIOExfQ29NdXN0am9GOV9aVmJDdExVeHp1OWVKUFREb0V0cElGY082azB6SXEtNDdRVmJFOWEtbHY5V2FqOGJsVzBKZExkY1hfc1lfSzJUOFhaaklTa3hqQmtteDVYeFJYUjZKamg3Zkh6QkNuRVh4cXQyQktsUWdmcEZfN3RaLUozS2g4cXJlUXBhS3dwanJSYkVYQ0w3S0g0aVJWS2pfMnVrSDFMaWRrR2g5eG9aVlc1d9IB0gFBVV95cUxQV3ZXZnZfbXB5a0NqaDlsQmZ0T25xSGpHY1NCeW5aQUpSOFdnQmtrWGhvVVpiY3dQaDNIZThWTFJkUGoydEg5Q0NOUlIwMmc4SUxQOWdpOGxqSlMtNXFBdm4xMFUtTmxrSjhjeFR0ZVBiRUs2R0d6SmV6c1RydldZcU1aT2ttbWZsbXRNNGtDd1FBQVhpTHhFN1dkYlVqWXhZdTFNVVFKVHYtckxCVXVveWE2WU4tWDctQzE0Q2Q5Tzl0WW9tMHlBNExhRmx4MHZxanc?oc=5",
-   "type": null,
-   "time": "2026-12-19T14:35:13Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "china-scraps-dune-premiere-amid-dalai-lama-inspi",
-   "country": "China",
-   "label": "चीन",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "info",
    "category": "World",
-   "headline": "दलाई लामा से प्रेरित पोशाक विवाद के बीच चीन ने 'ड्यून' का प्रीमियर रद्द कर दिया",
-   "summary": "अग्रिम स्क्रीनिंग रद्द होने के बावजूद फिल्म की राष्ट्रव्यापी रिलीज के लिए टिकटों की बिक्री जारी है।",
+   "headline": "अमेरिका के साथ तनाव बढ़ने पर क्यूबा के नेता ने हमला होने पर 'धरती पर नरक' की चेतावनी दी",
+   "summary": "मिगुएल डियाज़-कैनेल का कहना है कि हवाना अमेरिका के साथ युद्ध नहीं चाहता बल्कि अपनी रक्षा करेगा।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "दलाई लामा से प्रेरित पोशाक विवाद के बीच चीन ने 'ड्यून' का प्रीमियर रद्द कर दिया।"
+     "text": "अमेरिका के साथ तनाव बढ़ने पर क्यूबा के नेता ने हमला होने पर 'धरती पर नरक' की चेतावनी दी।"
     },
     {
      "role": "COMMANDER",
-     "text": "समझा। जारी रखें।"
+     "text": "हम अब तक क्या जानते हैं?"
     },
     {
      "role": "ANALYST",
-     "text": "अग्रिम स्क्रीनिंग रद्द होने के बावजूद फिल्म की राष्ट्रव्यापी रिलीज के लिए टिकटों की बिक्री जारी है।"
+     "text": "मिगुएल डियाज़-कैनेल का कहना है कि हवाना अमेरिका के साथ युद्ध नहीं चाहता बल्कि अपनी रक्षा करेगा।"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5",
    "type": null,
-   "time": "2026-12-19T18:04:30Z",
+   "time": "2026-12-19T20:59:12Z",
    "countries": [
-    "China"
+    "United States of America"
    ]
   },
   {
@@ -453,83 +494,20 @@
    "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "रोमानियाई राष्ट्रपति ने काला सागर में तीन जहाजों पर ड्रोन हमलों के लिए रूस को जिम्मेदार ठहराया - एबीसी न्यूज",
-   "summary": "रोमानियाई राष्ट्रपति ने काला सागर में तीन जहाजों पर ड्रोन हमलों के लिए रूस को जिम्मेदार ठहराया - एबीसी न्यूज",
+   "headline": "रोमानियाई राष्ट्रपति ने काला सागर में 3 जहाजों पर ड्रोन हमलों के लिए रूस को दोषी ठहराया - एबीसी न्यूज",
+   "summary": "रोमानियाई राष्ट्रपति ने काला सागर में 3 जहाजों पर ड्रोन हमलों के लिए रूस को दोषी ठहराया - एबीसी न्यूज",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "रोमानियाई राष्ट्रपति ने काला सागर में तीन जहाजों पर ड्रोन हमलों के लिए रूस को जिम्मेदार ठहराया - एबीसी न्यूज।"
+     "text": "रोमानियाई राष्ट्रपति ने काला सागर में 3 जहाजों पर ड्रोन हमलों के लिए रूस को दोषी ठहराया - एबीसी न्यूज।"
     }
    ],
    "source": "ABC News - Breaking News, Latest News and Videos",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQanFaWUMzR0lJd1ZRVEZnMVlTZWMzajNtSnBWT3Z5NWo2YURzTHU5c1hvMzVwNFpEMVljZmNwOXN1WHU2TjljY19EYm50UmFXZHlXbU12b2RsMk1aNW9XN2xpWTcwdElJUW1mUEJUeVBIalJ2VUVnQWlKLTFJVnNycUFseFBBZV9xbWZIaDBvWDZRSFR0Nk9TSjNxSUNSOF9hMXJwczRSVzY1OXpj0gGyAUFVX3lxTFBKNDZvS1dHOHJwWDAta1lyNkdlOXpDZzlueDZyMmhKNXFGWU51OWhYZ1dtM1VDdWJoMnFlcFQwUDFBdjN5MGpRa3A0anc4QVd2NlJaNVM2ZkNId0RDRHBoNEZnVmhVdEw3WGF0UG5ONEJ2QWhlNm5OQmphTFptbG5iRUl3Si15Tmtld0VHanhxcy1UYlVHelp3eEdTUC1lZmdXOFNWR1JzbjA0Z0hMR3FpV2c?oc=5",
    "type": null,
-   "time": "2026-12-19T17:52:24Z",
+   "time": "2026-12-19T20:07:30Z",
    "countries": [
     "Russia"
-   ]
-  },
-  {
-   "id": "dune-distributor-apologises-for-costume-designer",
-   "country": "China",
-   "label": "चीन",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "info",
-   "category": "World",
-   "headline": "चीन में प्रीमियर रद्द होने के बाद ड्यून वितरक ने कॉस्ट्यूम डिजाइनर की टिप्पणियों के लिए माफी मांगी",
-   "summary": "कई चीनी शहरों के सिनेमाघरों ने भी अग्रिम स्क्रीनिंग बंद कर दी है।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "चीन में प्रीमियर रद्द होने के बाद ड्यून वितरक ने कॉस्ट्यूम डिजाइनर की टिप्पणियों के लिए माफी मांगी।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ठीक है, और क्या?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "कई चीनी शहरों के सिनेमाघरों ने भी अग्रिम स्क्रीनिंग बंद कर दी है।"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-19T12:37:58Z",
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "id": "us-sanctions-firms-in-china-india-uae-pakistan-o",
-   "country": "China",
-   "label": "चीन",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "अमेरिका ने ईरानी तेल व्यापार को लेकर चीन, भारत, यूएई, पाकिस्तान की कंपनियों पर प्रतिबंध लगाया",
-   "summary": "अमेरिका ने ईरानी तेल व्यापार को लेकर चीन, भारत, यूएई, पाकिस्तान की कंपनियों पर प्रतिबंध लगाया",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "अमेरिका ने ईरानी तेल व्यापार को लेकर चीन, भारत, यूएई, पाकिस्तान की कंपनियों पर प्रतिबंध लगाया।"
-    }
-   ],
-   "source": "Daily Finland",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTMzWnBaY2x4SGJ2YUJiSUVOVUFhZXhNUF9GbmNoOHFUUi10SmhZMzFuc2hzSkNlU24wMTVOdGtkckVQYmt5dndsbDM4RFVDbi1Vdml4R1g2dFZqdklkTzRTMXpwRnA1UmlaVk00TVVjMVlCSzVxd29HUHA0Qlp3TklPb0VMZmh6UkZCZWl3amtkenBzRkxTY3dxUjZOTF9SeXctV2hkV2sxcDhGYzdXcUZmWQ?oc=5",
-   "type": null,
-   "time": "2026-12-19T02:14:44Z",
-   "countries": [
-    "China",
-    "United States of America",
-    "India",
-    "United Arab Emirates",
-    "Pakistan",
-    "Iran"
    ]
   }
  ]
