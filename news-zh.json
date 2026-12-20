@@ -1,42 +1,8 @@
 {
- "updated": "2026-12-20T14:53:36.920160Z",
+ "updated": "2026-12-20T19:23:08.393084Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
-  {
-   "id": "saudi-led-coalition-says-houthi-drone-hits-jedda",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "沙特领导的联军称胡塞武装无人机袭击了吉达天然气设施",
-   "summary": "在胡塞武装警告他们将袭击沙特红海港口数小时后，卡津天然气公司遭到袭击。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "沙特领导的联军称胡塞武装无人机袭击了吉达天然气设施。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "在胡塞武装警告他们将袭击沙特红海港口数小时后，卡津天然气公司遭到袭击。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-20T09:24:33Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
   {
    "id": "pakistan-and-india-summon-diplomats-over-border-",
    "country": "Pakistan",
@@ -47,28 +13,114 @@
    "severity": "info",
    "category": "Pakistan",
    "headline": "巴基斯坦和印度就边境事件召集外交官",
-   "summary": "伊斯兰堡否认新德里关于跨境渗透的说法，声称印度军队向一名手无寸铁的平民开枪。",
+   "summary": "巴基斯坦和印度就边境事件召集外交官",
    "lines": [
     {
      "role": "OPERATOR",
      "text": "巴基斯坦和印度就边境事件召集外交官。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "明白了。继续。"
-    },
-    {
-     "role": "ANALYST",
-     "text": "伊斯兰堡否认新德里关于跨境渗透的说法，声称印度军队向一名手无寸铁的平民开枪。"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5",
    "type": null,
-   "time": "2026-12-20T10:38:22Z",
+   "time": "2026-12-20T10:42:29Z",
    "countries": [
     "Pakistan",
     "India"
+   ]
+  },
+  {
+   "id": "england-beat-south-africa-by-218-runs-in-first-t",
+   "country": "South Africa",
+   "label": "南非",
+   "lat": -30.6,
+   "lon": 22.9,
+   "flag": "🇿🇦",
+   "severity": "info",
+   "category": "World",
+   "headline": "英格兰队在首次测试中以 218 分击败南非队，系列赛 1-0 领先",
+   "summary": "格斯·阿特金森 (Gus Atkinson) 在第一次测试的第四天，以 4-51 的成绩，英格兰队以 218 分的成绩战胜了南非队。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "英格兰队在第一次测试中以 218 分击败南非队，系列赛 1-0 领先。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "好吧，还有什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "格斯·阿特金森 (Gus Atkinson) 在第一次测试的第四天，以 4-51 的成绩，英格兰队以 218 分的成绩战胜了南非队。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T15:38:12Z",
+   "countries": [
+    "South Africa"
+   ]
+  },
+  {
+   "id": "iran-backed-houthis-strike-jeddah-gas-company-sa",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "沙特领导的联军表示，伊朗支持的胡塞武装袭击了吉达天然气公司",
+   "summary": "沙特领导的联军表示，伊朗支持的胡塞武装袭击了吉达天然气公司",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "沙特领导的联军表示，伊朗支持的胡塞武装袭击了吉达天然气公司。"
+    }
+   ],
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5",
+   "type": null,
+   "time": "2026-12-20T13:26:34Z",
+   "countries": [
+    "Iran",
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "4-pakistanis-killed-2-injured-in-attack-in-iran-",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "伊朗锡斯坦-俾路支斯坦省发生袭击事件，造成4名巴基斯坦人死亡、2人受伤：FO",
+   "summary": "伊斯兰堡：外交部周日表示，伊朗锡斯坦-俾路支斯坦省发生袭击，造成四名巴基斯坦人死亡，两人受伤。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "伊朗锡斯坦-俾路支斯坦省发生袭击事件，造成 4 名巴基斯坦人死亡、2 人受伤：FO。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有人员伤亡吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "伊斯兰堡：外交部周日表示，伊朗锡斯坦-俾路支斯坦省发生袭击，造成四名巴基斯坦人死亡，两人受伤。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
+   "type": null,
+   "time": "2026-12-20T19:15:08Z",
+   "countries": [
+    "Iran",
+    "Pakistan"
    ]
   },
   {
@@ -102,6 +154,160 @@
    "time": "2026-12-20T13:31:00Z",
    "countries": [
     "Oman"
+   ]
+  },
+  {
+   "id": "pakistan-says-four-nationals-killed-in-iran",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "巴基斯坦称四名国民在伊朗丧生",
+   "summary": "巴基斯坦称四名国民在伊朗丧生",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "巴基斯坦称四名国民在伊朗被杀。"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+   "type": null,
+   "time": "2026-12-20T15:47:30Z",
+   "countries": [
+    "Iran",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russia-ukraine-war-spillover-why-ship-attacks-ar",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "俄罗斯-乌克兰战争的溢出效应：为何黑海船只袭击事件激增",
+   "summary": "自 7 月以来，黑海和亚速海据报道发生了 170 多起针对商业航运的袭击事件。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "俄罗斯-乌克兰战争的溢出效应：为何黑海船只袭击事件激增。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "自 7 月以来，黑海和亚速海据报道发生了 170 多起针对商业航运的袭击事件。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T16:46:28Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "trump-s-iran-dilemma-is-no-war-no-peace-working-",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "特朗普的伊朗困境：“没有战争就没有和平”有效吗？",
+   "summary": "分析师瓦利·纳斯尔认为，特朗普无法与伊朗签署协议，因为这将在国内造成“政治代价”。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "特朗普的伊朗困境：“没有战争就没有和平”有效吗？"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "确认了吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "分析师瓦利·纳斯尔认为，特朗普无法与伊朗签署协议，因为这将在国内造成“政治代价”。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T15:16:10Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "houthi-drone-hits-khazeen-gas-site-in-jeddah-coa",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "联盟表示，胡塞武装无人机袭击了吉达的哈津天然气田",
+   "summary": "联盟表示，胡塞武装无人机袭击了吉达的哈津天然气田",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "联盟表示，胡塞武装无人机袭击了吉达的哈津天然气田。"
+    }
+   ],
+   "source": "Marine Link",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFNMTFlEZ0cwTmxKbjV1NXozNFUyUGwyWXBaMVNva1FhOXAwRWlZMWFWN1paTjc1R1ItT1haTmR3M1ZxanZZSllodHpfNlM4VW14MVNneTkwUm1MaGtjZmMxOEY2M3BuLVFGVWFVbEhROXcySHZYeTg4Qlg4OHB4dlV0SXVyV0UwWDhDOHNXUEtqMktxUWJLVFdaV205TmVFdFBMWUZNdw?oc=5",
+   "type": null,
+   "time": "2026-12-20T14:34:57Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "pakistan-eyes-stronger-trade-ties-with-russia-ta",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "巴基斯坦希望与俄罗斯和鞑靼斯坦加强贸易关系",
+   "summary": "拉合尔：谢赫巴兹·谢里夫总理周六表示，巴基斯坦热衷于扩大与俄罗斯和鞑靼斯坦共和国的贸易和商业关系，并表示相信巴基斯坦商业代表团即将访问喀山将进一步促进巴基斯坦与俄罗斯和鞑靼斯坦共和国的贸易和商业关系。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "巴基斯坦希望与俄罗斯和鞑靼斯坦加强贸易关系。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "这对价格意味着什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "拉合尔：谢赫巴兹·谢里夫总理周六表示，巴基斯坦热衷于扩大与俄罗斯和鞑靼斯坦共和国的贸易和商业关系，并表示相信巴基斯坦商业代表团即将访问喀山将进一步促进巴基斯坦与俄罗斯和鞑靼斯坦共和国的贸易和商业关系。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052503/pakistan-eyes-stronger-trade-ties-with-russia-tatarstan",
+   "type": null,
+   "time": "2026-12-20T02:58:29Z",
+   "countries": [
+    "Pakistan",
+    "Russia"
    ]
   },
   {
@@ -139,131 +345,6 @@
    ]
   },
   {
-   "id": "iran-bans-sale-of-gta-6-over-violence-and-nudity",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "伊朗因暴力和裸露内容禁止销售 GTA 6",
-   "summary": "该国的游戏监管机构表示，它还具有不适合儿童的“非常规关系”。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "伊朗因暴力和裸露内容而禁止销售 GTA 6。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "好吧，还有什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "该国的游戏监管机构表示，它还具有不适合儿童的“非常规关系”。"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-20T09:37:08Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "huge-storm-threatening-christmas-travel-on-us-ea",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "high",
-   "category": "World",
-   "headline": "巨大风暴威胁美国东海岸的圣诞节旅行：需要了解什么",
-   "summary": "恶劣天气席卷美国，增加了假期期间旅行中断的风险。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "巨大风暴威胁美国东海岸的圣诞节旅行：需要了解什么。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "给我详细信息。"
-    },
-    {
-     "role": "ANALYST",
-     "text": "恶劣天气席卷美国，增加了假期期间旅行中断的风险。"
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdNbVRZTm9hSllsYW5uYUg2TXN6Q1pFZU4zM3pUZURpLXJMVTBOVHJrMGd4dFNUTnZJWHZhZi1yMDl3UTJ6bmVqTkU5XzdRT1UtR1FYVm5VVGdIQjJoUDdYN29RbnZRbmhFdGRvU1RwM0VPVDBWSlZYMXdROU9zaDRFazIycFB6SUE3ZkhfRjZ5dVY0OFdHOFhIa0RXN09ObWFKWTlJaUhiWm_SAbABQVVfeXFMTk5xVjZnNGtQOUMwT1ZoUFREeHROc3E4QzNTajJUOXRseFJzYjVKSzBkSldCdlFOZDhjZXB1dlVtMmNGMWpfMVpOZ1ZIVkdFUzduTU02TDJJTTZvWlFITVc3N2V3RzEyT3ZEZjN5NTV6UVBkQ2lEam52TlpKYUJxVGY3QjlCdmNMcFFqU1JsOW84R1h5TGhTT2Q0NXlDU1dyelBUeDVhU0RkLTVDUzEtbm0?oc=5",
-   "type": null,
-   "time": "2026-12-20T12:14:12Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "how-much-is-the-war-with-iran-costing-the-us-abc",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "与伊朗的战争让美国付出了多少代价？ - 美国广播公司新闻",
-   "summary": "与伊朗的战争让美国付出了多少代价？ - 美国广播公司新闻",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "与伊朗的战争让美国付出了多少代价？ - 美国广播公司新闻。"
-    }
-   ],
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IdUNEd0tTanFlNnlJTkJxbFZUNF9iVHZJQ3BVVlFLSTVaZ2Q3d0Z3U01SdGM1WHFnUDJiajB0LXJ1T0M0Z28wcTZscV85VjN1LUd6T2xZU0ZQQ1haTzhzbUFWcnlVSmt4WXk2TTUyUlJfRU15ZWfSAXtBVV95cUxNYXV6SHZKUS1PcVlLdEQ4dmdzNUdKck1JLTg0V0F1TzFEc1g2UzBHUXdUdUd0MkdOSzg0MlNhVXVZakVUTDdBWmI2QnRKVWQ3SG95djhkbUo2S0NmbEZ3bENMamdiVF92XzBzdlcyUDVSTEpWcWVUeEIyb0U?oc=5",
-   "type": null,
-   "time": "2026-12-20T10:01:58Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "economic-agenda-27",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "经济议程’27",
-   "summary": "全球治理支离破碎。国际法正在失去尊重，多边主义正在倒退。单方面使用武力正在成为处理冲突的主要工具。这种世界混乱正在以多种方式影响全球地缘经济。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "经济议程’27。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "为什么要搬家？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "全球治理支离破碎。国际法正在失去尊重，多边主义正在倒退。单方面使用武力正在成为处理冲突的主要工具。这种世界混乱正在以多种方式影响全球地缘经济。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052466/economic-agenda-27",
-   "type": null,
-   "time": "2026-12-20T13:40:44Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
    "id": "eisenkot-uae-president-discuss-expanding-bilater",
    "country": "United Arab Emirates",
    "label": "阿拉伯联合酋长国",
@@ -289,7 +370,40 @@
    ]
   },
   {
-   "id": "pakistan-eyes-stronger-trade-ties-with-russia-ta",
+   "id": "new-ukrainian-strikes-halt-transport-across-crim",
+   "country": "Ukraine",
+   "label": "乌克兰",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "基辅称，乌克兰新的罢工导致克里米亚大桥上的交通中断",
+   "summary": "由于官员检查桥梁结构是否受损，大桥上的服务已暂停。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "基辅称，乌克兰新一轮罢工导致克里米亚大桥上的交通中断。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "确认了吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "由于官员检查桥梁结构是否受损，大桥上的服务已暂停。"
+    }
+   ],
+   "source": "The Moscow Times",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQU50N0swRmd4T0VtNDhhQ1JmdDBMTmkya2xxUjVmM1dyX1lFZGNJWWlTa0hqaWEwS1R5MFdjeEg5RThickNaYXAyeWVuSTR5Qm9nTWg3TVNMd0hQcFBRX0ZybTdjUU1mYVZBTm1SUzhCVHdiZ2hVb1Z4aldTbHZCQVR2ZzJKdEpxeE4xOUlkZjE0VG02SjNZdURRQ01EUG03U3pxdm5YRjYtLXhJaUJYOWRlU0xBZ01Fa0E?oc=5",
+   "type": null,
+   "time": "2026-12-20T14:51:04Z",
+   "countries": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "economic-agenda-27",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
@@ -297,224 +411,52 @@
    "flag": "🇵🇰",
    "severity": "markets",
    "category": "Tech",
-   "headline": "巴基斯坦希望与俄罗斯和鞑靼斯坦加强贸易关系",
-   "summary": "拉合尔：谢赫巴兹·谢里夫总理周六表示，巴基斯坦热衷于扩大与俄罗斯和鞑靼斯坦共和国的贸易和商业关系，并表示相信巴基斯坦商业代表团即将访问喀山将进一步促进巴基斯坦与俄罗斯和鞑靼斯坦共和国的贸易和商业关系。",
+   "headline": "经济议程’27",
+   "summary": "全球治理支离破碎。国际法正在失去尊重，多边主义正在倒退。单方面使用武力正在成为处理冲突的主要工具。这种世界混乱正在以多种方式影响全球地缘经济。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "巴基斯坦希望与俄罗斯和鞑靼斯坦加强贸易关系。"
+     "text": "经济议程’27。"
     },
     {
      "role": "COMMANDER",
-     "text": "为什么要搬家？"
+     "text": "这对价格意味着什么？"
     },
     {
      "role": "ANALYST",
-     "text": "拉合尔：谢赫巴兹·谢里夫总理周六表示，巴基斯坦热衷于扩大与俄罗斯和鞑靼斯坦共和国的贸易和商业关系，并表示相信巴基斯坦商业代表团即将访问喀山将进一步促进巴基斯坦与俄罗斯和鞑靼斯坦共和国的贸易和商业关系。"
+     "text": "全球治理支离破碎。国际法正在失去尊重，多边主义正在倒退。单方面使用武力正在成为处理冲突的主要工具。这种世界混乱正在以多种方式影响全球地缘经济。"
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052503/pakistan-eyes-stronger-trade-ties-with-russia-tatarstan",
+   "url": "https://www.dawn.com/news/2052466/economic-agenda-27",
    "type": null,
-   "time": "2026-12-20T02:58:29Z",
+   "time": "2026-12-20T13:40:44Z",
    "countries": [
-    "Pakistan",
-    "Russia"
+    "Pakistan"
    ]
   },
   {
-   "id": "russian-attacks-on-zaporizhzhia-kill-4-ukraine-a",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
+   "id": "pope-welcomes-christmas-ceasefire-in-ukraine-cub",
+   "country": "Ukraine",
+   "label": "乌克兰",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "high",
    "category": "World",
-   "headline": "俄罗斯对扎波罗热的袭击造成 4 人死亡；乌克兰再次袭击克里米亚大桥",
-   "summary": "泽连斯基表示，俄罗斯一夜之间袭击了七个地区的目标，其中包括南部城市尼科波尔的铁路。",
+   "headline": "教宗在节前讲话中欢迎乌克兰圣诞节停火和释放古巴囚犯",
+   "summary": "教宗在节前讲话中欢迎乌克兰圣诞节停火和释放古巴囚犯",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "俄罗斯对扎波罗热的袭击造成 4 人死亡；乌克兰再次袭击克里米亚大桥。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "泽连斯基表示，俄罗斯一夜之间袭击了七个地区的目标，其中包括南部城市尼科波尔的铁路。"
+     "text": "教宗在节前讲话中对乌克兰圣诞节停火和古巴囚犯释放表示欢迎。"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+   "source": "Fox News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZmYwWXhPZ3NJTkM4U0IxS3VPTVlkNUdkdzM1U2Z0bEJ0ZnFfejFIQ201aVd1ZGRzZlR1X0VISXhwNk94SWMwY19PWjg4ckY1Ul9jaTBqb1M5MzdzWm5lMXM4ajVZWFlTV1N2dnFuX1VSLVZIR0JmN1hUWWkyZ2JscHBaY3Zyb2wteXlaT004T2JCaU90TjJCdzZfeDBBVmJIdmZhTXJodzV5V3hBcF9ud0hhRdIBuAFBVV95cUxNa21rUnRKLTBxS2FyelVXRzNTWlhyVVVsUUVVSkJEUmFLaWJ2WGtLb25KZ2ZSTmJpQ3U2RklYMWNJSDB2YTQzU1VDMWpLZ1N5YlJOTlZvRjgxOFoyWFhpT2xWX1ZKT25mQXJlQ0syQmJRamtDZDNacFVwY1VFaEY0bjZmNEJpcWlKM3BieE5kczVVcHpoZTBneG54NFhjaXJzdW9NUG5JaFBpTEdJTEo3Q2ViWEtGTW1n?oc=5",
    "type": null,
-   "time": "2026-12-20T13:05:44Z",
+   "time": "2026-12-20T16:11:40Z",
    "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "jeffries-top-democrats-blast-unacceptable-arms-s",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "杰弗里斯和民主党高层谴责对以色列和阿联酋的军售“不可接受”",
-   "summary": "杰弗里斯和民主党高层谴责对以色列和阿联酋的军售“不可接受”",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "杰弗里斯和民主党高层谴责对以色列和阿联酋的军售是“不可接受的”。"
-    }
-   ],
-   "source": "Jewish Insider",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYzhiR2Z5OVdpUXpQMVlGM3FEd0lTenJpSW1MdkxpN08xa19PVnN6dkQ4bG5DYVZQQ3p0WEZieWVHUVFHQzdMQzlMamFBWjFTX1RoaGFSMVdQNFJEWTFVT0JEX2RoRkpmbzFQcDE5U1R4bElGTS13TVAzUTAycUQxM0hCMlhtbDdkSE1GM1V3?oc=5",
-   "type": null,
-   "time": "2026-12-20T02:50:02Z",
-   "countries": [
-    "United Arab Emirates",
-    "Israel"
-   ]
-  },
-  {
-   "id": "fresh-strikes-on-putin-s-crimean-bridge-halt-rai",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "乌克兰称，普京克里米亚大桥的新一轮袭击导致铁路交通中断",
-   "summary": "由于官员检查桥梁结构是否受损，大桥上的服务已暂停。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "乌克兰表示，对普京克里米亚大桥的新一轮袭击导致铁路交通中断。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "背后是谁？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "由于官员检查桥梁结构是否受损，大桥上的服务已暂停。"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-20T14:42:11Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "india-cricket-board-says-funds-recovered-after-b",
-   "country": "India",
-   "label": "印度",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "Sports",
-   "headline": "印度板球委员会称银行网络攻击后资金已恢复",
-   "summary": "马哈拉施特拉邦银行撤销了袭击期间从其账户中扣除的 3920 万卢比。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "印度板球委员会表示，银行网络攻击后资金已恢复。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "马哈拉施特拉邦银行撤销了袭击期间从其账户中扣除的 3920 万卢比。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-20T13:01:20Z",
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "serbia-seeks-international-help-investigating-fa",
-   "country": "Serbia",
-   "label": "塞尔维亚",
-   "lat": 44.0,
-   "lon": 20.9,
-   "flag": "🇷🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "有报道称俄罗斯参与工厂爆炸，塞尔维亚寻求国际帮助调查",
-   "summary": "塞尔维亚表示，不排除造成 16 人死亡的爆炸的任何原因，而据称美国官员指责俄罗斯间谍。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "有报道称，俄罗斯参与了工厂爆炸事件，塞尔维亚寻求国际社会帮助调查。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "背后是谁？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "塞尔维亚表示，不排除造成 16 人死亡的爆炸的任何原因，而据称美国官员指责俄罗斯间谍。"
-    }
-   ],
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T10:49:42Z",
-   "countries": [
-    "Serbia",
-    "Russia",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "romania-accuses-russia-of-attacks-on-ships-as-f-",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "罗马尼亚指责俄罗斯袭击船只，F-16在北约领空击落无人机",
-   "summary": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动日益担忧。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "罗马尼亚指责俄罗斯袭击船只，F-16 在北约领空击落无人机。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动日益担忧。"
-    }
-   ],
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5",
-   "type": null,
-   "time": "2026-12-20T08:42:31Z",
-   "countries": [
-    "Russia",
     "Ukraine"
    ]
   },
@@ -544,28 +486,60 @@
    ]
   },
   {
-   "id": "yerevan-evn-to-dubai-dxb-august-2027-flight-sche",
-   "country": "Armenia",
-   "label": "亚美尼亚",
-   "lat": 40.1,
-   "lon": 45.0,
-   "flag": "🇦🇲",
-   "severity": "watch",
-   "category": "World",
-   "headline": "埃里温 (EVN) 至 迪拜 (DXB) 2027 年 8 月 航班时刻表",
-   "summary": "埃里温 (EVN) 至 迪拜 (DXB) 2027 年 8 月 航班时刻表",
+   "id": "hezbollah-supporters-stream-into-beirut-for-anti",
+   "country": "Lebanon",
+   "label": "黎巴嫩",
+   "lat": 33.9,
+   "lon": 35.8,
+   "flag": "🇱🇧",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "真主党支持者涌入贝鲁特进行反政府抗议",
+   "summary": "该武装组织支持者的抗议正值该武装组织与黎巴嫩政府发生近二十年来最严重的对抗之际。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "埃里温 (EVN) 至 迪拜 (DXB) 2027 年 8 月航班时刻表。"
+     "text": "真主党支持者涌入贝鲁特进行反政府抗议。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有多严重？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "该武装组织支持者的抗议正值该武装组织与黎巴嫩政府发生近二十年来最严重的对抗之际。"
     }
    ],
-   "source": "FlyTeam",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YcnpXbmZpUGtnZGNVTmR2NWk1TGxramRBTUxGeXJBMlBwYWNPYk05SWNlTzlWaHFCdGFPU0E0WllnVUdBanpVN0N2TW1VbENmY2k5VTFWQmI4UGExakUySXdKcWloTE1RLVBDcld3V1I0THBxdFE?oc=5",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhzV0xJS1Y1bG80UHRNUzBhakZ6Z2NOZURiQXFMQjJBTkxETFU4Zy1ZS28ycm1CUVZxS1VQV25FVHBrSjEyR1RUVThzSVNnOHJ0cGhfcm9WeUZRLV9MTTVvRUozNjViSUFTQ2Y1TEZTUk1FTTZKZnFaNlFrUXp3bnNzOWlpZHF6alIzOWpyUnNqSlY2MmlyLU5VR3M0NUhKd3BBTmdTMTFoUQ?oc=5",
    "type": null,
-   "time": "2026-12-20T10:49:59Z",
+   "time": "2026-12-20T13:41:34Z",
    "countries": [
-    "Armenia",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "couple-from-keralam-found-dead-at-home-in-dubai",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "来自喀拉拉邦的夫妇在迪拜的家中被发现死亡",
+   "summary": "来自喀拉拉邦的夫妇在迪拜的家中被发现死亡",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "来自喀拉拉邦的一对夫妇在迪拜的家中被发现死亡。"
+    }
+   ],
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcTgxM0RVQVdxdXhLNXozemdaUjdteHpXbDNVRVE0d3E1TDM2aEs1bjNkWnhuWENGSVNxWTIwUHlJS3hGQkppQ01tcTBWQ0dwNzBDY2w2R2JlT002cloya0VsMktUWVpWVWk3M3h0dE15NEVzZEdjQ2pUcWU0LTFqWHBnX2NUVVFpT0V0NnhjLW5qbkhCNk96OTBTS2xDeUNQeFF6OVpReEpSSkdYb2t5MHFJTk4zSkN3eWFjUNIBwgFBVV95cUxPaF91T09KTXJHODZTWnpwZmRRbGtfVUJvWkx5NW9wbThfOU54M1V5Zjk5ZmRTSmFMcEcwaHJ1OU0zMk1kUXRaWjNRVGZ2bU1sY3VMTTc4QzhIVHhwblI5bWtVdUNiSDlpV1NTc0hyUDc2QmtOQWpudUpHUDZZSDU5OEQ5TENjZkhxd0VhSFJDeXo1VGUtQmdHNTNveXpEQ3RtRG1UQk5NN05YQi01ODdZSVQxQlJTUHlmVzREZnUxQTNkUQ?oc=5",
+   "type": null,
+   "time": "2026-12-20T16:46:00Z",
+   "countries": [
     "United Arab Emirates"
    ]
   }

@@ -1,42 +1,8 @@
 {
- "updated": "2026-12-20T14:53:36.920160Z",
+ "updated": "2026-12-20T19:23:08.393084Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
-  {
-   "id": "saudi-led-coalition-says-houthi-drone-hits-jedda",
-   "country": "Saudi Arabia",
-   "label": "ARABIE SAOUDITE",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "La coalition dirigée par l'Arabie saoudite affirme qu'un drone Houthi a frappé une installation gazière de Djeddah",
-   "summary": "La société gazière Khazeen a attaqué quelques heures après que les Houthis ont averti qu'ils cibleraient les ports saoudiens de la mer Rouge.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La coalition dirigée par l'Arabie saoudite affirme qu'un drone Houthi a frappé l'installation gazière de Djeddah."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "La société gazière Khazeen a attaqué quelques heures après que les Houthis ont averti qu'ils cibleraient les ports saoudiens de la mer Rouge."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-20T09:24:33Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
   {
    "id": "pakistan-and-india-summon-diplomats-over-border-",
    "country": "Pakistan",
@@ -47,28 +13,114 @@
    "severity": "info",
    "category": "Pakistan",
    "headline": "Le Pakistan et l'Inde convoquent des diplomates suite à un incident frontalier",
-   "summary": "Islamabad rejette les allégations d’infiltration transfrontalière de New Delhi et affirme que les forces indiennes ont tiré sur un civil non armé.",
+   "summary": "Le Pakistan et l'Inde convoquent des diplomates suite à un incident frontalier",
    "lines": [
     {
      "role": "OPERATOR",
      "text": "Le Pakistan et l'Inde convoquent des diplomates suite à un incident frontalier."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Compris. Continue."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Islamabad rejette les allégations d’infiltration transfrontalière de New Delhi et affirme que les forces indiennes ont tiré sur un civil non armé."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5",
    "type": null,
-   "time": "2026-12-20T10:38:22Z",
+   "time": "2026-12-20T10:42:29Z",
    "countries": [
     "Pakistan",
     "India"
+   ]
+  },
+  {
+   "id": "england-beat-south-africa-by-218-runs-in-first-t",
+   "country": "South Africa",
+   "label": "AFRIQUE DU SUD",
+   "lat": -30.6,
+   "lon": 22.9,
+   "flag": "🇿🇦",
+   "severity": "info",
+   "category": "World",
+   "headline": "L'Angleterre a battu l'Afrique du Sud par 218 points lors du premier test pour prendre la tête de la série 1-0",
+   "summary": "Gus Atkinson remporte 4-51 alors que l'Angleterre remporte une victoire convaincante de 218 points contre l'Afrique du Sud lors de la quatrième journée du premier test.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Angleterre a battu l'Afrique du Sud par 218 points lors du premier test pour prendre la tête de la série 1-0."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "D'accord, quoi d'autre ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Gus Atkinson remporte 4-51 alors que l'Angleterre remporte une victoire convaincante de 218 points contre l'Afrique du Sud lors de la quatrième journée du premier test."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T15:38:12Z",
+   "countries": [
+    "South Africa"
+   ]
+  },
+  {
+   "id": "iran-backed-houthis-strike-jeddah-gas-company-sa",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Les Houthis soutenus par l'Iran attaquent la compagnie gazière de Djeddah, selon la coalition dirigée par l'Arabie saoudite",
+   "summary": "Les Houthis soutenus par l'Iran attaquent la compagnie gazière de Djeddah, selon la coalition dirigée par l'Arabie saoudite",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les Houthis, soutenus par l'Iran, frappent la compagnie gazière de Djeddah, selon la coalition dirigée par l'Arabie saoudite."
+    }
+   ],
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5",
+   "type": null,
+   "time": "2026-12-20T13:26:34Z",
+   "countries": [
+    "Iran",
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "4-pakistanis-killed-2-injured-in-attack-in-iran-",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "4 Pakistanais tués et 2 blessés dans une attaque au Sistan-Baloutchistan en Iran (FO)",
+   "summary": "ISLAMABAD : Le ministère des Affaires étrangères (FO) a déclaré dimanche que quatre Pakistanais avaient été tués et deux autres blessés dans une attaque dans la province iranienne du Sistan-Baloutchestan.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "4 Pakistanais tués et 2 blessés dans une attaque au Sistan-Baloutchistan en Iran : FO."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Des victimes ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ISLAMABAD : Le ministère des Affaires étrangères (FO) a déclaré dimanche que quatre Pakistanais avaient été tués et deux autres blessés dans une attaque dans la province iranienne du Sistan-Baloutchestan."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
+   "type": null,
+   "time": "2026-12-20T19:15:08Z",
+   "countries": [
+    "Iran",
+    "Pakistan"
    ]
   },
   {
@@ -102,6 +154,160 @@
    "time": "2026-12-20T13:31:00Z",
    "countries": [
     "Oman"
+   ]
+  },
+  {
+   "id": "pakistan-says-four-nationals-killed-in-iran",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Le Pakistan affirme que quatre ressortissants ont été tués en Iran",
+   "summary": "Le Pakistan affirme que quatre ressortissants ont été tués en Iran",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Pakistan affirme que quatre ressortissants ont été tués en Iran."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+   "type": null,
+   "time": "2026-12-20T15:47:30Z",
+   "countries": [
+    "Iran",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russia-ukraine-war-spillover-why-ship-attacks-ar",
+   "country": "Russia",
+   "label": "RUSSIE",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Répercussions de la guerre russo-ukrainienne : pourquoi les attaques de navires se multiplient en mer Noire",
+   "summary": "Plus de 170 attaques contre des navires commerciaux ont été signalées dans la mer Noire et la mer d'Azov depuis juillet.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Répercussions de la guerre russo-ukrainienne : pourquoi les attaques de navires se multiplient en mer Noire."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Que savons-nous jusqu’à présent ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Plus de 170 attaques contre des navires commerciaux ont été signalées dans la mer Noire et la mer d'Azov depuis juillet."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T16:46:28Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "trump-s-iran-dilemma-is-no-war-no-peace-working-",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Le dilemme iranien de Trump : le principe « ni guerre, ni paix » fonctionne-t-il ?",
+   "summary": "L'analyste Vali Nasr affirme que Trump ne peut pas signer un accord avec l'Iran parce que cela serait « politiquement coûteux » pour son pays.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le dilemme iranien de Trump : est-ce que « pas de guerre, pas de paix » fonctionne ?"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce confirmé ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "L'analyste Vali Nasr affirme que Trump ne peut pas signer un accord avec l'Iran parce que cela serait « politiquement coûteux » pour son pays."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T15:16:10Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "houthi-drone-hits-khazeen-gas-site-in-jeddah-coa",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "Un drone Houthi frappe le site de Khazeen Gas à Djeddah, selon la coalition",
+   "summary": "Un drone Houthi frappe le site de Khazeen Gas à Djeddah, selon la coalition",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Un drone Houthi frappe le site de Khazeen Gas à Djeddah, selon la coalition."
+    }
+   ],
+   "source": "Marine Link",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFNMTFlEZ0cwTmxKbjV1NXozNFUyUGwyWXBaMVNva1FhOXAwRWlZMWFWN1paTjc1R1ItT1haTmR3M1ZxanZZSllodHpfNlM4VW14MVNneTkwUm1MaGtjZmMxOEY2M3BuLVFGVWFVbEhROXcySHZYeTg4Qlg4OHB4dlV0SXVyV0UwWDhDOHNXUEtqMktxUWJLVFdaV205TmVFdFBMWUZNdw?oc=5",
+   "type": null,
+   "time": "2026-12-20T14:34:57Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "pakistan-eyes-stronger-trade-ties-with-russia-ta",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "Le Pakistan envisage de renforcer ses relations commerciales avec la Russie et le Tatarstan",
+   "summary": "LAHORE : Le Premier ministre Shehbaz Sharif a déclaré samedi que le Pakistan souhaitait développer ses relations commerciales et commerciales avec la Russie et la République du Tatarstan, exprimant sa confiance dans le fait qu'une prochaine visite d'une délégation d'affaires pakistanaise à Kazan renforcerait davantage",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Pakistan envisage de renforcer ses relations commerciales avec la Russie et le Tatarstan."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qu'est-ce que cela signifie pour les prix ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "LAHORE : Le Premier ministre Shehbaz Sharif a déclaré samedi que le Pakistan souhaitait développer ses relations commerciales et commerciales avec la Russie et la République du Tatarstan, exprimant sa confiance dans le fait qu'une prochaine visite d'une délégation d'affaires pakistanaise à Kazan renforcerait davantage"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052503/pakistan-eyes-stronger-trade-ties-with-russia-tatarstan",
+   "type": null,
+   "time": "2026-12-20T02:58:29Z",
+   "countries": [
+    "Pakistan",
+    "Russia"
    ]
   },
   {
@@ -139,131 +345,6 @@
    ]
   },
   {
-   "id": "iran-bans-sale-of-gta-6-over-violence-and-nudity",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "L'Iran interdit la vente de GTA 6 pour violence et nudité",
-   "summary": "L'organisme de réglementation des jeux du pays affirme qu'il présente également des « relations non conventionnelles » inappropriées pour les enfants.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L'Iran interdit la vente de GTA 6 en raison de la violence et de la nudité."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "D'accord, quoi d'autre ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "L'organisme de réglementation des jeux du pays affirme qu'il présente également des « relations non conventionnelles » inappropriées pour les enfants."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-20T09:37:08Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "huge-storm-threatening-christmas-travel-on-us-ea",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "high",
-   "category": "World",
-   "headline": "Une énorme tempête menace les voyages de Noël sur la côte est des États-Unis : ce qu'il faut savoir",
-   "summary": "Des conditions météorologiques extrêmes s'abattent sur les États-Unis, augmentant le risque de perturbations des voyages pendant la période des vacances.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Une énorme tempête menace les voyages de Noël sur la côte est des États-Unis : ce qu'il faut savoir."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Donnez-moi les détails."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Des conditions météorologiques extrêmes s'abattent sur les États-Unis, augmentant le risque de perturbations des voyages pendant la période des vacances."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdNbVRZTm9hSllsYW5uYUg2TXN6Q1pFZU4zM3pUZURpLXJMVTBOVHJrMGd4dFNUTnZJWHZhZi1yMDl3UTJ6bmVqTkU5XzdRT1UtR1FYVm5VVGdIQjJoUDdYN29RbnZRbmhFdGRvU1RwM0VPVDBWSlZYMXdROU9zaDRFazIycFB6SUE3ZkhfRjZ5dVY0OFdHOFhIa0RXN09ObWFKWTlJaUhiWm_SAbABQVVfeXFMTk5xVjZnNGtQOUMwT1ZoUFREeHROc3E4QzNTajJUOXRseFJzYjVKSzBkSldCdlFOZDhjZXB1dlVtMmNGMWpfMVpOZ1ZIVkdFUzduTU02TDJJTTZvWlFITVc3N2V3RzEyT3ZEZjN5NTV6UVBkQ2lEam52TlpKYUJxVGY3QjlCdmNMcFFqU1JsOW84R1h5TGhTT2Q0NXlDU1dyelBUeDVhU0RkLTVDUzEtbm0?oc=5",
-   "type": null,
-   "time": "2026-12-20T12:14:12Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "how-much-is-the-war-with-iran-costing-the-us-abc",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Combien coûte la guerre avec l’Iran aux États-Unis ? - ABC Nouvelles",
-   "summary": "Combien coûte la guerre avec l’Iran aux États-Unis ? - ABC Nouvelles",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Combien coûte la guerre avec l’Iran aux États-Unis ? -ABC Nouvelles."
-    }
-   ],
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IdUNEd0tTanFlNnlJTkJxbFZUNF9iVHZJQ3BVVlFLSTVaZ2Q3d0Z3U01SdGM1WHFnUDJiajB0LXJ1T0M0Z28wcTZscV85VjN1LUd6T2xZU0ZQQ1haTzhzbUFWcnlVSmt4WXk2TTUyUlJfRU15ZWfSAXtBVV95cUxNYXV6SHZKUS1PcVlLdEQ4dmdzNUdKck1JLTg0V0F1TzFEc1g2UzBHUXdUdUd0MkdOSzg0MlNhVXVZakVUTDdBWmI2QnRKVWQ3SG95djhkbUo2S0NmbEZ3bENMamdiVF92XzBzdlcyUDVSTEpWcWVUeEIyb0U?oc=5",
-   "type": null,
-   "time": "2026-12-20T10:01:58Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "economic-agenda-27",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "Agenda économique ’27",
-   "summary": "La gouvernance MONDIALE est fracturée. Le droit international perd son respect, tandis que le multilatéralisme recule. Le recours unilatéral à la force devient le principal outil de gestion des conflits. Ce désordre mondial a un impact sur la géoéconomie mondiale de plusieurs manières.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Agenda économique ’27."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Pourquoi ce déménagement ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "La gouvernance MONDIALE est fracturée. Le droit international perd son respect, tandis que le multilatéralisme recule. Le recours unilatéral à la force devient le principal outil de gestion des conflits. Ce désordre mondial a un impact sur la géoéconomie mondiale de plusieurs manières."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052466/economic-agenda-27",
-   "type": null,
-   "time": "2026-12-20T13:40:44Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
    "id": "eisenkot-uae-president-discuss-expanding-bilater",
    "country": "United Arab Emirates",
    "label": "ÉMIRATS ARABES UNIS",
@@ -289,7 +370,40 @@
    ]
   },
   {
-   "id": "pakistan-eyes-stronger-trade-ties-with-russia-ta",
+   "id": "new-ukrainian-strikes-halt-transport-across-crim",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "De nouvelles frappes ukrainiennes interrompent le transport sur le pont de Crimée, selon Kiev",
+   "summary": "Les services sur le pont ont été suspendus pendant que les autorités inspectent la structure pour détecter tout dommage.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "De nouvelles frappes ukrainiennes interrompent le transport sur le pont de Crimée, selon Kiev."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce confirmé ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Les services sur le pont ont été suspendus pendant que les autorités inspectent la structure pour détecter tout dommage."
+    }
+   ],
+   "source": "The Moscow Times",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQU50N0swRmd4T0VtNDhhQ1JmdDBMTmkya2xxUjVmM1dyX1lFZGNJWWlTa0hqaWEwS1R5MFdjeEg5RThickNaYXAyeWVuSTR5Qm9nTWg3TVNMd0hQcFBRX0ZybTdjUU1mYVZBTm1SUzhCVHdiZ2hVb1Z4aldTbHZCQVR2ZzJKdEpxeE4xOUlkZjE0VG02SjNZdURRQ01EUG03U3pxdm5YRjYtLXhJaUJYOWRlU0xBZ01Fa0E?oc=5",
+   "type": null,
+   "time": "2026-12-20T14:51:04Z",
+   "countries": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "economic-agenda-27",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -297,224 +411,52 @@
    "flag": "🇵🇰",
    "severity": "markets",
    "category": "Tech",
-   "headline": "Le Pakistan envisage de renforcer ses relations commerciales avec la Russie et le Tatarstan",
-   "summary": "LAHORE : Le Premier ministre Shehbaz Sharif a déclaré samedi que le Pakistan souhaitait développer ses relations commerciales et commerciales avec la Russie et la République du Tatarstan, exprimant sa confiance dans le fait qu'une prochaine visite d'une délégation d'affaires pakistanaise à Kazan renforcerait davantage",
+   "headline": "Agenda économique ’27",
+   "summary": "La gouvernance MONDIALE est fracturée. Le droit international perd son respect, tandis que le multilatéralisme recule. Le recours unilatéral à la force devient le principal outil de gestion des conflits. Ce désordre mondial a un impact sur la géoéconomie mondiale de plusieurs manières.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le Pakistan envisage de renforcer ses relations commerciales avec la Russie et le Tatarstan."
+     "text": "Agenda économique ’27."
     },
     {
      "role": "COMMANDER",
-     "text": "Pourquoi ce déménagement ?"
+     "text": "Qu'est-ce que cela signifie pour les prix ?"
     },
     {
      "role": "ANALYST",
-     "text": "LAHORE : Le Premier ministre Shehbaz Sharif a déclaré samedi que le Pakistan souhaitait développer ses relations commerciales et commerciales avec la Russie et la République du Tatarstan, exprimant sa confiance dans le fait qu'une prochaine visite d'une délégation d'affaires pakistanaise à Kazan renforcerait davantage"
+     "text": "La gouvernance MONDIALE est fracturée. Le droit international perd son respect, tandis que le multilatéralisme recule. Le recours unilatéral à la force devient le principal outil de gestion des conflits. Ce désordre mondial a un impact sur la géoéconomie mondiale de plusieurs manières."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052503/pakistan-eyes-stronger-trade-ties-with-russia-tatarstan",
+   "url": "https://www.dawn.com/news/2052466/economic-agenda-27",
    "type": null,
-   "time": "2026-12-20T02:58:29Z",
+   "time": "2026-12-20T13:40:44Z",
    "countries": [
-    "Pakistan",
-    "Russia"
+    "Pakistan"
    ]
   },
   {
-   "id": "russian-attacks-on-zaporizhzhia-kill-4-ukraine-a",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
+   "id": "pope-welcomes-christmas-ceasefire-in-ukraine-cub",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "high",
    "category": "World",
-   "headline": "Les attaques russes sur Zaporizhzhia font 4 morts ; L'Ukraine attaque à nouveau le pont de Crimée",
-   "summary": "Zelenskyy affirme que la Russie a frappé des cibles dans sept régions du jour au lendemain, y compris la voie ferrée de la ville méridionale de Nikopol.",
+   "headline": "Le pape salue le cessez-le-feu de Noël en Ukraine et la libération des prisonniers cubains dans son discours d'avant les fêtes",
+   "summary": "Le pape salue le cessez-le-feu de Noël en Ukraine et la libération des prisonniers cubains dans son discours d'avant les fêtes",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Les attaques russes sur Zaporizhzhia font 4 morts ; L'Ukraine attaque à nouveau le pont de Crimée."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Zelenskyy affirme que la Russie a frappé des cibles dans sept régions du jour au lendemain, y compris la voie ferrée de la ville méridionale de Nikopol."
+     "text": "Le pape salue le cessez-le-feu de Noël en Ukraine et la libération des prisonniers cubains dans son discours d'avant les vacances."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+   "source": "Fox News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZmYwWXhPZ3NJTkM4U0IxS3VPTVlkNUdkdzM1U2Z0bEJ0ZnFfejFIQ201aVd1ZGRzZlR1X0VISXhwNk94SWMwY19PWjg4ckY1Ul9jaTBqb1M5MzdzWm5lMXM4ajVZWFlTV1N2dnFuX1VSLVZIR0JmN1hUWWkyZ2JscHBaY3Zyb2wteXlaT004T2JCaU90TjJCdzZfeDBBVmJIdmZhTXJodzV5V3hBcF9ud0hhRdIBuAFBVV95cUxNa21rUnRKLTBxS2FyelVXRzNTWlhyVVVsUUVVSkJEUmFLaWJ2WGtLb25KZ2ZSTmJpQ3U2RklYMWNJSDB2YTQzU1VDMWpLZ1N5YlJOTlZvRjgxOFoyWFhpT2xWX1ZKT25mQXJlQ0syQmJRamtDZDNacFVwY1VFaEY0bjZmNEJpcWlKM3BieE5kczVVcHpoZTBneG54NFhjaXJzdW9NUG5JaFBpTEdJTEo3Q2ViWEtGTW1n?oc=5",
    "type": null,
-   "time": "2026-12-20T13:05:44Z",
+   "time": "2026-12-20T16:11:40Z",
    "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "jeffries-top-democrats-blast-unacceptable-arms-s",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Jeffries et de hauts démocrates dénoncent les ventes d’armes « inacceptables » à Israël et aux Émirats arabes unis",
-   "summary": "Jeffries et de hauts démocrates dénoncent les ventes d’armes « inacceptables » à Israël et aux Émirats arabes unis",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Jeffries et de hauts démocrates dénoncent les ventes d’armes « inacceptables » à Israël et aux Émirats arabes unis."
-    }
-   ],
-   "source": "Jewish Insider",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYzhiR2Z5OVdpUXpQMVlGM3FEd0lTenJpSW1MdkxpN08xa19PVnN6dkQ4bG5DYVZQQ3p0WEZieWVHUVFHQzdMQzlMamFBWjFTX1RoaGFSMVdQNFJEWTFVT0JEX2RoRkpmbzFQcDE5U1R4bElGTS13TVAzUTAycUQxM0hCMlhtbDdkSE1GM1V3?oc=5",
-   "type": null,
-   "time": "2026-12-20T02:50:02Z",
-   "countries": [
-    "United Arab Emirates",
-    "Israel"
-   ]
-  },
-  {
-   "id": "fresh-strikes-on-putin-s-crimean-bridge-halt-rai",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "De nouvelles grèves sur le pont de Crimée de Poutine interrompent le trafic ferroviaire, selon l'Ukraine",
-   "summary": "Les services sur le pont ont été suspendus pendant que les autorités inspectent la structure pour détecter tout dommage.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "De nouvelles grèves sur le pont de Crimée de Poutine interrompent le trafic ferroviaire, selon l'Ukraine."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qui est derrière tout ça ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Les services sur le pont ont été suspendus pendant que les autorités inspectent la structure pour détecter tout dommage."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-20T14:42:11Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "india-cricket-board-says-funds-recovered-after-b",
-   "country": "India",
-   "label": "INDE",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "Sports",
-   "headline": "Le conseil de cricket indien déclare que les fonds ont été récupérés après une cyberattaque bancaire",
-   "summary": "La Bank of Maharashtra annule 39,2 millions de roupies débitées de son compte lors de l'attaque.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le conseil de cricket indien affirme que les fonds ont été récupérés après une cyberattaque bancaire."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "La Bank of Maharashtra annule 39,2 millions de roupies débitées de son compte lors de l'attaque."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-20T13:01:20Z",
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "serbia-seeks-international-help-investigating-fa",
-   "country": "Serbia",
-   "label": "SERBIE",
-   "lat": 44.0,
-   "lon": 20.9,
-   "flag": "🇷🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "La Serbie demande une aide internationale pour enquêter sur l'explosion d'une usine au milieu d'informations faisant état d'une implication russe",
-   "summary": "La Serbie affirme qu'elle n'exclut aucune cause pour l'explosion qui a tué 16 personnes, tandis que les responsables américains accuseraient les espions russes.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La Serbie sollicite l'aide internationale pour enquêter sur l'explosion d'une usine au milieu d'informations faisant état d'une implication russe."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qui est derrière tout ça ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "La Serbie affirme qu'elle n'exclut aucune cause pour l'explosion qui a tué 16 personnes, tandis que les responsables américains accuseraient les espions russes."
-    }
-   ],
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T10:49:42Z",
-   "countries": [
-    "Serbia",
-    "Russia",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "romania-accuses-russia-of-attacks-on-ships-as-f-",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "La Roumanie accuse la Russie d'avoir attaqué des navires alors que le F-16 abat un drone dans l'espace aérien de l'OTAN",
-   "summary": "L’inquiétude grandit dans toute l’Europe face aux mesures russes contre les pays soutenant l’Ukraine.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La Roumanie accuse la Russie d'avoir attaqué des navires alors que le F-16 abat un drone dans l'espace aérien de l'OTAN."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "L’inquiétude grandit dans toute l’Europe face aux mesures russes contre les pays soutenant l’Ukraine."
-    }
-   ],
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5",
-   "type": null,
-   "time": "2026-12-20T08:42:31Z",
-   "countries": [
-    "Russia",
     "Ukraine"
    ]
   },
@@ -544,28 +486,60 @@
    ]
   },
   {
-   "id": "yerevan-evn-to-dubai-dxb-august-2027-flight-sche",
-   "country": "Armenia",
-   "label": "ARMÉNIE",
-   "lat": 40.1,
-   "lon": 45.0,
-   "flag": "🇦🇲",
-   "severity": "watch",
-   "category": "World",
-   "headline": "Horaire des vols d'Erevan (EVN) vers Dubaï (DXB) pour août 2027",
-   "summary": "Horaire des vols d'Erevan (EVN) vers Dubaï (DXB) pour août 2027",
+   "id": "hezbollah-supporters-stream-into-beirut-for-anti",
+   "country": "Lebanon",
+   "label": "LIBAN",
+   "lat": 33.9,
+   "lon": 35.8,
+   "flag": "🇱🇧",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "Les partisans du Hezbollah affluent à Beyrouth pour protester contre le gouvernement",
+   "summary": "La protestation des partisans du groupe armé intervient au milieu de la pire confrontation avec l'État libanais depuis près de deux décennies.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Horaire des vols d’Erevan (EVN) vers Dubaï (DXB) pour août 2027."
+     "text": "Les partisans du Hezbollah affluent à Beyrouth pour protester contre le gouvernement."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce grave ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "La protestation des partisans du groupe armé intervient au milieu de la pire confrontation avec l'État libanais depuis près de deux décennies."
     }
    ],
-   "source": "FlyTeam",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YcnpXbmZpUGtnZGNVTmR2NWk1TGxramRBTUxGeXJBMlBwYWNPYk05SWNlTzlWaHFCdGFPU0E0WllnVUdBanpVN0N2TW1VbENmY2k5VTFWQmI4UGExakUySXdKcWloTE1RLVBDcld3V1I0THBxdFE?oc=5",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhzV0xJS1Y1bG80UHRNUzBhakZ6Z2NOZURiQXFMQjJBTkxETFU4Zy1ZS28ycm1CUVZxS1VQV25FVHBrSjEyR1RUVThzSVNnOHJ0cGhfcm9WeUZRLV9MTTVvRUozNjViSUFTQ2Y1TEZTUk1FTTZKZnFaNlFrUXp3bnNzOWlpZHF6alIzOWpyUnNqSlY2MmlyLU5VR3M0NUhKd3BBTmdTMTFoUQ?oc=5",
    "type": null,
-   "time": "2026-12-20T10:49:59Z",
+   "time": "2026-12-20T13:41:34Z",
    "countries": [
-    "Armenia",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "couple-from-keralam-found-dead-at-home-in-dubai",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Un couple du Keralam retrouvé mort chez lui à Dubaï",
+   "summary": "Un couple du Keralam retrouvé mort chez lui à Dubaï",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Un couple du Keralam retrouvé mort chez lui à Dubaï."
+    }
+   ],
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcTgxM0RVQVdxdXhLNXozemdaUjdteHpXbDNVRVE0d3E1TDM2aEs1bjNkWnhuWENGSVNxWTIwUHlJS3hGQkppQ01tcTBWQ0dwNzBDY2w2R2JlT002cloya0VsMktUWVpWVWk3M3h0dE15NEVzZEdjQ2pUcWU0LTFqWHBnX2NUVVFpT0V0NnhjLW5qbkhCNk96OTBTS2xDeUNQeFF6OVpReEpSSkdYb2t5MHFJTk4zSkN3eWFjUNIBwgFBVV95cUxPaF91T09KTXJHODZTWnpwZmRRbGtfVUJvWkx5NW9wbThfOU54M1V5Zjk5ZmRTSmFMcEcwaHJ1OU0zMk1kUXRaWjNRVGZ2bU1sY3VMTTc4QzhIVHhwblI5bWtVdUNiSDlpV1NTc0hyUDc2QmtOQWpudUpHUDZZSDU5OEQ5TENjZkhxd0VhSFJDeXo1VGUtQmdHNTNveXpEQ3RtRG1UQk5NN05YQi01ODdZSVQxQlJTUHlmVzREZnUxQTNkUQ?oc=5",
+   "type": null,
+   "time": "2026-12-20T16:46:00Z",
+   "countries": [
     "United Arab Emirates"
    ]
   }
