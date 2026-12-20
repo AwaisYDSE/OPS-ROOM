@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:09:17.068677Z",
+ "updated": "2026-12-20T01:58:33.885692Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
@@ -47,7 +47,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
+     "text": "Est-ce confirmé ?"
     },
     {
      "role": "ANALYST",
@@ -61,6 +61,31 @@
    "countries": [
     "Saudi Arabia",
     "Yemen"
+   ]
+  },
+  {
+   "id": "bsf-rejects-pakistan-s-claim-of-killing-civilian",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "BSF rejette les affirmations du Pakistan selon lesquelles un civil aurait été tué, affirmant que l'intrus était armé d'une arme et de drogue",
+   "summary": "BSF rejette les affirmations du Pakistan selon lesquelles un civil aurait été tué, affirmant que l'intrus était armé d'une arme et de drogue",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "BSF rejette l'affirmation du Pakistan selon laquelle un civil aurait été tué, affirmant que l'intrus était armé d'armes et de drogue."
+    }
+   ],
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzFNdG1jMU51TEhkR0I2RWxTd2ZZOXN4cEdManhtdy1CMnBhdDdtbDB4Tkt2eWZ3Mzd4WllqQkgxaU44TWZHbFBJOUlibktVT1hTQnFBbWhTRHNyUHBmSzhDb3RJNW4tX0U3R3NRUUlXQm9rQ1Q3UEJROEt2UVI5cWlHVFVjSGJtS2gwalBsNUk1Ym5ScGJndDZoUUhIQm9LUkNTNVpHY21IbDF1RVl6enJoVFVMOWNtMF84NlhUUnZHUmJJbHpyMEFZdGpUbFE3c2pRa3dmNkpONnZFS1h5YWhn0gHoAUFVX3lxTFBDSkNSSGV6OTV3TXU2RDNYYnBadmlCdGZtZHI4UkJ5NFJhYVM0OFgzRDZJRmgtcUg2NWcyZ292aTVtMUkybS1MZnZ4c3p0dkpqUFRTcVNBVFhNWmljUHlKdzZpcU1pOW1TTXdTUFcwWEM4dW5kNmlBcV9vbWZYbE9QUmVhQ1JuZmNKZGtZak1SVlJLNmdtWmVsdnp3TEV5MUxocTVrd1hLWm5oVWpXc0N5RkpGd3dqZ2ZnUXJOMVJUVkN5N3hSd1lkdUM3dzRyTmZXZTlUS0MydHV3d2lFOUFnQi1WRF9vaDE?oc=5",
+   "type": null,
+   "time": "2026-12-19T23:10:19Z",
+   "countries": [
+    "Pakistan"
    ]
   },
   {
@@ -97,32 +122,7 @@
    ]
   },
   {
-   "id": "2-more-oil-tankers-rocked-by-explosions-in-easte",
-   "country": "Iran",
-   "label": "DÉTROIT D'HORMUZ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Deux autres pétroliers secoués par des explosions dans l'est du détroit d'Ormuz (Iran)",
-   "summary": "Deux autres pétroliers secoués par des explosions dans l'est du détroit d'Ormuz (Iran)",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "2 autres pétroliers secoués par des explosions dans l'est du détroit d'Ormuz : Iran."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU03aXp1R3dseXUxWDl2QktUdmdPX1dwYmlkX1ZZeUNsSGhUcnpJNkVHcjBtbkZSSU5rbnh1ZTNhd25RMGFDblMwWnZUTTNWM1M1MHEweHpiOEtfMFFfSE90Y1l5ZHRzLW1kaWdtc2J3d0xTQjJ5RTQtMTRndVZNaXFVZ21xUHh2OW5qZkFlUjFoem5BbDVkT2V0Mm9fOEluQnRjS1hsdU1FbEZ0T1pmWkdJbw?oc=5",
-   "type": null,
-   "time": "2026-12-19T17:15:32Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "princess-eugenie-and-her-family-are-leaving-the-",
+   "id": "uae-president-israeli-pm-discuss-bilateral-ties-",
    "country": "United Arab Emirates",
    "label": "ÉMIRATS ARABES UNIS",
    "lat": 25.2,
@@ -130,24 +130,122 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "La princesse Eugénie et sa famille quittent le Royaume-Uni pour Dubaï au milieu des scandales entourant l'ancien prince Andrew",
-   "summary": "La princesse Eugénie et sa famille quittent le Royaume-Uni pour Dubaï au milieu des scandales entourant l'ancien prince Andrew",
+   "headline": "Le président des Émirats arabes unis et le Premier ministre israélien discutent des relations bilatérales lors d'un appel téléphonique - Al-Monitor",
+   "summary": "Le président des Émirats arabes unis et le Premier ministre israélien discutent des relations bilatérales lors d'un appel téléphonique - Al-Monitor",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "La princesse Eugénie et sa famille quittent le Royaume-Uni pour Dubaï au milieu des scandales entourant l'ancien prince Andrew."
+     "text": "Le président des Émirats arabes unis et le Premier ministre israélien discutent des relations bilatérales lors d'un appel téléphonique - Al-Monitor."
     }
    ],
-   "source": "People.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORzNCS29pblZjV1ZZanc4dWMxNUN6RG53UTZBRjNwdXJDdW15b1djLTRQdDBncFpJLVphUllLQS1vYk9IeWFyM3F6cENpQkE4Z0pMR1RXa3RuT2xLbU0xRGpKZ05ab3pfd2lvaHBhVjFHVGkzR21DdWhpTDFLeEp6emRKV3V0N285MVZmRE5EUjQtVEZCUWpzRTdRajNoZGVCV0tFVl9FZHp4YzlsYW84NmRGZllXZw?oc=5",
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGUxc1RGMUdSS3JjbklvcjZoMHdFMzlGTjJIazFCWDBwYXNwM3Ayb0JIVHg1aFF4a1dBTXg3S3EwbDdOVnlYWFhfQ0p1bHI2LUs2RkNPY25EZGJUYzdHcEdzd29VSm8yczRtdEZUck9jaWxJTFJkdmVhN0loa080UFBnekRmSlkwNHEycEgxdnlFeVhWUnpUU2xCWWJyMWxBZU5fRkpR?oc=5",
    "type": null,
-   "time": "2026-12-19T15:18:33Z",
+   "time": "2026-12-19T20:49:00Z",
    "countries": [
-    "United Arab Emirates"
+    "United Arab Emirates",
+    "Israel"
    ]
   },
   {
-   "id": "gcc-condemns-houthi-attack-on-power-distribution",
+   "id": "iran-says-two-more-tankers-hit-hormuz-mines-hout",
+   "country": "Iran",
+   "label": "DÉTROIT D'HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "L'Iran affirme que deux autres pétroliers ont touché les mines d'Ormuz ; Les Houthis menacent les ports saoudiens de la mer Rouge",
+   "summary": "L'Iran affirme que deux autres pétroliers ont touché les mines d'Ormuz ; Les Houthis menacent les ports saoudiens de la mer Rouge",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Iran affirme que deux autres pétroliers ont touché les mines d'Ormuz ; Les Houthis menacent les ports saoudiens de la mer Rouge."
+    }
+   ],
+   "source": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWhCUnNxRTQ2WFQ5Z1RXVTlJY2VIN0JzZkNTS0pYOXkwRnJfbnYxUUl3LU1KaDhEemZtbU1qZDhNQVV1Uk9uQ0tGMWRIRGYyVENVb2lBVGE3ZFpCT3J5bzJmMGlLRWhXOFpHcTVqNHpSc1Y0YzdNOWVHN0VPaUhLdmlDeU9JNTJ6VnEtS19ldUJNUC0yUm9lWTI4c1RlbVF1d3hsYmp0SE8wSDhCSUx4Yk1QS3daM3M4dGViZnRhWkZVc1RkbUZF?oc=5",
+   "type": null,
+   "time": "2026-12-19T23:49:00Z",
+   "countries": [
+    "Iran",
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "iran-war-live-tehran-warns-us-of-greater-risks-i",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "La guerre en Iran en direct : Téhéran met en garde les États-Unis contre des risques « plus grands » si les combats reprennent",
+   "summary": "L'avertissement intervient alors que la Syrie et le Népal exigent des comptes pour une frappe israélienne qui a tué quatre soldats de maintien de la paix népalais.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La guerre en Iran est en direct : Téhéran met en garde les États-Unis contre des risques « plus grands » si les combats reprennent."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Des victimes ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "L'avertissement intervient alors que la Syrie et le Népal exigent des comptes pour une frappe israélienne qui a tué quatre soldats de maintien de la paix népalais."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T00:00:26Z",
+   "countries": [
+    "Iran",
+    "United States of America",
+    "Syria",
+    "Nepal",
+    "Israel"
+   ]
+  },
+  {
+   "id": "ukraine-says-it-has-identified-suspect-in-kyiv-c",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "L'Ukraine affirme avoir identifié un suspect dans l'attentat à la voiture piégée de Kyiv qui a tué un général en chef",
+   "summary": "Les autorités ukrainiennes n'ont pas divulgué le nom de l'homme qu'elles souhaitent inculper par contumace pour des infractions terroristes.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Ukraine affirme avoir identifié un suspect dans l'affaire de la voiture piégée de Kiev qui a tué un général en chef."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Que savons-nous jusqu’à présent ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Les autorités ukrainiennes n'ont pas divulgué le nom de l'homme qu'elles souhaitent inculper par contumace pour des infractions terroristes."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-19T15:59:59Z",
+   "countries": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "qatar-condemns-houthi-attack-on-saudi-power-dist",
    "country": "Saudi Arabia",
    "label": "ARABIE SAOUDITE",
    "lat": 24.7,
@@ -155,21 +253,82 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Le CCG condamne l'attaque des Houthis contre une sous-station de distribution d'électricité à Jazan en Arabie Saoudite - Fana News -",
-   "summary": "Le CCG condamne l'attaque des Houthis contre une sous-station de distribution d'électricité à Jazan en Arabie Saoudite - Fana News -",
+   "headline": "Le Qatar condamne l'attaque des Houthis contre une station de distribution d'électricité saoudienne",
+   "summary": "Le Qatar condamne l'attaque des Houthis contre une station de distribution d'électricité saoudienne",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le CCG condamne l'attaque des Houthis contre la sous-station de distribution d'électricité à Jazan en Arabie Saoudite - Fana News -."
+     "text": "Le Qatar condamne l'attaque des Houthis contre une station de distribution d'électricité saoudienne."
     }
    ],
-   "source": "Fana News -",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFBBU0VpV2Z4VVNEVFkyQ3dzaGd3UTRQRFlOX3RCbndORFhTR1RZS3hCUjhBZjE4eGY2SWV5RjA5YkJqTEdhT0dUdktsV0l0V3d6RmlxZnYzTFZHVWl0dklYSE1zeVZTelhMSHJ6ZEhibG1jSmlxMHJLcmd0THVoX25WWUlKSzNWdjZMeDV1UVNUSndlVHBCVnZBc0FuNk9EcGs1b29xTUswSU9DeHJ0MkY3WndRdzVXYjlCRQ?oc=5",
+   "source": "https://www.newsage.in/",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxNTdLd29sOVV6bGFrSXhid25KcXJGR1lxUkxFc0ZFb21LaVdtZkJlSFpsMVduRVdxVXgyb2tDb210NTl3UUhVeW5Ka19hdjQ0RTB3ZU4xSy1abHVGSFNsbmR4LWtmV0JIb0RxX2xtOEl3d1RrM0FNZnQwWQ?oc=5",
    "type": null,
-   "time": "2026-12-19T17:22:00Z",
+   "time": "2026-12-19T19:11:48Z",
    "countries": [
     "Saudi Arabia",
+    "Qatar",
     "Yemen"
+   ]
+  },
+  {
+   "id": "pakistan-eyes-stronger-trade-ties-with-russia-ta",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Le Pakistan envisage de renforcer ses relations commerciales avec la Russie et le Tatarstan",
+   "summary": "Le Pakistan envisage de renforcer ses relations commerciales avec la Russie et le Tatarstan",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Pakistan envisage de renforcer ses relations commerciales avec la Russie et le Tatarstan."
+    }
+   ],
+   "source": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhtdHhmZFUwa09tVEJvSE13RHpHMjhmNWVFZmh3ejg3MEVaZXMzVnhfT0VXdlZhNVl5T0o4b3VzLW1CR3BmVlFnLU1yc3RKV0REXzVpLWVBRWhzTU91UUQxNWlMOTE1RzVlci1Vd2RHZ3VGZUlVd19nOW9Vckx2cHVPMVg0c2E5WUZYZ2FwQlktdGM?oc=5",
+   "type": null,
+   "time": "2026-12-19T23:51:58Z",
+   "countries": [
+    "Pakistan",
+    "Russia"
+   ]
+  },
+  {
+   "id": "romania-accuses-russia-of-attacking-three-cargo-",
+   "country": "Russia",
+   "label": "RUSSIE",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "La Roumanie accuse la Russie d'avoir attaqué trois cargos dans les eaux d'un pays de l'OTAN",
+   "summary": "L’inquiétude grandit dans toute l’Europe face aux mesures russes contre les pays soutenant l’Ukraine.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La Roumanie accuse la Russie d'avoir attaqué trois cargos dans les eaux d'un pays de l'OTAN."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Que savons-nous jusqu’à présent ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "L’inquiétude grandit dans toute l’Europe face aux mesures russes contre les pays soutenant l’Ukraine."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-19T17:22:40Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
    ]
   },
   {
@@ -190,7 +349,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Donnez-moi les détails."
+     "text": "Est-ce grave ?"
     },
     {
      "role": "ANALYST",
@@ -206,250 +365,28 @@
    ]
   },
   {
-   "id": "ukraine-says-it-has-identified-suspect-in-kyiv-c",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "L'Ukraine dit avoir identifié un suspect dans l'attentat à la voiture piégée de Kyiv qui a tué un général en chef",
-   "summary": "Les autorités ukrainiennes n'ont pas divulgué le nom de l'homme qu'elles souhaitent inculper par contumace pour des infractions terroristes.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L'Ukraine affirme avoir identifié un suspect dans l'affaire de la voiture piégée de Kiev qui a tué un général en chef."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Les autorités ukrainiennes n'ont pas divulgué le nom de l'homme qu'elles souhaitent inculper par contumace pour des infractions terroristes."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-19T15:59:59Z",
-   "countries": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "pakistan-condemns-killing-of-civilian-by-bsf",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "Le Pakistan condamne le meurtre d'un « civil » par le BSF",
-   "summary": "Le Pakistan condamne le meurtre d'un « civil » par le BSF",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan condamne le meurtre de « civils » par BSF."
-    }
-   ],
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVVKT243MzVEU0JVZUtyY0tZVkFLQU5WLU0yUTZHbkZ5X0xORVNGSUIxZWQtTVBNN0tIY2RGVEJIaUlzcDA1ZHdOY3B3YVA0LUtKZ0VJZlY0bEpkTzlLdmU5UEFyZU9jM1hkYjVsbmstTlRLVzNjNFpvR19uQXdTM0xieV9aVkFSRmQwTjlaV2tzSlNyV0F5OTZma1dQc0ZfT0FpZHlNN0xTUkRV0gGzAUFVX3lxTE96a2pwaGk2ZnB1VnJKaHU4LUNMZTRwWlEtVVRVeVB3R3ptelg5dF9HMF8wYmJXVVhfbzBGQzNTN0NCVFdacVFqN1hDYkdST0JSazRDZXdOeEtHLWliWDR2NTV0OHRFWm9adlFLZzBRWWVHek9CWjVOZ01ocl9kWGdoQldMQmdva3BVVnB1UHpTcFFFcUtlTnIwSFF4R3N6eTdoUFhuYmlWT2pzS1Y0OFdLTWJv?oc=5",
-   "type": null,
-   "time": "2026-12-19T11:41:55Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "uae-president-israeli-pm-discuss-bilateral-ties-",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Le président des Émirats arabes unis et le Premier ministre israélien discutent des relations bilatérales lors d'un appel téléphonique",
-   "summary": "Le président des Émirats arabes unis et le Premier ministre israélien discutent des relations bilatérales lors d'un appel téléphonique",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le président des Émirats arabes unis et le Premier ministre israélien discutent des relations bilatérales lors d'un appel téléphonique."
-    }
-   ],
-   "source": "Wichita Eagle",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SemlVQ3JPb1pvb3llektELVRpcEpIT2t5TTM0Vnp6eWpqVExPSFFxSzNfMTRhc1JLa042dXk0OWJlV2hEa1dQMmM0bGV5aWFrb25OaGtyX0c2WEpTLWFReUVWaGNydklmaWxjeC02MVZMbXkyNVJN?oc=5",
-   "type": null,
-   "time": "2026-12-19T21:24:06Z",
-   "countries": [
-    "United Arab Emirates",
-    "Israel"
-   ]
-  },
-  {
-   "id": "russian-strike-kills-a-child-in-ukraine-s-zapori",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Une frappe russe tue un enfant à Zaporizhzhia en Ukraine",
-   "summary": "Une frappe russe tue un enfant à Zaporizhzhia en Ukraine",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Une frappe russe tue un enfant à Zaporizhzhia, en Ukraine."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-19T14:07:34Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "ukraine-strikes-russian-bridge-to-crimea-russia-",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "L'Ukraine frappe le pont russe vers la Crimée, selon la Russie",
-   "summary": "Les services ferroviaires ont été temporairement suspendus, a indiqué le ministère russe des Transports, mais l'étendue des dégâts n'est pas claire.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L'Ukraine frappe le pont russe vers la Crimée, selon la Russie."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Les services ferroviaires ont été temporairement suspendus, a indiqué le ministère russe des Transports, mais l'étendue des dégâts n'est pas claire."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-19T05:13:33Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "pakistan-urged-to-tap-us-market",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Le Pakistan invité à exploiter le marché américain",
-   "summary": "Le Pakistan invité à exploiter le marché américain",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan est invité à exploiter le marché américain."
-    }
-   ],
-   "source": "The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBybnRqeWpNZThGdzBUMXdOS0hvZHFfYjZmMlhWLXA1X2xCUVlBbmlSVWI3X3hmbjg3Z2hKOVVuRjlkSGpVS1ZKMHI2VG1JRWVmb242b1BzaHFPVmF5ZXBFY2VmZjFfWHZQWEpYcy00aDZNbUNlYW130gF_QVVfeXFMUGF6bHB4OFM2X2ZtUHBWQUl2QUxyOVlNSUZ3cWd1dmpWRS00RTk1bkV0SkxLdVdIVG9lTEpRWFdER0Mwd0ZDSGo5SXNiNXNhNkU3RFFBb2RQUW9ZMUVzaGxGNlJibjJuWUZYblU5X1VVV1VaNXFVb01SajZ4c21Lcw?oc=5",
-   "type": null,
-   "time": "2026-12-19T20:37:21Z",
-   "countries": [
-    "Pakistan",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "jeffries-slams-arms-sales-to-israel-uae",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Jeffries dénonce les ventes d'armes à Israël et aux Émirats arabes unis",
-   "summary": "Jeffries dénonce les ventes d'armes à Israël et aux Émirats arabes unis",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Jeffries dénonce les ventes d'armes à Israël et aux Émirats arabes unis."
-    }
-   ],
-   "source": "Breakingthenews.net",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZWRDcTc2TGFEM2plU3daLWdkSWdsU1RXMGZzZFZKa1V5LTVrdlBiSWpUTzRmRFQtRFlScjNxMWFQeFpDbU5PbEpPdEJmeWVGYnJ2YnJEWmxkWjJCXzRSNUpSMFcta0dlckNSbnFHTlhPWVBsVDhNbW1neTVNMEdFX214cC1fdlJ3WGJOaw?oc=5",
-   "type": null,
-   "time": "2026-12-19T22:27:00Z",
-   "countries": [
-    "United Arab Emirates",
-    "Israel"
-   ]
-  },
-  {
-   "id": "iran-expands-attacks-beyond-the-strait-of-hormuz",
+   "id": "2-more-oil-tankers-rocked-by-explosions-in-easte",
    "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
+   "label": "DÉTROIT D'HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "L’Iran étend ses attaques au-delà du détroit d’Ormuz, menaçant d’étouffer les approvisionnements en pétrole",
-   "summary": "L’Iran étend ses attaques au-delà du détroit d’Ormuz, menaçant d’étouffer les approvisionnements en pétrole",
+   "headline": "Iran : 2 autres pétroliers secoués par des explosions dans l'est du détroit d'Ormuz",
+   "summary": "Iran : 2 autres pétroliers secoués par des explosions dans l'est du détroit d'Ormuz",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L’Iran étend ses attaques au-delà du détroit d’Ormuz, menaçant d’étouffer les approvisionnements en pétrole."
+     "text": "2 autres pétroliers secoués par des explosions dans l'est du détroit d'Ormuz : Iran."
     }
    ],
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU03aXp1R3dseXUxWDl2QktUdmdPX1dwYmlkX1ZZeUNsSGhUcnpJNkVHcjBtbkZSSU5rbnh1ZTNhd25RMGFDblMwWnZUTTNWM1M1MHEweHpiOEtfMFFfSE90Y1l5ZHRzLW1kaWdtc2J3d0xTQjJ5RTQtMTRndVZNaXFVZ21xUHh2OW5qZkFlUjFoem5BbDVkT2V0Mm9fOEluQnRjS1hsdU1FbEZ0T1pmWkdJbw?oc=5",
    "type": null,
-   "time": "2026-12-19T05:01:21Z",
+   "time": "2026-12-19T17:15:32Z",
    "countries": [
     "Iran"
-   ]
-  },
-  {
-   "id": "continued-houthi-attacks-on-civilian-facilities-",
-   "country": "Yemen",
-   "label": "YÉMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Les attaques continues des Houthis contre des installations civiles dans le Royaume d'Arabie Saoudite constituent des actes criminels et terroristes et une grave escalade menaçant la sécurité et la stabilité régionales.",
-   "summary": "Les attaques continues des Houthis contre des installations civiles dans le Royaume d'Arabie Saoudite constituent des actes criminels et terroristes et une grave escalade menaçant la sécurité et la stabilité régionales.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les attaques continues des Houthis contre des installations civiles dans le Royaume d'Arabie saoudite constituent des actes criminels et terroristes et une grave escalade menaçant la sécurité et la stabilité régionales."
-    }
-   ],
-   "source": "الأمانة العامة لمجلس التعاون لدول الخليج العربية",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxSUVHdUFENFFUVWxOVDlETmJwcVB5TzdvN3ZqMFBYMWswV24wQ3ctWUZJYlpOMHZLR1drNk5NQmJmX2pwMzh6TXo4Sll3UjBPQ29ha2d4dDQzbEY4UnBleFZfMDMwOVM5bTM5SWlKWFhaZkRaMmFqUUNUdw?oc=5",
-   "type": null,
-   "time": "2026-12-19T13:03:32Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
    ]
   },
   {
@@ -462,7 +399,7 @@
    "severity": "critical",
    "category": "World",
    "headline": "Le dirigeant cubain met en garde contre « l’enfer sur terre » en cas d’attaque alors que les tensions avec les États-Unis montent",
-   "summary": "Miguel Díaz-Canel affirme que La Havane ne cherche pas la guerre avec les États-Unis mais qu'elle se défendra.",
+   "summary": "Le président cubain Miguel Diaz-Canel a prévenu qu’il y aurait « l’enfer sur Terre » si quelqu’un attaque la nation insulaire.",
    "lines": [
     {
      "role": "OPERATOR",
@@ -474,7 +411,7 @@
     },
     {
      "role": "ANALYST",
-     "text": "Miguel Díaz-Canel affirme que La Havane ne cherche pas la guerre avec les États-Unis mais qu'elle se défendra."
+     "text": "Le président cubain Miguel Diaz-Canel a prévenu qu’il y aurait « l’enfer sur Terre » si quelqu’un attaque la nation insulaire."
     }
    ],
    "source": "Al Jazeera",
@@ -508,6 +445,91 @@
    "time": "2026-12-19T20:07:30Z",
    "countries": [
     "Russia"
+   ]
+  },
+  {
+   "id": "princess-eugenie-and-her-family-are-leaving-the-",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "La princesse Eugénie et sa famille quittent le Royaume-Uni pour Dubaï au milieu des scandales entourant l'ancien prince Andrew",
+   "summary": "La princesse Eugénie et sa famille quittent le Royaume-Uni pour Dubaï au milieu des scandales entourant l'ancien prince Andrew",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La princesse Eugénie et sa famille quittent le Royaume-Uni pour Dubaï au milieu des scandales entourant l'ancien prince Andrew."
+    }
+   ],
+   "source": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORzNCS29pblZjV1ZZanc4dWMxNUN6RG53UTZBRjNwdXJDdW15b1djLTRQdDBncFpJLVphUllLQS1vYk9IeWFyM3F6cENpQkE4Z0pMR1RXa3RuT2xLbU0xRGpKZ05ab3pfd2lvaHBhVjFHVGkzR21DdWhpTDFLeEp6emRKV3V0N285MVZmRE5EUjQtVEZCUWpzRTdRajNoZGVCV0tFVl9FZHp4YzlsYW84NmRGZllXZw?oc=5",
+   "type": null,
+   "time": "2026-12-19T15:18:33Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "why-are-us-servicemen-leaving-the-military-",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Pourquoi les militaires américains quittent-ils l’armée ?",
+   "summary": "Un pilote de l’US Air Force, Alejandro Muniz, a démissionné à cause de la guerre contre l’Iran et il est loin d’être seul.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pourquoi les militaires américains quittent-ils l’armée ?"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Des victimes ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Un pilote de l’US Air Force, Alejandro Muniz, a démissionné à cause de la guerre contre l’Iran et il est loin d’être seul."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T01:12:41Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "iran-dismisses-uae-presidential-adviser-s-claim-",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "L’Iran rejette les allégations du conseiller présidentiel des Émirats arabes unis concernant les frappes sur Téhéran",
+   "summary": "L’Iran rejette les allégations du conseiller présidentiel des Émirats arabes unis concernant les frappes sur Téhéran",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L’Iran rejette les allégations du conseiller présidentiel des Émirats arabes unis concernant les frappes à Téhéran."
+    }
+   ],
+   "source": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9keDVwVGJBUUtnSEpqM3dKRm9fS3Vzd3ozWklaRk9fNnM1Q0NNOElIYWptQmlNWWZOb3gzeE5OaURDZWpiQ2g0SkhtN2Q?oc=5",
+   "type": null,
+   "time": "2026-12-19T20:52:26Z",
+   "countries": [
+    "United Arab Emirates",
+    "Iran"
    ]
   }
  ]

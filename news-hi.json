@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:09:17.068677Z",
+ "updated": "2026-12-20T01:58:33.885692Z",
  "generator": "rss",
  "lang": "hi",
  "stories": [
@@ -39,7 +39,7 @@
    "severity": "critical",
    "category": "Business",
    "headline": "हौथिस ने सऊदी बिजली स्टेशनों पर हमले का दावा किया, बंदरगाह खाली करने का आग्रह किया",
-   "summary": "लड़ाई तेज होने के कारण हौथी संचालित मीडिया यमन की राजधानी पर घातक हमलों के लिए सऊदी अरब को दोषी ठहराता है।",
+   "summary": "लड़ाई तेज होने के कारण हौथी संचालित मीडिया ने यमन की राजधानी पर घातक हमलों के लिए सऊदी अरब को दोषी ठहराया है।",
    "lines": [
     {
      "role": "OPERATOR",
@@ -47,11 +47,11 @@
     },
     {
      "role": "COMMANDER",
-     "text": "हम अब तक क्या जानते हैं?"
+     "text": "क्या इसकी पुष्टि हो गई है?"
     },
     {
      "role": "ANALYST",
-     "text": "लड़ाई तेज होने के कारण हौथी संचालित मीडिया यमन की राजधानी पर घातक हमलों के लिए सऊदी अरब को दोषी ठहराता है।"
+     "text": "लड़ाई तेज होने के कारण हौथी संचालित मीडिया ने यमन की राजधानी पर घातक हमलों के लिए सऊदी अरब को दोषी ठहराया है।"
     }
    ],
    "source": "aljazeera.com",
@@ -61,6 +61,31 @@
    "countries": [
     "Saudi Arabia",
     "Yemen"
+   ]
+  },
+  {
+   "id": "bsf-rejects-pakistan-s-claim-of-killing-civilian",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "बीएसएफ ने नागरिक की हत्या के पाकिस्तान के दावे को खारिज किया, कहा कि घुसपैठिया हथियार, नशीली दवाओं से लैस था",
+   "summary": "बीएसएफ ने नागरिक की हत्या के पाकिस्तान के दावे को खारिज किया, कहा कि घुसपैठिया हथियार, नशीली दवाओं से लैस था",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "बीएसएफ ने नागरिक की हत्या के पाकिस्तान के दावे को खारिज किया, कहा कि घुसपैठिया हथियार, नशीली दवाओं से लैस था।"
+    }
+   ],
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzFNdG1jMU51TEhkR0I2RWxTd2ZZOXN4cEdManhtdy1CMnBhdDdtbDB4Tkt2eWZ3Mzd4WllqQkgxaU44TWZHbFBJOUlibktVT1hTQnFBbWhTRHNyUHBmSzhDb3RJNW4tX0U3R3NRUUlXQm9rQ1Q3UEJROEt2UVI5cWlHVFVjSGJtS2gwalBsNUk1Ym5ScGJndDZoUUhIQm9LUkNTNVpHY21IbDF1RVl6enJoVFVMOWNtMF84NlhUUnZHUmJJbHpyMEFZdGpUbFE3c2pRa3dmNkpONnZFS1h5YWhn0gHoAUFVX3lxTFBDSkNSSGV6OTV3TXU2RDNYYnBadmlCdGZtZHI4UkJ5NFJhYVM0OFgzRDZJRmgtcUg2NWcyZ292aTVtMUkybS1MZnZ4c3p0dkpqUFRTcVNBVFhNWmljUHlKdzZpcU1pOW1TTXdTUFcwWEM4dW5kNmlBcV9vbWZYbE9QUmVhQ1JuZmNKZGtZak1SVlJLNmdtWmVsdnp3TEV5MUxocTVrd1hLWm5oVWpXc0N5RkpGd3dqZ2ZnUXJOMVJUVkN5N3hSd1lkdUM3dzRyTmZXZTlUS0MydHV3d2lFOUFnQi1WRF9vaDE?oc=5",
+   "type": null,
+   "time": "2026-12-19T23:10:19Z",
+   "countries": [
+    "Pakistan"
    ]
   },
   {
@@ -97,32 +122,7 @@
    ]
   },
   {
-   "id": "2-more-oil-tankers-rocked-by-explosions-in-easte",
-   "country": "Iran",
-   "label": "होर्मुज़ जलडमरूमध्य",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए: ईरान",
-   "summary": "पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए: ईरान",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए: ईरान।"
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU03aXp1R3dseXUxWDl2QktUdmdPX1dwYmlkX1ZZeUNsSGhUcnpJNkVHcjBtbkZSSU5rbnh1ZTNhd25RMGFDblMwWnZUTTNWM1M1MHEweHpiOEtfMFFfSE90Y1l5ZHRzLW1kaWdtc2J3d0xTQjJ5RTQtMTRndVZNaXFVZ21xUHh2OW5qZkFlUjFoem5BbDVkT2V0Mm9fOEluQnRjS1hsdU1FbEZ0T1pmWkdJbw?oc=5",
-   "type": null,
-   "time": "2026-12-19T17:15:32Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "princess-eugenie-and-her-family-are-leaving-the-",
+   "id": "uae-president-israeli-pm-discuss-bilateral-ties-",
    "country": "United Arab Emirates",
    "label": "संयुक्त अरब अमीरात",
    "lat": 25.2,
@@ -130,79 +130,85 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "पूर्व प्रिंस एंड्रयू से जुड़े घोटालों के बीच राजकुमारी यूजिनी और उनका परिवार ब्रिटेन छोड़कर दुबई जा रहे हैं",
-   "summary": "पूर्व प्रिंस एंड्रयू से जुड़े घोटालों के बीच राजकुमारी यूजिनी और उनका परिवार ब्रिटेन छोड़कर दुबई जा रहे हैं",
+   "headline": "यूएई के राष्ट्रपति, इजरायली पीएम ने फोन कॉल में द्विपक्षीय संबंधों पर चर्चा की - अल-मॉनिटर",
+   "summary": "यूएई के राष्ट्रपति, इजरायली पीएम ने फोन कॉल में द्विपक्षीय संबंधों पर चर्चा की - अल-मॉनिटर",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "पूर्व प्रिंस एंड्रयू से जुड़े घोटालों के बीच राजकुमारी यूजिनी और उनका परिवार ब्रिटेन छोड़कर दुबई जा रहे हैं।"
+     "text": "यूएई के राष्ट्रपति, इजरायली पीएम ने फोन कॉल में द्विपक्षीय संबंधों पर चर्चा की - अल-मॉनिटर।"
     }
    ],
-   "source": "People.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORzNCS29pblZjV1ZZanc4dWMxNUN6RG53UTZBRjNwdXJDdW15b1djLTRQdDBncFpJLVphUllLQS1vYk9IeWFyM3F6cENpQkE4Z0pMR1RXa3RuT2xLbU0xRGpKZ05ab3pfd2lvaHBhVjFHVGkzR21DdWhpTDFLeEp6emRKV3V0N285MVZmRE5EUjQtVEZCUWpzRTdRajNoZGVCV0tFVl9FZHp4YzlsYW84NmRGZllXZw?oc=5",
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGUxc1RGMUdSS3JjbklvcjZoMHdFMzlGTjJIazFCWDBwYXNwM3Ayb0JIVHg1aFF4a1dBTXg3S3EwbDdOVnlYWFhfQ0p1bHI2LUs2RkNPY25EZGJUYzdHcEdzd29VSm8yczRtdEZUck9jaWxJTFJkdmVhN0loa080UFBnekRmSlkwNHEycEgxdnlFeVhWUnpUU2xCWWJyMWxBZU5fRkpR?oc=5",
    "type": null,
-   "time": "2026-12-19T15:18:33Z",
+   "time": "2026-12-19T20:49:00Z",
    "countries": [
-    "United Arab Emirates"
+    "United Arab Emirates",
+    "Israel"
    ]
   },
   {
-   "id": "gcc-condemns-houthi-attack-on-power-distribution",
-   "country": "Saudi Arabia",
-   "label": "सऊदी अरब",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "iran-says-two-more-tankers-hit-hormuz-mines-hout",
+   "country": "Iran",
+   "label": "होर्मुज़ जलडमरूमध्य",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "जीसीसी ने सऊदी अरब के जाज़ान में बिजली वितरण सबस्टेशन पर हौथी हमले की निंदा की - फ़ना न्यूज़ -",
-   "summary": "जीसीसी ने सऊदी अरब के जाज़ान में बिजली वितरण सबस्टेशन पर हौथी हमले की निंदा की - फ़ना न्यूज़ -",
+   "headline": "ईरान का कहना है कि दो और टैंकर होर्मुज खदानों से टकराए; हौथियों ने सऊदी लाल सागर बंदरगाहों को धमकी दी है",
+   "summary": "ईरान का कहना है कि दो और टैंकर होर्मुज खदानों से टकराए; हौथियों ने सऊदी लाल सागर बंदरगाहों को धमकी दी है",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "जीसीसी ने सऊदी अरब के जाज़ान में बिजली वितरण सबस्टेशन पर हौथी हमले की निंदा की - फ़ना न्यूज़ -।"
+     "text": "ईरान का कहना है कि दो और टैंकर होर्मुज खदानों से टकराए; हौथियों ने सऊदी लाल सागर बंदरगाहों को धमकी दी है।"
     }
    ],
-   "source": "Fana News -",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFBBU0VpV2Z4VVNEVFkyQ3dzaGd3UTRQRFlOX3RCbndORFhTR1RZS3hCUjhBZjE4eGY2SWV5RjA5YkJqTEdhT0dUdktsV0l0V3d6RmlxZnYzTFZHVWl0dklYSE1zeVZTelhMSHJ6ZEhibG1jSmlxMHJLcmd0THVoX25WWUlKSzNWdjZMeDV1UVNUSndlVHBCVnZBc0FuNk9EcGs1b29xTUswSU9DeHJ0MkY3WndRdzVXYjlCRQ?oc=5",
+   "source": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWhCUnNxRTQ2WFQ5Z1RXVTlJY2VIN0JzZkNTS0pYOXkwRnJfbnYxUUl3LU1KaDhEemZtbU1qZDhNQVV1Uk9uQ0tGMWRIRGYyVENVb2lBVGE3ZFpCT3J5bzJmMGlLRWhXOFpHcTVqNHpSc1Y0YzdNOWVHN0VPaUhLdmlDeU9JNTJ6VnEtS19ldUJNUC0yUm9lWTI4c1RlbVF1d3hsYmp0SE8wSDhCSUx4Yk1QS3daM3M4dGViZnRhWkZVc1RkbUZF?oc=5",
    "type": null,
-   "time": "2026-12-19T17:22:00Z",
+   "time": "2026-12-19T23:49:00Z",
    "countries": [
-    "Saudi Arabia",
-    "Yemen"
+    "Iran",
+    "Yemen",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "pakistan-dispatches-100-tonnes-of-humanitarian-a",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "high",
-   "category": "Pakistan",
-   "headline": "चक्रवात कानी के मद्देनजर पाकिस्तान ने मालदीव को 100 टन मानवीय सहायता भेजी",
-   "summary": "विदेश कार्यालय (एफओ) ने शनिवार को कहा कि पाकिस्तान ने मालदीव में चक्रवात कानी से प्रभावित समुदायों के लिए 100 टन मानवीय सहायता लेकर एक विशेष कार्गो उड़ान भेजी है।",
+   "id": "iran-war-live-tehran-warns-us-of-greater-risks-i",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "ईरान युद्ध लाइव: तेहरान ने लड़ाई फिर से शुरू होने पर अमेरिका को 'बड़े' जोखिमों की चेतावनी दी",
+   "summary": "यह चेतावनी तब आई है जब सीरिया और नेपाल ने इजरायली हमले के लिए जवाबदेही की मांग की है जिसमें चार नेपाली शांति सैनिक मारे गए थे।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "चक्रवात कानी के मद्देनजर पाकिस्तान ने मालदीव को 100 टन मानवीय सहायता भेजी।"
+     "text": "ईरान युद्ध लाइव: तेहरान ने लड़ाई फिर से शुरू होने पर अमेरिका को 'बड़े' जोखिमों की चेतावनी दी।"
     },
     {
      "role": "COMMANDER",
-     "text": "मुझे विवरण दीजिए."
+     "text": "कोई हताहत?"
     },
     {
      "role": "ANALYST",
-     "text": "विदेश कार्यालय (एफओ) ने शनिवार को कहा कि पाकिस्तान ने मालदीव में चक्रवात कानी से प्रभावित समुदायों के लिए 100 टन मानवीय सहायता लेकर एक विशेष कार्गो उड़ान भेजी है।"
+     "text": "यह चेतावनी तब आई है जब सीरिया और नेपाल ने इजरायली हमले के लिए जवाबदेही की मांग की है जिसमें चार नेपाली शांति सैनिक मारे गए थे।"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
    "type": null,
-   "time": "2026-12-19T12:38:52Z",
+   "time": "2026-12-20T00:00:26Z",
    "countries": [
-    "Pakistan"
+    "Iran",
+    "United States of America",
+    "Syria",
+    "Nepal",
+    "Israel"
    ]
   },
   {
@@ -223,7 +229,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "कोई हताहत?"
+     "text": "हम अब तक क्या जानते हैं?"
     },
     {
      "role": "ANALYST",
@@ -239,118 +245,34 @@
    ]
   },
   {
-   "id": "pakistan-condemns-killing-of-civilian-by-bsf",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "पाकिस्तान ने बीएसएफ द्वारा 'नागरिक' की हत्या की निंदा की",
-   "summary": "पाकिस्तान ने बीएसएफ द्वारा 'नागरिक' की हत्या की निंदा की",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पाकिस्तान ने बीएसएफ द्वारा 'नागरिक' की हत्या की निंदा की."
-    }
-   ],
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVVKT243MzVEU0JVZUtyY0tZVkFLQU5WLU0yUTZHbkZ5X0xORVNGSUIxZWQtTVBNN0tIY2RGVEJIaUlzcDA1ZHdOY3B3YVA0LUtKZ0VJZlY0bEpkTzlLdmU5UEFyZU9jM1hkYjVsbmstTlRLVzNjNFpvR19uQXdTM0xieV9aVkFSRmQwTjlaV2tzSlNyV0F5OTZma1dQc0ZfT0FpZHlNN0xTUkRV0gGzAUFVX3lxTE96a2pwaGk2ZnB1VnJKaHU4LUNMZTRwWlEtVVRVeVB3R3ptelg5dF9HMF8wYmJXVVhfbzBGQzNTN0NCVFdacVFqN1hDYkdST0JSazRDZXdOeEtHLWliWDR2NTV0OHRFWm9adlFLZzBRWWVHek9CWjVOZ01ocl9kWGdoQldMQmdva3BVVnB1UHpTcFFFcUtlTnIwSFF4R3N6eTdoUFhuYmlWT2pzS1Y0OFdLTWJv?oc=5",
-   "type": null,
-   "time": "2026-12-19T11:41:55Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "uae-president-israeli-pm-discuss-bilateral-ties-",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "यूएई के राष्ट्रपति, इजरायली पीएम ने फोन पर द्विपक्षीय संबंधों पर चर्चा की",
-   "summary": "यूएई के राष्ट्रपति, इजरायली पीएम ने फोन पर द्विपक्षीय संबंधों पर चर्चा की",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "यूएई के राष्ट्रपति, इजरायली पीएम ने फोन पर द्विपक्षीय संबंधों पर चर्चा की।"
-    }
-   ],
-   "source": "Wichita Eagle",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SemlVQ3JPb1pvb3llektELVRpcEpIT2t5TTM0Vnp6eWpqVExPSFFxSzNfMTRhc1JLa042dXk0OWJlV2hEa1dQMmM0bGV5aWFrb25OaGtyX0c2WEpTLWFReUVWaGNydklmaWxjeC02MVZMbXkyNVJN?oc=5",
-   "type": null,
-   "time": "2026-12-19T21:24:06Z",
-   "countries": [
-    "United Arab Emirates",
-    "Israel"
-   ]
-  },
-  {
-   "id": "russian-strike-kills-a-child-in-ukraine-s-zapori",
-   "country": "Ukraine",
-   "label": "यूक्रेन",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "qatar-condemns-houthi-attack-on-saudi-power-dist",
+   "country": "Saudi Arabia",
+   "label": "सऊदी अरब",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
    "severity": "critical",
-   "category": "World",
-   "headline": "यूक्रेन के ज़ापोरिज्जिया में रूसी हमले में एक बच्चे की मौत",
-   "summary": "यूक्रेन के ज़ापोरिज्जिया में रूसी हमले में एक बच्चे की मौत",
+   "category": "Middle East",
+   "headline": "कतर ने सऊदी बिजली वितरण स्टेशन पर हौथी हमले की निंदा की",
+   "summary": "कतर ने सऊदी बिजली वितरण स्टेशन पर हौथी हमले की निंदा की",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "यूक्रेन के ज़ापोरीज़िया में रूसी हमले में एक बच्चे की मौत।"
+     "text": "कतर ने सऊदी बिजली वितरण स्टेशन पर हौथी हमले की निंदा की।"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "source": "https://www.newsage.in/",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxNTdLd29sOVV6bGFrSXhid25KcXJGR1lxUkxFc0ZFb21LaVdtZkJlSFpsMVduRVdxVXgyb2tDb210NTl3UUhVeW5Ka19hdjQ0RTB3ZU4xSy1abHVGSFNsbmR4LWtmV0JIb0RxX2xtOEl3d1RrM0FNZnQwWQ?oc=5",
    "type": null,
-   "time": "2026-12-19T14:07:34Z",
+   "time": "2026-12-19T19:11:48Z",
    "countries": [
-    "Ukraine",
-    "Russia"
+    "Saudi Arabia",
+    "Qatar",
+    "Yemen"
    ]
   },
   {
-   "id": "ukraine-strikes-russian-bridge-to-crimea-russia-",
-   "country": "Ukraine",
-   "label": "यूक्रेन",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "रूस ने कहा, यूक्रेन ने क्रीमिया पर रूसी पुल पर हमला किया",
-   "summary": "रूस के परिवहन मंत्रालय ने कहा, ट्रेन सेवाएं अस्थायी रूप से निलंबित कर दी गईं, लेकिन नुकसान की सीमा स्पष्ट नहीं है।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "रूस ने कहा, यूक्रेन ने क्रीमिया पर रूसी पुल पर हमला किया।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "कोई हताहत?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "रूस के परिवहन मंत्रालय ने कहा, ट्रेन सेवाएं अस्थायी रूप से निलंबित कर दी गईं, लेकिन नुकसान की सीमा स्पष्ट नहीं है।"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-19T05:13:33Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "pakistan-urged-to-tap-us-market",
+   "id": "pakistan-eyes-stronger-trade-ties-with-russia-ta",
    "country": "Pakistan",
    "label": "पाकिस्तान",
    "lat": 30.4,
@@ -358,98 +280,113 @@
    "flag": "🇵🇰",
    "severity": "markets",
    "category": "Markets",
-   "headline": "पाकिस्तान ने अमेरिकी बाजार का दोहन करने का आग्रह किया",
-   "summary": "पाकिस्तान ने अमेरिकी बाजार का दोहन करने का आग्रह किया",
+   "headline": "पाकिस्तान की नजर रूस, तातारस्तान के साथ मजबूत व्यापारिक संबंधों पर है",
+   "summary": "पाकिस्तान की नजर रूस, तातारस्तान के साथ मजबूत व्यापारिक संबंधों पर है",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "पाकिस्तान ने अमेरिकी बाजार का दोहन करने का आग्रह किया।"
+     "text": "पाकिस्तान की नजर रूस, तातारस्तान के साथ मजबूत व्यापारिक संबंधों पर है।"
     }
    ],
-   "source": "The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBybnRqeWpNZThGdzBUMXdOS0hvZHFfYjZmMlhWLXA1X2xCUVlBbmlSVWI3X3hmbjg3Z2hKOVVuRjlkSGpVS1ZKMHI2VG1JRWVmb242b1BzaHFPVmF5ZXBFY2VmZjFfWHZQWEpYcy00aDZNbUNlYW130gF_QVVfeXFMUGF6bHB4OFM2X2ZtUHBWQUl2QUxyOVlNSUZ3cWd1dmpWRS00RTk1bkV0SkxLdVdIVG9lTEpRWFdER0Mwd0ZDSGo5SXNiNXNhNkU3RFFBb2RQUW9ZMUVzaGxGNlJibjJuWUZYblU5X1VVV1VaNXFVb01SajZ4c21Lcw?oc=5",
+   "source": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhtdHhmZFUwa09tVEJvSE13RHpHMjhmNWVFZmh3ejg3MEVaZXMzVnhfT0VXdlZhNVl5T0o4b3VzLW1CR3BmVlFnLU1yc3RKV0REXzVpLWVBRWhzTU91UUQxNWlMOTE1RzVlci1Vd2RHZ3VGZUlVd19nOW9Vckx2cHVPMVg0c2E5WUZYZ2FwQlktdGM?oc=5",
    "type": null,
-   "time": "2026-12-19T20:37:21Z",
+   "time": "2026-12-19T23:51:58Z",
    "countries": [
     "Pakistan",
-    "United States of America"
+    "Russia"
    ]
   },
   {
-   "id": "jeffries-slams-arms-sales-to-israel-uae",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "जेफ़्रीज़ ने इज़राइल, यूएई को हथियार बेचने की आलोचना की",
-   "summary": "जेफ़्रीज़ ने इज़राइल, यूएई को हथियार बेचने की आलोचना की",
+   "id": "romania-accuses-russia-of-attacking-three-cargo-",
+   "country": "Russia",
+   "label": "रूस",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "रोमानिया ने रूस पर नाटो देश के जलक्षेत्र में तीन मालवाहक जहाजों पर हमला करने का आरोप लगाया है",
+   "summary": "यूक्रेन का समर्थन करने वाले देशों के खिलाफ रूस के कदमों को लेकर पूरे यूरोप में चिंता बढ़ रही है।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "जेफ़्रीज़ ने इज़राइल, यूएई को हथियार बेचने की आलोचना की।"
+     "text": "रोमानिया ने रूस पर नाटो देश के जलक्षेत्र में तीन मालवाहक जहाजों पर हमला करने का आरोप लगाया है."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "हम अब तक क्या जानते हैं?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "यूक्रेन का समर्थन करने वाले देशों के खिलाफ रूस के कदमों को लेकर पूरे यूरोप में चिंता बढ़ रही है।"
     }
    ],
-   "source": "Breakingthenews.net",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZWRDcTc2TGFEM2plU3daLWdkSWdsU1RXMGZzZFZKa1V5LTVrdlBiSWpUTzRmRFQtRFlScjNxMWFQeFpDbU5PbEpPdEJmeWVGYnJ2YnJEWmxkWjJCXzRSNUpSMFcta0dlckNSbnFHTlhPWVBsVDhNbW1neTVNMEdFX214cC1fdlJ3WGJOaw?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-19T22:27:00Z",
+   "time": "2026-12-19T17:22:40Z",
    "countries": [
-    "United Arab Emirates",
-    "Israel"
+    "Russia",
+    "Ukraine"
    ]
   },
   {
-   "id": "iran-expands-attacks-beyond-the-strait-of-hormuz",
+   "id": "pakistan-dispatches-100-tonnes-of-humanitarian-a",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "high",
+   "category": "Pakistan",
+   "headline": "चक्रवात कानी के मद्देनजर पाकिस्तान ने मालदीव को 100 टन मानवीय सहायता भेजी",
+   "summary": "विदेश कार्यालय (एफओ) ने शनिवार को कहा कि पाकिस्तान ने मालदीव में चक्रवात कानी से प्रभावित समुदायों के लिए 100 टन मानवीय सहायता लेकर एक विशेष कार्गो उड़ान भेजी है।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "चक्रवात कानी के मद्देनजर पाकिस्तान ने मालदीव को 100 टन मानवीय सहायता भेजी।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "यह कितना गंभीर है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "विदेश कार्यालय (एफओ) ने शनिवार को कहा कि पाकिस्तान ने मालदीव में चक्रवात कानी से प्रभावित समुदायों के लिए 100 टन मानवीय सहायता लेकर एक विशेष कार्गो उड़ान भेजी है।"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
+   "type": null,
+   "time": "2026-12-19T12:38:52Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "2-more-oil-tankers-rocked-by-explosions-in-easte",
    "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
+   "label": "होर्मुज़ जलडमरूमध्य",
+   "lat": 26.6,
+   "lon": 56.4,
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "ईरान ने होर्मुज जलडमरूमध्य से परे हमले बढ़ाए हैं, जिससे तेल आपूर्ति बाधित होने का खतरा है",
-   "summary": "ईरान ने होर्मुज जलडमरूमध्य से परे हमले बढ़ाए हैं, जिससे तेल आपूर्ति बाधित होने का खतरा है",
+   "headline": "ईरान के पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए",
+   "summary": "ईरान के पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ईरान ने होर्मुज जलडमरूमध्य से परे हमले बढ़ाए हैं, जिससे तेल आपूर्ति बाधित होने का खतरा है।"
+     "text": "ईरान के पूर्वी होर्मुज जलडमरूमध्य में विस्फोट से 2 और तेल टैंकर दहल गए।"
     }
    ],
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU03aXp1R3dseXUxWDl2QktUdmdPX1dwYmlkX1ZZeUNsSGhUcnpJNkVHcjBtbkZSSU5rbnh1ZTNhd25RMGFDblMwWnZUTTNWM1M1MHEweHpiOEtfMFFfSE90Y1l5ZHRzLW1kaWdtc2J3d0xTQjJ5RTQtMTRndVZNaXFVZ21xUHh2OW5qZkFlUjFoem5BbDVkT2V0Mm9fOEluQnRjS1hsdU1FbEZ0T1pmWkdJbw?oc=5",
    "type": null,
-   "time": "2026-12-19T05:01:21Z",
+   "time": "2026-12-19T17:15:32Z",
    "countries": [
     "Iran"
-   ]
-  },
-  {
-   "id": "continued-houthi-attacks-on-civilian-facilities-",
-   "country": "Yemen",
-   "label": "यमन",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "सऊदी अरब साम्राज्य में नागरिक सुविधाओं पर लगातार हौथी हमले आपराधिक और आतंकवादी कृत्यों का गठन करते हैं और क्षेत्रीय सुरक्षा और स्थिरता के लिए गंभीर खतरा पैदा करते हैं।",
-   "summary": "सऊदी अरब साम्राज्य में नागरिक सुविधाओं पर लगातार हौथी हमले आपराधिक और आतंकवादी कृत्यों का गठन करते हैं और क्षेत्रीय सुरक्षा और स्थिरता के लिए गंभीर खतरा पैदा करते हैं।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "सऊदी अरब साम्राज्य में नागरिक सुविधाओं पर निरंतर हौथी हमले आपराधिक और आतंकवादी कृत्यों का गठन करते हैं और क्षेत्रीय सुरक्षा और स्थिरता के लिए गंभीर खतरा पैदा करते हैं।"
-    }
-   ],
-   "source": "الأمانة العامة لمجلس التعاون لدول الخليج العربية",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxSUVHdUFENFFUVWxOVDlETmJwcVB5TzdvN3ZqMFBYMWswV24wQ3ctWUZJYlpOMHZLR1drNk5NQmJmX2pwMzh6TXo4Sll3UjBPQ29ha2d4dDQzbEY4UnBleFZfMDMwOVM5bTM5SWlKWFhaZkRaMmFqUUNUdw?oc=5",
-   "type": null,
-   "time": "2026-12-19T13:03:32Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
    ]
   },
   {
@@ -462,7 +399,7 @@
    "severity": "critical",
    "category": "World",
    "headline": "अमेरिका के साथ तनाव बढ़ने पर क्यूबा के नेता ने हमला होने पर 'धरती पर नरक' की चेतावनी दी",
-   "summary": "मिगुएल डियाज़-कैनेल का कहना है कि हवाना अमेरिका के साथ युद्ध नहीं चाहता बल्कि अपनी रक्षा करेगा।",
+   "summary": "क्यूबा के राष्ट्रपति मिगुएल डियाज़-कैनेल ने चेतावनी दी है कि यदि कोई द्वीप राष्ट्र पर हमला करता है तो 'पृथ्वी पर नर्क' होगा।",
    "lines": [
     {
      "role": "OPERATOR",
@@ -474,7 +411,7 @@
     },
     {
      "role": "ANALYST",
-     "text": "मिगुएल डियाज़-कैनेल का कहना है कि हवाना अमेरिका के साथ युद्ध नहीं चाहता बल्कि अपनी रक्षा करेगा।"
+     "text": "क्यूबा के राष्ट्रपति मिगुएल डियाज़-कैनेल ने चेतावनी दी है कि यदि कोई द्वीप राष्ट्र पर हमला करता है तो 'पृथ्वी पर नर्क' होगा।"
     }
    ],
    "source": "Al Jazeera",
@@ -508,6 +445,91 @@
    "time": "2026-12-19T20:07:30Z",
    "countries": [
     "Russia"
+   ]
+  },
+  {
+   "id": "princess-eugenie-and-her-family-are-leaving-the-",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "पूर्व प्रिंस एंड्रयू से जुड़े घोटालों के बीच राजकुमारी यूजिनी और उनका परिवार ब्रिटेन छोड़कर दुबई जा रहे हैं",
+   "summary": "पूर्व प्रिंस एंड्रयू से जुड़े घोटालों के बीच राजकुमारी यूजिनी और उनका परिवार ब्रिटेन छोड़कर दुबई जा रहे हैं",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पूर्व प्रिंस एंड्रयू से जुड़े घोटालों के बीच राजकुमारी यूजिनी और उनका परिवार ब्रिटेन छोड़कर दुबई जा रहे हैं।"
+    }
+   ],
+   "source": "People.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORzNCS29pblZjV1ZZanc4dWMxNUN6RG53UTZBRjNwdXJDdW15b1djLTRQdDBncFpJLVphUllLQS1vYk9IeWFyM3F6cENpQkE4Z0pMR1RXa3RuT2xLbU0xRGpKZ05ab3pfd2lvaHBhVjFHVGkzR21DdWhpTDFLeEp6emRKV3V0N285MVZmRE5EUjQtVEZCUWpzRTdRajNoZGVCV0tFVl9FZHp4YzlsYW84NmRGZllXZw?oc=5",
+   "type": null,
+   "time": "2026-12-19T15:18:33Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "why-are-us-servicemen-leaving-the-military-",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "अमेरिकी सैनिक सेना क्यों छोड़ रहे हैं?",
+   "summary": "अमेरिकी एयरफोर्स के पायलट एलेजांद्रो मुनिज़ ने ईरान पर युद्ध के कारण नौकरी छोड़ दी और वह अब अकेले हैं।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "अमेरिकी सैनिक सेना क्यों छोड़ रहे हैं?"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "कोई हताहत?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "अमेरिकी एयरफोर्स के पायलट एलेजांद्रो मुनिज़ ने ईरान पर युद्ध के कारण नौकरी छोड़ दी और वह अब अकेले हैं।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T01:12:41Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "iran-dismisses-uae-presidential-adviser-s-claim-",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "ईरान ने यूएई के राष्ट्रपति सलाहकार के तेहरान हमले के दावे को खारिज कर दिया",
+   "summary": "ईरान ने यूएई के राष्ट्रपति सलाहकार के तेहरान हमले के दावे को खारिज कर दिया",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ईरान ने यूएई के राष्ट्रपति सलाहकार के तेहरान हमले के दावे को खारिज कर दिया।"
+    }
+   ],
+   "source": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9keDVwVGJBUUtnSEpqM3dKRm9fS3Vzd3ozWklaRk9fNnM1Q0NNOElIYWptQmlNWWZOb3gzeE5OaURDZWpiQ2g0SkhtN2Q?oc=5",
+   "type": null,
+   "time": "2026-12-19T20:52:26Z",
+   "countries": [
+    "United Arab Emirates",
+    "Iran"
    ]
   }
  ]
