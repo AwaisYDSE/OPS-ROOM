@@ -1,35 +1,210 @@
 {
- "updated": "2026-12-20T08:19:01.472821Z",
+ "updated": "2026-12-20T14:53:36.920160Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "yemen-s-houthis-say-they-hit-power-stations-in-s",
+   "id": "saudi-led-coalition-says-houthi-drone-hits-jedda",
    "country": "Saudi Arabia",
    "label": "SAUDI ARABIA",
    "lat": 24.7,
    "lon": 46.7,
    "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
-   "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region."
+     "text": "Saudi-led coalition says Houthi drone hits Jeddah gas facility."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
    "type": null,
-   "time": "2026-12-19T14:17:35Z",
+   "time": "2026-12-20T09:24:33Z",
    "countries": [
     "Saudi Arabia",
     "Yemen"
    ]
   },
   {
-   "id": "iran-backed-houthis-threaten-to-strike-saudi-ara",
+   "id": "pakistan-and-india-summon-diplomats-over-border-",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Pakistan and India summon diplomats over border incident",
+   "summary": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan and India summon diplomats over border incident."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Understood. Go on."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T10:38:22Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "pm-shehbaz-to-embark-on-2-day-oman-visit-on-mond",
+   "country": "Oman",
+   "label": "OMAN",
+   "lat": 21.5,
+   "lon": 57.0,
+   "flag": "🇴🇲",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "PM Shehbaz to embark on 2-day Oman visit on Monday",
+   "summary": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "PM Shehbaz to embark on 2-day Oman visit on Monday."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
+   "type": null,
+   "time": "2026-12-20T13:31:00Z",
+   "countries": [
+    "Oman"
+   ]
+  },
+  {
+   "id": "india-women-s-cricket-team-refuses-u-19-asia-cup",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi",
+   "summary": "An Indian national cricket team refused to receive a trophy from the Asian Cricket Council (ACC) President Mohsin Naqvi after winning the Under-19 Asia Cup in Dubai on Sunday, making it the third time the nation has refused to acknowledge him.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Understood. Go on."
+    },
+    {
+     "role": "ANALYST",
+     "text": "An Indian national cricket team refused to receive a trophy from the Asian Cricket Council (ACC) President Mohsin Naqvi after winning the Under-19 Asia Cup in Dubai on Sunday, making it the third time the nation has refused to acknowledge him."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
+   "type": null,
+   "time": "2026-12-20T14:49:53Z",
+   "countries": [
+    "India",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iran-bans-sale-of-gta-6-over-violence-and-nudity",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "Iran bans sale of GTA 6 over violence and nudity",
+   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran bans sale of GTA 6 over violence and nudity."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Okay, what else?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-20T09:37:08Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "huge-storm-threatening-christmas-travel-on-us-ea",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "high",
+   "category": "World",
+   "headline": "Huge storm threatening Christmas travel on US East Coast: What to know",
+   "summary": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Huge storm threatening Christmas travel on US East Coast: What to know."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Give me the details."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period."
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdNbVRZTm9hSllsYW5uYUg2TXN6Q1pFZU4zM3pUZURpLXJMVTBOVHJrMGd4dFNUTnZJWHZhZi1yMDl3UTJ6bmVqTkU5XzdRT1UtR1FYVm5VVGdIQjJoUDdYN29RbnZRbmhFdGRvU1RwM0VPVDBWSlZYMXdROU9zaDRFazIycFB6SUE3ZkhfRjZ5dVY0OFdHOFhIa0RXN09ObWFKWTlJaUhiWm_SAbABQVVfeXFMTk5xVjZnNGtQOUMwT1ZoUFREeHROc3E4QzNTajJUOXRseFJzYjVKSzBkSldCdlFOZDhjZXB1dlVtMmNGMWpfMVpOZ1ZIVkdFUzduTU02TDJJTTZvWlFITVc3N2V3RzEyT3ZEZjN5NTV6UVBkQ2lEam52TlpKYUJxVGY3QjlCdmNMcFFqU1JsOW84R1h5TGhTT2Q0NXlDU1dyelBUeDVhU0RkLTVDUzEtbm0?oc=5",
+   "type": null,
+   "time": "2026-12-20T12:14:12Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "how-much-is-the-war-with-iran-costing-the-us-abc",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
@@ -37,48 +212,79 @@
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Iran-backed Houthis threaten to strike Saudi Arabia’s Red Sea ports",
-   "summary": "Iran-backed Houthis threaten to strike Saudi Arabia’s Red Sea ports",
+   "headline": "How much is the war with Iran costing the US? - ABC News",
+   "summary": "How much is the war with Iran costing the US? - ABC News",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran-backed Houthis threaten to strike Saudi Arabia’s Red Sea ports."
+     "text": "How much is the war with Iran costing the US? - ABC News."
     }
    ],
-   "source": "Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UaUVvejI1c1BjY2JkT2ZucUw4akJtdXU0YkpCMFBtWW94Qk50OUctV0p6R1hkQmo0ZFlBbUhGdl9STGpvUS1vc0ZDNE81NVBXcFE?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IdUNEd0tTanFlNnlJTkJxbFZUNF9iVHZJQ3BVVlFLSTVaZ2Q3d0Z3U01SdGM1WHFnUDJiajB0LXJ1T0M0Z28wcTZscV85VjN1LUd6T2xZU0ZQQ1haTzhzbUFWcnlVSmt4WXk2TTUyUlJfRU15ZWfSAXtBVV95cUxNYXV6SHZKUS1PcVlLdEQ4dmdzNUdKck1JLTg0V0F1TzFEc1g2UzBHUXdUdUd0MkdOSzg0MlNhVXVZakVUTDdBWmI2QnRKVWQ3SG95djhkbUo2S0NmbEZ3bENMamdiVF92XzBzdlcyUDVSTEpWcWVUeEIyb0U?oc=5",
    "type": null,
-   "time": "2026-12-20T04:08:09Z",
+   "time": "2026-12-20T10:01:58Z",
    "countries": [
     "Iran",
-    "Yemen",
-    "Saudi Arabia"
+    "United States of America"
    ]
   },
   {
-   "id": "-armed-intruder-not-farmer-bsf-rejects-pakistan-",
+   "id": "economic-agenda-27",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "\"Armed intruder, not farmer': BSF rejects Pakistan's claim that Indian troops killed farmer along the LoC",
-   "summary": "\"Armed intruder, not farmer': BSF rejects Pakistan's claim that Indian troops killed farmer along the LoC",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "Economic agenda ’27",
+   "summary": "GLOBAL governance stands fractured. International law is losing respect, while multilateralism is in retreat. The unilateral use of force is becoming the primary tool to handle conflicts. This world disorder is impacting global geoeconomics in many ways.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "\"Armed intruder, not farmer': BSF rejects Pakistan's claim that Indian troops killed farmer along the LoC."
+     "text": "Economic agenda ’27."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Why the move?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "GLOBAL governance stands fractured. International law is losing respect, while multilateralism is in retreat. The unilateral use of force is becoming the primary tool to handle conflicts. This world disorder is impacting global geoeconomics in many ways."
     }
    ],
-   "source": "OpIndia",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSi1IMEhxdFhZOUllb2VQLVBNaWZZLXBlUjVOcV9RTUE3aHkxOUlCUGUwMDdVU2FEWjR3SzVOTEs1cjZhNlByODdYUEtGb0FzTkc5TFpMNTBPakowN0F3dHlsYjZEU2dVcW01cUctSzcydlRpTDhHbjZHTDhXOFhLTHhLQ2w5QzRsalR1X0l1SDJKQ1oyUU9nZDRiTjcydG82eUpFcDRPREtXaFRXdEwwUnBJTExiOVFfRl9Mam40R3ZYS3RpV3drS0kydDk?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052466/economic-agenda-27",
    "type": null,
-   "time": "2026-12-20T07:25:19Z",
+   "time": "2026-12-20T13:40:44Z",
    "countries": [
-    "Pakistan",
-    "India"
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "eisenkot-uae-president-discuss-expanding-bilater",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Eisenkot, UAE president discuss expanding bilateral cooperation",
+   "summary": "Eisenkot, UAE president discuss expanding bilateral cooperation",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Eisenkot, UAE president discuss expanding bilateral cooperation."
+    }
+   ],
+   "source": "JNS",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUQxMklvQ3NrTW9sTllNVnp5b0hmbGduY3JGR00xVGpGRTRIdGZ6SHVlVmZZYWZlSFJVc2VzX2tZem1jeS1TLVlIOG1RS0xhWE5OamNCbUwxbEYxQXFtdV9NTk9XOE5CMENoM3paSU5fekl5bkM1aUI4bDlxMzZjb3dlRjRKb1dQbnFWVDNrRjVhRWNUYzhXcUZvaWNsS0xO?oc=5",
+   "type": null,
+   "time": "2026-12-20T07:52:36Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -116,332 +322,37 @@
    ]
   },
   {
-   "id": "saudi-led-coalition-says-houthi-drone-struck-gas",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Business",
-   "headline": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
-   "summary": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Saudi-led coalition says Houthi drone struck gas company in Jeddah."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-   "type": null,
-   "time": "2026-12-20T07:00:36Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "houthis-claim-strikes-on-saudi-power-stations-ur",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "summary": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Houthis claim strikes on Saudi power stations, urge port evacuations."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
-   "type": null,
-   "time": "2026-12-19T21:09:33Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "iran-bans-gta-vi-over-violence-nudity-gaming-reg",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Iran bans GTA VI over violence, nudity: gaming regulator",
-   "summary": "Iranian judicial authorities have banned the release and distribution of the latest instalment of Grand Theft Auto, GTA VI , over content including violence and nudity, the country’s gaming regulator said.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran bans GTA VI over violence, nudity: gaming regulator."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What does it mean for prices?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Iranian judicial authorities have banned the release and distribution of the latest instalment of Grand Theft Auto, GTA VI , over content including violence and nudity, the country’s gaming regulator said."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052548/iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
-   "type": null,
-   "time": "2026-12-20T06:41:11Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "us-market-offers-endless-trade-opportunities-for",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "US market offers endless trade opportunities for Pakistan, says Pak ambassador",
-   "summary": "US market offers endless trade opportunities for Pakistan, says Pak ambassador",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US market offers endless trade opportunities for Pakistan, says Pak ambassador."
-    }
-   ],
-   "source": "Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RN0xONDZNRmpnb3hYZXlKTVFlcGFDbzB1enQwSzctUkY2dElkREJEbEhkOF9TRjAxcHh3?oc=5",
-   "type": null,
-   "time": "2026-12-20T06:08:56Z",
-   "countries": [
-    "United States of America",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "fo-summons-new-delhi-diplomat-to-lodge-protest-o",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "FO summons New Delhi diplomat to lodge protest over Pakistani farmer's killing by Indian force",
-   "summary": "The foreign ministry said on Sunday it summoned New Delhi’s deputy high commissioner to lodge Islamabad’s “strong protest over the unprovoked firing” by India’s Border Security Force (BSF) that claimed the life of a Pakistani farmer.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "FO summons New Delhi diplomat to lodge protest over Pakistani farmer's killing by Indian force."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The foreign ministry said on Sunday it summoned New Delhi’s deputy high commissioner to lodge Islamabad’s “strong protest over the unprovoked firing” by India’s Border Security Force (BSF) that claimed the life of a Pakistani farmer."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052559/fo-summons-new-delhi-diplomat-to-lodge-protest-over-pakistani-farmers-killing-by-indian-force",
-   "type": null,
-   "time": "2026-12-20T07:56:21Z",
-   "countries": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "irgc-says-four-tankers-on-fire-in-hormuz-after-e",
-   "country": "Iran",
-   "label": "STRAIT OF HORMUZ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "IRGC says four tankers on fire in Hormuz after explosions",
-   "summary": "IRGC says four tankers on fire in Hormuz after explosions",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "IRGC says four tankers on fire in Hormuz after explosions."
-    }
-   ],
-   "source": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzJDVmlFeHh5YU1MVmZWNlQxV3FHMFFCc3RQdlkxN3ZkV3ZTejRYQk5BRjRWb2VDM09xcnJMX3pGQzZ2UTJSeWtZOVdZWWZvbkVfM3hlWjNUc0pDSWwwXzRPRjNubzRzSnA3aFB4dVZhaVB3R1lQQzlFTXpKMWt3Y1NvekxlMS1lMlFUOXlQXzhvRDNlQVB5OVcyaXBTUkFaNWV0T21wWG41RDJG?oc=5",
-   "type": null,
-   "time": "2026-12-20T01:58:00Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "israel-s-eisenkot-holds-first-call-with-uae-pres",
-   "country": "Israel",
-   "label": "ISRAEL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "Israel's Eisenkot holds first call with UAE president, discusses deepening cooperation",
-   "summary": "Israeli Prime Minister Gadi Eisenkot held his first phone call with United Arab Emirates (UAE) President Sheikh Mohamed bin Zayed on Saturday evening, his office said.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Israel's Eisenkot holds first call with UAE president, discusses deepening cooperation."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Understood. Go on."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Israeli Prime Minister Gadi Eisenkot held his first phone call with United Arab Emirates (UAE) President Sheikh Mohamed bin Zayed on Saturday evening, his office said."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052539/israels-eisenkot-holds-first-call-with-uae-president-discusses-deepening-cooperation",
-   "type": null,
-   "time": "2026-12-20T05:30:18Z",
-   "countries": [
-    "Israel",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "ukraine-says-it-has-identified-suspect-in-kyiv-c",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "russian-attacks-on-zaporizhzhia-kill-4-ukraine-a",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+   "headline": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+   "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general."
+     "text": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again."
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "What do we know so far?"
     },
     {
      "role": "ANALYST",
-     "text": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+     "text": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
    "type": null,
-   "time": "2026-12-19T15:59:59Z",
+   "time": "2026-12-20T13:05:44Z",
    "countries": [
+    "Russia",
     "Ukraine"
-   ]
-  },
-  {
-   "id": "uae-president-and-israeli-prime-minister-discuss",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "UAE president and Israeli prime minister discuss bilateral relations in phone call",
-   "summary": "UAE president and Israeli prime minister discuss bilateral relations in phone call",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE president and Israeli prime minister discuss bilateral relations in phone call."
-    }
-   ],
-   "source": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc1BzM0xPYzE1RTR3WDJUSDRZcm1VbjdNeU9CQXRaNWJZWHFMSXp4SXpqRzhOOXJBRFlhVVg5TDBYLVhQVzRYUTJYcE41ZmtIYjgwanpZZ3RpV2VEODUzdnR2bWgtbHE3ZzJteWtOcXZGdkJjN3FkQ19wTHhNV05rRkJ5VDRkd0t5U1JCWEJLZXhtQXhjbGduZ0ktVExHaXlCVjRCVWxXWER2bkdTVnNoMmtTWm1VcXFQRmRnckRCdktaR00?oc=5",
-   "type": null,
-   "time": "2026-12-20T00:43:00Z",
-   "countries": [
-    "United Arab Emirates",
-    "Israel"
-   ]
-  },
-  {
-   "id": "vance-calls-out-hecklers-as-he-s-booed-at-conser",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Vance calls out hecklers as he's booed at conservative conference",
-   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Vance calls out hecklers as he's booed at conservative conference."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-20T04:15:07Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "jordan-executes-three-men-for-deadly-church-atta",
-   "country": "Jordan",
-   "label": "JORDAN",
-   "lat": 31.0,
-   "lon": 36.5,
-   "flag": "🇯🇴",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Jordan executes three men for deadly church attack",
-   "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Jordan executes three men for deadly church attack."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVW9LX0EyTVhOVV9GcHF3azNFS1JkcXFkaGdmZ0ZYNnIwNUVjYkhDMWVYMWVqanB3OHptOE1YaHpkS3B2S3FDeEx0bzFpcVV1VWtnQ3RMeF9oZ0RUaTRkQVN2cWF2ZWRLYjJEWG1KaENVamJjWjlhVHBzdUxqb2tJMTdwVHRRbXpfUlJnZmdFSWlkTE5uRHIwUVlabHJHUnFnUW1ZUnBfR1ptT3JfU3Mw0gG0AUFVX3lxTE4yNzJFSTNOdWpNNUVpOGpSb0tEUE5WZkZBMG5IRWFPcTBLTVNpWEFWTS01THBFbzdUYm50ZGU3dzdSNWxjQjJjQnRpVmpfSlpndThQVDRPQkhmRjFudDQwWUE3R2N1dVBoald0X2pjdkRxVEdRM0ZXNUhVcGc5Z24ydk9kMExlM0xQZXdzTjJoVy1SSFE5Nk15MEZBZ095bzdQbFdjRHB3Q09IYXRvNVNVRXJOdQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T07:18:45Z",
-   "countries": [
-    "Jordan"
    ]
   },
   {
@@ -471,60 +382,189 @@
    ]
   },
   {
-   "id": "australia-s-home-affairs-department-hit-in-lates",
-   "country": "Australia",
-   "label": "AUSTRALIA",
-   "lat": -25.3,
-   "lon": 133.8,
-   "flag": "🇦🇺",
+   "id": "fresh-strikes-on-putin-s-crimean-bridge-halt-rai",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
    "severity": "critical",
-   "category": "Tech",
-   "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+   "category": "World",
+   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Australia's Home Affairs department hit in latest wave of cyber-attacks."
+     "text": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says."
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "Who is behind it?"
     },
     {
      "role": "ANALYST",
-     "text": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
+     "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
     }
    ],
    "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-20T05:26:43Z",
+   "time": "2026-12-20T14:42:11Z",
    "countries": [
-    "Australia"
+    "Russia",
+    "Ukraine"
    ]
   },
   {
-   "id": "eisenkot-speaks-with-uae-president-bin-zayed-as-",
+   "id": "india-cricket-board-says-funds-recovered-after-b",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "India cricket board says funds recovered after bank cyberattack",
+   "summary": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "India cricket board says funds recovered after bank cyberattack."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-20T13:01:20Z",
+   "countries": [
+    "India"
+   ]
+  },
+  {
+   "id": "serbia-seeks-international-help-investigating-fa",
+   "country": "Serbia",
+   "label": "SERBIA",
+   "lat": 44.0,
+   "lon": 20.9,
+   "flag": "🇷🇸",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
+   "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Serbia seeks international help investigating factory blast amid reports of Russian involvement."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
+   "type": null,
+   "time": "2026-12-20T10:49:42Z",
+   "countries": [
+    "Serbia",
+    "Russia",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "romania-accuses-russia-of-attacks-on-ships-as-f-",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
+   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+    }
+   ],
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5",
+   "type": null,
+   "time": "2026-12-20T08:42:31Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "goldman-jpmorgan-and-ubs-deepen-uae-wealth-push-",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
    "lon": 55.3,
    "flag": "🇦🇪",
-   "severity": "info",
+   "severity": "critical",
    "category": "UAE",
-   "headline": "Eisenkot speaks with UAE President bin Zayed, as ties between nations continue to warm",
-   "summary": "Eisenkot speaks with UAE President bin Zayed, as ties between nations continue to warm",
+   "headline": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
+   "summary": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Eisenkot speaks with UAE President bin Zayed, as ties between nations continue to warm."
+     "text": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War."
     }
    ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUU5ldW9tMFp1Z05RX3l3NDVEd2M2WVpIbmh5cFdpV2J1RmdOajk0V1RMSXRDUWdEU1UwZTVvSjJYSjBrMGs0bUNISlJDSnlnZFM2ekxISnhrRTFPNDlILVdfdEpnWlRFT1RpQ2RqempMRUIxTFFUZGZ5TWVtOWRZWGx3VEdzTmhST1Y0Yzhwa0VkRjRMVnJTSEhoWS1NMzhLRHBrLWJMSDJwd3p6ZTlV0gG0AUFVX3lxTE0yMUNMeHc4THkydEQzSHdWbXJ4TmdSVEpoV1M3LXRJekZ6Zk4teHhMNU9PYTZWa3lGdWp6RFFHZDBmR09FS0tmR25BODZVREZacEJ2SWtVcUZwSVBrQ1BseERlaFRwUUR0ZXZ2LW1kYjBUdVBYRmdSbnlOTUU3M2IxU2g4cnd0cWgyLVM5UDNwM01WWV9PVktnWjdxbVl0WVoyZUw1eGdXMzBRZTV1aUZPUzU5dg?oc=5",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
    "type": null,
-   "time": "2026-12-20T08:05:35Z",
+   "time": "2026-12-20T11:30:00Z",
    "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "yerevan-evn-to-dubai-dxb-august-2027-flight-sche",
+   "country": "Armenia",
+   "label": "ARMENIA",
+   "lat": 40.1,
+   "lon": 45.0,
+   "flag": "🇦🇲",
+   "severity": "watch",
+   "category": "World",
+   "headline": "Yerevan (EVN) to Dubai (DXB) August 2027 Flight Schedule",
+   "summary": "Yerevan (EVN) to Dubai (DXB) August 2027 Flight Schedule",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Yerevan (EVN) to Dubai (DXB) August 2027 Flight Schedule."
+    }
+   ],
+   "source": "FlyTeam",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YcnpXbmZpUGtnZGNVTmR2NWk1TGxramRBTUxGeXJBMlBwYWNPYk05SWNlTzlWaHFCdGFPU0E0WllnVUdBanpVN0N2TW1VbENmY2k5VTFWQmI4UGExakUySXdKcWloTE1RLVBDcld3V1I0THBxdFE?oc=5",
+   "type": null,
+   "time": "2026-12-20T10:49:59Z",
+   "countries": [
+    "Armenia",
     "United Arab Emirates"
    ]
   }

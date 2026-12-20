@@ -1,36 +1,10 @@
 {
- "updated": "2026-12-20T01:58:33.885692Z",
+ "updated": "2026-12-20T14:53:36.920160Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
   {
-   "id": "yemen-s-houthis-say-they-hit-power-stations-in-s",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "也门胡塞武装称他们袭击了沙特阿拉伯吉赞地区的发电站",
-   "summary": "也门胡塞武装称他们袭击了沙特阿拉伯吉赞地区的发电站",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "也门胡塞武装称他们袭击了沙特阿拉伯吉赞地区的发电站。"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
-   "type": null,
-   "time": "2026-12-19T14:17:35Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "houthis-claim-strikes-on-saudi-power-stations-ur",
+   "id": "saudi-led-coalition-says-houthi-drone-hits-jedda",
    "country": "Saudi Arabia",
    "label": "沙特阿拉伯",
    "lat": 24.7,
@@ -38,157 +12,12 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Business",
-   "headline": "胡塞武装声称袭击沙特发电站并敦促港口疏散",
-   "summary": "随着战斗加剧，胡塞武装媒体指责沙特阿拉伯对也门首都发动致命袭击。",
+   "headline": "沙特领导的联军称胡塞武装无人机袭击了吉达天然气设施",
+   "summary": "在胡塞武装警告他们将袭击沙特红海港口数小时后，卡津天然气公司遭到袭击。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "胡塞武装声称袭击了沙特发电站，敦促港口撤离。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "确认了吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "随着战斗加剧，胡塞武装媒体指责沙特阿拉伯对也门首都发动致命袭击。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-19T20:02:06Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "bsf-rejects-pakistan-s-claim-of-killing-civilian",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "BSF否认巴基斯坦杀害平民的说法，称入侵者携带武器和毒品",
-   "summary": "BSF否认巴基斯坦杀害平民的说法，称入侵者携带武器和毒品",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "BSF否认巴基斯坦杀害平民的说法，称入侵者携带武器和毒品。"
-    }
-   ],
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzFNdG1jMU51TEhkR0I2RWxTd2ZZOXN4cEdManhtdy1CMnBhdDdtbDB4Tkt2eWZ3Mzd4WllqQkgxaU44TWZHbFBJOUlibktVT1hTQnFBbWhTRHNyUHBmSzhDb3RJNW4tX0U3R3NRUUlXQm9rQ1Q3UEJROEt2UVI5cWlHVFVjSGJtS2gwalBsNUk1Ym5ScGJndDZoUUhIQm9LUkNTNVpHY21IbDF1RVl6enJoVFVMOWNtMF84NlhUUnZHUmJJbHpyMEFZdGpUbFE3c2pRa3dmNkpONnZFS1h5YWhn0gHoAUFVX3lxTFBDSkNSSGV6OTV3TXU2RDNYYnBadmlCdGZtZHI4UkJ5NFJhYVM0OFgzRDZJRmgtcUg2NWcyZ292aTVtMUkybS1MZnZ4c3p0dkpqUFRTcVNBVFhNWmljUHlKdzZpcU1pOW1TTXdTUFcwWEM4dW5kNmlBcV9vbWZYbE9QUmVhQ1JuZmNKZGtZak1SVlJLNmdtWmVsdnp3TEV5MUxocTVrd1hLWm5oVWpXc0N5RkpGd3dqZ2ZnUXJOMVJUVkN5N3hSd1lkdUM3dzRyTmZXZTlUS0MydHV3d2lFOUFnQi1WRF9vaDE?oc=5",
-   "type": null,
-   "time": "2026-12-19T23:10:19Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "china-scraps-dune-premiere-amid-dalai-lama-inspi",
-   "country": "China",
-   "label": "中国",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "info",
-   "category": "World",
-   "headline": "达赖喇嘛服装引发争议，中国取消《沙丘》首映",
-   "summary": "尽管取消了提前放映，但该电影在全国上映的门票仍在销售。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "由于达赖喇嘛风格的服装引发争议，中国取消了《沙丘》的首映。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "明白了。继续。"
-    },
-    {
-     "role": "ANALYST",
-     "text": "尽管取消了提前放映，但该电影在全国上映的门票仍在销售。"
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTBkRkZtaFBoS2tqRUp3QWZqVDNpemFiblhYcXlNMFdWVXRsMHdXMDdSQUtjemU4SWhtSGFVOU9yRWFjMnVEZzRvMUlZQlNhRzFfZFROQUJ6NldSSmdJeVJvM3pVRVlXMzJjdDVFMUtCc25QaGxuUTFkRnZ4VlJWNFZibl9HejBMUGtBWVd0amFaVjR4M3U3TUVhUUQ5c1ZxTzRHZUMwNzl5QVM3aVZkVFNqSdIBuAFBVV95cUxNa3NJdGl6N0EtZzVKQzhYS19WZ2NuUHVBc1NwdFBpcWVBelFPSVhsRGdRRDF3MVREdWI4Vkw2U3R5UzJ2MDFqcUZpZjRiWjNOOXNFcnRVMlV6YUt5VXRxNC14N0VKcnNoenBwN2xNMENNUmtZR1M1eEJTQUF3MGNKSXlxSkQ0cE93d0prZUtkU1Q2QmltemFOZ0FqN3gxVDZORDhqVWU4M0NGV21iZ3NmWDQxMFhHSXow?oc=5",
-   "type": null,
-   "time": "2026-12-19T19:51:04Z",
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "id": "uae-president-israeli-pm-discuss-bilateral-ties-",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "阿联酋总统与以色列总理通电话讨论双边关系 - Al-Monitor",
-   "summary": "阿联酋总统与以色列总理通电话讨论双边关系 - Al-Monitor",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "阿联酋总统与以色列总理通电话讨论双边关系 - Al-Monitor。"
-    }
-   ],
-   "source": "Al-Monitor",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGUxc1RGMUdSS3JjbklvcjZoMHdFMzlGTjJIazFCWDBwYXNwM3Ayb0JIVHg1aFF4a1dBTXg3S3EwbDdOVnlYWFhfQ0p1bHI2LUs2RkNPY25EZGJUYzdHcEdzd29VSm8yczRtdEZUck9jaWxJTFJkdmVhN0loa080UFBnekRmSlkwNHEycEgxdnlFeVhWUnpUU2xCWWJyMWxBZU5fRkpR?oc=5",
-   "type": null,
-   "time": "2026-12-19T20:49:00Z",
-   "countries": [
-    "United Arab Emirates",
-    "Israel"
-   ]
-  },
-  {
-   "id": "iran-says-two-more-tankers-hit-hormuz-mines-hout",
-   "country": "Iran",
-   "label": "霍尔木兹海峡",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "伊朗称又有两艘油轮袭击了霍尔木兹地雷；胡塞武装威胁沙特红海港口",
-   "summary": "伊朗称又有两艘油轮袭击了霍尔木兹地雷；胡塞武装威胁沙特红海港口",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "伊朗称又有两艘油轮袭击了霍尔木兹地雷；胡塞武装威胁沙特红海港口。"
-    }
-   ],
-   "source": "Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWhCUnNxRTQ2WFQ5Z1RXVTlJY2VIN0JzZkNTS0pYOXkwRnJfbnYxUUl3LU1KaDhEemZtbU1qZDhNQVV1Uk9uQ0tGMWRIRGYyVENVb2lBVGE3ZFpCT3J5bzJmMGlLRWhXOFpHcTVqNHpSc1Y0YzdNOWVHN0VPaUhLdmlDeU9JNTJ6VnEtS19ldUJNUC0yUm9lWTI4c1RlbVF1d3hsYmp0SE8wSDhCSUx4Yk1QS3daM3M4dGViZnRhWkZVc1RkbUZF?oc=5",
-   "type": null,
-   "time": "2026-12-19T23:49:00Z",
-   "countries": [
-    "Iran",
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "iran-war-live-tehran-warns-us-of-greater-risks-i",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "伊朗战争直播：德黑兰警告美国，如果战斗恢复，风险将更大",
-   "summary": "警告发出之际，叙利亚和尼泊尔要求对造成四名尼泊尔维和人员死亡的以色列袭击负责。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "伊朗战争直播：德黑兰警告美国，如果战斗重新爆发，风险将更大。"
+     "text": "沙特领导的联军称胡塞武装无人机袭击了吉达天然气设施。"
     },
     {
      "role": "COMMANDER",
@@ -196,79 +25,267 @@
     },
     {
      "role": "ANALYST",
-     "text": "警告发出之际，叙利亚和尼泊尔要求对造成四名尼泊尔维和人员死亡的以色列袭击负责。"
+     "text": "在胡塞武装警告他们将袭击沙特红海港口数小时后，卡津天然气公司遭到袭击。"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
    "type": null,
-   "time": "2026-12-20T00:00:26Z",
+   "time": "2026-12-20T09:24:33Z",
    "countries": [
-    "Iran",
-    "United States of America",
-    "Syria",
-    "Nepal",
-    "Israel"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
-   "id": "ukraine-says-it-has-identified-suspect-in-kyiv-c",
-   "country": "Ukraine",
-   "label": "乌克兰",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "乌克兰表示已确定基辅汽车炸弹袭击事件的嫌疑人，导致高级将军死亡",
-   "summary": "乌克兰官员尚未公布他们想要缺席指控的恐怖主义罪名男子的姓名。",
+   "id": "pakistan-and-india-summon-diplomats-over-border-",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "巴基斯坦和印度就边境事件召集外交官",
+   "summary": "伊斯兰堡否认新德里关于跨境渗透的说法，声称印度军队向一名手无寸铁的平民开枪。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "乌克兰表示，已经确定了导致高级将军死亡的基辅汽车炸弹袭击事件的嫌疑人。"
+     "text": "巴基斯坦和印度就边境事件召集外交官。"
     },
     {
      "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
+     "text": "明白了。继续。"
     },
     {
      "role": "ANALYST",
-     "text": "乌克兰官员尚未公布他们想要缺席指控的恐怖主义罪名男子的姓名。"
+     "text": "伊斯兰堡否认新德里关于跨境渗透的说法，声称印度军队向一名手无寸铁的平民开枪。"
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
    "type": null,
-   "time": "2026-12-19T15:59:59Z",
+   "time": "2026-12-20T10:38:22Z",
    "countries": [
-    "Ukraine"
+    "Pakistan",
+    "India"
    ]
   },
   {
-   "id": "qatar-condemns-houthi-attack-on-saudi-power-dist",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "pm-shehbaz-to-embark-on-2-day-oman-visit-on-mond",
+   "country": "Oman",
+   "label": "阿曼",
+   "lat": 21.5,
+   "lon": 57.0,
+   "flag": "🇴🇲",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "卡塔尔谴责胡塞武装袭击沙特发电站",
-   "summary": "卡塔尔谴责胡塞武装袭击沙特发电站",
+   "category": "Business",
+   "headline": "谢赫巴兹总理将于周一开始对阿曼进行为期两天的访问",
+   "summary": "阿曼外交部周日表示，总理谢赫巴兹·谢里夫将于 12 月 21 日起对阿曼进行为期两天的正式访问。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "卡塔尔谴责胡塞武装袭击沙特发电站。"
+     "text": "谢赫巴兹总理将于周一开始对阿曼进行为期两天的访问。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "确认了吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "阿曼外交部周日表示，总理谢赫巴兹·谢里夫将于 12 月 21 日起对阿曼进行为期两天的正式访问。"
     }
    ],
-   "source": "https://www.newsage.in/",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxNTdLd29sOVV6bGFrSXhid25KcXJGR1lxUkxFc0ZFb21LaVdtZkJlSFpsMVduRVdxVXgyb2tDb210NTl3UUhVeW5Ka19hdjQ0RTB3ZU4xSy1abHVGSFNsbmR4LWtmV0JIb0RxX2xtOEl3d1RrM0FNZnQwWQ?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
    "type": null,
-   "time": "2026-12-19T19:11:48Z",
+   "time": "2026-12-20T13:31:00Z",
    "countries": [
-    "Saudi Arabia",
-    "Qatar",
-    "Yemen"
+    "Oman"
+   ]
+  },
+  {
+   "id": "india-women-s-cricket-team-refuses-u-19-asia-cup",
+   "country": "India",
+   "label": "印度",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "印度女子板球队拒绝ACC主席纳克维颁发U-19亚洲杯奖杯",
+   "summary": "印度国家板球队周日在迪拜赢得 U-19 亚洲杯冠军后，拒绝接受亚洲板球理事会 (ACC) 主席穆赫辛·纳克维颁发的奖杯，这是该国第三次拒绝承认他。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "印度女子板球队拒绝接受 ACC 主席纳克维颁发的 U-19 亚洲杯奖杯。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "明白了。继续。"
+    },
+    {
+     "role": "ANALYST",
+     "text": "印度国家板球队周日在迪拜赢得 U-19 亚洲杯冠军后，拒绝接受亚洲板球理事会 (ACC) 主席穆赫辛·纳克维颁发的奖杯，这是该国第三次拒绝承认他。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
+   "type": null,
+   "time": "2026-12-20T14:49:53Z",
+   "countries": [
+    "India",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iran-bans-sale-of-gta-6-over-violence-and-nudity",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "伊朗因暴力和裸露内容禁止销售 GTA 6",
+   "summary": "该国的游戏监管机构表示，它还具有不适合儿童的“非常规关系”。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "伊朗因暴力和裸露内容而禁止销售 GTA 6。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "好吧，还有什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "该国的游戏监管机构表示，它还具有不适合儿童的“非常规关系”。"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-20T09:37:08Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "huge-storm-threatening-christmas-travel-on-us-ea",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "high",
+   "category": "World",
+   "headline": "巨大风暴威胁美国东海岸的圣诞节旅行：需要了解什么",
+   "summary": "恶劣天气席卷美国，增加了假期期间旅行中断的风险。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "巨大风暴威胁美国东海岸的圣诞节旅行：需要了解什么。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "给我详细信息。"
+    },
+    {
+     "role": "ANALYST",
+     "text": "恶劣天气席卷美国，增加了假期期间旅行中断的风险。"
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdNbVRZTm9hSllsYW5uYUg2TXN6Q1pFZU4zM3pUZURpLXJMVTBOVHJrMGd4dFNUTnZJWHZhZi1yMDl3UTJ6bmVqTkU5XzdRT1UtR1FYVm5VVGdIQjJoUDdYN29RbnZRbmhFdGRvU1RwM0VPVDBWSlZYMXdROU9zaDRFazIycFB6SUE3ZkhfRjZ5dVY0OFdHOFhIa0RXN09ObWFKWTlJaUhiWm_SAbABQVVfeXFMTk5xVjZnNGtQOUMwT1ZoUFREeHROc3E4QzNTajJUOXRseFJzYjVKSzBkSldCdlFOZDhjZXB1dlVtMmNGMWpfMVpOZ1ZIVkdFUzduTU02TDJJTTZvWlFITVc3N2V3RzEyT3ZEZjN5NTV6UVBkQ2lEam52TlpKYUJxVGY3QjlCdmNMcFFqU1JsOW84R1h5TGhTT2Q0NXlDU1dyelBUeDVhU0RkLTVDUzEtbm0?oc=5",
+   "type": null,
+   "time": "2026-12-20T12:14:12Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "how-much-is-the-war-with-iran-costing-the-us-abc",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "与伊朗的战争让美国付出了多少代价？ - 美国广播公司新闻",
+   "summary": "与伊朗的战争让美国付出了多少代价？ - 美国广播公司新闻",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "与伊朗的战争让美国付出了多少代价？ - 美国广播公司新闻。"
+    }
+   ],
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IdUNEd0tTanFlNnlJTkJxbFZUNF9iVHZJQ3BVVlFLSTVaZ2Q3d0Z3U01SdGM1WHFnUDJiajB0LXJ1T0M0Z28wcTZscV85VjN1LUd6T2xZU0ZQQ1haTzhzbUFWcnlVSmt4WXk2TTUyUlJfRU15ZWfSAXtBVV95cUxNYXV6SHZKUS1PcVlLdEQ4dmdzNUdKck1JLTg0V0F1TzFEc1g2UzBHUXdUdUd0MkdOSzg0MlNhVXVZakVUTDdBWmI2QnRKVWQ3SG95djhkbUo2S0NmbEZ3bENMamdiVF92XzBzdlcyUDVSTEpWcWVUeEIyb0U?oc=5",
+   "type": null,
+   "time": "2026-12-20T10:01:58Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "economic-agenda-27",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "经济议程’27",
+   "summary": "全球治理支离破碎。国际法正在失去尊重，多边主义正在倒退。单方面使用武力正在成为处理冲突的主要工具。这种世界混乱正在以多种方式影响全球地缘经济。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "经济议程’27。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "为什么要搬家？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "全球治理支离破碎。国际法正在失去尊重，多边主义正在倒退。单方面使用武力正在成为处理冲突的主要工具。这种世界混乱正在以多种方式影响全球地缘经济。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052466/economic-agenda-27",
+   "type": null,
+   "time": "2026-12-20T13:40:44Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "eisenkot-uae-president-discuss-expanding-bilater",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "艾森科特与阿联酋总统讨论扩大双边合作",
+   "summary": "艾森科特与阿联酋总统讨论扩大双边合作",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "艾森科特与阿联酋总统讨论扩大双边合作。"
+    }
+   ],
+   "source": "JNS",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUQxMklvQ3NrTW9sTllNVnp5b0hmbGduY3JGR00xVGpGRTRIdGZ6SHVlVmZZYWZlSFJVc2VzX2tZem1jeS1TLVlIOG1RS0xhWE5OamNCbUwxbEYxQXFtdV9NTk9XOE5CMENoM3paSU5fekl5bkM1aUI4bDlxMzZjb3dlRjRKb1dQbnFWVDNrRjVhRWNUYzhXcUZvaWNsS0xO?oc=5",
+   "type": null,
+   "time": "2026-12-20T07:52:36Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -279,26 +296,34 @@
    "lon": 69.3,
    "flag": "🇵🇰",
    "severity": "markets",
-   "category": "Markets",
+   "category": "Tech",
    "headline": "巴基斯坦希望与俄罗斯和鞑靼斯坦加强贸易关系",
-   "summary": "巴基斯坦希望与俄罗斯和鞑靼斯坦加强贸易关系",
+   "summary": "拉合尔：谢赫巴兹·谢里夫总理周六表示，巴基斯坦热衷于扩大与俄罗斯和鞑靼斯坦共和国的贸易和商业关系，并表示相信巴基斯坦商业代表团即将访问喀山将进一步促进巴基斯坦与俄罗斯和鞑靼斯坦共和国的贸易和商业关系。",
    "lines": [
     {
      "role": "OPERATOR",
      "text": "巴基斯坦希望与俄罗斯和鞑靼斯坦加强贸易关系。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "为什么要搬家？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "拉合尔：谢赫巴兹·谢里夫总理周六表示，巴基斯坦热衷于扩大与俄罗斯和鞑靼斯坦共和国的贸易和商业关系，并表示相信巴基斯坦商业代表团即将访问喀山将进一步促进巴基斯坦与俄罗斯和鞑靼斯坦共和国的贸易和商业关系。"
     }
    ],
-   "source": "Dawn",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhtdHhmZFUwa09tVEJvSE13RHpHMjhmNWVFZmh3ejg3MEVaZXMzVnhfT0VXdlZhNVl5T0o4b3VzLW1CR3BmVlFnLU1yc3RKV0REXzVpLWVBRWhzTU91UUQxNWlMOTE1RzVlci1Vd2RHZ3VGZUlVd19nOW9Vckx2cHVPMVg0c2E5WUZYZ2FwQlktdGM?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052503/pakistan-eyes-stronger-trade-ties-with-russia-tatarstan",
    "type": null,
-   "time": "2026-12-19T23:51:58Z",
+   "time": "2026-12-20T02:58:29Z",
    "countries": [
     "Pakistan",
     "Russia"
    ]
   },
   {
-   "id": "romania-accuses-russia-of-attacking-three-cargo-",
+   "id": "russian-attacks-on-zaporizhzhia-kill-4-ukraine-a",
    "country": "Russia",
    "label": "俄罗斯",
    "lat": 55.75,
@@ -306,12 +331,12 @@
    "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "罗马尼亚指责俄罗斯在北约国家水域袭击三艘货船",
-   "summary": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动越来越担忧。",
+   "headline": "俄罗斯对扎波罗热的袭击造成 4 人死亡；乌克兰再次袭击克里米亚大桥",
+   "summary": "泽连斯基表示，俄罗斯一夜之间袭击了七个地区的目标，其中包括南部城市尼科波尔的铁路。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "罗马尼亚指责俄罗斯在北约国家水域袭击了三艘货船。"
+     "text": "俄罗斯对扎波罗热的袭击造成 4 人死亡；乌克兰再次袭击克里米亚大桥。"
     },
     {
      "role": "COMMANDER",
@@ -319,111 +344,46 @@
     },
     {
      "role": "ANALYST",
-     "text": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动越来越担忧。"
+     "text": "泽连斯基表示，俄罗斯一夜之间袭击了七个地区的目标，其中包括南部城市尼科波尔的铁路。"
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
    "type": null,
-   "time": "2026-12-19T17:22:40Z",
+   "time": "2026-12-20T13:05:44Z",
    "countries": [
     "Russia",
     "Ukraine"
    ]
   },
   {
-   "id": "pakistan-dispatches-100-tonnes-of-humanitarian-a",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "high",
-   "category": "Pakistan",
-   "headline": "受热带气旋卡尼影响，巴基斯坦向马尔代夫运送了 100 吨人道主义援助物资",
-   "summary": "巴基斯坦外交部周六表示，巴基斯坦已派出一架特殊货运航班，为马尔代夫受飓风卡尼影响的社区运送 100 吨人道主义援助物资。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "遭受飓风“卡尼”袭击后，巴基斯坦向马尔代夫运送了 100 吨人道主义援助物资。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有多严重？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "巴基斯坦外交部周六表示，巴基斯坦已派出一架特殊货运航班，为马尔代夫受飓风卡尼影响的社区运送 100 吨人道主义援助物资。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
-   "type": null,
-   "time": "2026-12-19T12:38:52Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "2-more-oil-tankers-rocked-by-explosions-in-easte",
-   "country": "Iran",
-   "label": "霍尔木兹海峡",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
+   "id": "jeffries-top-democrats-blast-unacceptable-arms-s",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "伊朗：霍尔木兹海峡东部又有两艘油轮发生爆炸",
-   "summary": "伊朗：霍尔木兹海峡东部又有两艘油轮发生爆炸",
+   "category": "UAE",
+   "headline": "杰弗里斯和民主党高层谴责对以色列和阿联酋的军售“不可接受”",
+   "summary": "杰弗里斯和民主党高层谴责对以色列和阿联酋的军售“不可接受”",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "霍尔木兹海峡东部又有两艘油轮发生爆炸：伊朗。"
+     "text": "杰弗里斯和民主党高层谴责对以色列和阿联酋的军售是“不可接受的”。"
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU03aXp1R3dseXUxWDl2QktUdmdPX1dwYmlkX1ZZeUNsSGhUcnpJNkVHcjBtbkZSSU5rbnh1ZTNhd25RMGFDblMwWnZUTTNWM1M1MHEweHpiOEtfMFFfSE90Y1l5ZHRzLW1kaWdtc2J3d0xTQjJ5RTQtMTRndVZNaXFVZ21xUHh2OW5qZkFlUjFoem5BbDVkT2V0Mm9fOEluQnRjS1hsdU1FbEZ0T1pmWkdJbw?oc=5",
+   "source": "Jewish Insider",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYzhiR2Z5OVdpUXpQMVlGM3FEd0lTenJpSW1MdkxpN08xa19PVnN6dkQ4bG5DYVZQQ3p0WEZieWVHUVFHQzdMQzlMamFBWjFTX1RoaGFSMVdQNFJEWTFVT0JEX2RoRkpmbzFQcDE5U1R4bElGTS13TVAzUTAycUQxM0hCMlhtbDdkSE1GM1V3?oc=5",
    "type": null,
-   "time": "2026-12-19T17:15:32Z",
+   "time": "2026-12-20T02:50:02Z",
    "countries": [
-    "Iran"
+    "United Arab Emirates",
+    "Israel"
    ]
   },
   {
-   "id": "cuba-s-leader-warns-of-hell-on-earth-if-attacked",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "古巴领导人警告称，随着与美国的紧张局势升级，如果受到袭击，古巴将面临“人间地狱”",
-   "summary": "古巴总统米格尔·迪亚斯-卡内尔警告说，如果有人袭击这个岛国，将会出现“人间地狱”。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "古巴领导人警告说，如果随着与美国的紧张局势升级而受到攻击，古巴将面临“人间地狱”。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "古巴总统米格尔·迪亚斯-卡内尔警告说，如果有人袭击这个岛国，将会出现“人间地狱”。"
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5",
-   "type": null,
-   "time": "2026-12-19T20:59:12Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "romanian-president-blames-russia-for-drone-attac",
+   "id": "fresh-strikes-on-putin-s-crimean-bridge-halt-rai",
    "country": "Russia",
    "label": "俄罗斯",
    "lat": 55.75,
@@ -431,62 +391,114 @@
    "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "罗马尼亚总统指责俄罗斯无人机袭击黑海三艘船只 - ABC News",
-   "summary": "罗马尼亚总统指责俄罗斯无人机袭击黑海三艘船只 - ABC News",
+   "headline": "乌克兰称，普京克里米亚大桥的新一轮袭击导致铁路交通中断",
+   "summary": "由于官员检查桥梁结构是否受损，大桥上的服务已暂停。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "罗马尼亚总统指责俄罗斯无人机袭击黑海三艘船只 - ABC 新闻。"
+     "text": "乌克兰表示，对普京克里米亚大桥的新一轮袭击导致铁路交通中断。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "背后是谁？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "由于官员检查桥梁结构是否受损，大桥上的服务已暂停。"
     }
    ],
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQanFaWUMzR0lJd1ZRVEZnMVlTZWMzajNtSnBWT3Z5NWo2YURzTHU5c1hvMzVwNFpEMVljZmNwOXN1WHU2TjljY19EYm50UmFXZHlXbU12b2RsMk1aNW9XN2xpWTcwdElJUW1mUEJUeVBIalJ2VUVnQWlKLTFJVnNycUFseFBBZV9xbWZIaDBvWDZRSFR0Nk9TSjNxSUNSOF9hMXJwczRSVzY1OXpj0gGyAUFVX3lxTFBKNDZvS1dHOHJwWDAta1lyNkdlOXpDZzlueDZyMmhKNXFGWU51OWhYZ1dtM1VDdWJoMnFlcFQwUDFBdjN5MGpRa3A0anc4QVd2NlJaNVM2ZkNId0RDRHBoNEZnVmhVdEw3WGF0UG5ONEJ2QWhlNm5OQmphTFptbG5iRUl3Si15Tmtld0VHanhxcy1UYlVHelp3eEdTUC1lZmdXOFNWR1JzbjA0Z0hMR3FpV2c?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-19T20:07:30Z",
+   "time": "2026-12-20T14:42:11Z",
    "countries": [
-    "Russia"
+    "Russia",
+    "Ukraine"
    ]
   },
   {
-   "id": "princess-eugenie-and-her-family-are-leaving-the-",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "由于前安德鲁王子的丑闻，尤金妮公主和她的家人将离开英国前往迪拜",
-   "summary": "由于前安德鲁王子的丑闻，尤金妮公主和她的家人将离开英国前往迪拜",
+   "id": "india-cricket-board-says-funds-recovered-after-b",
+   "country": "India",
+   "label": "印度",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "印度板球委员会称银行网络攻击后资金已恢复",
+   "summary": "马哈拉施特拉邦银行撤销了袭击期间从其账户中扣除的 3920 万卢比。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "由于前安德鲁王子的丑闻，尤金妮公主和她的家人将离开英国前往迪拜。"
+     "text": "印度板球委员会表示，银行网络攻击后资金已恢复。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "马哈拉施特拉邦银行撤销了袭击期间从其账户中扣除的 3920 万卢比。"
     }
    ],
-   "source": "People.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORzNCS29pblZjV1ZZanc4dWMxNUN6RG53UTZBRjNwdXJDdW15b1djLTRQdDBncFpJLVphUllLQS1vYk9IeWFyM3F6cENpQkE4Z0pMR1RXa3RuT2xLbU0xRGpKZ05ab3pfd2lvaHBhVjFHVGkzR21DdWhpTDFLeEp6emRKV3V0N285MVZmRE5EUjQtVEZCUWpzRTdRajNoZGVCV0tFVl9FZHp4YzlsYW84NmRGZllXZw?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
    "type": null,
-   "time": "2026-12-19T15:18:33Z",
+   "time": "2026-12-20T13:01:20Z",
    "countries": [
-    "United Arab Emirates"
+    "India"
    ]
   },
   {
-   "id": "why-are-us-servicemen-leaving-the-military-",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "serbia-seeks-international-help-investigating-fa",
+   "country": "Serbia",
+   "label": "塞尔维亚",
+   "lat": 44.0,
+   "lon": 20.9,
+   "flag": "🇷🇸",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "有报道称俄罗斯参与工厂爆炸，塞尔维亚寻求国际帮助调查",
+   "summary": "塞尔维亚表示，不排除造成 16 人死亡的爆炸的任何原因，而据称美国官员指责俄罗斯间谍。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "有报道称，俄罗斯参与了工厂爆炸事件，塞尔维亚寻求国际社会帮助调查。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "背后是谁？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "塞尔维亚表示，不排除造成 16 人死亡的爆炸的任何原因，而据称美国官员指责俄罗斯间谍。"
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
+   "type": null,
+   "time": "2026-12-20T10:49:42Z",
+   "countries": [
+    "Serbia",
+    "Russia",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "romania-accuses-russia-of-attacks-on-ships-as-f-",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "为什么美国军人纷纷退伍？",
-   "summary": "美国空军飞行员亚历杭德罗·穆尼斯 (Alejandro Muniz) 因伊朗战争而辞职，他并不是唯一一个这样做的人。",
+   "headline": "罗马尼亚指责俄罗斯袭击船只，F-16在北约领空击落无人机",
+   "summary": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动日益担忧。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "为什么美国军人纷纷退伍？"
+     "text": "罗马尼亚指责俄罗斯袭击船只，F-16 在北约领空击落无人机。"
     },
     {
      "role": "COMMANDER",
@@ -494,20 +506,20 @@
     },
     {
      "role": "ANALYST",
-     "text": "美国空军飞行员亚历杭德罗·穆尼斯 (Alejandro Muniz) 因伊朗战争而辞职，他并不是唯一一个这样做的人。"
+     "text": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动日益担忧。"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5",
    "type": null,
-   "time": "2026-12-20T01:12:41Z",
+   "time": "2026-12-20T08:42:31Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "Russia",
+    "Ukraine"
    ]
   },
   {
-   "id": "iran-dismisses-uae-presidential-adviser-s-claim-",
+   "id": "goldman-jpmorgan-and-ubs-deepen-uae-wealth-push-",
    "country": "United Arab Emirates",
    "label": "阿拉伯联合酋长国",
    "lat": 25.2,
@@ -515,21 +527,46 @@
    "flag": "🇦🇪",
    "severity": "critical",
    "category": "UAE",
-   "headline": "伊朗驳回阿联酋总统顾问关于德黑兰袭击的说法",
-   "summary": "伊朗驳回阿联酋总统顾问关于德黑兰袭击的说法",
+   "headline": "高盛、摩根大通和瑞银在战争中深化阿联酋财富推动",
+   "summary": "高盛、摩根大通和瑞银在战争中深化阿联酋财富推动",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "伊朗驳回了阿联酋总统顾问关于德黑兰发动袭击的说法。"
+     "text": "高盛、摩根大通和瑞银在战争中深化阿联酋财富增长。"
     }
    ],
-   "source": "Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9keDVwVGJBUUtnSEpqM3dKRm9fS3Vzd3ozWklaRk9fNnM1Q0NNOElIYWptQmlNWWZOb3gzeE5OaURDZWpiQ2g0SkhtN2Q?oc=5",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
    "type": null,
-   "time": "2026-12-19T20:52:26Z",
+   "time": "2026-12-20T11:30:00Z",
    "countries": [
-    "United Arab Emirates",
-    "Iran"
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "yerevan-evn-to-dubai-dxb-august-2027-flight-sche",
+   "country": "Armenia",
+   "label": "亚美尼亚",
+   "lat": 40.1,
+   "lon": 45.0,
+   "flag": "🇦🇲",
+   "severity": "watch",
+   "category": "World",
+   "headline": "埃里温 (EVN) 至 迪拜 (DXB) 2027 年 8 月 航班时刻表",
+   "summary": "埃里温 (EVN) 至 迪拜 (DXB) 2027 年 8 月 航班时刻表",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "埃里温 (EVN) 至 迪拜 (DXB) 2027 年 8 月航班时刻表。"
+    }
+   ],
+   "source": "FlyTeam",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YcnpXbmZpUGtnZGNVTmR2NWk1TGxramRBTUxGeXJBMlBwYWNPYk05SWNlTzlWaHFCdGFPU0E0WllnVUdBanpVN0N2TW1VbENmY2k5VTFWQmI4UGExakUySXdKcWloTE1RLVBDcld3V1I0THBxdFE?oc=5",
+   "type": null,
+   "time": "2026-12-20T10:49:59Z",
+   "countries": [
+    "Armenia",
+    "United Arab Emirates"
    ]
   }
  ]
