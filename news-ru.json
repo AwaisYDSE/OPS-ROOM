@@ -1,10 +1,36 @@
 {
- "updated": "2026-12-20T22:53:31.953434Z",
+ "updated": "2026-12-21T09:14:08.554071Z",
  "generator": "rss",
  "lang": "ru",
  "stories": [
   {
-   "id": "pakistan-and-india-summon-diplomats-over-border-",
+   "id": "oil-prices-rise-as-attacks-by-iran-and-houthis-f",
+   "country": "Iran",
+   "label": "ИРАН",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Цены на нефть растут из-за атак Ирана и опасений по поводу поставок топлива хуситами",
+   "summary": "Цены на нефть растут из-за атак Ирана и опасений по поводу поставок топлива хуситами",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Цены на нефть растут из-за атак Ирана и опасений по поводу поставок топлива хуситами."
+    }
+   ],
+   "source": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1eHFHZWRnUE1IWXZVQTl0UnBQNi1NazN1WVVqU1RmMjVOWUtzVDNkTGxVbHJrMDlUenZ0UzNQMjYzeXFVT05kd2JmTVU0LVUxdVE?oc=5",
+   "type": null,
+   "time": "2026-12-21T04:32:24Z",
+   "countries": [
+    "Iran",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "india-and-pakistan-summon-diplomats-over-border-",
    "country": "Pakistan",
    "label": "ПАКИСТАН",
    "lat": 30.4,
@@ -12,21 +38,265 @@
    "flag": "🇵🇰",
    "severity": "info",
    "category": "Pakistan",
-   "headline": "Пакистан и Индия вызвали дипломатов из-за пограничного инцидента",
-   "summary": "Пакистан и Индия вызвали дипломатов из-за пограничного инцидента",
+   "headline": "Индия и Пакистан вызвали дипломатов из-за инцидента с перестрелкой на границе",
+   "summary": "Индия и Пакистан вызвали дипломатов из-за инцидента с перестрелкой на границе",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Пакистан и Индия вызывают дипломатов из-за пограничного инцидента."
+     "text": "Индия и Пакистан вызвали дипломатов из-за инцидента с перестрелкой на границе."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
    "type": null,
-   "time": "2026-12-20T10:42:29Z",
+   "time": "2026-12-21T03:53:37Z",
    "countries": [
     "Pakistan",
     "India"
+   ]
+  },
+  {
+   "id": "fresh-strikes-on-putin-s-crimean-bridge-halt-rai",
+   "country": "Russia",
+   "label": "РОССИЯ",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Новые удары по Крымскому мосту Путина остановили железнодорожное движение, заявляет Украина",
+   "summary": "Движение по мосту было приостановлено, поскольку чиновники проверяют конструкцию на предмет повреждений.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Новые удары по Крымскому мосту Путина остановили железнодорожное движение, заявляет Украина."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Это подтверждено?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Движение по мосту было приостановлено, поскольку чиновники проверяют конструкцию на предмет повреждений."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-21T06:32:34Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "saudi-arabia-says-one-killed-two-wounded-in-hout",
+   "country": "Yemen",
+   "label": "ЙЕМЕН",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Саудовская Аравия заявила об одном погибшем и двух раненых в результате нападения хуситов на порт Джазан",
+   "summary": "Саудовская Аравия заявила об одном погибшем и двух раненых в результате нападения хуситов на порт Джазан",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Саудовская Аравия заявляет об одном погибшем и двух раненых в результате нападения хуситов на порт Джазан."
+    }
+   ],
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFltbVBjM29iOFRVNEdldGoyMmtMcEhUMEI1bTl3THZybDhHaU9OTGpQRU9sUEZmaU91MGt1VkYxNW9HTDE2YW5mZUdBXzFwc0o4R1hUTGJPaE84UHF1TWRwQkFwNzUyeGIyeWJwaTN1NGsyM0tPSjdkVTAxOUhvNFJJeHVBdFJhaEhLUWhzRGk3cWQxLWM0T1lHNnY2dkEyOUo5MURIcmJ0a2NtTmRDUC1KOTlHdFkz?oc=5",
+   "type": null,
+   "time": "2026-12-21T08:47:48Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "pm-shehbaz-arrives-in-oman-for-2-day-official-vi",
+   "country": "Oman",
+   "label": "ОМАН",
+   "lat": 21.5,
+   "lon": 57.0,
+   "flag": "🇴🇲",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "Премьер-министр Шехбаз прибыл в Оман с двухдневным официальным визитом",
+   "summary": "Премьер-министр Шехбаз Шариф прибыл в Оман в понедельник с двухдневным официальным визитом, в ходе которого ожидается подписание нескольких двусторонних меморандумов о взаимопонимании (МоВ) в различных областях, включая торговлю, инвестиции, сельское хозяйство, текстильную промышленность и информацию.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Премьер-министр Шехбаз прибыл в Оман с двухдневным официальным визитом."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Что это значит для цен?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Премьер-министр Шехбаз Шариф прибыл в Оман в понедельник с двухдневным официальным визитом, в ходе которого ожидается подписание нескольких двусторонних меморандумов о взаимопонимании (МоВ) в различных областях, включая торговлю, инвестиции, сельское хозяйство, текстильную промышленность и информацию."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052759/pm-shehbaz-arrives-in-oman-for-2-day-official-visit",
+   "type": null,
+   "time": "2026-12-21T08:34:49Z",
+   "countries": [
+    "Oman"
+   ]
+  },
+  {
+   "id": "twelve-dead-and-dozens-injured-as-lorry-and-bus-",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Двенадцать человек погибли и десятки получили ранения в результате столкновения грузовика и автобуса в Шардже",
+   "summary": "Двенадцать человек погибли и десятки получили ранения в результате столкновения грузовика и автобуса в Шардже",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Двенадцать человек погибли и десятки получили ранения в результате столкновения грузовика и автобуса в Шардже."
+    }
+   ],
+   "source": "The National",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR1Y0eDZQb0pRdEYxbWRSdFBDSVB1ZjVMS1NCdGxLVHNqRUJyNVBYRTJ6WE8xeFNYMmt1M283Y1FVSUlZMXlpTUxYOGhZVFdrOTlOWkdCMnhkazdzamFrSEtHbXhmWnJXSFB3TjV4TE84dVY3TDl0eHEweTFpNnp2V01BOUV2RjlWZXdscUswYzhFWHNzcDJwazF4X2JXeWFFZzdKdURMcXNBSEhN?oc=5",
+   "type": null,
+   "time": "2026-12-21T08:39:59Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "two-more-ships-attacked-in-hormuz-as-iran-remain",
+   "country": "Iran",
+   "label": "ОРМУЗСКИЙ ПРОЛИВ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Еще два корабля атакованы в Ормузе, поскольку Иран продолжает сопротивляться",
+   "summary": "Министр иностранных дел Аббас Арагчи заявил, что Иран не встанет на колени перед врагом, несмотря на давление США.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Еще два корабля атаковали в Ормузе, поскольку Иран продолжает сопротивляться."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Кто стоит за этим?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Министр иностранных дел Аббас Арагчи заявил, что Иран не встанет на колени перед врагом, несмотря на давление США."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-21T08:37:50Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "ship-ablaze-at-yemeni-port-after-reported-saudi-",
+   "country": "Yemen",
+   "label": "ЙЕМЕН",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Корабль загорелся в йеменском порту после сообщения об ударе Саудовской Аравии",
+   "summary": "Корабль загорелся в Йемене после сообщений об ударах коалиции под руководством Саудовской Аравии по хуситам.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Корабль загорелся в йеменском порту после сообщения об ударе Саудовской Аравии."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Есть жертвы?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Корабль загорелся в Йемене после сообщений об ударах коалиции под руководством Саудовской Аравии по хуситам."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-21T08:24:17Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "how-can-pakistan-turn-olive-oil-into-an-industry",
+   "country": "Pakistan",
+   "label": "ПАКИСТАН",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "Как Пакистан может превратить оливковое масло в индустрию",
+   "summary": "Развивающаяся индустрия оливкового масла Пакистана вступает в новую фазу.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Как Пакистан может превратить оливковое масло в индустрию?"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Почему этот шаг?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Развивающаяся индустрия оливкового масла Пакистана вступает в новую фазу."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
+   "type": null,
+   "time": "2026-12-21T04:38:11Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "goldman-jpmorgan-and-ubs-deepen-uae-wealth-push-",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Goldman, JPMorgan и UBS углубляют рост благосостояния ОАЭ, несмотря на войну",
+   "summary": "Goldman, JPMorgan и UBS углубляют рост благосостояния ОАЭ, несмотря на войну",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Goldman, JPMorgan и UBS углубляют рост благосостояния ОАЭ, несмотря на войну."
+    }
+   ],
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
+   "type": null,
+   "time": "2026-12-21T08:20:54Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -56,181 +326,45 @@
    ]
   },
   {
-   "id": "pm-shehbaz-to-embark-on-2-day-oman-visit-on-mond",
-   "country": "Oman",
-   "label": "ОМАН",
-   "lat": 21.5,
-   "lon": 57.0,
-   "flag": "🇴🇲",
+   "id": "malayali-couple-found-dead-at-dubai-home-husband",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Премьер-министр Шехбаз в понедельник отправится с двухдневным визитом в Оман",
-   "summary": "Премьер-министр Шехбаз Шариф 21 декабря совершит двухдневный официальный визит в Оман, сообщило в воскресенье министерство иностранных дел (FO).",
+   "category": "UAE",
+   "headline": "Малаяльская пара найдена мертвой в доме в Дубае; Муж подозревается в убийстве жены перед самоубийством",
+   "summary": "Малаяльская пара найдена мертвой в доме в Дубае; Муж подозревается в убийстве жены перед самоубийством",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Премьер-министр Шехбаз в понедельник отправится с двухдневным визитом в Оман."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Это подтверждено?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Премьер-министр Шехбаз Шариф 21 декабря совершит двухдневный официальный визит в Оман, сообщило в воскресенье министерство иностранных дел (FO)."
+     "text": "Малаяльская пара найдена мертвой в доме в Дубае; Муж подозревается в убийстве жены перед самоубийством."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
+   "source": "Gujarat Samachar",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbUhJalU5RTlVZGc2bmN5NHhhRWh4YzV4MFI5RV9fcHJ1MWhFYlVBbnoyLWFOYl9qMDNXcjFQLW1GU2hORmdlRzc5aG0xbUdnWllFNzlFWlNKX2Y0ZFdqNUNMRU16OU52ckl3RjZFbHQ3d3lrRHVObnlHWHlXYWg5UnRBUm1IcFludXVOQk1HdE1qQXJVeVlCaU9PVy0xMy1lTjZuZWF6UzNOWGlGT0haT3NsR0JybU5kNUR5ZlRSc05OQ3lEOFBtdWhKX0lubjdwQlJNQ2RiaWpId1piUjhTdTVJWUduTmk0RkZtMkNMMA?oc=5",
    "type": null,
-   "time": "2026-12-20T13:31:00Z",
+   "time": "2026-12-21T06:57:03Z",
    "countries": [
-    "Oman"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "iran-backed-houthis-strike-jeddah-gas-company-sa",
-   "country": "Iran",
-   "label": "ИРАН",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Поддерживаемые Ираном хуситы нанесли удар по газовой компании в Джидде, заявляет коалиция во главе с Саудовской Аравией",
-   "summary": "Поддерживаемые Ираном хуситы нанесли удар по газовой компании в Джидде, заявляет коалиция во главе с Саудовской Аравией",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Поддерживаемые Ираном хуситы нанесли удар по газовой компании в Джидде, сообщает коалиция во главе с Саудовской Аравией."
-    }
-   ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T13:26:34Z",
-   "countries": [
-    "Iran",
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "economic-agenda-27",
+   "id": "pakistan-at-unsc-2-years-of-diplomacy-amid-wars-",
    "country": "Pakistan",
    "label": "ПАКИСТАН",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "Экономическая повестка 27 года",
-   "summary": "ГЛОБАЛЬНОЕ управление раздроблено. Международное право теряет уважение, а многосторонность отступает. Одностороннее применение силы становится основным инструментом разрешения конфликтов. Этот мировой беспорядок во многом влияет на глобальную геоэкономику.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Экономическая повестка 27."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что это значит для цен?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ГЛОБАЛЬНОЕ управление раздроблено. Международное право теряет уважение, а многосторонность отступает. Одностороннее применение силы становится основным инструментом разрешения конфликтов. Этот мировой беспорядок во многом влияет на глобальную геоэкономику."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052466/economic-agenda-27",
-   "type": null,
-   "time": "2026-12-20T13:40:44Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "india-women-s-cricket-team-refuses-u-19-asia-cup",
-   "country": "India",
-   "label": "ИНДИЯ",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "Женская сборная Индии по крикету отказалась от трофея Кубка Азии среди юношей до 19 лет от руководителя ACC Накви",
-   "summary": "Индийская национальная сборная по крикету отказалась получить трофей от президента Азиатского совета по крикету (ACC) Мохсина Накви после победы на Кубке Азии среди юношей до 19 лет в Дубае в воскресенье, что делает это уже третий раз, когда страна отказывается признать его.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Женская сборная Индии по крикету отказалась от трофея Кубка Азии среди юношей до 19 лет, полученного от руководителя ACC Накви."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Хорошо, что еще?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Индийская национальная сборная по крикету отказалась получить трофей от президента Азиатского совета по крикету (ACC) Мохсина Накви после победы на Кубке Азии среди юношей до 19 лет в Дубае в воскресенье, что делает это уже третий раз, когда страна отказывается признать его."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
-   "type": null,
-   "time": "2026-12-20T14:49:53Z",
-   "countries": [
-    "India",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "russia-ukraine-war-spillover-why-ship-attacks-ar",
-   "country": "Russia",
-   "label": "РОССИЯ",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Распространение российско-украинской войны: почему в Черном море участились нападения кораблей",
-   "summary": "С июля в Черном и Азовском морях зарегистрировано более 170 нападений на коммерческое судоходство.",
+   "category": "Pakistan",
+   "headline": "Пакистан в СБ ООН: 2 года дипломатии на фоне войн и меняющегося мирового порядка",
+   "summary": "ОРГАНИЗАЦИЯ ОБЪЕДИНЕННЫХ НАЦИЙ: Пакистан завершает свой восьмой срок в качестве избранного члена Совета Безопасности ООН (СБ ООН) 31 декабря, завершая двухлетний срок пребывания в должности, отмеченный крупными войнами, дипломатическими кризисами и растущими разногласиями между мировыми державами.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Распространение российско-украинской войны: почему в Черном море участились нападения кораблей."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "С июля в Черном и Азовском морях зарегистрировано более 170 нападений на коммерческое судоходство."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-20T16:46:28Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "trump-s-iran-dilemma-is-no-war-no-peace-working-",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Дилемма Трампа по Ирану: работает ли принцип «нет войны, нет мира»?",
-   "summary": "Аналитик Вали Наср утверждает, что Трамп не может подписать соглашение с Ираном, потому что это было бы «политически дорого» внутри страны.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Дилемма Трампа по Ирану: работает ли принцип «нет войны, нет мира»?"
+     "text": "Пакистан в СБ ООН: 2 года дипломатии на фоне войн и меняющегося мирового порядка."
     },
     {
      "role": "COMMANDER",
@@ -238,58 +372,59 @@
     },
     {
      "role": "ANALYST",
-     "text": "Аналитик Вали Наср утверждает, что Трамп не может подписать соглашение с Ираном, потому что это было бы «политически дорого» внутри страны."
+     "text": "ОРГАНИЗАЦИЯ ОБЪЕДИНЕННЫХ НАЦИЙ: Пакистан завершает свой восьмой срок в качестве избранного члена Совета Безопасности ООН (СБ ООН) 31 декабря, завершая двухлетний срок пребывания в должности, отмеченный крупными войнами, дипломатическими кризисами и растущими разногласиями между мировыми державами."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052773/pakistan-at-unsc-2-years-of-diplomacy-amid-wars-and-a-changing-world-order",
    "type": null,
-   "time": "2026-12-20T15:16:10Z",
+   "time": "2026-12-21T06:36:57Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "Pakistan"
    ]
   },
   {
-   "id": "explosion-near-tehran-kills-two-in-suspected-ass",
-   "country": "Iran",
-   "label": "ИРАН",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "watch-two-tankers-hit-off-iraq-houthi-strikes-ta",
+   "country": "Iraq",
+   "label": "ИРАК",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "В результате взрыва под Тегераном погибли двое подозреваемых в убийстве",
-   "summary": "В результате взрыва под Тегераном погибли двое подозреваемых в убийстве",
+   "headline": "Посмотрите, как два танкера атаковали Ирак, хуситы нанесли удар по объектам саудовской энергетики",
+   "summary": "Посмотрите, как два танкера атаковали Ирак, хуситы нанесли удар по объектам саудовской энергетики",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "В результате взрыва недалеко от Тегерана погибли двое подозреваемых в убийстве."
+     "text": "Посмотрите, как два танкера напали на Ирак, хуситы нанесли удары по объектам саудовской энергетики."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalM0OXNHMzNhQVoxRFNRaGttd19WUE9FYmpuTTBIdGxPb2VVZkJKREp6QTVlQ2pEZ2trTllXNWZBcEF4Q2xZaERRUEQ1UHJxWV9kWVNTRzZWWFVSbFdmbDlmT01TY2dOX2hhZ1RwUUZmSGI4dGcyTUdFQndpTjdUYVBsdnI5Yk9lbkJCZFJLWS0yTnBRcko4YXNVdnBKdTktbWfSAacBQVVfeXFMT1ZYNlFyLUxEdXhkTXVUVVIyendYUlU4NnBpN1NYY0preUJWVmloNkk0M0tzR1RuWjdrZlZFWlZQQ25LU2RpUExZTXBzRjJkeUdhZmFiRTR5N09WSEF1WGlnWnhpbHpHVnFxNlNyUWhIZlJwQVBRQ0FOcXA3YXhDbmJmM3pIZzBTTVl3VVlSOWtwVnZKYkVSVWhrRVVScmdPXy1VWEFvY3c?oc=5",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZzRWdkF4WlExRE5SdXIxLURuTkRkeGlxNHp5WjRTQjJ2U3d5eEtWa0NfcGh6VWZJT1NtcDlfdXpMVkpiSUg1YmtJeXJTQzByT1lma3ZQZmcya0ljbEQ0cUNORWJyN19MMzhqY3RfakNnTDZZOW5XeGpMY0tXakQyNEh1dnNHcl9LanJEc2tjT0ZLb1p4UElFVg?oc=5",
    "type": null,
-   "time": "2026-12-20T15:04:10Z",
+   "time": "2026-12-21T08:41:34Z",
    "countries": [
-    "Iran"
+    "Iraq",
+    "Yemen",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "ukraine-launches-fresh-strikes-on-key-crimean-br",
-   "country": "Ukraine",
-   "label": "УКРАИНА",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "china-confirms-first-mers-virus-cases-since-2015",
+   "country": "China",
+   "label": "КИТАЙ",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
    "severity": "info",
    "category": "World",
-   "headline": "Украина нанесла новые удары по ключевому Крымскому мосту",
-   "summary": "Движение по мосту было приостановлено, поскольку чиновники проверяют конструкцию на предмет повреждений.",
+   "headline": "Китай подтверждает первые случаи заражения вирусом Mers с 2015 года, включая один смертельный случай",
+   "summary": "Национальное управление Китая по контролю и профилактике заболеваний уведомляет агентство ООН о трех подтвержденных случаях.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Украина наносит новые удары по ключевому Крымскому мосту."
+     "text": "Китай подтверждает первые случаи заражения вирусом Mers с 2015 года, включая один смертельный случай."
     },
     {
      "role": "COMMANDER",
@@ -297,236 +432,107 @@
     },
     {
      "role": "ANALYST",
-     "text": "Движение по мосту было приостановлено, поскольку чиновники проверяют конструкцию на предмет повреждений."
+     "text": "Национальное управление Китая по контролю и профилактике заболеваний уведомляет агентство ООН о трех подтвержденных случаях."
     }
    ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeVJ0UEpZSXh2QUxEd0F0N1RFVW1FemJ2UlFxbGw0OFJ4V2FHcnIwQ2NLSEx2LUkxNU5sNDlWaFpEVk5kbmhXeFc2eDQ3U0NwNENJRHhyQmN1SkVMYlFxcVlMckQ0bjhEV0E3R0xIR293amQxS0RwVkdCWmdPTld4Ym5xYUUtZ05FMGNuVW1wN3A?oc=5",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHVVTjVydXM3TWFWUjFtdzFWenB0TGlFVDVLRjViNEJHaTk1N0daa3p5UFl1WGtYY25iQlRrTVNneDBLWnAzR09aRENwUllUQVJxcFlNSE13Zml2eEE1TnFBcDNHQmZPX1NuNE05Y3hyY2kwQVNCT0o5Z2JLeHMyaVpWZ1JiVVRNRE5jbUZ3NjQ?oc=5",
    "type": null,
-   "time": "2026-12-20T16:54:43Z",
+   "time": "2026-12-21T05:58:00Z",
    "countries": [
-    "Ukraine"
+    "China"
    ]
   },
   {
-   "id": "jeffries-top-democrats-blast-unacceptable-arms-s",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Джеффрис и ведущие демократы раскритиковали «неприемлемые» продажи оружия Израилю и ОАЭ",
-   "summary": "Джеффрис и ведущие демократы раскритиковали «неприемлемые» продажи оружия Израилю и ОАЭ",
+   "id": "china-s-oil-imports-from-gulf-hit-year-high-with",
+   "country": "China",
+   "label": "КИТАЙ",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Импорт нефти в Китай из стран Персидского залива достиг годового максимума, а поставки из Саудовской Аравии выросли на 59,5%.",
+   "summary": "Импорт нефти в Китай из стран Персидского залива достиг годового максимума, а поставки из Саудовской Аравии выросли на 59,5%.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Джеффрис, ведущие демократы раскритиковали «неприемлемые» продажи оружия Израилю и ОАЭ."
+     "text": "Импорт нефти в Китай из стран Персидского залива достиг годового максимума, а поставки из Саудовской Аравии выросли на 59,5%."
     }
    ],
-   "source": "Jewish Insider",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYzhiR2Z5OVdpUXpQMVlGM3FEd0lTenJpSW1MdkxpN08xa19PVnN6dkQ4bG5DYVZQQ3p0WEZieWVHUVFHQzdMQzlMamFBWjFTX1RoaGFSMVdQNFJEWTFVT0JEX2RoRkpmbzFQcDE5U1R4bElGTS13TVAzUTAycUQxM0hCMlhtbDdkSE1GM1V3?oc=5",
+   "source": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeE11RHI1OUtHTlQ5eHVfaVd4bmllRVh3bnVReXRrSHVMYnNELW1JVVZBRG5uM2lSUHhNcVVOYTI5RktfNVRQMEJFZ29vdUxCbzBDdzFYUnpRSHo3Q2k0T242WFBDWjFRUXB1a0xoX01YVUpuTmlQcEhKM2FTMmtkdWZDa3NmV0hJOEJ4TWJ5OTZGbENaOXhLa3VGY3o3dERkYUxZZUx4SVgyNVk5dHNuTE03WkpfQjTSAbcBQVVfeXFMTU5HRTlicjZWNkxCUmZOdG5yMG1jbURqOWlQcTdaMEFNeERmYXl4a0R1M3ZldEpQQlJocHZSeDc1SnRULUxFWkJTbHJYT3V2aTYzMDRuSWVWYkY3bmx5SHRQR1B3bDVQd3FFQTFLbXh0UTR5Sk04RzhPMUY4aV9IclVxWEdEOXAtbElDNmN0Smx1a0J5Q3ZPd3pYaGVoNFFQdlc1OUt1UHBkRW1oYk9jVnlrT3luZXRJ?oc=5",
    "type": null,
-   "time": "2026-12-20T02:50:02Z",
+   "time": "2026-12-21T05:00:11Z",
    "countries": [
-    "United Arab Emirates",
-    "Israel"
+    "China",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "houthi-drone-hits-jeddah-gas-firm-while-tanker-b",
-   "country": "Saudi Arabia",
-   "label": "САУДОВСКАЯ АРАВИЯ",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Хуситский беспилотник врезался в газовую компанию в Джидде, а танкер взорвал скалу Ормуз | Дейли Сабах",
-   "summary": "Хуситский беспилотник врезался в газовую компанию в Джидде, а танкер взорвал скалу Ормуз | Дейли Сабах",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Хуситский беспилотник врезался в газовую компанию в Джидде, а танкер взорвал скалу Ормуз | Ежедневный Сабах."
-    }
-   ],
-   "source": "Daily Sabah",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUVaRjNJVG1Mb3BRY0xyeElCUWM1Ri1WQTJqNloxeG5TNHVqMzZfci1Xd28yX2FfTGdlNG1wdGlOV05YUTR1ZjdtUlZhaHhQa2hoWWFXMklwaVBRVU0xRW1CZnhITWI2Wm1CSU50U1kwcGF2QlkzNDRjU3BpTnp2VlBoampBcXhwaTJ4RXcwdlFubFJWSjZxS1FwRTNsblo5aTV6NDZtcmdXRWvSAbABQVVfeXFMTVUxVTdPbm5haWFMWnpOb1UyRmpvUDdsbEhHS1V3Y1phazdOZzZmUlNxLW50VWtWdXZCeVRqd1NWNkFiSTE1SjBIMXdjTFBPRmZWcGFjVm9lNC1FcnU2R3dRSllIUmFnTlFsNHJTWVI2UWJIcDBPQmY0YllIN3ZISXdGdzJNSDVFSkhzVEstVDQ2N00zUlVxVG12MXZFc1FRUFZ0RDJ1Yk5teVlJXzlyRHY?oc=5",
-   "type": null,
-   "time": "2026-12-20T10:03:00Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "eisenkot-holds-first-call-with-uae-president",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Айзенкот провел первый разговор с президентом ОАЭ",
-   "summary": "Айзенкот провел первый разговор с президентом ОАЭ",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Айзенкот провел первый разговор с президентом ОАЭ."
-    }
-   ],
-   "source": "New Age BD",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWRsbVVSUmJwLVJoOUtJTHk4dFpTMWlLTExRSHYwTXU2bkd1cWk4UWdKVW1GZFRncm1oaDhLcGM1a0RSQm9NNGx6cWZoSnk2MFRWTUJMOWpWNWR0VUZqNHZUTzhIMEFSaGV6OWxFSDBaemhEN3B4ZjMwaVA5cVV5cUZPdGRmb1IwMm9QeDZNODVwNDBlT1c4ZQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T18:00:00Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "houthi-group-claims-3-attacks-on-saudi-ports-ene",
-   "country": "Saudi Arabia",
-   "label": "САУДОВСКАЯ АРАВИЯ",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Группа хуситов заявила о трех нападениях на саудовские порты и энергетические объекты",
-   "summary": "Группа хуситов заявила о трех нападениях на саудовские порты и энергетические объекты",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Группа хуситов заявляет о трех нападениях на саудовские порты и энергетические объекты."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUENja0xKbk9vSmxzWU93X2V1cHpuVWVnYVMzOUR5UjBBWG9QWXB1d3Q0amRoUmluQWFzLXRPQnZmT01zOXFOZWlXV2hLWlYwMGFaSGM1OGoybjBOWHJTU1lGQ3FyUTFfSWE3bV9HNnRCVm5iTXpvbEwybVhncWVMQWJxNlN6UElIa0V1Um50YXJNUVhhMnB2c2tYWXJHSmlHaERCUnJldVBQNzQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T20:33:09Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "russia-kills-4-in-ukraine-as-kyiv-attacks-crimea",
-   "country": "Ukraine",
-   "label": "УКРАИНА",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Россия убила 4 человек на Украине, когда Киев атаковал Керченский мост в Крыму с помощью 200 дронов и ракет",
-   "summary": "Россия убила 4 человек на Украине, когда Киев атаковал Керченский мост в Крыму с помощью 200 дронов и ракет",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Россия убила 4 человек на Украине, когда Киев атаковал Керченский мост в Крыму с помощью 200 дронов и ракет."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T20:05:00Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "israel-s-prime-minister-condemns-anti-government",
-   "country": "Israel",
-   "label": "ИЗРАИЛЬ",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Премьер-министр Израиля осуждает антиправительственный протест, переросший в насилие",
-   "summary": "Премьер-министр Израиля Гади Айзенкот пообещал в воскресенье, что «не сдастся» после того, как протесты против его правительства накануне вечером переросли в хаотическое насилие.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Премьер-министр Израиля осуждает антиправительственный протест, который перерос в насилие."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Премьер-министр Израиля Гади Айзенкот пообещал в воскресенье, что «не сдастся» после того, как протесты против его правительства накануне вечером переросли в хаотическое насилие."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
-   "type": null,
-   "time": "2026-12-20T17:32:00Z",
-   "countries": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "washington-commanders-vs-atlanta-falcons-nfl-wee",
+   "id": "us-braces-for-storm-that-could-bring-christmas-t",
    "country": "United States of America",
    "label": "СОЕДИНЕННЫЕ ШТАТЫ",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Вашингтон Коммандерс против Атланта Фэлконз: игровой чат и живое обсуждение 15-й недели НФЛ",
-   "summary": "В том, что касается войны в Иране, страны региона и Европы во многом согласны.",
+   "severity": "watch",
+   "category": "World",
+   "headline": "США готовятся к шторму, который может привести к срыву рождественских путешествий",
+   "summary": "На этой неделе в США ожидаются дождь, снег и сильный ветер, поскольку миллионы людей путешествуют на Рождество.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Вашингтон Коммандерс против Атланта Фэлконз: игровой чат и живое обсуждение 15-й недели НФЛ."
+     "text": "США готовятся к шторму, который может привести к срыву рождественских путешествий."
     },
     {
      "role": "COMMANDER",
-     "text": "Что это значит для цен?"
+     "text": "Каков эффект?"
     },
     {
      "role": "ANALYST",
-     "text": "В том, что касается войны в Иране, страны региона и Европы во многом согласны."
+     "text": "На этой неделе в США ожидаются дождь, снег и сильный ветер, поскольку миллионы людей путешествуют на Рождество."
     }
    ],
-   "source": "Hogs Haven",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOamJ3YlBCRmpsZlFPM2pVRE15dUFPRWtrbFZ3RDhkYnlNSjA2Skp0d1ZBNnhiT2RTbkdzNDFDSHFiOG8zeVVrbnhKTlI1d3FWc2tmSkpERUdSUFM1TmtJUGl6Nzk4aWJ0V2wtdWdKLURGaVlUT2wzYzUxWHphMDUtSkQ1dC1nTGMxOUtYSnpURVU1RmRzLU1LMlo0VlNIcGFyZjI4ajBiZ1gtSGVnV0RKYzFlal8xc3R1VlVvQjlvR1hfWUkzWjZRZVBRZDdiN2RLVS1rZjdWUXd6UUNi?oc=5",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
    "type": null,
-   "time": "2026-12-20T17:00:00Z",
+   "time": "2026-12-21T02:09:25Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "United States of America"
    ]
   },
   {
-   "id": "goldman-jpmorgan-and-ubs-deepen-uae-wealth-push-",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
+   "id": "lebanon-judge-issues-arrest-warrant-for-ex-army-",
+   "country": "Lebanon",
+   "label": "ЛИВАН",
+   "lat": 33.9,
+   "lon": 35.8,
+   "flag": "🇱🇧",
    "severity": "critical",
-   "category": "UAE",
-   "headline": "Goldman, JPMorgan и UBS углубляют рост благосостояния ОАЭ, несмотря на войну",
-   "summary": "Goldman, JPMorgan и UBS углубляют рост благосостояния ОАЭ, несмотря на войну",
+   "category": "Business",
+   "headline": "Суд Ливана выдал ордер на арест бывшего главы армии из-за взрыва в Бейруте",
+   "summary": "Судья, ведущий расследование взрыва в порту в 2020 году, выдал ордера на арест бывших высокопоставленных военных чиновников.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Goldman, JPMorgan и UBS углубляют рост благосостояния ОАЭ, несмотря на войну."
+     "text": "Судья Ливана выдал ордер на арест бывшего командующего армией из-за взрыва в Бейруте."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Это подтверждено?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Судья, ведущий расследование взрыва в порту в 2020 году, выдал ордера на арест бывших высокопоставленных военных чиновников."
     }
    ],
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
    "type": null,
-   "time": "2026-12-20T11:30:00Z",
+   "time": "2026-12-21T08:28:59Z",
    "countries": [
-    "United Arab Emirates"
+    "Lebanon"
    ]
   }
  ]

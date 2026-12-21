@@ -1,10 +1,36 @@
 {
- "updated": "2026-12-20T22:53:31.953434Z",
+ "updated": "2026-12-21T09:14:08.554071Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
   {
-   "id": "pakistan-and-india-summon-diplomats-over-border-",
+   "id": "oil-prices-rise-as-attacks-by-iran-and-houthis-f",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Les prix du pétrole augmentent alors que les attaques de l’Iran et des Houthis alimentent les inquiétudes sur l’approvisionnement",
+   "summary": "Les prix du pétrole augmentent alors que les attaques de l’Iran et des Houthis alimentent les inquiétudes sur l’approvisionnement",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les prix du pétrole augmentent alors que les attaques de l’Iran et des Houthis alimentent les inquiétudes en matière d’approvisionnement."
+    }
+   ],
+   "source": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1eHFHZWRnUE1IWXZVQTl0UnBQNi1NazN1WVVqU1RmMjVOWUtzVDNkTGxVbHJrMDlUenZ0UzNQMjYzeXFVT05kd2JmTVU0LVUxdVE?oc=5",
+   "type": null,
+   "time": "2026-12-21T04:32:24Z",
+   "countries": [
+    "Iran",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "india-and-pakistan-summon-diplomats-over-border-",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -12,21 +38,265 @@
    "flag": "🇵🇰",
    "severity": "info",
    "category": "Pakistan",
-   "headline": "Le Pakistan et l'Inde convoquent des diplomates suite à un incident frontalier",
-   "summary": "Le Pakistan et l'Inde convoquent des diplomates suite à un incident frontalier",
+   "headline": "L'Inde et le Pakistan convoquent des diplomates suite à des tirs à la frontière",
+   "summary": "L'Inde et le Pakistan convoquent des diplomates suite à des tirs à la frontière",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le Pakistan et l'Inde convoquent des diplomates suite à un incident frontalier."
+     "text": "L'Inde et le Pakistan convoquent des diplomates suite à des tirs à la frontière."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
    "type": null,
-   "time": "2026-12-20T10:42:29Z",
+   "time": "2026-12-21T03:53:37Z",
    "countries": [
     "Pakistan",
     "India"
+   ]
+  },
+  {
+   "id": "fresh-strikes-on-putin-s-crimean-bridge-halt-rai",
+   "country": "Russia",
+   "label": "RUSSIE",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "De nouvelles grèves sur le pont de Crimée de Poutine interrompent le trafic ferroviaire, selon l'Ukraine",
+   "summary": "Les services sur le pont ont été suspendus pendant que les autorités inspectent la structure pour détecter tout dommage.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "De nouvelles grèves sur le pont de Crimée de Poutine interrompent le trafic ferroviaire, selon l'Ukraine."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce confirmé ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Les services sur le pont ont été suspendus pendant que les autorités inspectent la structure pour détecter tout dommage."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-21T06:32:34Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "saudi-arabia-says-one-killed-two-wounded-in-hout",
+   "country": "Yemen",
+   "label": "YÉMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "L'Arabie saoudite annonce un mort et deux blessés dans l'attaque des Houthis sur le port de Jazan",
+   "summary": "L'Arabie saoudite annonce un mort et deux blessés dans l'attaque des Houthis sur le port de Jazan",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Arabie saoudite fait état d'un mort et de deux blessés dans l'attaque des Houthis contre le port de Jazan."
+    }
+   ],
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFltbVBjM29iOFRVNEdldGoyMmtMcEhUMEI1bTl3THZybDhHaU9OTGpQRU9sUEZmaU91MGt1VkYxNW9HTDE2YW5mZUdBXzFwc0o4R1hUTGJPaE84UHF1TWRwQkFwNzUyeGIyeWJwaTN1NGsyM0tPSjdkVTAxOUhvNFJJeHVBdFJhaEhLUWhzRGk3cWQxLWM0T1lHNnY2dkEyOUo5MURIcmJ0a2NtTmRDUC1KOTlHdFkz?oc=5",
+   "type": null,
+   "time": "2026-12-21T08:47:48Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "pm-shehbaz-arrives-in-oman-for-2-day-official-vi",
+   "country": "Oman",
+   "label": "OMAN",
+   "lat": 21.5,
+   "lon": 57.0,
+   "flag": "🇴🇲",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "Le Premier ministre Shehbaz arrive à Oman pour une visite officielle de 2 jours",
+   "summary": "Le Premier ministre Shehbaz Sharif est arrivé lundi à Oman pour une visite officielle de deux jours, au cours de laquelle plusieurs mémorandums d'accord bilatéraux devraient être signés dans divers domaines, notamment le commerce, l'investissement, l'agriculture, le textile et l'information.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Premier ministre Shehbaz arrive à Oman pour une visite officielle de 2 jours."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qu'est-ce que cela signifie pour les prix ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le Premier ministre Shehbaz Sharif est arrivé lundi à Oman pour une visite officielle de deux jours, au cours de laquelle plusieurs mémorandums d'accord bilatéraux devraient être signés dans divers domaines, notamment le commerce, l'investissement, l'agriculture, le textile et l'information."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052759/pm-shehbaz-arrives-in-oman-for-2-day-official-visit",
+   "type": null,
+   "time": "2026-12-21T08:34:49Z",
+   "countries": [
+    "Oman"
+   ]
+  },
+  {
+   "id": "twelve-dead-and-dozens-injured-as-lorry-and-bus-",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Douze morts et des dizaines de blessés dans une collision entre un camion et un bus à Sharjah",
+   "summary": "Douze morts et des dizaines de blessés dans une collision entre un camion et un bus à Sharjah",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Douze morts et des dizaines de blessés dans la collision d'un camion et d'un bus à Sharjah."
+    }
+   ],
+   "source": "The National",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR1Y0eDZQb0pRdEYxbWRSdFBDSVB1ZjVMS1NCdGxLVHNqRUJyNVBYRTJ6WE8xeFNYMmt1M283Y1FVSUlZMXlpTUxYOGhZVFdrOTlOWkdCMnhkazdzamFrSEtHbXhmWnJXSFB3TjV4TE84dVY3TDl0eHEweTFpNnp2V01BOUV2RjlWZXdscUswYzhFWHNzcDJwazF4X2JXeWFFZzdKdURMcXNBSEhN?oc=5",
+   "type": null,
+   "time": "2026-12-21T08:39:59Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "two-more-ships-attacked-in-hormuz-as-iran-remain",
+   "country": "Iran",
+   "label": "DÉTROIT D'HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Deux autres navires attaqués à Ormuz alors que l'Iran reste provocateur",
+   "summary": "Le ministre des Affaires étrangères Abbas Araghchi a déclaré que l'Iran ne « s'agenouillera pas devant l'ennemi » malgré la pression américaine.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Deux autres navires ont été attaqués à Ormuz alors que l’Iran reste provocant."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qui est derrière tout ça ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le ministre des Affaires étrangères Abbas Araghchi a déclaré que l'Iran ne « s'agenouillera pas devant l'ennemi » malgré la pression américaine."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-21T08:37:50Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "ship-ablaze-at-yemeni-port-after-reported-saudi-",
+   "country": "Yemen",
+   "label": "YÉMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Un navire en feu dans un port yéménite après une frappe menée par l'Arabie Saoudite",
+   "summary": "Un navire a pris feu au Yémen après des frappes de la coalition dirigée par l'Arabie saoudite visant les Houthis.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Un navire en feu dans un port yéménite après une frappe menée par l'Arabie saoudite."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Des victimes ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Un navire a pris feu au Yémen après des frappes de la coalition dirigée par l'Arabie saoudite visant les Houthis."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-21T08:24:17Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "how-can-pakistan-turn-olive-oil-into-an-industry",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Tech",
+   "headline": "Comment le Pakistan peut-il transformer l'huile d'olive en industrie",
+   "summary": "L’industrie émergente de l’huile d’olive au Pakistan entre dans une nouvelle phase.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Comment le Pakistan peut-il transformer l'huile d'olive en une industrie."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Pourquoi ce déménagement ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "L’industrie émergente de l’huile d’olive au Pakistan entre dans une nouvelle phase."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
+   "type": null,
+   "time": "2026-12-21T04:38:11Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "goldman-jpmorgan-and-ubs-deepen-uae-wealth-push-",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Goldman, JPMorgan et UBS renforcent la richesse des Émirats arabes unis malgré la guerre",
+   "summary": "Goldman, JPMorgan et UBS renforcent la richesse des Émirats arabes unis malgré la guerre",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Goldman, JPMorgan et UBS renforcent la richesse des Émirats arabes unis malgré la guerre."
+    }
+   ],
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
+   "type": null,
+   "time": "2026-12-21T08:20:54Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -56,181 +326,45 @@
    ]
   },
   {
-   "id": "pm-shehbaz-to-embark-on-2-day-oman-visit-on-mond",
-   "country": "Oman",
-   "label": "OMAN",
-   "lat": 21.5,
-   "lon": 57.0,
-   "flag": "🇴🇲",
+   "id": "malayali-couple-found-dead-at-dubai-home-husband",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Le Premier ministre Shehbaz entamera lundi une visite de deux jours à Oman",
-   "summary": "Le Premier ministre Shehbaz Sharif entreprendra une visite officielle de deux jours à Oman à partir du 21 décembre, a annoncé dimanche le ministère des Affaires étrangères (FO).",
+   "category": "UAE",
+   "headline": "Un couple malayali retrouvé mort à son domicile à Dubaï ; Un mari soupçonné d'avoir tué sa femme avant de se suicider",
+   "summary": "Un couple malayali retrouvé mort à son domicile à Dubaï ; Un mari soupçonné d'avoir tué sa femme avant de se suicider",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le Premier ministre Shehbaz entamera lundi une visite de deux jours à Oman."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le Premier ministre Shehbaz Sharif entreprendra une visite officielle de deux jours à Oman à partir du 21 décembre, a annoncé dimanche le ministère des Affaires étrangères (FO)."
+     "text": "Un couple malayali retrouvé mort à son domicile à Dubaï ; Le mari est soupçonné d'avoir tué sa femme avant de se suicider."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
+   "source": "Gujarat Samachar",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbUhJalU5RTlVZGc2bmN5NHhhRWh4YzV4MFI5RV9fcHJ1MWhFYlVBbnoyLWFOYl9qMDNXcjFQLW1GU2hORmdlRzc5aG0xbUdnWllFNzlFWlNKX2Y0ZFdqNUNMRU16OU52ckl3RjZFbHQ3d3lrRHVObnlHWHlXYWg5UnRBUm1IcFludXVOQk1HdE1qQXJVeVlCaU9PVy0xMy1lTjZuZWF6UzNOWGlGT0haT3NsR0JybU5kNUR5ZlRSc05OQ3lEOFBtdWhKX0lubjdwQlJNQ2RiaWpId1piUjhTdTVJWUduTmk0RkZtMkNMMA?oc=5",
    "type": null,
-   "time": "2026-12-20T13:31:00Z",
+   "time": "2026-12-21T06:57:03Z",
    "countries": [
-    "Oman"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "iran-backed-houthis-strike-jeddah-gas-company-sa",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Les Houthis soutenus par l'Iran frappent la compagnie gazière de Djeddah, selon la coalition dirigée par l'Arabie saoudite",
-   "summary": "Les Houthis soutenus par l'Iran frappent la compagnie gazière de Djeddah, selon la coalition dirigée par l'Arabie saoudite",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les Houthis, soutenus par l'Iran, frappent la compagnie gazière de Djeddah, selon la coalition dirigée par l'Arabie saoudite."
-    }
-   ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T13:26:34Z",
-   "countries": [
-    "Iran",
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "economic-agenda-27",
+   "id": "pakistan-at-unsc-2-years-of-diplomacy-amid-wars-",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "Agenda économique ’27",
-   "summary": "La gouvernance MONDIALE est fracturée. Le droit international perd son respect, tandis que le multilatéralisme recule. Le recours unilatéral à la force devient le principal outil de gestion des conflits. Ce désordre mondial a un impact sur la géoéconomie mondiale de plusieurs manières.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Agenda économique ’27."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qu'est-ce que cela signifie pour les prix ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "La gouvernance MONDIALE est fracturée. Le droit international perd son respect, tandis que le multilatéralisme recule. Le recours unilatéral à la force devient le principal outil de gestion des conflits. Ce désordre mondial a un impact sur la géoéconomie mondiale de plusieurs manières."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052466/economic-agenda-27",
-   "type": null,
-   "time": "2026-12-20T13:40:44Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "india-women-s-cricket-team-refuses-u-19-asia-cup",
-   "country": "India",
-   "label": "INDE",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "L'équipe féminine indienne de cricket refuse le trophée de la Coupe d'Asie U-19 des mains du chef de l'ACC, Naqvi",
-   "summary": "Une équipe nationale indienne de cricket a refusé de recevoir un trophée des mains du président du Conseil asiatique de cricket (ACC), Mohsin Naqvi, après avoir remporté dimanche la Coupe d'Asie des moins de 19 ans à Dubaï, ce qui en fait la troisième fois que le pays refuse de le reconnaître.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L'équipe féminine indienne de cricket refuse le trophée de la Coupe d'Asie U-19 décerné par le chef de l'ACC, Naqvi."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "D'accord, quoi d'autre ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Une équipe nationale indienne de cricket a refusé de recevoir un trophée des mains du président du Conseil asiatique de cricket (ACC), Mohsin Naqvi, après avoir remporté dimanche la Coupe d'Asie des moins de 19 ans à Dubaï, ce qui en fait la troisième fois que le pays refuse de le reconnaître."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
-   "type": null,
-   "time": "2026-12-20T14:49:53Z",
-   "countries": [
-    "India",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "russia-ukraine-war-spillover-why-ship-attacks-ar",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Répercussions de la guerre russo-ukrainienne : pourquoi les attaques de navires se multiplient en mer Noire",
-   "summary": "Plus de 170 attaques contre des navires commerciaux ont été signalées dans la mer Noire et la mer d'Azov depuis juillet.",
+   "category": "Pakistan",
+   "headline": "Le Pakistan au Conseil de sécurité de l’ONU : 2 ans de diplomatie au milieu des guerres et d’un ordre mondial en mutation",
+   "summary": "NATIONS UNIES : Le Pakistan termine son huitième mandat en tant que membre élu du Conseil de sécurité des Nations Unies (CSNU) le 31 décembre, couronnant un mandat de deux ans marqué par des guerres majeures, des crises diplomatiques et des divisions croissantes entre les puissances mondiales.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Répercussions de la guerre russo-ukrainienne : pourquoi les attaques de navires se multiplient en mer Noire."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Plus de 170 attaques contre des navires commerciaux ont été signalées dans la mer Noire et la mer d'Azov depuis juillet."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-20T16:46:28Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "trump-s-iran-dilemma-is-no-war-no-peace-working-",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Le dilemme iranien de Trump : le principe « ni guerre, ni paix » fonctionne-t-il ?",
-   "summary": "L'analyste Vali Nasr affirme que Trump ne peut pas signer un accord avec l'Iran parce que cela serait « politiquement coûteux » pour son pays.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le dilemme iranien de Trump : est-ce que « pas de guerre, pas de paix » fonctionne ?"
+     "text": "Le Pakistan au CSNU : 2 ans de diplomatie au milieu des guerres et d’un ordre mondial en mutation."
     },
     {
      "role": "COMMANDER",
@@ -238,58 +372,59 @@
     },
     {
      "role": "ANALYST",
-     "text": "L'analyste Vali Nasr affirme que Trump ne peut pas signer un accord avec l'Iran parce que cela serait « politiquement coûteux » pour son pays."
+     "text": "NATIONS UNIES : Le Pakistan termine son huitième mandat en tant que membre élu du Conseil de sécurité des Nations Unies (CSNU) le 31 décembre, couronnant un mandat de deux ans marqué par des guerres majeures, des crises diplomatiques et des divisions croissantes entre les puissances mondiales."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052773/pakistan-at-unsc-2-years-of-diplomacy-amid-wars-and-a-changing-world-order",
    "type": null,
-   "time": "2026-12-20T15:16:10Z",
+   "time": "2026-12-21T06:36:57Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "Pakistan"
    ]
   },
   {
-   "id": "explosion-near-tehran-kills-two-in-suspected-ass",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "watch-two-tankers-hit-off-iraq-houthi-strikes-ta",
+   "country": "Iraq",
+   "label": "IRAK",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Une explosion près de Téhéran fait deux morts dans un assassinat présumé",
-   "summary": "Une explosion près de Téhéran fait deux morts dans un assassinat présumé",
+   "headline": "Regardez deux pétroliers frapper au large de l’Irak et les frappes des Houthis ciblent des sites énergétiques saoudiens",
+   "summary": "Regardez deux pétroliers frapper au large de l’Irak et les frappes des Houthis ciblent des sites énergétiques saoudiens",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Une explosion près de Téhéran fait deux morts, assassinat présumé."
+     "text": "Regardez deux pétroliers frapper au large de l'Irak et les Houthis frappent des sites énergétiques saoudiens."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalM0OXNHMzNhQVoxRFNRaGttd19WUE9FYmpuTTBIdGxPb2VVZkJKREp6QTVlQ2pEZ2trTllXNWZBcEF4Q2xZaERRUEQ1UHJxWV9kWVNTRzZWWFVSbFdmbDlmT01TY2dOX2hhZ1RwUUZmSGI4dGcyTUdFQndpTjdUYVBsdnI5Yk9lbkJCZFJLWS0yTnBRcko4YXNVdnBKdTktbWfSAacBQVVfeXFMT1ZYNlFyLUxEdXhkTXVUVVIyendYUlU4NnBpN1NYY0preUJWVmloNkk0M0tzR1RuWjdrZlZFWlZQQ25LU2RpUExZTXBzRjJkeUdhZmFiRTR5N09WSEF1WGlnWnhpbHpHVnFxNlNyUWhIZlJwQVBRQ0FOcXA3YXhDbmJmM3pIZzBTTVl3VVlSOWtwVnZKYkVSVWhrRVVScmdPXy1VWEFvY3c?oc=5",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZzRWdkF4WlExRE5SdXIxLURuTkRkeGlxNHp5WjRTQjJ2U3d5eEtWa0NfcGh6VWZJT1NtcDlfdXpMVkpiSUg1YmtJeXJTQzByT1lma3ZQZmcya0ljbEQ0cUNORWJyN19MMzhqY3RfakNnTDZZOW5XeGpMY0tXakQyNEh1dnNHcl9LanJEc2tjT0ZLb1p4UElFVg?oc=5",
    "type": null,
-   "time": "2026-12-20T15:04:10Z",
+   "time": "2026-12-21T08:41:34Z",
    "countries": [
-    "Iran"
+    "Iraq",
+    "Yemen",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "ukraine-launches-fresh-strikes-on-key-crimean-br",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "china-confirms-first-mers-virus-cases-since-2015",
+   "country": "China",
+   "label": "CHINE",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
    "severity": "info",
    "category": "World",
-   "headline": "L'Ukraine lance de nouvelles frappes sur un pont clé de Crimée",
-   "summary": "Les services sur le pont ont été suspendus pendant que les autorités inspectent la structure pour détecter tout dommage.",
+   "headline": "La Chine confirme les premiers cas de virus Mers depuis 2015, dont un décès",
+   "summary": "L’Administration nationale chinoise de contrôle et de prévention des maladies notifie à l’agence des Nations Unies trois cas confirmés.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L’Ukraine lance de nouvelles frappes sur le pont clé de Crimée."
+     "text": "La Chine confirme les premiers cas de virus Mers depuis 2015, dont un décès."
     },
     {
      "role": "COMMANDER",
@@ -297,236 +432,107 @@
     },
     {
      "role": "ANALYST",
-     "text": "Les services sur le pont ont été suspendus pendant que les autorités inspectent la structure pour détecter tout dommage."
+     "text": "L’Administration nationale chinoise de contrôle et de prévention des maladies notifie à l’agence des Nations Unies trois cas confirmés."
     }
    ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeVJ0UEpZSXh2QUxEd0F0N1RFVW1FemJ2UlFxbGw0OFJ4V2FHcnIwQ2NLSEx2LUkxNU5sNDlWaFpEVk5kbmhXeFc2eDQ3U0NwNENJRHhyQmN1SkVMYlFxcVlMckQ0bjhEV0E3R0xIR293amQxS0RwVkdCWmdPTld4Ym5xYUUtZ05FMGNuVW1wN3A?oc=5",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHVVTjVydXM3TWFWUjFtdzFWenB0TGlFVDVLRjViNEJHaTk1N0daa3p5UFl1WGtYY25iQlRrTVNneDBLWnAzR09aRENwUllUQVJxcFlNSE13Zml2eEE1TnFBcDNHQmZPX1NuNE05Y3hyY2kwQVNCT0o5Z2JLeHMyaVpWZ1JiVVRNRE5jbUZ3NjQ?oc=5",
    "type": null,
-   "time": "2026-12-20T16:54:43Z",
+   "time": "2026-12-21T05:58:00Z",
    "countries": [
-    "Ukraine"
+    "China"
    ]
   },
   {
-   "id": "jeffries-top-democrats-blast-unacceptable-arms-s",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Jeffries et de hauts démocrates dénoncent les ventes d’armes « inacceptables » à Israël et aux Émirats arabes unis",
-   "summary": "Jeffries et de hauts démocrates dénoncent les ventes d’armes « inacceptables » à Israël et aux Émirats arabes unis",
+   "id": "china-s-oil-imports-from-gulf-hit-year-high-with",
+   "country": "China",
+   "label": "CHINE",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Les importations chinoises de pétrole en provenance du Golfe ont atteint leur plus haut niveau annuel, avec des expéditions saoudiennes en hausse de 59,5 %",
+   "summary": "Les importations chinoises de pétrole en provenance du Golfe ont atteint leur plus haut niveau annuel, avec des expéditions saoudiennes en hausse de 59,5 %",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Jeffries et de hauts démocrates dénoncent les ventes d’armes « inacceptables » à Israël et aux Émirats arabes unis."
+     "text": "Les importations chinoises de pétrole en provenance du Golfe ont atteint leur plus haut niveau annuel, les expéditions saoudiennes ayant augmenté de 59,5 %."
     }
    ],
-   "source": "Jewish Insider",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYzhiR2Z5OVdpUXpQMVlGM3FEd0lTenJpSW1MdkxpN08xa19PVnN6dkQ4bG5DYVZQQ3p0WEZieWVHUVFHQzdMQzlMamFBWjFTX1RoaGFSMVdQNFJEWTFVT0JEX2RoRkpmbzFQcDE5U1R4bElGTS13TVAzUTAycUQxM0hCMlhtbDdkSE1GM1V3?oc=5",
+   "source": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeE11RHI1OUtHTlQ5eHVfaVd4bmllRVh3bnVReXRrSHVMYnNELW1JVVZBRG5uM2lSUHhNcVVOYTI5RktfNVRQMEJFZ29vdUxCbzBDdzFYUnpRSHo3Q2k0T242WFBDWjFRUXB1a0xoX01YVUpuTmlQcEhKM2FTMmtkdWZDa3NmV0hJOEJ4TWJ5OTZGbENaOXhLa3VGY3o3dERkYUxZZUx4SVgyNVk5dHNuTE03WkpfQjTSAbcBQVVfeXFMTU5HRTlicjZWNkxCUmZOdG5yMG1jbURqOWlQcTdaMEFNeERmYXl4a0R1M3ZldEpQQlJocHZSeDc1SnRULUxFWkJTbHJYT3V2aTYzMDRuSWVWYkY3bmx5SHRQR1B3bDVQd3FFQTFLbXh0UTR5Sk04RzhPMUY4aV9IclVxWEdEOXAtbElDNmN0Smx1a0J5Q3ZPd3pYaGVoNFFQdlc1OUt1UHBkRW1oYk9jVnlrT3luZXRJ?oc=5",
    "type": null,
-   "time": "2026-12-20T02:50:02Z",
+   "time": "2026-12-21T05:00:11Z",
    "countries": [
-    "United Arab Emirates",
-    "Israel"
+    "China",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "houthi-drone-hits-jeddah-gas-firm-while-tanker-b",
-   "country": "Saudi Arabia",
-   "label": "ARABIE SAOUDITE",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Un drone houthi frappe la société gazière de Djeddah tandis qu'un pétrolier fait exploser le rocher d'Ormuz | Sabah quotidien",
-   "summary": "Un drone houthi frappe la société gazière de Djeddah tandis qu'un pétrolier fait exploser le rocher d'Ormuz | Sabah quotidien",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Un drone houthi frappe la société gazière de Djeddah tandis qu'un pétrolier fait exploser le rocher d'Ormuz | Sabah quotidien."
-    }
-   ],
-   "source": "Daily Sabah",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUVaRjNJVG1Mb3BRY0xyeElCUWM1Ri1WQTJqNloxeG5TNHVqMzZfci1Xd28yX2FfTGdlNG1wdGlOV05YUTR1ZjdtUlZhaHhQa2hoWWFXMklwaVBRVU0xRW1CZnhITWI2Wm1CSU50U1kwcGF2QlkzNDRjU3BpTnp2VlBoampBcXhwaTJ4RXcwdlFubFJWSjZxS1FwRTNsblo5aTV6NDZtcmdXRWvSAbABQVVfeXFMTVUxVTdPbm5haWFMWnpOb1UyRmpvUDdsbEhHS1V3Y1phazdOZzZmUlNxLW50VWtWdXZCeVRqd1NWNkFiSTE1SjBIMXdjTFBPRmZWcGFjVm9lNC1FcnU2R3dRSllIUmFnTlFsNHJTWVI2UWJIcDBPQmY0YllIN3ZISXdGdzJNSDVFSkhzVEstVDQ2N00zUlVxVG12MXZFc1FRUFZ0RDJ1Yk5teVlJXzlyRHY?oc=5",
-   "type": null,
-   "time": "2026-12-20T10:03:00Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "eisenkot-holds-first-call-with-uae-president",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Eisenkot tient son premier appel avec le président des Émirats arabes unis",
-   "summary": "Eisenkot tient son premier appel avec le président des Émirats arabes unis",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Eisenkot tient son premier appel avec le président des Émirats arabes unis."
-    }
-   ],
-   "source": "New Age BD",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWRsbVVSUmJwLVJoOUtJTHk4dFpTMWlLTExRSHYwTXU2bkd1cWk4UWdKVW1GZFRncm1oaDhLcGM1a0RSQm9NNGx6cWZoSnk2MFRWTUJMOWpWNWR0VUZqNHZUTzhIMEFSaGV6OWxFSDBaemhEN3B4ZjMwaVA5cVV5cUZPdGRmb1IwMm9QeDZNODVwNDBlT1c4ZQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T18:00:00Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "houthi-group-claims-3-attacks-on-saudi-ports-ene",
-   "country": "Saudi Arabia",
-   "label": "ARABIE SAOUDITE",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Un groupe Houthi revendique 3 attaques contre des ports et des installations énergétiques saoudiennes",
-   "summary": "Un groupe Houthi revendique 3 attaques contre des ports et des installations énergétiques saoudiennes",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le groupe Houthi revendique 3 attaques contre des ports et des installations énergétiques saoudiens."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUENja0xKbk9vSmxzWU93X2V1cHpuVWVnYVMzOUR5UjBBWG9QWXB1d3Q0amRoUmluQWFzLXRPQnZmT01zOXFOZWlXV2hLWlYwMGFaSGM1OGoybjBOWHJTU1lGQ3FyUTFfSWE3bV9HNnRCVm5iTXpvbEwybVhncWVMQWJxNlN6UElIa0V1Um50YXJNUVhhMnB2c2tYWXJHSmlHaERCUnJldVBQNzQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T20:33:09Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "russia-kills-4-in-ukraine-as-kyiv-attacks-crimea",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "La Russie tue 4 personnes en Ukraine alors que Kiev attaque le pont de Kertch en Crimée avec 200 drones et missiles",
-   "summary": "La Russie tue 4 personnes en Ukraine alors que Kiev attaque le pont de Kertch en Crimée avec 200 drones et missiles",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La Russie fait 4 morts en Ukraine alors que Kiev attaque le pont de Kertch en Crimée avec 200 drones et missiles."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-   "type": null,
-   "time": "2026-12-20T20:05:00Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "israel-s-prime-minister-condemns-anti-government",
-   "country": "Israel",
-   "label": "ISRAËL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Le Premier ministre israélien condamne les manifestations antigouvernementales qui ont tourné à la violence",
-   "summary": "Le Premier ministre israélien Gadi Eizenkot a promis dimanche qu’il « ne se rendrait pas » après que les manifestations contre son gouvernement la nuit précédente aient dégénéré en violences chaotiques.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Premier ministre israélien condamne les manifestations antigouvernementales qui ont tourné à la violence."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le Premier ministre israélien Gadi Eizenkot a promis dimanche qu’il « ne se rendrait pas » après que les manifestations contre son gouvernement la nuit précédente aient dégénéré en violences chaotiques."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
-   "type": null,
-   "time": "2026-12-20T17:32:00Z",
-   "countries": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "washington-commanders-vs-atlanta-falcons-nfl-wee",
+   "id": "us-braces-for-storm-that-could-bring-christmas-t",
    "country": "United States of America",
    "label": "ÉTATS-UNIS",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Washington Commanders vs Atlanta Falcons : chat et discussion en direct du match de la semaine 15 de la NFL",
-   "summary": "IL y a beaucoup de points sur lesquels les pays de la région et l’Europe s’accordent sur la question de la guerre en Iran.",
+   "severity": "watch",
+   "category": "World",
+   "headline": "Les États-Unis se préparent à une tempête qui pourrait perturber les voyages de Noël",
+   "summary": "De la pluie, de la neige et des vents puissants se profilent à l'horizon pour les États-Unis cette semaine alors que des millions de personnes voyagent pour Noël.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Washington Commanders vs Atlanta Falcons : chat et discussion en direct du match de la semaine 15 de la NFL."
+     "text": "Les États-Unis se préparent à une tempête qui pourrait perturber les voyages de Noël."
     },
     {
      "role": "COMMANDER",
-     "text": "Qu'est-ce que cela signifie pour les prix ?"
+     "text": "Quel est l'impact ?"
     },
     {
      "role": "ANALYST",
-     "text": "IL y a beaucoup de points sur lesquels les pays de la région et l’Europe s’accordent sur la question de la guerre en Iran."
+     "text": "De la pluie, de la neige et des vents puissants se profilent à l'horizon pour les États-Unis cette semaine alors que des millions de personnes voyagent pour Noël."
     }
    ],
-   "source": "Hogs Haven",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOamJ3YlBCRmpsZlFPM2pVRE15dUFPRWtrbFZ3RDhkYnlNSjA2Skp0d1ZBNnhiT2RTbkdzNDFDSHFiOG8zeVVrbnhKTlI1d3FWc2tmSkpERUdSUFM1TmtJUGl6Nzk4aWJ0V2wtdWdKLURGaVlUT2wzYzUxWHphMDUtSkQ1dC1nTGMxOUtYSnpURVU1RmRzLU1LMlo0VlNIcGFyZjI4ajBiZ1gtSGVnV0RKYzFlal8xc3R1VlVvQjlvR1hfWUkzWjZRZVBRZDdiN2RLVS1rZjdWUXd6UUNi?oc=5",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
    "type": null,
-   "time": "2026-12-20T17:00:00Z",
+   "time": "2026-12-21T02:09:25Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "United States of America"
    ]
   },
   {
-   "id": "goldman-jpmorgan-and-ubs-deepen-uae-wealth-push-",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
+   "id": "lebanon-judge-issues-arrest-warrant-for-ex-army-",
+   "country": "Lebanon",
+   "label": "LIBAN",
+   "lat": 33.9,
+   "lon": 35.8,
+   "flag": "🇱🇧",
    "severity": "critical",
-   "category": "UAE",
-   "headline": "Goldman, JPMorgan et UBS renforcent la richesse des Émirats arabes unis malgré la guerre",
-   "summary": "Goldman, JPMorgan et UBS renforcent la richesse des Émirats arabes unis malgré la guerre",
+   "category": "Business",
+   "headline": "Un juge libanais émet un mandat d'arrêt contre un ancien chef de l'armée suite à l'explosion de Beyrouth",
+   "summary": "Le juge chargé de l’enquête sur l’explosion portuaire de 2020 a émis des mandats d’arrêt contre d’anciens hauts responsables militaires.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Goldman, JPMorgan et UBS renforcent la richesse des Émirats arabes unis malgré la guerre."
+     "text": "Un juge libanais délivre un mandat d'arrêt contre un ancien chef de l'armée suite à l'explosion de Beyrouth."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce confirmé ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le juge chargé de l’enquête sur l’explosion portuaire de 2020 a émis des mandats d’arrêt contre d’anciens hauts responsables militaires."
     }
    ],
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
    "type": null,
-   "time": "2026-12-20T11:30:00Z",
+   "time": "2026-12-21T08:28:59Z",
    "countries": [
-    "United Arab Emirates"
+    "Lebanon"
    ]
   }
  ]
