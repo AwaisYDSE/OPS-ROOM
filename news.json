@@ -1,92 +1,7 @@
 {
- "updated": "2026-12-20T22:53:31.953434Z",
+ "updated": "2026-12-21T02:16:45.659962Z",
  "generator": "rss",
  "stories": [
-  {
-   "id": "pakistan-and-india-summon-diplomats-over-border-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "Pakistan and India summon diplomats over border incident",
-   "summary": "Pakistan and India summon diplomats over border incident",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan and India summon diplomats over border incident."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5",
-   "type": null,
-   "time": "2026-12-20T10:42:29Z",
-   "countries": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "pakistan-says-four-nationals-killed-in-iran",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Pakistan says four nationals killed in Iran",
-   "summary": "Pakistan says four nationals killed in Iran",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan says four nationals killed in Iran."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
-   "type": null,
-   "time": "2026-12-20T15:47:30Z",
-   "countries": [
-    "Iran",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "pm-shehbaz-to-embark-on-2-day-oman-visit-on-mond",
-   "country": "Oman",
-   "label": "OMAN",
-   "lat": 21.5,
-   "lon": 57.0,
-   "flag": "🇴🇲",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "PM Shehbaz to embark on 2-day Oman visit on Monday",
-   "summary": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "PM Shehbaz to embark on 2-day Oman visit on Monday."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
-   "type": null,
-   "time": "2026-12-20T13:31:00Z",
-   "countries": [
-    "Oman"
-   ]
-  },
   {
    "id": "iran-backed-houthis-strike-jeddah-gas-company-sa",
    "country": "Iran",
@@ -132,7 +47,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "What does it mean for prices?"
+     "text": "Why the move?"
     },
     {
      "role": "ANALYST",
@@ -148,88 +63,20 @@
    ]
   },
   {
-   "id": "india-women-s-cricket-team-refuses-u-19-asia-cup",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi",
-   "summary": "An Indian national cricket team refused to receive a trophy from the Asian Cricket Council (ACC) President Mohsin Naqvi after winning the Under-19 Asia Cup in Dubai on Sunday, making it the third time the nation has refused to acknowledge him.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "An Indian national cricket team refused to receive a trophy from the Asian Cricket Council (ACC) President Mohsin Naqvi after winning the Under-19 Asia Cup in Dubai on Sunday, making it the third time the nation has refused to acknowledge him."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
-   "type": null,
-   "time": "2026-12-20T14:49:53Z",
-   "countries": [
-    "India",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "russia-ukraine-war-spillover-why-ship-attacks-ar",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
+   "id": "pm-shehbaz-to-embark-on-2-day-oman-visit-on-mond",
+   "country": "Oman",
+   "label": "OMAN",
+   "lat": 21.5,
+   "lon": 57.0,
+   "flag": "🇴🇲",
    "severity": "critical",
    "category": "Business",
-   "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+   "headline": "PM Shehbaz to embark on 2-day Oman visit on Monday",
+   "summary": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-20T16:46:28Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "trump-s-iran-dilemma-is-no-war-no-peace-working-",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-   "summary": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?."
+     "text": "PM Shehbaz to embark on 2-day Oman visit on Monday."
     },
     {
      "role": "COMMANDER",
@@ -237,20 +84,45 @@
     },
     {
      "role": "ANALYST",
-     "text": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home."
+     "text": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
    "type": null,
-   "time": "2026-12-20T15:16:10Z",
+   "time": "2026-12-20T13:31:00Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "Oman"
    ]
   },
   {
-   "id": "explosion-near-tehran-kills-two-in-suspected-ass",
+   "id": "pakistan-and-india-in-diplomatic-spat-over-borde",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Pakistan and India in diplomatic spat over border killing - ABC News",
+   "summary": "Pakistan and India in diplomatic spat over border killing - ABC News",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan and India in diplomatic spat over border killing - ABC News."
+    }
+   ],
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWTVubXpIWVVEMVZLVmppbzl5NUtRc0tGNDdKM1ZTRjZMN2V3Zm5PSm5XVlJlRVlZQjA2ZloycVVZcWlHYlhyeVc0bm9XMk5MNDNabU4wTElPamVtbTAtWEFIeXRLcE4ySVRFZzZfb2JvQUZLcE5wNjZCMVpuZ1BHWkhYNkg4UHk2aHM0RlF5MW5DUFJIeWcwZkpVQWRIdzd20gGmAUFVX3lxTE1XcDhZb2hKRDNzTUZJZTJfdGsyMjg1ZVl0emUxOVhibGFlQUpkN25VM1NPMmlJT3dFZlJSMVhqZWNDQlBMZWZ0Y21RSlNub3VmdGFYMU5oTGhlTlM4Y3phUzdvU3BIZEg5NTN6VDJpYThFTXgwd182Ny1jQ3RMaHJfSE92VXl4cl9kaGNYd2pVanp5Qkl3TUVua0VadVNaWHBzdWJ1VGc?oc=5",
+   "type": null,
+   "time": "2026-12-20T12:56:22Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "pakistan-says-four-nationals-killed-in-iran",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
@@ -258,20 +130,21 @@
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Explosion near Tehran kills two in suspected assassination",
-   "summary": "Explosion near Tehran kills two in suspected assassination",
+   "headline": "Pakistan says four nationals killed in Iran",
+   "summary": "Pakistan says four nationals killed in Iran",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Explosion near Tehran kills two in suspected assassination."
+     "text": "Pakistan says four nationals killed in Iran."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalM0OXNHMzNhQVoxRFNRaGttd19WUE9FYmpuTTBIdGxPb2VVZkJKREp6QTVlQ2pEZ2trTllXNWZBcEF4Q2xZaERRUEQ1UHJxWV9kWVNTRzZWWFVSbFdmbDlmT01TY2dOX2hhZ1RwUUZmSGI4dGcyTUdFQndpTjdUYVBsdnI5Yk9lbkJCZFJLWS0yTnBRcko4YXNVdnBKdTktbWfSAacBQVVfeXFMT1ZYNlFyLUxEdXhkTXVUVVIyendYUlU4NnBpN1NYY0preUJWVmloNkk0M0tzR1RuWjdrZlZFWlZQQ25LU2RpUExZTXBzRjJkeUdhZmFiRTR5N09WSEF1WGlnWnhpbHpHVnFxNlNyUWhIZlJwQVBRQ0FOcXA3YXhDbmJmM3pIZzBTTVl3VVlSOWtwVnZKYkVSVWhrRVVScmdPXy1VWEFvY3c?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
    "type": null,
-   "time": "2026-12-20T15:04:10Z",
+   "time": "2026-12-20T15:47:30Z",
    "countries": [
-    "Iran"
+    "Iran",
+    "Pakistan"
    ]
   },
   {
@@ -292,7 +165,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Okay, what else?"
+     "text": "Understood. Go on."
     },
     {
      "role": "ANALYST",
@@ -308,78 +181,186 @@
    ]
   },
   {
-   "id": "jeffries-top-democrats-blast-unacceptable-arms-s",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
+   "id": "4-pakistanis-killed-2-injured-in-attack-in-iran-",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
-   "category": "UAE",
-   "headline": "Jeffries, top Democrats blast ‘unacceptable’ arms sales to Israel and the UAE",
-   "summary": "Jeffries, top Democrats blast ‘unacceptable’ arms sales to Israel and the UAE",
+   "category": "Business",
+   "headline": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
+   "summary": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Jeffries, top Democrats blast ‘unacceptable’ arms sales to Israel and the UAE."
+     "text": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province."
     }
    ],
-   "source": "Jewish Insider",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYzhiR2Z5OVdpUXpQMVlGM3FEd0lTenJpSW1MdkxpN08xa19PVnN6dkQ4bG5DYVZQQ3p0WEZieWVHUVFHQzdMQzlMamFBWjFTX1RoaGFSMVdQNFJEWTFVT0JEX2RoRkpmbzFQcDE5U1R4bElGTS13TVAzUTAycUQxM0hCMlhtbDdkSE1GM1V3?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
    "type": null,
-   "time": "2026-12-20T02:50:02Z",
+   "time": "2026-12-20T19:15:08Z",
    "countries": [
-    "United Arab Emirates",
+    "Iran",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "india-and-pakistan-summon-diplomats-over-border-",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "India and Pakistan summon diplomats over border gunfire incident - Tri-City Herald",
+   "summary": "India and Pakistan summon diplomats over border gunfire incident - Tri-City Herald",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "India and Pakistan summon diplomats over border gunfire incident - Tri-City Herald."
+    }
+   ],
+   "source": "Tri-City Herald",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ0YtR2RBTFZOb3FqdXY0bXA3YW04S2pBaWdJWW9PelRIa2JvSnowa2hocVd4RnRqcUlmLS1BUHh0X3ppQktWSXBaTnFVWFRHMFNEVUZRZFR1TEhvNGQ1MU1ET0RDSmxkZ3NRUTJ5YTZybUE4Nm1GVlVkX3J6TUtjWGRR?oc=5",
+   "type": null,
+   "time": "2026-12-20T10:34:06Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "ukraine-war-briefing-romania-has-no-doubt-russia",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+   "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July."
+    }
+   ],
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
+   "type": null,
+   "time": "2026-12-20T14:44:00Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "us-senate-passes-export-control-legislation-amid",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "US Senate passes export-control legislation amid Nvidia concerns",
+   "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "US Senate passes export-control legislation amid Nvidia concerns."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Okay, what else?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "type": null,
+   "time": "2026-12-21T01:55:30Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "israel-gadi-eisenkot-won-t-surrender-after-viole",
+   "country": "Israel",
+   "label": "ISRAEL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Israel: Gadi Eisenkot 'won't surrender' after violent far-right protests called by Netanyahu",
+   "summary": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would “not surrender” after protests against his government the night before descended into chaotic violence.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Israel: Gadi Eisenkot 'won't surrender' after violent far-right protests called by Netanyahu."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would “not surrender” after protests against his government the night before descended into chaotic violence."
+    }
+   ],
+   "source": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTVUM2E4TGFHQ0xaSzVNZ1VJUEg1X1Fvc0x4THVlcVJSTzJjd2dPbmhUcEJmSVFYemdNdXo0M2hRYU9HQzc3ZlR4cnJHREg3TWtQRHJTbGhneTl5TjNBdU40QkhXTmVDam52NnlZSkhwR3owT0JReWlnc1BJOWlzRF9Kd0VNbG91bXlYeDlibkg5NC1jVjJub2xJUWrSAZwBQVVfeXFMTjRBMFhZRUhFMnNwRkx0SVJ1bW82VUg3cmxwZV9La0ZQU2F5NnJMQ0g5dl94V0ptOW54RnEtYWoyN1JNRkUzSTJqaFhYMy1xc2xhbDFaa1R3OFlXbUtfbnR3QkxrXzZ3NndoM2FjYXlZWHJJZGdtWEJiekpibUQ2eG1sdWh2N0paNmdaYTkxZU5Qd2NuVmRfeWVuR1ZH?oc=5",
+   "type": null,
+   "time": "2026-12-20T22:02:51Z",
+   "countries": [
     "Israel"
    ]
   },
   {
-   "id": "houthi-drone-hits-jeddah-gas-firm-while-tanker-b",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Houthi drone hits Jeddah gas firm while tanker blasts rock Hormuz | Daily Sabah",
-   "summary": "Houthi drone hits Jeddah gas firm while tanker blasts rock Hormuz | Daily Sabah",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Houthi drone hits Jeddah gas firm while tanker blasts rock Hormuz | Daily Sabah."
-    }
-   ],
-   "source": "Daily Sabah",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUVaRjNJVG1Mb3BRY0xyeElCUWM1Ri1WQTJqNloxeG5TNHVqMzZfci1Xd28yX2FfTGdlNG1wdGlOV05YUTR1ZjdtUlZhaHhQa2hoWWFXMklwaVBRVU0xRW1CZnhITWI2Wm1CSU50U1kwcGF2QlkzNDRjU3BpTnp2VlBoampBcXhwaTJ4RXcwdlFubFJWSjZxS1FwRTNsblo5aTV6NDZtcmdXRWvSAbABQVVfeXFMTVUxVTdPbm5haWFMWnpOb1UyRmpvUDdsbEhHS1V3Y1phazdOZzZmUlNxLW50VWtWdXZCeVRqd1NWNkFiSTE1SjBIMXdjTFBPRmZWcGFjVm9lNC1FcnU2R3dRSllIUmFnTlFsNHJTWVI2UWJIcDBPQmY0YllIN3ZISXdGdzJNSDVFSkhzVEstVDQ2N00zUlVxVG12MXZFc1FRUFZ0RDJ1Yk5teVlJXzlyRHY?oc=5",
-   "type": null,
-   "time": "2026-12-20T10:03:00Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "eisenkot-holds-first-call-with-uae-president",
+   "id": "round-12-bc-vienna-dubai-basketball-full-match",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
    "lon": 55.3,
    "flag": "🇦🇪",
    "severity": "info",
-   "category": "UAE",
-   "headline": "Eisenkot holds first call with UAE president",
-   "summary": "Eisenkot holds first call with UAE president",
+   "category": "Sports",
+   "headline": "Round 12, BC Vienna - Dubai Basketball, full match",
+   "summary": "Round 12, BC Vienna - Dubai Basketball, full match",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Eisenkot holds first call with UAE president."
+     "text": "Round 12, BC Vienna - Dubai Basketball, full match."
     }
    ],
-   "source": "New Age BD",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWRsbVVSUmJwLVJoOUtJTHk4dFpTMWlLTExRSHYwTXU2bkd1cWk4UWdKVW1GZFRncm1oaDhLcGM1a0RSQm9NNGx6cWZoSnk2MFRWTUJMOWpWNWR0VUZqNHZUTzhIMEFSaGV6OWxFSDBaemhEN3B4ZjMwaVA5cVV5cUZPdGRmb1IwMm9QeDZNODVwNDBlT1c4ZQ?oc=5",
+   "source": "ABA League",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlYxWThOVEgwdzg0OTM1dGRKZGRjYk1fZjd3Mk9KQUhSRjhHaTNTWHVzaFllQ2x2cGpDQnpCM0ctR1U0SFRrbTczakxVYzd5U0RHWHRHQ3RsUk1NNlBJaWhMRElJZXF0WXV3dVpVTk5XaE91LU1NYXFtU1hmUDNObWN3UHMyNEkybDFN?oc=5",
    "type": null,
-   "time": "2026-12-20T18:00:00Z",
+   "time": "2026-12-21T01:01:36Z",
    "countries": [
     "United Arab Emirates"
    ]
@@ -437,70 +418,71 @@
    ]
   },
   {
-   "id": "israel-s-prime-minister-condemns-anti-government",
-   "country": "Israel",
-   "label": "ISRAEL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Israel’s prime minister condemns anti-government protest that turned violent",
-   "summary": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would “not surrender” after protests against his government the night before descended into chaotic violence.",
+   "id": "india-women-s-cricket-team-refuses-u-19-asia-cup",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi",
+   "summary": "An Indian national cricket team refused to receive a trophy from the Asian Cricket Council (ACC) President Mohsin Naqvi after winning the Under-19 Asia Cup in Dubai on Sunday, making it the third time the nation has refused to acknowledge him.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Israel’s prime minister condemns anti-government protest that turned violent."
+     "text": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi."
     },
     {
      "role": "COMMANDER",
-     "text": "What do we know so far?"
+     "text": "Okay, what else?"
     },
     {
      "role": "ANALYST",
-     "text": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would “not surrender” after protests against his government the night before descended into chaotic violence."
+     "text": "An Indian national cricket team refused to receive a trophy from the Asian Cricket Council (ACC) President Mohsin Naqvi after winning the Under-19 Asia Cup in Dubai on Sunday, making it the third time the nation has refused to acknowledge him."
     }
    ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
    "type": null,
-   "time": "2026-12-20T17:32:00Z",
+   "time": "2026-12-20T14:49:53Z",
    "countries": [
-    "Israel"
+    "India",
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "washington-commanders-vs-atlanta-falcons-nfl-wee",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Washington Commanders vs Atlanta Falcons: NFL Week 15 game chat and live discussion",
-   "summary": "THERE is much that the countries of the region and Europe agree on where the Iran war is concerned.",
+   "id": "hezbollah-chief-naim-qassem-says-10-000-killed-b",
+   "country": "Lebanon",
+   "label": "LEBANON",
+   "lat": 33.9,
+   "lon": 35.8,
+   "flag": "🇱🇧",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+   "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Washington Commanders vs Atlanta Falcons: NFL Week 15 game chat and live discussion."
+     "text": "Hezbollah chief Naim Qassem says 10,000 killed by Israel."
     },
     {
      "role": "COMMANDER",
-     "text": "What does it mean for prices?"
+     "text": "Any casualties?"
     },
     {
      "role": "ANALYST",
-     "text": "THERE is much that the countries of the region and Europe agree on where the Iran war is concerned."
+     "text": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years."
     }
    ],
-   "source": "Hogs Haven",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOamJ3YlBCRmpsZlFPM2pVRE15dUFPRWtrbFZ3RDhkYnlNSjA2Skp0d1ZBNnhiT2RTbkdzNDFDSHFiOG8zeVVrbnhKTlI1d3FWc2tmSkpERUdSUFM1TmtJUGl6Nzk4aWJ0V2wtdWdKLURGaVlUT2wzYzUxWHphMDUtSkQ1dC1nTGMxOUtYSnpURVU1RmRzLU1LMlo0VlNIcGFyZjI4ajBiZ1gtSGVnV0RKYzFlal8xc3R1VlVvQjlvR1hfWUkzWjZRZVBRZDdiN2RLVS1rZjdWUXd6UUNi?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
    "type": null,
-   "time": "2026-12-20T17:00:00Z",
+   "time": "2026-12-21T00:51:23Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "Lebanon",
+    "Israel"
    ]
   },
   {
@@ -520,12 +502,38 @@
      "text": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War."
     }
    ],
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
    "type": null,
    "time": "2026-12-20T11:30:00Z",
    "countries": [
     "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "govt-targets-uae-middle-east-markets-for-kenyan-",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Govt targets UAE, Middle East markets for Kenyan goat meat",
+   "summary": "Govt targets UAE, Middle East markets for Kenyan goat meat",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Govt targets UAE, Middle East markets for Kenyan goat meat."
+    }
+   ],
+   "source": "People Daily",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkFGSkIyQ3FNZkpmVXVBOURpYklTSEZidFRFZ2RfX0xYbEFTcTR1N1RBd1p2SS1HMEs0UG9PRkluYVRoU2tBd24xWERnYklYOGdMRnZfWmN6NkJuczdTY2VxTTIwd3lweFR1ak85eDdad3hLdnUwNk5nNjctSEdvZ1BPdTFfdUM2VnNJRTA1ZjNvVEdsWXBFSnFn?oc=5",
+   "type": null,
+   "time": "2026-12-20T22:59:54Z",
+   "countries": [
+    "United Arab Emirates",
+    "Kenya"
    ]
   }
  ]
