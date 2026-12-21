@@ -1,61 +1,223 @@
 {
- "updated": "2026-12-21T09:14:08.554071Z",
+ "updated": "2026-12-21T19:12:21.719497Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "oil-prices-rise-as-attacks-by-iran-and-houthis-f",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Oil prices rise as attacks by Iran and Houthis fuel supply concerns",
-   "summary": "Oil prices rise as attacks by Iran and Houthis fuel supply concerns",
+   "id": "netanyahu-says-israel-must-strike-iran-with-or-w",
+   "country": "Israel",
+   "label": "ISRAEL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+   "summary": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Oil prices rise as attacks by Iran and Houthis fuel supply concerns."
+     "text": "Netanyahu says Israel must strike Iran ‘with or without the US’."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’."
     }
    ],
-   "source": "Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1eHFHZWRnUE1IWXZVQTl0UnBQNi1NazN1WVVqU1RmMjVOWUtzVDNkTGxVbHJrMDlUenZ0UzNQMjYzeXFVT05kd2JmTVU0LVUxdVE?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
    "type": null,
-   "time": "2026-12-21T04:32:24Z",
+   "time": "2026-12-21T16:08:03Z",
    "countries": [
+    "Israel",
     "Iran",
-    "Yemen"
+    "United States of America"
    ]
   },
   {
-   "id": "india-and-pakistan-summon-diplomats-over-border-",
+   "id": "pakistan-strongly-condemns-the-houthi-attack-on-",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "info",
+   "severity": "critical",
    "category": "Pakistan",
-   "headline": "India and Pakistan summon diplomats over border gunfire incident",
-   "summary": "India and Pakistan summon diplomats over border gunfire incident",
+   "headline": "Pakistan Strongly Condemns the Houthi Attack on Jazan Port in Kingdom of Saudi Arabia",
+   "summary": "Pakistan Strongly Condemns the Houthi Attack on Jazan Port in Kingdom of Saudi Arabia",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "India and Pakistan summon diplomats over border gunfire incident."
+     "text": "Pakistan Strongly Condemns the Houthi Attack on Jazan Port in Kingdom of Saudi Arabia."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
+   "source": "sabahnews.net",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFJQdFNRRzF3UkI5a1ZyQnB4S0dSU1VlaUM4dFZ2YnR1SmVhTnFUZ08wZlQ4bExFOXRpWmpETlU3aTNZZHYwMDgxM252MmliY2tRQVotM1RhQ0VNM3h2SGZma2tOcXRPbzF0UEdKbEVxanJJZFZFUklpM0NjVnhPQ25EQkdqY2g1VEVBeWNjdVRLS2djRlNua25wUWp3dGdHMTdPaDVsNkFmb3hKcmtLZ2NUc1k2WV9aWV8tbmhR?oc=5",
    "type": null,
-   "time": "2026-12-21T03:53:37Z",
+   "time": "2026-12-21T18:01:07Z",
    "countries": [
     "Pakistan",
-    "India"
+    "Yemen",
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "fresh-strikes-on-putin-s-crimean-bridge-halt-rai",
+   "id": "barrick-invokes-force-majeure-at-pakistan-mine-a",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Barrick invokes force majeure at Pakistan mine after militant attack",
+   "summary": "Barrick invokes force majeure at Pakistan mine after militant attack",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Barrick invokes force majeure at Pakistan mine after militant attack."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFZYdnEzX2NOZzVzSko3NE9NZEFybGN1T1hBQldnbEFFN0Fzdl9mbDNQYjNFelA2YmQtZ1FXSWVtUkllTkktODlnUTVBTmlQYWdZSWZpWU1ZVUU4VEhVZEhuODJYZjlxZDFIdVhTd3FWclNRRUtRS0Zqbmt3MS1qUGdad2xtYVgyRjUwanExdEc1d1pJdWVXY2Rxd0NlY2JmNlFjXy1CSEFLcnVVS2cwbl9qVmhRZ2tPUFA4MjRn?oc=5",
+   "type": null,
+   "time": "2026-12-21T11:03:56Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "trump-says-iran-given-hope-certificate-after-pen",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+   "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-21T18:26:21Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "twelve-killed-after-lorry-hits-bus-on-highway-in",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+   "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Twelve killed after lorry hits bus on highway in UAE's Sharjah."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "It is the third road accident resulting in multiple casualties in the UAE in six weeks."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-21T10:43:28Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "bus-truck-crash-kills-12-injures-31-in-uae-s-sha",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Bus-truck crash kills 12, injures 31 in UAE's Sharjah: police",
+   "summary": "A bus and a truck crashed in the United Arab Emirates, killing 12 people on Monday, police in the emirate of Sharjah said.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Bus-truck crash kills 12, injures 31 in UAE's Sharjah: police."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "A bus and a truck crashed in the United Arab Emirates, killing 12 people on Monday, police in the emirate of Sharjah said."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052791/bus-truck-crash-kills-12-injures-31-in-uaes-sharjah-police",
+   "type": null,
+   "time": "2026-12-21T14:24:26Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iran-to-purse-uae-in-un-security-council-over-ro",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Iran to purse UAE in UN Security Council over role in US war",
+   "summary": "Iran to purse UAE in UN Security Council over role in US war",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran to purse UAE in UN Security Council over role in US war."
+    }
+   ],
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUFMSWM5aTNSMGFjbDlZMVB2Y1hCNXg1eXBycWltdWZrTFpKS0kzZngyRl9pbWczVWN4VnI1eUJQLXNZTkMzM3RfVTFCc2VvYVNpdkNUZy1XOV9GeW9YLTNKME03YnlSZUExQ2REdUQtZXRXT1BfaTU0ZXdERHh0dTB6bWplNmRkd1RRaFNzV2hybmU2emlTZkRsaWxaOHRoUzR1VmxpazdYRkZ6?oc=5",
+   "type": null,
+   "time": "2026-12-21T18:25:00Z",
+   "countries": [
+    "United States of America",
+    "Iran",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "ukraine-says-strikes-on-putin-s-crimean-bridge-h",
    "country": "Russia",
    "label": "RUSSIA",
    "lat": 55.75,
@@ -63,16 +225,16 @@
    "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says."
+     "text": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic."
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "Any casualties?"
     },
     {
      "role": "ANALYST",
@@ -82,73 +244,14 @@
    "source": "bbc.co.uk",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-21T06:32:34Z",
+   "time": "2026-12-21T09:41:29Z",
    "countries": [
     "Russia",
     "Ukraine"
    ]
   },
   {
-   "id": "saudi-arabia-says-one-killed-two-wounded-in-hout",
-   "country": "Yemen",
-   "label": "YEMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Saudi Arabia says one killed, two wounded in Houthi attack on Jazan port",
-   "summary": "Saudi Arabia says one killed, two wounded in Houthi attack on Jazan port",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Saudi Arabia says one killed, two wounded in Houthi attack on Jazan port."
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFltbVBjM29iOFRVNEdldGoyMmtMcEhUMEI1bTl3THZybDhHaU9OTGpQRU9sUEZmaU91MGt1VkYxNW9HTDE2YW5mZUdBXzFwc0o4R1hUTGJPaE84UHF1TWRwQkFwNzUyeGIyeWJwaTN1NGsyM0tPSjdkVTAxOUhvNFJJeHVBdFJhaEhLUWhzRGk3cWQxLWM0T1lHNnY2dkEyOUo5MURIcmJ0a2NtTmRDUC1KOTlHdFkz?oc=5",
-   "type": null,
-   "time": "2026-12-21T08:47:48Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "pm-shehbaz-arrives-in-oman-for-2-day-official-vi",
-   "country": "Oman",
-   "label": "OMAN",
-   "lat": 21.5,
-   "lon": 57.0,
-   "flag": "🇴🇲",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "PM Shehbaz arrives in Oman for 2-day official visit",
-   "summary": "Prime Minister Shehbaz Sharif arrived in Oman on Monday for a two-day official visit, during which several bilateral memorandums of understanding (MoUs) are expected to be signed in various areas including trade, investment, agriculture, textiles and informati",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "PM Shehbaz arrives in Oman for 2-day official visit."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What does it mean for prices?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Prime Minister Shehbaz Sharif arrived in Oman on Monday for a two-day official visit, during which several bilateral memorandums of understanding (MoUs) are expected to be signed in various areas including trade, investment, agriculture, textiles and informati"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052759/pm-shehbaz-arrives-in-oman-for-2-day-official-visit",
-   "type": null,
-   "time": "2026-12-21T08:34:49Z",
-   "countries": [
-    "Oman"
-   ]
-  },
-  {
-   "id": "twelve-dead-and-dozens-injured-as-lorry-and-bus-",
+   "id": "iran-formally-protests-uae-over-former-commander",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
@@ -156,150 +259,25 @@
    "flag": "🇦🇪",
    "severity": "critical",
    "category": "UAE",
-   "headline": "Twelve dead and dozens injured as lorry and bus collide in Sharjah",
-   "summary": "Twelve dead and dozens injured as lorry and bus collide in Sharjah",
+   "headline": "Iran Formally Protests UAE Over Former Commander’s Claim of Airstrikes: how 6 outlets framed it",
+   "summary": "Iran Formally Protests UAE Over Former Commander’s Claim of Airstrikes: how 6 outlets framed it",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Twelve dead and dozens injured as lorry and bus collide in Sharjah."
+     "text": "Iran Formally Protests UAE Over Former Commander’s Claim of Airstrikes: how 6 outlets framed it."
     }
    ],
-   "source": "The National",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR1Y0eDZQb0pRdEYxbWRSdFBDSVB1ZjVMS1NCdGxLVHNqRUJyNVBYRTJ6WE8xeFNYMmt1M283Y1FVSUlZMXlpTUxYOGhZVFdrOTlOWkdCMnhkazdzamFrSEtHbXhmWnJXSFB3TjV4TE84dVY3TDl0eHEweTFpNnp2V01BOUV2RjlWZXdscUswYzhFWHNzcDJwazF4X2JXeWFFZzdKdURMcXNBSEhN?oc=5",
+   "source": "NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZTQ3eVZaYTZ0NnFwaDRlNFVlRWtHaUw3M01ZVVVBQzcxazhfZzVUUW9QM1V3dkRuWnk3RVV1bmp2OFN2WEhpaWxyS3RvLWppYW9Fald2TVNPUi1OVlZLRFdfX3ZMckNNUExqSGJRNWU3T21RSU53cktob3dscmdUbzBaNE81Q3FmWHYyUXYtaXRLdWpvb2Etd2E2aFpLWnFKcjFta1NXNzRhVVRySlJBc3FFSllKdUZOUGNuYWRNRmRiM3dndzNCb1g5Rkx0MVMteWd1Z0lDcGV2Y28?oc=5",
    "type": null,
-   "time": "2026-12-21T08:39:59Z",
+   "time": "2026-12-21T17:11:19Z",
    "countries": [
-    "United Arab Emirates"
+    "United Arab Emirates",
+    "Iran"
    ]
   },
   {
-   "id": "two-more-ships-attacked-in-hormuz-as-iran-remain",
-   "country": "Iran",
-   "label": "STRAIT OF HORMUZ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Two more ships attacked in Hormuz as Iran remains defiant",
-   "summary": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Two more ships attacked in Hormuz as Iran remains defiant."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-21T08:37:50Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "ship-ablaze-at-yemeni-port-after-reported-saudi-",
-   "country": "Yemen",
-   "label": "YEMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-   "summary": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Ship ablaze at Yemeni port after reported Saudi-led strike."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-21T08:24:17Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "how-can-pakistan-turn-olive-oil-into-an-industry",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "How can Pakistan turn olive oil into an industry",
-   "summary": "Pakistan’s emerging olive oil industry is entering a new phase.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "How can Pakistan turn olive oil into an industry."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Why the move?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Pakistan’s emerging olive oil industry is entering a new phase."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
-   "type": null,
-   "time": "2026-12-21T04:38:11Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "goldman-jpmorgan-and-ubs-deepen-uae-wealth-push-",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
-   "summary": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War."
-    }
-   ],
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
-   "type": null,
-   "time": "2026-12-21T08:20:54Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "pakistan-says-four-nationals-killed-in-iran",
+   "id": "senate-democrats-block-1-15-trillion-defense-bil",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
@@ -307,83 +285,185 @@
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Pakistan says four nationals killed in Iran",
-   "summary": "Pakistan says four nationals killed in Iran",
+   "headline": "Senate Democrats Block $1.15 Trillion Defense Bill Over Iran War",
+   "summary": "Senate Democrats Block $1.15 Trillion Defense Bill Over Iran War",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan says four nationals killed in Iran."
+     "text": "Senate Democrats Block $1.15 Trillion Defense Bill Over Iran War."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+   "source": "GV Wire",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdzlsNVRnajh3UVk0Nm9KdzV5bzROY2I5WURvZ2dSYlFhLTdGcUJWVTAxTTZuSDBKUlRsc3ZCczdRNXBpVWtYb3Y1cFpQVnIxcF8xd0VURk51R2NycC1aQVpQOUtFanlIX21HOWNmdkpTTWZqUFZqRUNoSUpUaVp3SEZ1cHZ5cHRmbUJteGd5QjEtYlp0UFBscVR3?oc=5",
    "type": null,
-   "time": "2026-12-20T15:47:30Z",
+   "time": "2026-12-21T16:37:31Z",
    "countries": [
-    "Iran",
-    "Pakistan"
+    "Iran"
    ]
   },
   {
-   "id": "malayali-couple-found-dead-at-dubai-home-husband",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Malayali Couple Found Dead at Dubai Home; Husband Suspected of Killing Wife Before Suicide",
-   "summary": "Malayali Couple Found Dead at Dubai Home; Husband Suspected of Killing Wife Before Suicide",
+   "id": "-transnational-terrorism-dg-ispr-details-india-a",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
+   "summary": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry on Monday presented evidence of Indian and Afghan involvement in the Reko Diq attack, describing it as “cold-blooded, premeditated murder” and an act of transnatio",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Malayali Couple Found Dead at Dubai Home; Husband Suspected of Killing Wife Before Suicide."
+     "text": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Understood. Go on."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry on Monday presented evidence of Indian and Afghan involvement in the Reko Diq attack, describing it as “cold-blooded, premeditated murder” and an act of transnatio"
     }
    ],
-   "source": "Gujarat Samachar",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbUhJalU5RTlVZGc2bmN5NHhhRWh4YzV4MFI5RV9fcHJ1MWhFYlVBbnoyLWFOYl9qMDNXcjFQLW1GU2hORmdlRzc5aG0xbUdnWllFNzlFWlNKX2Y0ZFdqNUNMRU16OU52ckl3RjZFbHQ3d3lrRHVObnlHWHlXYWg5UnRBUm1IcFludXVOQk1HdE1qQXJVeVlCaU9PVy0xMy1lTjZuZWF6UzNOWGlGT0haT3NsR0JybU5kNUR5ZlRSc05OQ3lEOFBtdWhKX0lubjdwQlJNQ2RiaWpId1piUjhTdTVJWUduTmk0RkZtMkNMMA?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
    "type": null,
-   "time": "2026-12-21T06:57:03Z",
+   "time": "2026-12-21T19:03:24Z",
    "countries": [
-    "United Arab Emirates"
+    "India",
+    "Afghanistan"
    ]
   },
   {
-   "id": "pakistan-at-unsc-2-years-of-diplomacy-amid-wars-",
+   "id": "killing-of-pakistani-man-by-india-border-forces-",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Pakistan at UNSC: 2 years of diplomacy amid wars and a changing world order",
-   "summary": "UNITED NATIONS: Pakistan ends its eighth term as an elected member of the United Nations Security Council (UNSC) on Dec 31, capping a two-year tenure marked by major wars, diplomatic crises and growing divisions among world powers.",
+   "severity": "high",
+   "category": "Sports",
+   "headline": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+   "summary": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan at UNSC: 2 years of diplomacy amid wars and a changing world order."
+     "text": "Killing of Pakistani man by India border forces deepens diplomatic tensions."
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "What's the situation now?"
     },
     {
      "role": "ANALYST",
-     "text": "UNITED NATIONS: Pakistan ends its eighth term as an elected member of the United Nations Security Council (UNSC) on Dec 31, capping a two-year tenure marked by major wars, diplomatic crises and growing divisions among world powers."
+     "text": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052773/pakistan-at-unsc-2-years-of-diplomacy-amid-wars-and-a-changing-world-order",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
    "type": null,
-   "time": "2026-12-21T06:36:57Z",
+   "time": "2026-12-21T13:40:58Z",
    "countries": [
-    "Pakistan"
+    "Pakistan",
+    "India"
    ]
   },
   {
-   "id": "watch-two-tankers-hit-off-iraq-houthi-strikes-ta",
+   "id": "sudan-gold-mine-collapse-kills-at-least-30-peopl",
+   "country": "Sudan",
+   "label": "SUDAN",
+   "lat": 15.5,
+   "lon": 30.2,
+   "flag": "🇸🇩",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Sudan gold mine collapse kills at least 30 people",
+   "summary": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Sudan gold mine collapse kills at least 30 people."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-21T17:32:06Z",
+   "countries": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "us-strike-in-southern-iraq-reportedly-kills-iran",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor",
+   "summary": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor."
+    }
+   ],
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFQLWdfYnNaSUVXRU9WYUF0YnpNbkF2NWVwX0t6dUNfSXJJazFCQmVsY0RSSGlidlpJZlhMcDRGNE1XWEwyUVYxZXJ2NkVmVFlLWEpYYTBjZjRxQ1duRXY5M3hnNHY5SEw3VTl2REtvaXdaVkZZdzJ6cWFrbUR3dGRlaDJtUDFYaU9wYjJUbm51MXA2UFR5LTZwekJCeFM0RGQyaUlCbnBrQkZpZDlHSXlJWQ?oc=5",
+   "type": null,
+   "time": "2026-12-21T18:10:55Z",
+   "countries": [
+    "United States of America",
+    "Iraq",
+    "Iran"
+   ]
+  },
+  {
+   "id": "what-is-mers-the-deadly-virus-detected-again-in-",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "What is MERS, the deadly virus detected again in China?",
+   "summary": "Three cases of Middle East respiratory syndrome (MERS), including one fatality in Urumqi, the capital of China’s northwestern Xinjiang Uyghur Autonomous Region, have renewed attention to the potentially deadly disease, its geographical spread and modes of tran",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "What is MERS, the deadly virus detected again in China?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Three cases of Middle East respiratory syndrome (MERS), including one fatality in Urumqi, the capital of China’s northwestern Xinjiang Uyghur Autonomous Region, have renewed attention to the potentially deadly disease, its geographical spread and modes of tran"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2052821/what-is-mers-the-deadly-virus-detected-again-in-china",
+   "type": null,
+   "time": "2026-12-21T18:04:56Z",
+   "countries": [
+    "China"
+   ]
+  },
+  {
+   "id": "us-strikes-iranian-targets-in-iraq-reports-say-m",
    "country": "Iraq",
    "label": "IRAQ",
    "lat": 33.2,
@@ -391,131 +471,39 @@
    "flag": "🇮🇶",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Watch Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites",
-   "summary": "Watch Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites",
+   "headline": "US strikes Iranian targets in Iraq, reports say; militia commander and two Iranians said killed",
+   "summary": "US strikes Iranian targets in Iraq, reports say; militia commander and two Iranians said killed",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Watch Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites."
+     "text": "US strikes Iranian targets in Iraq, reports say; militia commander and two Iranians said killed."
     }
    ],
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZzRWdkF4WlExRE5SdXIxLURuTkRkeGlxNHp5WjRTQjJ2U3d5eEtWa0NfcGh6VWZJT1NtcDlfdXpMVkpiSUg1YmtJeXJTQzByT1lma3ZQZmcya0ljbEQ0cUNORWJyN19MMzhqY3RfakNnTDZZOW5XeGpMY0tXakQyNEh1dnNHcl9LanJEc2tjT0ZLb1p4UElFVg?oc=5",
+   "source": "Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PRnB5UWdkNkZGZS1PN1lfak5TdVBYaU4yeDVmb1JlRzN0ZURRUFpvZmpsM20xMExYaVp0N2s1YmRrWlFKVTRLUXpXUTQ0b2QwLXRmNXhn?oc=5",
    "type": null,
-   "time": "2026-12-21T08:41:34Z",
+   "time": "2026-12-21T17:57:22Z",
    "countries": [
     "Iraq",
-    "Yemen",
-    "Saudi Arabia"
+    "United States of America",
+    "Iran"
    ]
   },
   {
-   "id": "china-confirms-first-mers-virus-cases-since-2015",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "info",
-   "category": "World",
-   "headline": "China confirms first Mers virus cases since 2015, including one death",
-   "summary": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "China confirms first Mers virus cases since 2015, including one death."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases."
-    }
-   ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHVVTjVydXM3TWFWUjFtdzFWenB0TGlFVDVLRjViNEJHaTk1N0daa3p5UFl1WGtYY25iQlRrTVNneDBLWnAzR09aRENwUllUQVJxcFlNSE13Zml2eEE1TnFBcDNHQmZPX1NuNE05Y3hyY2kwQVNCT0o5Z2JLeHMyaVpWZ1JiVVRNRE5jbUZ3NjQ?oc=5",
-   "type": null,
-   "time": "2026-12-21T05:58:00Z",
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "id": "china-s-oil-imports-from-gulf-hit-year-high-with",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%",
-   "summary": "China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%."
-    }
-   ],
-   "source": "South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeE11RHI1OUtHTlQ5eHVfaVd4bmllRVh3bnVReXRrSHVMYnNELW1JVVZBRG5uM2lSUHhNcVVOYTI5RktfNVRQMEJFZ29vdUxCbzBDdzFYUnpRSHo3Q2k0T242WFBDWjFRUXB1a0xoX01YVUpuTmlQcEhKM2FTMmtkdWZDa3NmV0hJOEJ4TWJ5OTZGbENaOXhLa3VGY3o3dERkYUxZZUx4SVgyNVk5dHNuTE03WkpfQjTSAbcBQVVfeXFMTU5HRTlicjZWNkxCUmZOdG5yMG1jbURqOWlQcTdaMEFNeERmYXl4a0R1M3ZldEpQQlJocHZSeDc1SnRULUxFWkJTbHJYT3V2aTYzMDRuSWVWYkY3bmx5SHRQR1B3bDVQd3FFQTFLbXh0UTR5Sk04RzhPMUY4aV9IclVxWEdEOXAtbElDNmN0Smx1a0J5Q3ZPd3pYaGVoNFFQdlc1OUt1UHBkRW1oYk9jVnlrT3luZXRJ?oc=5",
-   "type": null,
-   "time": "2026-12-21T05:00:11Z",
-   "countries": [
-    "China",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "us-braces-for-storm-that-could-bring-christmas-t",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "watch",
-   "category": "World",
-   "headline": "US braces for storm that could bring Christmas travel disruption",
-   "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US braces for storm that could bring Christmas travel disruption."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What's the impact?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
-    }
-   ],
-   "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
-   "type": null,
-   "time": "2026-12-21T02:09:25Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "lebanon-judge-issues-arrest-warrant-for-ex-army-",
-   "country": "Lebanon",
-   "label": "LEBANON",
-   "lat": 33.9,
-   "lon": 35.8,
-   "flag": "🇱🇧",
+   "id": "russia-accused-of-involvement-in-deadly-serbia-f",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-   "summary": "Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.",
+   "category": "World",
+   "headline": "Russia accused of involvement in deadly Serbia factory blasts",
+   "summary": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast."
+     "text": "Russia accused of involvement in deadly Serbia factory blasts."
     },
     {
      "role": "COMMANDER",
@@ -523,15 +511,51 @@
     },
     {
      "role": "ANALYST",
-     "text": "Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials."
+     "text": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
    "type": null,
-   "time": "2026-12-21T08:28:59Z",
+   "time": "2026-12-21T17:08:05Z",
    "countries": [
-    "Lebanon"
+    "Russia",
+    "Serbia",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "serbia-seeks-probe-into-blasts-why-is-russia-bei",
+   "country": "Serbia",
+   "label": "SERBIA",
+   "lat": 44.0,
+   "lon": 20.9,
+   "flag": "🇷🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+   "summary": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Serbia seeks probe into blasts: Why is Russia being blamed?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-21T13:24:24Z",
+   "countries": [
+    "Serbia",
+    "Russia"
    ]
   }
  ]
