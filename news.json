@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T08:00:17.906941Z",
+ "updated": "2026-12-22T15:56:53.138403Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "iraq-condemns-drone-strike-amid-suspicion-of-ass",
+   "id": "iran-blames-us-for-deadly-drone-strike-in-iraq",
    "country": "Iraq",
    "label": "IRAQ",
    "lat": 33.2,
@@ -11,12 +11,12 @@
    "flag": "🇮🇶",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Iraq condemns drone strike amid suspicion of assassination",
-   "summary": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
+   "headline": "Iran blames US for deadly drone strike in Iraq",
+   "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iraq condemns drone strike amid suspicion of assassination."
+     "text": "Iran blames US for deadly drone strike in Iraq."
     },
     {
      "role": "COMMANDER",
@@ -24,49 +24,56 @@
     },
     {
      "role": "ANALYST",
-     "text": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq."
+     "text": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-21T23:38:01Z",
+   "time": "2026-12-22T12:47:13Z",
    "countries": [
     "Iraq",
-    "Lebanon",
+    "Iran",
     "United States of America"
    ]
   },
   {
-   "id": "pakistan-uae-condemn-houthi-attack-on-saudi-arab",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "us-approves-12bn-ballistic-warning-system-sale-t",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Pakistan, UAE Condemn Houthi Attack on Saudi Arabia’s Jazan Port - ASHARQ AL-AWSAT English",
-   "summary": "Pakistan, UAE Condemn Houthi Attack on Saudi Arabia’s Jazan Port - ASHARQ AL-AWSAT English",
+   "category": "World",
+   "headline": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+   "summary": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan, UAE Condemn Houthi Attack on Saudi Arabia’s Jazan Port - ASHARQ AL-AWSAT English."
+     "text": "US approves $12bn ballistic warning system sale to Saudi Arabia."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence."
     }
    ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONE5ObURPd2xDbHY2M1BFbVVvWmVSNVdMcDF3Vlo5bW8yMU14OW5TWHp2c2lNVHM3MnRLbXJ2S2oyV0dFQUtyWjItNmNyeEt1X3JKbW5FOFUxQVpWUWluSjV5S0hDRU1fS2hYUHpsVUdPU0dyelNLZGZISTQ5Qm9FdmJnNm1XNXJ3SFo3WE1WZ1ozb05FUXR3cDRycUhJUEFOdE9oNjA2QjhVZ2tQ?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
    "type": null,
-   "time": "2026-12-22T06:31:00Z",
+   "time": "2026-12-22T15:06:08Z",
    "countries": [
+    "United States of America",
     "Saudi Arabia",
-    "Pakistan",
-    "United Arab Emirates",
     "Yemen"
    ]
   },
   {
-   "id": "india-rejects-pakistan-s-allegations-over-deadly",
+   "id": "india-rejects-pakistan-s-reko-diq-attack-allegat",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -74,225 +81,157 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "India rejects Pakistan's allegations over deadly Reko Diq attack in Balochistan",
-   "summary": "India rejects Pakistan's allegations over deadly Reko Diq attack in Balochistan",
+   "headline": "India Rejects Pakistan’s Reko Diq Attack Allegations, Says Islamabad Should ‘Stop Pointing Fingers’",
+   "summary": "India Rejects Pakistan’s Reko Diq Attack Allegations, Says Islamabad Should ‘Stop Pointing Fingers’",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "India rejects Pakistan's allegations over deadly Reko Diq attack in Balochistan."
+     "text": "India Rejects Pakistan’s Reko Diq Attack Allegations, Says Islamabad Should ‘Stop Pointing Fingers’."
     }
    ],
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVFJHbWQ3cm1QSXYyRjBKTXhkNWR6TDZieEoyZ3JPMUxpUkY1aUlNODc1NFdTbTBWaHU3cjBKSkdkX2VXOE1ZOGFTQld4OHF3OVJmUGoyM21EQWJ4NHVqQjZtR09DcGZPRFRPRlFvWGF4eERQRHJGaU5kWDljRVgwOWpOOGhqZmpralpNR29KbTNObjlmQU93XzNiNHIyOGk5dUNrNGs3VWNZRmFhdll3a3ZrRTVMQkdmY3MzZEZoWlBLMlVqTnpSVkhlSnRpRHhnTWE4dkpGMzZFRUXSAeABQVVfeXFMT0hkQVFDUHFEcHp1X0pYTUNLaThJaTNjVU1CRnJXSHRCSUdJd1RvQXVieFNLTG9DZXBidnpiNXJnU2gtVkhITFNFZ0drZWctT3YzVTUwUFowc3JBWmE5RGJScy1FUGNocUYxRkJLUk5LSFZVRUJHUjU1UjFMb2s1NzJGRG02UnY0blI3X1RkSnJXR1NDTk5HOGlHeWZrNnhVZmZ5SnRqZzVxR1gydDBHdFNhMlRoMlJGbUg2UHVUbzdwUXA2VWRvZ1VRS2lhaThBVmVaUjd1TUIybV9WWG1zRkk?oc=5",
+   "source": "Open Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZC0wUVotVzdDWWhCV2Zaenhhazlrbmd3eDk1aWlabHlmR3Bjc2R0bVlHNFBBeTAyc1hZSUh0UmVOUnJYbmdGYkVnSDkzNGZkZXJJZ09SV3RPdHJPV0ROWmZvSGQtU0dmNjRBbmRLSDhfR0hoLWhrd2pPTmNyRnpjUVhQV1NYcDFKbUljVWR0eGpVLWFEQTc1NkVRYnFDMVNycHc3RjR5OGdxUWxTd29OY0YxY1pscGMzd2h3c3dGOXBIRy1OUW42ZQ?oc=5",
    "type": null,
-   "time": "2026-12-22T03:07:34Z",
+   "time": "2026-12-22T12:56:09Z",
    "countries": [
     "Pakistan",
     "India"
    ]
   },
   {
-   "id": "us-approves-12b-satellite-deal-with-saudi-arabia",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "info",
-   "category": "Business",
-   "headline": "US approves $12B satellite deal with Saudi Arabia",
-   "summary": "US approves $12B satellite deal with Saudi Arabia",
+   "id": "dubai-and-middle-east-flight-disruption-kuwait-a",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Dubai and Middle East flight disruption: Kuwait and Saudi Arabia intercept aerial attacks",
+   "summary": "Dubai and Middle East flight disruption: Kuwait and Saudi Arabia intercept aerial attacks",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "US approves $12B satellite deal with Saudi Arabia."
+     "text": "Dubai and Middle East flight disruption: Kuwait and Saudi Arabia intercept aerial attacks."
     }
    ],
-   "source": "Israel Hayom",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeGRja1pjU3JXMWVKc2RnOTZjemh4dFlXdDEybFJxX1EwZGh1VjhBWk8waV91YVl4aFFRSUhFc1RKMXJwMnJ5dHF5MFNiczUxVnpHMzRyUzhqMjZVWjluRmhVTlZxTmZadC1kTG5JZFlvaFNmdU9yQXVIdHNqQXFQLWJvaDM5YWY5T0ZSeFJwbXNtQWduN3dvb1NMU3dXSTdvb01IOQ?oc=5",
+   "source": "Condé Nast Traveller Middle East",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUNrVlhUZ1pZNEx0OTllcGw2UU9CTGJVV0Y0VU13VTJLXzM1Ti10aDhPNUF1b0dWZVhXWjhQQTkyT0JkbDE4NjAtbW40QUljcHdWMFJyb3l5cldjaWRFTDZqX3RIcTR5OFFNQUhLMkZURkxidlhCNFFuNWxWVnA0aFZBaGFDZ0pnUmF1OHFpeHlyOEFlRUNNNlVtdGloODd0ak1kOWtrZUdDdXF2M3hkVUVROEpLQ3p0TGdIdDNwVVhIQQ?oc=5",
    "type": null,
-   "time": "2026-12-22T07:28:15Z",
+   "time": "2026-12-22T13:12:06Z",
    "countries": [
-    "United States of America",
+    "United Arab Emirates",
+    "Kuwait",
     "Saudi Arabia"
    ]
   },
   {
-   "id": "india-and-afghanistan-linked-to-mine-attack-in-p",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "ukraine-claims-first-successful-fp-7-ballistic-m",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
    "severity": "critical",
-   "category": "Pakistan",
-   "headline": "India and Afghanistan linked to mine attack in Pakistan that killed Australian",
-   "summary": "India and Afghanistan linked to mine attack in Pakistan that killed Australian",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "India and Afghanistan linked to mine attack in Pakistan that killed Australian."
-    }
-   ],
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNG5fNEV1WnVDOGZodzdhUzU1dktDVXJmVkJSNEtNbEpmdGVsaHVaVW5aQTFqNTRoRWt4ZnFBTXBGczdjNEFQNS14cG16YU5jOUl0ZGpFOUdhcEI0b0IwMEZndnpYaUFEeWhUWEY4eHdwT2tCWExVWm5YS3dJajZZT2pDdEVxX0g3SEU1aFRESEhmUm5WR2RXMEZFSjBacVpERzdN?oc=5",
-   "type": null,
-   "time": "2026-12-22T00:57:28Z",
-   "countries": [
-    "Pakistan",
-    "India",
-    "Afghanistan",
-    "Australia"
-   ]
-  },
-  {
-   "id": "eisenkot-leaves-for-first-meeting-with-president",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "info",
    "category": "World",
-   "headline": "Eisenkot leaves for first meeting with President Trump",
-   "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+   "headline": "Ukraine claims first successful FP-7 ballistic missile strike",
+   "summary": "Ukraine claims first successful FP-7 ballistic missile strike",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Eisenkot leaves for first meeting with President Trump."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-22T02:26:20Z",
-   "countries": [
-    "United States of America",
-    "Israel"
-   ]
-  },
-  {
-   "id": "netanyahu-claims-he-ordered-iran-strike-on-eve-o",
-   "country": "Israel",
-   "label": "ISRAEL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
-   "summary": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in."
-    }
-   ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmd3Z1l4eU5NRGZ1cmk4TmJ4eWhpM1BiVklVakttQjJxb3diN0RCX255bGlIYkl3SkJibS1Sekk3V0pvekFqcExBT0Q4U3NjYk1ZZGI1M0gzYU05bDN3YkU4T0VKQnliTE9tOWdTZ1RCalV5Q1NUazM3dEJZRElta0xvajY?oc=5",
-   "type": null,
-   "time": "2026-12-21T19:53:29Z",
-   "countries": [
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "barrick-invokes-force-majeure-at-pakistan-mine-a",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Barrick invokes force majeure at Pakistan mine after militant attack",
-   "summary": "Barrick invokes force majeure at Pakistan mine after militant attack",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Barrick invokes force majeure at Pakistan mine after militant attack."
+     "text": "Ukraine claims first successful FP-7 ballistic missile strike."
     }
    ],
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFZYdnEzX2NOZzVzSko3NE9NZEFybGN1T1hBQldnbEFFN0Fzdl9mbDNQYjNFelA2YmQtZ1FXSWVtUkllTkktODlnUTVBTmlQYWdZSWZpWU1ZVUU4VEhVZEhuODJYZjlxZDFIdVhTd3FWclNRRUtRS0Zqbmt3MS1qUGdad2xtYVgyRjUwanExdEc1d1pJdWVXY2Rxd0NlY2JmNlFjXy1CSEFLcnVVS2cwbl9qVmhRZ2tPUFA4MjRn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
    "type": null,
-   "time": "2026-12-21T11:03:56Z",
+   "time": "2026-12-22T14:53:03Z",
    "countries": [
-    "Pakistan"
+    "Ukraine"
    ]
   },
   {
-   "id": "us-congress-passes-ai-chip-export-restrictions-i",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Understood. Go on."
-    },
-    {
-     "role": "ANALYST",
-     "text": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-22T06:54:51Z",
-   "countries": [
-    "United States of America",
-    "China"
-   ]
-  },
-  {
-   "id": "reuters-reports-rubio-halted-white-house-push-to",
-   "country": "Venezuela",
-   "label": "VENEZUELA",
-   "lat": 6.4,
-   "lon": -66.6,
-   "flag": "🇻🇪",
+   "id": "pakistan-says-investigation-links-india-and-afgh",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "critical",
-   "category": "World",
-   "headline": "Reuters Reports Rubio Halted White House Push to Favor UAE Firm in Venezuela Mine: 5 outlets compared",
-   "summary": "Reuters Reports Rubio Halted White House Push to Favor UAE Firm in Venezuela Mine: 5 outlets compared",
+   "category": "Pakistan",
+   "headline": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+   "summary": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Reuters Reports Rubio Halted White House Push to Favor UAE Firm in Venezuela Mine: 5 outlets compared."
+     "text": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages."
     }
    ],
-   "source": "NewsCord",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM1IyUDM1OWp2cGotd2gwSjdZaTB0bXBEdWMySXBTbnk4aThab3A2TjhoODV4OGJxX2JXcmdBbE1YS2h2VVBTUEJ6S2FQZGUySW5CdHU3eWxOeGtOdkxBZUpWNU9pZmdYUm1wbldwVDk2ZHJoTkMwR2JtTTl5T0daWWJZTFhlOHU3UXItajIzVlJrYWtNcTZlZmRsN3gzMmZ0VDlxMmcxT3pnalVIUC1RbzBKTDRpeVJCTXBISHVBOFFJX21VNkRacTJUbm9KdHA5MGVUTHRlZGhPQ2RTUjZXUk5tS0M5djB3M1E?oc=5",
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQajhlT0ppR3FZSzNPRVVzR0FmZ2Z0Q3Y2LUprSHBWTGRMUVc2UlJzZ05vWkZRYVRiZDF4OU5zM2Nkd1N5LTFQRWt0MHpPQlZQai1fQjJOeEVOaERfb3Nmc1Rlb2xZejViaGY5WXpXMG5LRndzczlfekxMeXZ6Y0JKeGhTY0dfOEF1VjhlSTlWZjNDYUxqZk1EeUNzYWdaUlVIMEpLQzdrWUludzlRbGJ4aHVEQV9uT2JObFFyTzNKQjFOZHBLcU01WFV3MUFEWGFh?oc=5",
    "type": null,
-   "time": "2026-12-22T02:20:48Z",
+   "time": "2026-12-21T20:21:59Z",
    "countries": [
-    "Venezuela",
-    "United States of America",
-    "United Arab Emirates"
+    "Pakistan",
+    "India",
+    "Afghanistan"
    ]
   },
   {
-   "id": "iran-threatens-retaliation-after-ex-uae-commande",
+   "id": "-we-just-kept-watching-shehbaz-sharif-admits-pak",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India",
+   "summary": "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India."
+    }
+   ],
+   "source": "Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVUNuV3NyRF9zWGh2QmNtOHRidmx1X3ZnMWcwWVM2NTk1ZkNDVFJBV0xxWnRFamVZZDlONlFvNjBNbWVYV0FzOERRTGNWTk9rb2xlRkpLNGZFS2F2M1RvaXY2MnZMR0I2b2tlYk9qRENoLXVYRWZhcnpUZXp3R3Q2clFvSHQwRjZvYVNmMzZOdGFiM0NmRUh2dUY4V0pmRjMyTU9YYXYyeUNScUx1X1FNclJiVWxuVTJQM3FZV0tub0xvSndPY1Y4d9IBzgFBVV95cUxPRFcyWExaUEV1bU1qOUVCNUY5UnVhd2FOaWs3dmpacU9DQmswN0tfbkFvUnRTTWNyN1pQZ1Vrd09FWHpqdGtPTU1WVF9nZ1d4WnZUWTVxOU1UM3RrbkNZc0x5SU9ZaUU5UDRzTGJpU04zQ2JmRnNuSXVQZHJsdHpTUkFIclJDR3VGNHVjY0JjN28wRjJvbDB4QUtFR1AyMTAtNjE1RXk4VndweElEQUlXcnhiT1NweWhKZjJRZFRJdWNCYzVIb1N3bVNGaUFiZw?oc=5",
+   "type": null,
+   "time": "2026-12-22T11:56:44Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "tehran-vows-painful-revenge-after-us-strike-kill",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+   "summary": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq."
+    }
+   ],
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
+   "type": null,
+   "time": "2026-12-22T14:09:00Z",
+   "countries": [
+    "Iraq",
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "iran-threatens-bases-after-uae-ex-commander-s-te",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
@@ -300,48 +239,140 @@
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran",
-   "summary": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran",
+   "headline": "Iran Threatens Bases After UAE Ex-Commander’s Tehran Strike Claim",
+   "summary": "Iran Threatens Bases After UAE Ex-Commander’s Tehran Strike Claim",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran."
+     "text": "Iran Threatens Bases After UAE Ex-Commander’s Tehran Strike Claim."
     }
    ],
-   "source": "Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CZnkxOFNqM3ctZ1d0WFFFQzdZQml2SmZBVXNoMlBodHpfVFNDUFFrR0dPWmNtVzVsaWlDUTdLczJqRG5hN0xQa3ZEVWJEbE5oUXc?oc=5",
+   "source": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRThPSlhkcng4VDY3ejdFNTU3X29VSGEwMlJlZ3F5cXVEOWhHdjNBSHBGMVYwb1dwZEY3Z3BaSmJNVWFUZFpSakZDMUQtNHZFMTNPQll1ZGgxOTM2MlBuSDVUZzk3XzRINDc2NUhXS2R5MzdGOF9mMXViVmRRYWxoc2hfOXN5V1o1TF9Ed3hoMjg1UDNPalE0bWhjdHBySE1veGdMdW12WDdtdnZSdVo4WjFuZUoyRkdxNlRtSExsakhRQmdPUE5r?oc=5",
    "type": null,
-   "time": "2026-12-22T01:25:22Z",
+   "time": "2026-12-22T10:43:00Z",
    "countries": [
     "Iran",
     "United Arab Emirates"
    ]
   },
   {
-   "id": "iran-s-irgc-says-it-struck-us-patriot-missile-de",
-   "country": "Kuwait",
-   "label": "KUWAIT",
-   "lat": 29.3,
-   "lon": 47.7,
-   "flag": "🇰🇼",
+   "id": "iran-to-refer-uae-to-un-security-council-over-of",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran’s IRGC says it struck US Patriot missile defense system at Kuwait airbase",
-   "summary": "Iran’s IRGC says it struck US Patriot missile defense system at Kuwait airbase",
+   "category": "UAE",
+   "headline": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+   "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran’s IRGC says it struck US Patriot missile defense system at Kuwait airbase."
+     "text": "Iran to refer UAE to UN Security Council over official’s claim on strikes."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government."
     }
    ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdHhNbGxJTHk1N0VyWUo4WDMtRUZQa1pUcjI5X3VxSG5ZTG42LTFZR0ZlUFl4WGdHeWhmV2UxN2E2b2Ridy1YS2VYUGExMGlxQldZbGwtREM2b1FZWEJkeWQ5UzZfUk5Od2N4M1lMZWkxS0puVllnTTZQMUczOU9NSlE1OHI5czdsT1FSZlJJUFZtN0J5RHdCX1g0Mlh3VnoxaExJN2ZiVkpWYU1H0gGyAUFVX3lxTE1ublFKVUxnblpVVGxnXzVkTDJQUVhwQXdFR2hjRXJVV2xfQnVKUHZaSGZyT0l4UHZVcHFybHE3ZkpiYndya1d1ZjVDSk9SdjIzX1oybmtRVWJ4TTBuMmZkR1NSV2UtOTJRY3dmNnFyRkVUdEk4NjNMc1ZCNXA1ZnBfY0M4MDlwMGlCbWRwdlQxTFpaNG1RSl9ya2Ria0JHZjdYb281Wk9YUEhQRXJqM3VtR0E?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
    "type": null,
-   "time": "2026-12-22T03:21:43Z",
+   "time": "2026-12-22T10:18:30Z",
    "countries": [
-    "Kuwait",
-    "Iran",
-    "United States of America"
+    "United Arab Emirates",
+    "Iran"
+   ]
+  },
+  {
+   "id": "at-least-four-oil-tankers-hit-off-iraq-uae-as-at",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate",
+   "summary": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate."
+    }
+   ],
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbXlJUTJrZW9Da0NpZWNRcTI4SmlfTmU0WmlBX01KRDdCY1JJbFZUVUx0ZkVNaEVLSFVzLUFTWmRYUzdvdXdsRjVQMjQtdlg0MzlTUVlsYXpWYzdp?oc=5",
+   "type": null,
+   "time": "2026-12-22T14:57:48Z",
+   "countries": [
+    "Iraq",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "shehbaz-sharif-says-india-s-economy-got-ahead-no",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Shehbaz Sharif Says India’s Economy Got Ahead, ‘No One’s Fault’",
+   "summary": "Shehbaz Sharif Says India’s Economy Got Ahead, ‘No One’s Fault’",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Shehbaz Sharif Says India’s Economy Got Ahead, ‘No One’s Fault’."
+    }
+   ],
+   "source": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYU83U3hQa1dNWTBfSGVLaWUtZ0l3ZkJ5c2t2MldaR0lGbFNRM3ZUZExlRjhmNGJiRi1IOUtWUXlxVkxSRnk3WlU5TXZOc2VIOHM4bWlvRUM5OFpTbmFXWkFSRkF5SWUzbEFkbm0zc3lLZV9NMGtfS1ZBVFI4Yk5XRTNpbWxtdTZxcnk0QlV5a2NqejE2dWVvSEIwcE1hdzFBSnQ2T3N0S2NVck5YRElMb2FCNWMyRVl5ZVFXQ3Zraw?oc=5",
+   "type": null,
+   "time": "2026-12-22T13:19:00Z",
+   "countries": [
+    "India"
+   ]
+  },
+  {
+   "id": "serbia-blast-death-toll-rises-to-20-as-russia-co",
+   "country": "Serbia",
+   "label": "SERBIA",
+   "lat": 44.0,
+   "lon": 20.9,
+   "flag": "🇷🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+   "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Serbia blast death toll rises to 20 as Russia continues to deny involvement."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-22T12:57:35Z",
+   "countries": [
+    "Serbia",
+    "Russia"
    ]
   },
   {
@@ -370,7 +401,7 @@
    ]
   },
   {
-   "id": "coalition-hits-houthis-in-taiz-knocks-down-missi",
+   "id": "pakistan-army-backs-saudi-arabia-against-houthi-",
    "country": "Yemen",
    "label": "YEMEN",
    "lat": 15.5,
@@ -378,130 +409,111 @@
    "flag": "🇾🇪",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia",
-   "summary": "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia",
+   "headline": "Pakistan army backs Saudi Arabia against Houthi attacks, vows Reko Diq project will go ahead",
+   "summary": "Pakistan army backs Saudi Arabia against Houthi attacks, vows Reko Diq project will go ahead",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia."
+     "text": "Pakistan army backs Saudi Arabia against Houthi attacks, vows Reko Diq project will go ahead."
     }
    ],
-   "source": "Arab News",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjJHZjduYk5heWdzYW5BT3NrWlEzd3dvSFg4aEg1dzZsSWxucTdwckJlZV96dGF4NGxmc2xmVzdHV1RSTHFscEZ2RkU4bmlwRUhUbmVfRklFeTJ1WmRRbGdMbkRhTm45ZDRROHZoWVA2alo4WHY0UmY0NmFpZ3ZhbTZFQVlLV20zZjJoOU11ODk2b2hRY1ZmcGdMaDlubVdVUzRxNVRIVHN4cFVYZExUalFrZFhnVmJFbUFmcnVKbk5heVU?oc=5",
+   "source": "Arab News PK",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOem1ObzJXTlNUenkwVUNxbjlnUHdvS2c0T0cxdkNMRS1hMF92ZE05OXZENnNJX1J5MWpMbUR2UDh4eDhFNU5ranV2THFGblktZWhNc1NuSG8xZXJ5U1lsTldFYnV2OGlhXzdPRlhtaFdXb3ZwMDlPbU0ydUxKS0dKU19QRURuSjR1blNFS0doN0VnM3RSOU1XNDNzTmJxdlU1UGppSl9nS2dvTE4wMGNqVVhXTk5NWDhwZ3dZbHZRMWJGcy1SdjFnUXRIWE4?oc=5",
    "type": null,
-   "time": "2026-12-22T00:22:35Z",
+   "time": "2026-12-22T12:40:38Z",
    "countries": [
     "Yemen",
+    "Pakistan",
     "Saudi Arabia"
    ]
   },
   {
-   "id": "9-indians-among-12-labourers-killed-in-sharjah-t",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "9 Indians Among 12 Labourers Killed In Sharjah Truck-Bus Collision",
-   "summary": "9 Indians Among 12 Labourers Killed In Sharjah Truck-Bus Collision",
+   "id": "trump-and-israel-s-eisenkot-to-discuss-iran-gaza",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "watch",
+   "category": "World",
+   "headline": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+   "summary": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "9 Indians Among 12 Labourers Killed In Sharjah Truck-Bus Collision."
+     "text": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks."
     }
    ],
-   "source": "NDTV",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR28tOVlVblprZm9ib242NktGNTBIV21iamhvRkIyYkFlVXFZZTFUb0NPSzJ3YV9RTkwtUXFTTWY2Zi1QUzVEZlN1WHM0aWhvdmszOTNTdUNHNkVoMlBuNDVueXlkelU2VWlyM0pGZW5XUTNQaW5vTHg5VEdoU24yQU9NWmFCYk1HbklqOVlYTjMzRzhrLW4zMGVWSmhuZFdrZkRKMUJiblhlejDSAbMBQVVfeXFMTkRXT0o0U180YjZRdUZKQi1kUjNPSUNnRjAzV0RrYU9CUVJqZVBJa2JRM1hfRGQtWmM0Sk1IdTd2cHpRTGQzcHlGckszbkREcWpFbi00ZGtTNlBLTnlnWXF5dHptamNaenhRSjB0SXhueEJSVW9xZVpmRWxsbEFTYmpVZWJvQlczcmIxRVNMV29tR2t6Y00yTHAwLUhjTmpBcHdPTy0xMUV4Qzk4a2xMcFVpT0k?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
    "type": null,
-   "time": "2026-12-22T03:16:27Z",
+   "time": "2026-12-22T07:21:36Z",
    "countries": [
-    "United Arab Emirates",
-    "India"
+    "United States of America",
+    "Israel",
+    "Iran",
+    "Palestine",
+    "Syria"
    ]
   },
   {
-   "id": "twelve-killed-after-lorry-hits-bus-on-highway-in",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-   "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+   "id": "china-and-eu-criticise-us-move-to-restrict-ai-ch",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "China and EU criticise US move to restrict AI chip exports",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Twelve killed after lorry hits bus on highway in UAE's Sharjah."
+     "text": "China and EU criticise US move to restrict AI chip exports."
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "Understood. Go on."
     },
     {
      "role": "ANALYST",
-     "text": "It is the third road accident resulting in multiple casualties in the UAE in six weeks."
+     "text": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
     }
    ],
    "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-21T10:43:28Z",
+   "time": "2026-12-22T14:38:28Z",
    "countries": [
-    "United Arab Emirates"
+    "China",
+    "United States of America"
    ]
   },
   {
-   "id": "shafaq-news-oil-edges-lower-as-saudi-exports-off",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Shafaq News..Oil edges lower as Saudi exports offset Hormuz supply risks",
-   "summary": "Shafaq News..Oil edges lower as Saudi exports offset Hormuz supply risks",
+   "id": "china-warns-of-countermeasures-if-us-proceeds-wi",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+   "summary": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Shafaq News..Oil edges lower as Saudi exports offset Hormuz supply risks."
+     "text": "China warns of countermeasures if US proceeds with AI export controls passed by Congress."
     }
    ],
-   "source": "شفق نيوز",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3doS0Z5VXVTNGV0U1FSWmJnMGw1X1Rkb0pDN1Q3cjk3UjZhWkZQT282cVE4N29DWEZzQmtORnpWNEEwOVFCSER2Um92TnZoTWdaTk00cDhSV084a2U3Z2M5dzlzRHNjVURtdWV0Vl9LX0I0MGdqZDBXWURiSjlIbzZQVTAyZHBKRXFiWG9GZW42SjA?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
    "type": null,
-   "time": "2026-12-22T06:07:12Z",
+   "time": "2026-12-22T11:28:00Z",
    "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "iran-says-oil-tanker-catches-fire-immobilized-af",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran says oil tanker catches fire, immobilized after hitting mine in Strait of Hormuz",
-   "summary": "Iran says oil tanker catches fire, immobilized after hitting mine in Strait of Hormuz",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran says oil tanker catches fire, immobilized after hitting mine in Strait of Hormuz."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZElwYnN5SWcxQzF4bVVvMGoxdElGamxWT195NENndUVmRzA1ODQ2dFMzeWxEY0ppTS1neTR4ak9xWjJRNnRLdXVnZjBJQ2ZPLTlNTy1zZWJMQ1dEbDZXdkNObTJZXy1CbF9iX1hkZDZyUnVDREJNRE1WTUcwNWVLdV9CX2Q5cmpKMUdPX3hndlJlYm5ZVElnSm5sbXJYaDgwa19UaWJEdGg4bzFYalk5bFd1UXcydEtNVmFhRHRyNDlOdzg?oc=5",
-   "type": null,
-   "time": "2026-12-22T07:40:04Z",
-   "countries": [
-    "Iran"
+    "China",
+    "United States of America"
    ]
   }
  ]
