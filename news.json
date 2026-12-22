@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-21T19:12:21.719497Z",
+ "updated": "2026-12-22T01:34:35.673129Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "netanyahu-says-israel-must-strike-iran-with-or-w",
-   "country": "Israel",
-   "label": "ISRAEL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
+   "id": "iraq-condemns-drone-strike-amid-suspicion-of-ass",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-   "summary": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
+   "headline": "Iraq condemns drone strike amid suspicion of assassination",
+   "summary": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Netanyahu says Israel must strike Iran ‘with or without the US’."
+     "text": "Iraq condemns drone strike amid suspicion of assassination."
     },
     {
      "role": "COMMANDER",
@@ -24,21 +24,21 @@
     },
     {
      "role": "ANALYST",
-     "text": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’."
+     "text": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
    "type": null,
-   "time": "2026-12-21T16:08:03Z",
+   "time": "2026-12-21T23:38:01Z",
    "countries": [
-    "Israel",
-    "Iran",
+    "Iraq",
+    "Lebanon",
     "United States of America"
    ]
   },
   {
-   "id": "pakistan-strongly-condemns-the-houthi-attack-on-",
+   "id": "pakistan-slams-houthi-attacks-on-jazan-port",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -46,22 +46,74 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "Pakistan Strongly Condemns the Houthi Attack on Jazan Port in Kingdom of Saudi Arabia",
-   "summary": "Pakistan Strongly Condemns the Houthi Attack on Jazan Port in Kingdom of Saudi Arabia",
+   "headline": "Pakistan slams Houthi attacks on Jazan port",
+   "summary": "Pakistan slams Houthi attacks on Jazan port",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan Strongly Condemns the Houthi Attack on Jazan Port in Kingdom of Saudi Arabia."
+     "text": "Pakistan slams Houthi attacks on Jazan port."
     }
    ],
-   "source": "sabahnews.net",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFJQdFNRRzF3UkI5a1ZyQnB4S0dSU1VlaUM4dFZ2YnR1SmVhTnFUZ08wZlQ4bExFOXRpWmpETlU3aTNZZHYwMDgxM252MmliY2tRQVotM1RhQ0VNM3h2SGZma2tOcXRPbzF0UEdKbEVxanJJZFZFUklpM0NjVnhPQ25EQkdqY2g1VEVBeWNjdVRLS2djRlNua25wUWp3dGdHMTdPaDVsNkFmb3hKcmtLZ2NUc1k2WV9aWV8tbmhR?oc=5",
+   "source": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVVxWV9uMW5rT21qYV91YUUyWm1BVGdfQU0tUW5UcUxKeVRpRVF4R3NDZkpDR1RMckxjbDd1VWdXSTNYUTMxLS1hTVIzc1BwMm4tZk9XSm95NW9IcloyZUFiZjdpdnRqY0E3RFdQclRNal9jaGE5eGkxb3FPcTlzcl9lWWttV2_SAY8BQVVfeXFMT3NNQU14cDlMZjI1N3JhWnJPU08zWGZ1OFhkbndBQjktT2h1QTBWd0d0aXpNRGJXYkFwRllsV29CVmZWck9Ia1pBbm5BLVlseV95VUJqN1lsS1E5amxhZWgzSVlUWUE2MElOUzFmNmJYVk5oby1VNUxWX2dueU9EVXBmaWN6Q2FBcXJIalhJVkU?oc=5",
    "type": null,
-   "time": "2026-12-21T18:01:07Z",
+   "time": "2026-12-21T23:48:45Z",
    "countries": [
     "Pakistan",
-    "Yemen",
-    "Saudi Arabia"
+    "Yemen"
+   ]
+  },
+  {
+   "id": "netanyahu-claims-he-ordered-iran-strike-on-eve-o",
+   "country": "Israel",
+   "label": "ISRAEL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
+   "summary": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in."
+    }
+   ],
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmd3Z1l4eU5NRGZ1cmk4TmJ4eWhpM1BiVklVakttQjJxb3diN0RCX255bGlIYkl3SkJibS1Sekk3V0pvekFqcExBT0Q4U3NjYk1ZZGI1M0gzYU05bDN3YkU4T0VKQnliTE9tOWdTZ1RCalV5Q1NUazM3dEJZRElta0xvajY?oc=5",
+   "type": null,
+   "time": "2026-12-21T19:54:08Z",
+   "countries": [
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "pakistan-says-investigation-links-india-and-afgh",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+   "summary": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages."
+    }
+   ],
+   "source": "Audacy",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQlc5Rm9Gam13NkNiV0YwRUEydVVOaUhzOEpZVl94MEpWdEV1YVlMaGtvZEZ0OHZHUzJxLXppOUl4a0ZGcUh0anZTWUlHbWVxSHJ4YXo3RGUzQ3d5X2RVZ0JVX0hmclY5aUhjSTRLVi1STExIVW1ITy0zeEh1YWVYSXJqN2h1MEg0eGlUdHJMNXd2VXM5Y3cwdDQwRDRxRVlEN3VBODUySDFLYmpTbzZBUXpDYU9OTjJ1RWFiQ3h1YmlTWUU?oc=5",
+   "type": null,
+   "time": "2026-12-21T19:10:00Z",
+   "countries": [
+    "Pakistan",
+    "India",
+    "Afghanistan"
    ]
   },
   {
@@ -87,6 +139,39 @@
    "time": "2026-12-21T11:03:56Z",
    "countries": [
     "Pakistan"
+   ]
+  },
+  {
+   "id": "twelve-killed-after-lorry-hits-bus-on-highway-in",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+   "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Twelve killed after lorry hits bus on highway in UAE's Sharjah."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "It is the third road accident resulting in multiple casualties in the UAE in six weeks."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-21T10:43:28Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -124,20 +209,20 @@
    ]
   },
   {
-   "id": "twelve-killed-after-lorry-hits-bus-on-highway-in",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
+   "id": "iran-war-live-irgc-claims-kuwait-attack-3-irania",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
    "severity": "critical",
-   "category": "UAE",
-   "headline": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-   "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+   "category": "Middle East",
+   "headline": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Twelve killed after lorry hits bus on highway in UAE's Sharjah."
+     "text": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike."
     },
     {
      "role": "COMMANDER",
@@ -145,52 +230,47 @@
     },
     {
      "role": "ANALYST",
-     "text": "It is the third road accident resulting in multiple casualties in the UAE in six weeks."
+     "text": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
    "type": null,
-   "time": "2026-12-21T10:43:28Z",
+   "time": "2026-12-22T00:00:00Z",
    "countries": [
-    "United Arab Emirates"
+    "Iraq",
+    "Iran",
+    "Kuwait"
    ]
   },
   {
-   "id": "bus-truck-crash-kills-12-injures-31-in-uae-s-sha",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
+   "id": "saudi-arabia-pushes-ahead-with-red-sea-tourism-d",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
    "severity": "critical",
-   "category": "UAE",
-   "headline": "Bus-truck crash kills 12, injures 31 in UAE's Sharjah: police",
-   "summary": "A bus and a truck crashed in the United Arab Emirates, killing 12 people on Monday, police in the emirate of Sharjah said.",
+   "category": "Middle East",
+   "headline": "Saudi Arabia pushes ahead with Red Sea tourism drive despite Houthi attacks - Al-Monitor",
+   "summary": "Saudi Arabia pushes ahead with Red Sea tourism drive despite Houthi attacks - Al-Monitor",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Bus-truck crash kills 12, injures 31 in UAE's Sharjah: police."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "A bus and a truck crashed in the United Arab Emirates, killing 12 people on Monday, police in the emirate of Sharjah said."
+     "text": "Saudi Arabia pushes ahead with Red Sea tourism drive despite Houthi attacks - Al-Monitor."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052791/bus-truck-crash-kills-12-injures-31-in-uaes-sharjah-police",
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2RPWVV6ZFNhUFBKSGxXeTZNSE1XVDBMcXhsa2hGaVpKR1l1SkVTWkZvV0QyZ1IzSnVib1hKZDZ0d3VwMlZKeHBnQ1JOSzlndENiV04xb3IyY1JtOFdkeC1ZazNCakdfYy1qMnpTbC1WZzZsZEViZVcxQjFBa0N4RzN4YlhnRFlrSEIxR2o5OXBtY1RjcVMySlJVejZsWEZ4eG8wYzVldGxJTTVLeGFWMzlMbUlMUQ?oc=5",
    "type": null,
-   "time": "2026-12-21T14:24:26Z",
+   "time": "2026-12-21T19:53:37Z",
    "countries": [
-    "United Arab Emirates"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
-   "id": "iran-to-purse-uae-in-un-security-council-over-ro",
+   "id": "us-strike-in-southern-iraq-reportedly-kills-iran",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
@@ -198,12 +278,39 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "Iran to purse UAE in UN Security Council over role in US war",
-   "summary": "Iran to purse UAE in UN Security Council over role in US war",
+   "headline": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor",
+   "summary": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran to purse UAE in UN Security Council over role in US war."
+     "text": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor."
+    }
+   ],
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFQLWdfYnNaSUVXRU9WYUF0YnpNbkF2NWVwX0t6dUNfSXJJazFCQmVsY0RSSGlidlpJZlhMcDRGNE1XWEwyUVYxZXJ2NkVmVFlLWEpYYTBjZjRxQ1duRXY5M3hnNHY5SEw3VTl2REtvaXdaVkZZdzJ6cWFrbUR3dGRlaDJtUDFYaU9wYjJUbm51MXA2UFR5LTZwekJCeFM0RGQyaUlCbnBrQkZpZDlHSXlJWQ?oc=5",
+   "type": null,
+   "time": "2026-12-22T00:43:39Z",
+   "countries": [
+    "United States of America",
+    "Iraq",
+    "Iran"
+   ]
+  },
+  {
+   "id": "iran-will-refer-uae-to-un-security-council-over-",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Iran will refer UAE to UN Security Council over role in US war",
+   "summary": "Iran will refer UAE to UN Security Council over role in US war",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran will refer UAE to UN Security Council over role in US war."
     }
    ],
    "source": "Middle East Eye",
@@ -214,6 +321,118 @@
     "United States of America",
     "Iran",
     "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "an-emirati-firm-with-trump-family-ties-wanted-a-",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
+   "summary": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
+   "type": null,
+   "time": "2026-12-22T00:15:15Z",
+   "countries": [
+    "United Arab Emirates",
+    "United States of America",
+    "Venezuela"
+   ]
+  },
+  {
+   "id": "attack-kills-four-pakistani-nationals-seriously-",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Attack Kills Four Pakistani Nationals, Seriously Injures Two in Iran, Pakistan Says: how 7 outlets framed it",
+   "summary": "Attack Kills Four Pakistani Nationals, Seriously Injures Two in Iran, Pakistan Says: how 7 outlets framed it",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Attack Kills Four Pakistani Nationals, Seriously Injures Two in Iran, Pakistan Says: how 7 outlets framed it."
+    }
+   ],
+   "source": "NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMzlfd3huYzY2R1BMZnZraHZ4dzA4b3RWVkM4dHh2Z1BidmZBMW11SGVHWGFELVFEMndaMWo0WGpLS01ELXh2d1V2cEM4ck11VVctLUF3ak9NbS05M2tKN0FMRDY4eG9tZTZQeDNtR3VXUkgybHJRYUZrbG1BSXNoem9nd0s3bGNGT2MtTnRIQ1ROdlZWYXJZaW9yR3BoY05tbEoya0FRMUxlMFRXZWZsZHpBRTVGZ0d4Nm9HYXlQN3J1Vkh6RkxZMDVDUGJXN2NFNFB4MGlXY2JadF9XcDNYZzRkaEhnci1aQnc?oc=5",
+   "type": null,
+   "time": "2026-12-21T20:27:28Z",
+   "countries": [
+    "Iran",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "iran-presses-uae-over-ex-commander-s-air-raid-cl",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Iran Presses UAE Over Ex-Commander's Air Raid Claims",
+   "summary": "Iran Presses UAE Over Ex-Commander's Air Raid Claims",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran Presses UAE Over Ex-Commander's Air Raid Claims."
+    }
+   ],
+   "source": "Radio Free Europe/Radio Liberty",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aekdhZjhlVmhJVE9keFIwUjQxbGVHakhPV2pGVTNFbDFudGZGb1NiaFNUWGhVeW93Q1l6Q1cySkRfUVg0YTZtaGhIVnN2U1NHYUNwaTc5dHhMaUFPNURQcnFWNVJ1UjJPQWNyNFlleERwZXlLTnfSAXhBVV95cUxQb3RQeE9HUjdVY19EQ3I0TW9PMnA5VVlHYmN3NnBkOHJaUFc1UXgxOUVOUjlnT2V4a2lPNDFZODBHZUp2enhwMUlqNDctSGhBWkJLeEdsQ0xGOVB3a1ZVbzRJTVJWRGxuZG5NMWpBWll5MC11cjlBX2E?oc=5",
+   "type": null,
+   "time": "2026-12-21T11:12:04Z",
+   "countries": [
+    "United Arab Emirates",
+    "Iran"
+   ]
+  },
+  {
+   "id": "four-people-killed-in-drone-attack-on-iraq-highw",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Four people killed in drone attack on Iraq highway",
+   "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Four people killed in drone attack on Iraq highway."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-21T21:05:29Z",
+   "countries": [
+    "Iraq"
    ]
   },
   {
@@ -251,122 +470,36 @@
    ]
   },
   {
-   "id": "iran-formally-protests-uae-over-former-commander",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Iran Formally Protests UAE Over Former Commander’s Claim of Airstrikes: how 6 outlets framed it",
-   "summary": "Iran Formally Protests UAE Over Former Commander’s Claim of Airstrikes: how 6 outlets framed it",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran Formally Protests UAE Over Former Commander’s Claim of Airstrikes: how 6 outlets framed it."
-    }
-   ],
-   "source": "NewsCord",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZTQ3eVZaYTZ0NnFwaDRlNFVlRWtHaUw3M01ZVVVBQzcxazhfZzVUUW9QM1V3dkRuWnk3RVV1bmp2OFN2WEhpaWxyS3RvLWppYW9Fald2TVNPUi1OVlZLRFdfX3ZMckNNUExqSGJRNWU3T21RSU53cktob3dscmdUbzBaNE81Q3FmWHYyUXYtaXRLdWpvb2Etd2E2aFpLWnFKcjFta1NXNzRhVVRySlJBc3FFSllKdUZOUGNuYWRNRmRiM3dndzNCb1g5Rkx0MVMteWd1Z0lDcGV2Y28?oc=5",
-   "type": null,
-   "time": "2026-12-21T17:11:19Z",
-   "countries": [
-    "United Arab Emirates",
-    "Iran"
-   ]
-  },
-  {
-   "id": "senate-democrats-block-1-15-trillion-defense-bil",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Senate Democrats Block $1.15 Trillion Defense Bill Over Iran War",
-   "summary": "Senate Democrats Block $1.15 Trillion Defense Bill Over Iran War",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Senate Democrats Block $1.15 Trillion Defense Bill Over Iran War."
-    }
-   ],
-   "source": "GV Wire",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdzlsNVRnajh3UVk0Nm9KdzV5bzROY2I5WURvZ2dSYlFhLTdGcUJWVTAxTTZuSDBKUlRsc3ZCczdRNXBpVWtYb3Y1cFpQVnIxcF8xd0VURk51R2NycC1aQVpQOUtFanlIX21HOWNmdkpTTWZqUFZqRUNoSUpUaVp3SEZ1cHZ5cHRmbUJteGd5QjEtYlp0UFBscVR3?oc=5",
-   "type": null,
-   "time": "2026-12-21T16:37:31Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "-transnational-terrorism-dg-ispr-details-india-a",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
-   "summary": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry on Monday presented evidence of Indian and Afghan involvement in the Reko Diq attack, describing it as “cold-blooded, premeditated murder” and an act of transnatio",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Understood. Go on."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry on Monday presented evidence of Indian and Afghan involvement in the Reko Diq attack, describing it as “cold-blooded, premeditated murder” and an act of transnatio"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
-   "type": null,
-   "time": "2026-12-21T19:03:24Z",
-   "countries": [
-    "India",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "killing-of-pakistani-man-by-india-border-forces-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "north-korea-adopts-new-measures-to-strengthen-nu",
+   "country": "North Korea",
+   "label": "NORTH KOREA",
+   "lat": 40.0,
+   "lon": 127.0,
+   "flag": "🇰🇵",
    "severity": "high",
-   "category": "Sports",
-   "headline": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-   "summary": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+   "category": "World",
+   "headline": "North Korea adopts new measures to strengthen nuclear arsenal",
+   "summary": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Killing of Pakistani man by India border forces deepens diplomatic tensions."
+     "text": "North Korea adopts new measures to strengthen nuclear arsenal."
     },
     {
      "role": "COMMANDER",
-     "text": "What's the situation now?"
+     "text": "Give me the details."
     },
     {
      "role": "ANALYST",
-     "text": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms."
+     "text": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
    "type": null,
-   "time": "2026-12-21T13:40:58Z",
+   "time": "2026-12-21T23:43:42Z",
    "countries": [
-    "Pakistan",
-    "India"
+    "North Korea"
    ]
   },
   {
@@ -387,7 +520,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "Is it confirmed?"
     },
     {
      "role": "ANALYST",
@@ -400,162 +533,6 @@
    "time": "2026-12-21T17:32:06Z",
    "countries": [
     "Sudan"
-   ]
-  },
-  {
-   "id": "us-strike-in-southern-iraq-reportedly-kills-iran",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor",
-   "summary": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor."
-    }
-   ],
-   "source": "Al-Monitor",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFQLWdfYnNaSUVXRU9WYUF0YnpNbkF2NWVwX0t6dUNfSXJJazFCQmVsY0RSSGlidlpJZlhMcDRGNE1XWEwyUVYxZXJ2NkVmVFlLWEpYYTBjZjRxQ1duRXY5M3hnNHY5SEw3VTl2REtvaXdaVkZZdzJ6cWFrbUR3dGRlaDJtUDFYaU9wYjJUbm51MXA2UFR5LTZwekJCeFM0RGQyaUlCbnBrQkZpZDlHSXlJWQ?oc=5",
-   "type": null,
-   "time": "2026-12-21T18:10:55Z",
-   "countries": [
-    "United States of America",
-    "Iraq",
-    "Iran"
-   ]
-  },
-  {
-   "id": "what-is-mers-the-deadly-virus-detected-again-in-",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "What is MERS, the deadly virus detected again in China?",
-   "summary": "Three cases of Middle East respiratory syndrome (MERS), including one fatality in Urumqi, the capital of China’s northwestern Xinjiang Uyghur Autonomous Region, have renewed attention to the potentially deadly disease, its geographical spread and modes of tran",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "What is MERS, the deadly virus detected again in China?."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Three cases of Middle East respiratory syndrome (MERS), including one fatality in Urumqi, the capital of China’s northwestern Xinjiang Uyghur Autonomous Region, have renewed attention to the potentially deadly disease, its geographical spread and modes of tran"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2052821/what-is-mers-the-deadly-virus-detected-again-in-china",
-   "type": null,
-   "time": "2026-12-21T18:04:56Z",
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "id": "us-strikes-iranian-targets-in-iraq-reports-say-m",
-   "country": "Iraq",
-   "label": "IRAQ",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "US strikes Iranian targets in Iraq, reports say; militia commander and two Iranians said killed",
-   "summary": "US strikes Iranian targets in Iraq, reports say; militia commander and two Iranians said killed",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US strikes Iranian targets in Iraq, reports say; militia commander and two Iranians said killed."
-    }
-   ],
-   "source": "Ynetnews",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PRnB5UWdkNkZGZS1PN1lfak5TdVBYaU4yeDVmb1JlRzN0ZURRUFpvZmpsM20xMExYaVp0N2s1YmRrWlFKVTRLUXpXUTQ0b2QwLXRmNXhn?oc=5",
-   "type": null,
-   "time": "2026-12-21T17:57:22Z",
-   "countries": [
-    "Iraq",
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "russia-accused-of-involvement-in-deadly-serbia-f",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Russia accused of involvement in deadly Serbia factory blasts",
-   "summary": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russia accused of involvement in deadly Serbia factory blasts."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-21T17:08:05Z",
-   "countries": [
-    "Russia",
-    "Serbia",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "serbia-seeks-probe-into-blasts-why-is-russia-bei",
-   "country": "Serbia",
-   "label": "SERBIA",
-   "lat": 44.0,
-   "lon": 20.9,
-   "flag": "🇷🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-   "summary": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Serbia seeks probe into blasts: Why is Russia being blamed?."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-21T13:24:24Z",
-   "countries": [
-    "Serbia",
-    "Russia"
    ]
   }
  ]
