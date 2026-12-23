@@ -1,7 +1,44 @@
 {
- "updated": "2026-12-22T21:31:53.807093Z",
+ "updated": "2026-12-23T01:48:32.930133Z",
  "generator": "rss",
  "stories": [
+  {
+   "id": "trump-and-israel-s-eisenkot-meet-to-discuss-iran",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "watch",
+   "category": "World",
+   "headline": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
+   "summary": "Eisenkot met Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What's the impact?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Eisenkot met Trump at his Florida home, bypassing the White House and Washington in first visit to the US."
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+   "type": null,
+   "time": "2026-12-22T23:27:00Z",
+   "countries": [
+    "United States of America",
+    "Israel",
+    "Iran",
+    "Palestine",
+    "Syria"
+   ]
+  },
   {
    "id": "pakistan-pm-shehbaz-sharif-admits-india-moved-ah",
    "country": "Pakistan",
@@ -29,41 +66,6 @@
    ]
   },
   {
-   "id": "us-approves-12bn-ballistic-warning-system-sale-t",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-   "summary": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US approves $12bn ballistic warning system sale to Saudi Arabia."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-22T15:06:08Z",
-   "countries": [
-    "United States of America",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
    "id": "iran-blames-us-for-deadly-drone-strike-in-iraq",
    "country": "Iraq",
    "label": "IRAQ",
@@ -81,7 +83,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Who is behind it?"
+     "text": "Is it confirmed?"
     },
     {
      "role": "ANALYST",
@@ -99,80 +101,20 @@
    ]
   },
   {
-   "id": "iran-says-attack-that-killed-iranians-in-iraq-wi",
-   "country": "Iraq",
-   "label": "IRAQ",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered",
-   "summary": "Iran says attack that killed Iranians in Iraq will not go unanswered",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran says attack that killed Iranians in Iraq will not go unanswered."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
-   "type": null,
-   "time": "2026-12-22T19:01:37Z",
-   "countries": [
-    "Iraq",
-    "Iran"
-   ]
-  },
-  {
-   "id": "senate-armed-services-to-interrogate-hegseth-on-",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Senate Armed Services to interrogate Hegseth on Iran war in January",
-   "summary": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Senate Armed Services to interrogate Hegseth on Iran war in January."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm."
-    }
-   ],
-   "source": "Politico",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
-   "type": null,
-   "time": "2026-12-22T15:11:34Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "new-israeli-pm-eisenkot-to-meet-trump-for-first-",
-   "country": "Israel",
-   "label": "ISRAEL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
+   "id": "us-approves-12bn-ballistic-warning-system-for-sa",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "info",
-   "category": "Middle East",
-   "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "category": "World",
+   "headline": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+   "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda."
+     "text": "US approves $12bn ballistic warning system for Saudi Arabia: What we know."
     },
     {
      "role": "COMMANDER",
@@ -180,17 +122,110 @@
     },
     {
      "role": "ANALYST",
-     "text": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+     "text": "The State Department said the proposed sale would advance US foreign policy and national security goals."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
    "type": null,
-   "time": "2026-12-22T14:07:48Z",
+   "time": "2026-12-22T22:36:31Z",
    "countries": [
-    "Israel",
     "United States of America",
-    "Iran"
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "ukraine-claims-first-successful-use-of-its-own-b",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Ukraine claims first successful use of its own ballistic missile",
+   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Ukraine claims first successful use of its own ballistic missile."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+    }
+   ],
+   "source": "dw.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZRE4ybjNxOUktQdIBngFBVV95cUxNekJMRnpjT0FuZ1QyWVpMUmxuTGI1aEFZVnFWV0FiNGc4UUtqNjNadV9NR1huczVsYkRiTUE2MjBCTVY0Q3l0YlhJLW1CYnQ3RUpNQUY1SFRXeG5aMHpsWkZ1OUw0UWFKM09MbGdvdC1aLWFkSS1xNnAteXJ3dkZMOFlFX0NUQ3NPWnZZcXBBUkhnSF9UZUdUMHRaVUJuQQ?oc=5",
+   "type": null,
+   "time": "2026-12-22T20:45:00Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "oman-and-pakistan-affirm-enhanced-trade-investme",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Oman and Pakistan Affirm Enhanced Trade, Investment, Maritime Connectivity and Logistics Cooperation - Fana News -",
+   "summary": "Oman and Pakistan Affirm Enhanced Trade, Investment, Maritime Connectivity and Logistics Cooperation - Fana News -",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Oman and Pakistan Affirm Enhanced Trade, Investment, Maritime Connectivity and Logistics Cooperation - Fana News -."
+    }
+   ],
+   "source": "Fana News -",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXI5YnNVWVRnMlpqSlRPeDNpdnJKUHJlZklNNmJqVGpiUVpSdG9YSzdjZ2RvSTJNOTh1UWY3QlNkRnFFRHYzSFJCY2h6c0ZHLXJzUVZXUlNaOVlxcnpWWnVwY0ltOXRsaUIxTWlpRS1vTXQyWFpySXFINnVHZVZlSmlSNW5ZSEJrblZOOXJtenR5OVdCSE0yNmdWcmJJYVprRlVFVk1sVkI3Q3Z3YTZTSnZOTmprUDVCN082MGlUdGJKT3hocmNGUW9VOGdOci10QXc?oc=5",
+   "type": null,
+   "time": "2026-12-22T13:49:03Z",
+   "countries": [
+    "Pakistan",
+    "Oman"
+   ]
+  },
+  {
+   "id": "hegseth-summoned-to-answer-for-iran-war-when-dem",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+   "summary": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Hegseth summoned to answer for Iran war when Democrats take Senate control."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-22T20:57:23Z",
+   "countries": [
+    "Iran",
+    "United States of America"
    ]
   },
   {
@@ -220,97 +255,91 @@
    ]
   },
   {
-   "id": "ukraine-strikes-russia-with-domestically-produce",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
-   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
-    }
-   ],
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5",
-   "type": null,
-   "time": "2026-12-22T17:59:16Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "pakistan-rejects-india-s-unilateral-legislative-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Tech",
-   "headline": "Pakistan rejects India's 'unilateral' legislative changes on delimitation in occupied Kashmir",
-   "summary": "The Foreign Office (FO) on Tuesday “categorically rejected” recent legislation enacted by New Delhi concerning delimitation and legislative representation in India-occupied Kashmir.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan rejects India's 'unilateral' legislative changes on delimitation in occupied Kashmir."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The Foreign Office (FO) on Tuesday “categorically rejected” recent legislation enacted by New Delhi concerning delimitation and legislative representation in India-occupied Kashmir."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053059/pakistan-rejects-indias-unilateral-legislative-changes-on-delimitation-in-occupied-kashmir",
-   "type": null,
-   "time": "2026-12-22T18:57:06Z",
-   "countries": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "at-least-four-oil-tankers-hit-off-iraq-uae-as-at",
+   "id": "tehran-vows-painful-revenge-after-us-strike-kill",
    "country": "Iraq",
    "label": "IRAQ",
    "lat": 33.2,
    "lon": 43.7,
    "flag": "🇮🇶",
    "severity": "critical",
-   "category": "Business",
-   "headline": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate",
-   "summary": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate",
+   "category": "Middle East",
+   "headline": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+   "summary": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate."
+     "text": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq."
     }
    ],
-   "source": "The Jerusalem Post",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbXlJUTJrZW9Da0NpZWNRcTI4SmlfTmU0WmlBX01KRDdCY1JJbFZUVUx0ZkVNaEVLSFVzLUFTWmRYUzdvdXdsRjVQMjQtdlg0MzlTUVlsYXpWYzdp?oc=5",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
    "type": null,
-   "time": "2026-12-22T14:57:48Z",
+   "time": "2026-12-22T23:46:00Z",
    "countries": [
     "Iraq",
-    "United Arab Emirates"
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "russia-and-ukraine-step-up-attacks-on-bridges-ah",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "info",
+   "category": "World",
+   "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Understood. Go on."
+    },
+    {
+     "role": "ANALYST",
+     "text": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-22T21:32:03Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "oil-tops-us-93-after-houthis-claim-new-strikes-o",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Oil Tops US$93 After Houthis Claim New Strikes on Saudi Energy Sites",
+   "summary": "Oil Tops US$93 After Houthis Claim New Strikes on Saudi Energy Sites",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Oil Tops US$93 After Houthis Claim New Strikes on Saudi Energy Sites."
+    }
+   ],
+   "source": "International Business Times",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSYUU3emoxYzFVSC1RUGd3enQ4cGNhUXBBOGJ1SFR6YTE4U0xCN05DZnhEQ1BkR2NuNUhIaS15WjhKVHk1dHYyeFpvZWU2R083ZFF2dWxYWm5xQ3lQQVM5QVRFZWg0bmM4WDk1cjlJYTFTajlW?oc=5",
+   "type": null,
+   "time": "2026-12-22T21:53:59Z",
+   "countries": [
+    "Saudi Arabia",
+    "United States of America",
+    "Yemen"
    ]
   },
   {
@@ -331,7 +360,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "Who is behind it?"
     },
     {
      "role": "ANALYST",
@@ -348,186 +377,176 @@
    ]
   },
   {
-   "id": "iran-says-2-tankers-catch-fire-after-hitting-nav",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran says 2 tankers catch fire after hitting naval mines in Strait of Hormuz",
-   "summary": "Iran says 2 tankers catch fire after hitting naval mines in Strait of Hormuz",
+   "id": "pakistan-hit-by-usd-1-5-billion-trade-loss-from-",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Pakistan hit by USD 1.5 billion trade loss from Afghan border closure",
+   "summary": "Pakistan hit by USD 1.5 billion trade loss from Afghan border closure",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran says 2 tankers catch fire after hitting naval mines in Strait of Hormuz."
+     "text": "Pakistan hit by USD 1.5 billion trade loss from Afghan border closure."
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3REazRrenIzWnRxZlJVUUJwcUtjSEFOdjg3M2VQMmNwX3ZmRTlyaXhxdlBGT1BLMGUtdC1KVURNekZHMWZPbU5CS3dnTkNVZ19aX3JSdHdwM0xRZXlQSDJUUUdoa3dHeFZaRmYwRGpTSkhhbHJoODdwY2RwQWJNVEJVaktaZ0d1cGpHSkNiR2U2cVM0WjV5S2dVVWlud01PMWk4dnRnajdWcEQzNU1YcWFWb3ZEM2F5?oc=5",
+   "source": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcU5qY0lmdnVQZV9GWU9uMnVYaU01ZG9PUWRBU3RMR21jWXRvbDFQdzFEejJXYU16M2xJT0F1RERHcW1pcmpIYV83U2dhdDNid2tDSTRPbFZHMEdER1RwdlBEc0dvMFgxTEt2R0dKSkt3Ymo3ZVo5Z3pJZVNfdnhkLXZHck1MUmYzRjRJV2pHWHhyaDhOdXR1ckl2SlZtMTBKYW5IZm92RXlmd0hNX1NTQlRYQ05qUXVOX3VwODUyZXFxNE0?oc=5",
    "type": null,
-   "time": "2026-12-22T21:02:01Z",
+   "time": "2026-12-23T01:00:00Z",
    "countries": [
-    "Iran"
+    "Afghanistan",
+    "Pakistan"
    ]
   },
   {
-   "id": "pakistan-uae-condemn-houthi-attack-on-saudi-arab",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Pakistan, UAE Condemn Houthi Attack on Saudi Arabia’s Jazan Port - ASHARQ AL-AWSAT English",
-   "summary": "Pakistan, UAE Condemn Houthi Attack on Saudi Arabia’s Jazan Port - ASHARQ AL-AWSAT English",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan, UAE Condemn Houthi Attack on Saudi Arabia’s Jazan Port - ASHARQ AL-AWSAT English."
-    }
-   ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONE5ObURPd2xDbHY2M1BFbVVvWmVSNVdMcDF3Vlo5bW8yMU14OW5TWHp2c2lNVHM3MnRLbXJ2S2oyV0dFQUtyWjItNmNyeEt1X3JKbW5FOFUxQVpWUWluSjV5S0hDRU1fS2hYUHpsVUdPU0dyelNLZGZISTQ5Qm9FdmJnNm1XNXJ3SFo3WE1WZ1ozb05FUXR3cDRycUhJUEFOdE9oNjA2QjhVZ2tQ?oc=5",
-   "type": null,
-   "time": "2026-12-22T12:12:13Z",
-   "countries": [
-    "Saudi Arabia",
-    "Pakistan",
-    "United Arab Emirates",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "iran-threatens-bases-after-uae-ex-commander-s-te",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "iran-war-live-irgc-says-four-iranians-killed-in-",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Iran Threatens Bases After UAE Ex-Commander’s Tehran Strike Claim",
-   "summary": "Iran Threatens Bases After UAE Ex-Commander’s Tehran Strike Claim",
+   "headline": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran Threatens Bases After UAE Ex-Commander’s Tehran Strike Claim."
+     "text": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'."
     }
    ],
-   "source": "ClashReport",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRThPSlhkcng4VDY3ejdFNTU3X29VSGEwMlJlZ3F5cXVEOWhHdjNBSHBGMVYwb1dwZEY3Z3BaSmJNVWFUZFpSakZDMUQtNHZFMTNPQll1ZGgxOTM2MlBuSDVUZzk3XzRINDc2NUhXS2R5MzdGOF9mMXViVmRRYWxoc2hfOXN5V1o1TF9Ed3hoMjg1UDNPalE0bWhjdHBySE1veGdMdW12WDdtdnZSdVo4WjFuZUoyRkdxNlRtSExsakhRQmdPUE5r?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
    "type": null,
-   "time": "2026-12-22T10:43:00Z",
+   "time": "2026-12-23T00:00:00Z",
    "countries": [
+    "Iraq",
     "Iran",
-    "United Arab Emirates"
+    "United States of America"
    ]
   },
   {
-   "id": "iran-to-refer-uae-to-un-security-council-over-of",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-   "summary": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+   "id": "china-and-eu-criticise-us-move-to-restrict-ai-ch",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "China and EU criticise US move to restrict AI chip exports",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran to refer UAE to UN Security Council over official’s claim on strikes."
+     "text": "China and EU criticise US move to restrict AI chip exports."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Understood. Go on."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWVoaTZNTXgyRFdtX1Q2ZjY1clE0Wkl2SmthMWpZdkIxTGV2RU1QRFJSOXV4OE5aYzZnbjhvT3JLZmJ1X2U3bmhlRWUwbFp0NU1FQVNHX09tcml6bUhYZUhSMlFRYXZtQzhrSlNYTTlnMHhQTFJ0eDBxSC1QaUtVNmctUWNWZmR3TDJKbnVDQ1JDTVZOT3pVaDdYTm9fZmZuSkNxZEJ0RThhVnlzUWYxOG1maWHSAboBQVVfeXFMUHdWblpiR21hajMtQzlCU2xNeWM5UTRwMnFYUGUyMmlIVGMyNTAyS3dhRXFXZUQzQ0MzZVM0U2xYS0x6bmxlMUNkZkg4bDdYcnREM1ByMDFhZmc1Mm1LdTBrYWY4YnlHT21GMFpYT2RMNi10ZDk2V2RXS1owOGs3YzR4SVdDV2pjTmsxc0Q4X0M5Y2xkNEdfR1NVTUhrOVNJcWRkQTJudVlzVlZ6T0FldmFIaTYyd2dzVjRR?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-22T10:19:21Z",
+   "time": "2026-12-22T14:38:28Z",
    "countries": [
-    "United Arab Emirates",
+    "China",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "democrats-plan-to-call-hegseth-other-pentagon-of",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war",
+   "summary": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war."
+    }
+   ],
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0p1OGxPV1I5cWlBUUE2b25nTmdyYl9vcjZIYXp0ZTVCVTdUOEVBNW5KQjI4VVlza0xla2cwd1UyUTBXMTJyS3Y2Z1RLdl92YzgwLXBSaG5Ra0tpeG5WdzhSdWVmMm0ybnhLTENaNE9pWlQzbjR5RVl1dHIxSE9taVFkRkxaWC1kcVlaLTQ5REtQLVRJMGk4aGNOb0xBUW5NbW9VUUU5Yk83bDJXeXhVZWIwYm1ONFNPeU1kUjExT1E?oc=5",
+   "type": null,
+   "time": "2026-12-22T20:24:39Z",
+   "countries": [
+    "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "pakistan-army-backs-saudi-arabia-against-houthi-",
-   "country": "Yemen",
-   "label": "YEMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Pakistan army backs Saudi Arabia against Houthi attacks, vows Reko Diq project will go ahead",
-   "summary": "Pakistan army backs Saudi Arabia against Houthi attacks, vows Reko Diq project will go ahead",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan army backs Saudi Arabia against Houthi attacks, vows Reko Diq project will go ahead."
-    }
-   ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOem1ObzJXTlNUenkwVUNxbjlnUHdvS2c0T0cxdkNMRS1hMF92ZE05OXZENnNJX1J5MWpMbUR2UDh4eDhFNU5ranV2THFGblktZWhNc1NuSG8xZXJ5U1lsTldFYnV2OGlhXzdPRlhtaFdXb3ZwMDlPbU0ydUxKS0dKU19QRURuSjR1blNFS0doN0VnM3RSOU1XNDNzTmJxdlU1UGppSl9nS2dvTE4wMGNqVVhXTk5NWDhwZ3dZbHZRMWJGcy1SdjFnUXRIWE4?oc=5",
-   "type": null,
-   "time": "2026-12-22T12:40:38Z",
-   "countries": [
-    "Yemen",
-    "Pakistan",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "fifteen-new-end-user-domain-sales-from-a-dubai-s",
+   "id": "uae-condemns-israeli-opposition-politicians-over",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
    "lon": 55.3,
    "flag": "🇦🇪",
-   "severity": "critical",
+   "severity": "info",
    "category": "UAE",
-   "headline": "Fifteen new end user domain sales, from a Dubai school to surface mines",
-   "summary": "Fifteen new end user domain sales, from a Dubai school to surface mines",
+   "headline": "UAE condemns Israeli opposition politicians over ‘racist’ remarks targeting Arab citizens",
+   "summary": "UAE condemns Israeli opposition politicians over ‘racist’ remarks targeting Arab citizens",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Fifteen new end user domain sales, from a Dubai school to surface mines."
+     "text": "UAE condemns Israeli opposition politicians over ‘racist’ remarks targeting Arab citizens."
     }
    ],
-   "source": "Domain Name Wire",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUi1pRWZRREkwZUc2dVVZUkpfbm1iY1V0V0Q3LWM4cTFVV0c0eXhsY2xfZm9tZFpkQ3NGMUludVZKdUJEdHZ1UnZodjNZZWpNQ3hYWmdjTmtYbTlsdXNvQnppWldoeWR1X05fV0JOQnJ1VXRPR1pIellQVXFCMFZFSDl4cVFrZFNSYWtOV0xqbTU0a3M4bWRXa1FIRFYybl8wb3lqSV9XQnVBOUpQaFE?oc=5",
+   "source": "Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvZk1QVXQwaWZPOHliR0VaVnRTNlFiWGtOMm1ZWDJwamQxcEtpdS15c1FSdjNnN0NqMmR3WEJvMUVwQnp0SXV1UzBEZTBMbm9Ia2FVdDFn?oc=5",
    "type": null,
-   "time": "2026-12-22T20:33:09Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "uae-blasts-israeli-politicians-for-racist-statem",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "UAE blasts Israeli politicians for ‘racist statements’ against Arab Israelis",
-   "summary": "UAE blasts Israeli politicians for ‘racist statements’ against Arab Israelis",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE blasts Israeli politicians for ‘racist statements’ against Arab Israelis."
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ1p3N3ZrYlpNbUJkRHdwN1l4b240LVhqUU85MmpjejVSSmtjUFlWUXRuWURuNi04Mnlza2tLaWRJS1RzRWhYMUdtMVJVbTFtNllqTkR5by1vOVUwYThOZUVZY01sMkNrY2wyTC1FV1Fqc2FWVkUza01pSnRNWkdmUWhaQUh1WUU3aHlKdGZrZ2FmY25TVUNaNjlYQ19YdnNBWllTMEtxdzJOME40UWpHVjF0NFFlaDQ1V0s3Tw?oc=5",
-   "type": null,
-   "time": "2026-12-22T20:31:43Z",
+   "time": "2026-12-22T23:25:20Z",
    "countries": [
     "United Arab Emirates",
     "Israel"
+   ]
+  },
+  {
+   "id": "uae-and-canada-seek-deeper-ties-in-economy-and-i",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "UAE and Canada seek deeper ties in economy and innovation | Gulf Today - newspaper",
+   "summary": "UAE and Canada seek deeper ties in economy and innovation | Gulf Today - newspaper",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE and Canada seek deeper ties in economy and innovation | Gulf Today - newspaper."
+    }
+   ],
+   "source": "Magzter",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWt0X0ptZm0yOWEzTkg3LWhzTDB2YkhwRGo5NlZPUUFDRjhoM0lyZkdMektoOUV1TnRVb0Y0SVp0WmRrMzVsWGRsdExDMnpqekhUVU1YM0ZxeWVQYkFjRm16cHBaemR2bjB3VjdHcjhvZVZsNXJxSFVLbjgyVEpWc3NidkRYU1ZGNEVGWi1Ma3JnalZWZ2ptbGRWdXJyYVBqcnJjNUd4ZG8xeThkbllZ?oc=5",
+   "type": null,
+   "time": "2026-12-23T00:00:18Z",
+   "countries": [
+    "United Arab Emirates",
+    "Canada"
    ]
   }
  ]

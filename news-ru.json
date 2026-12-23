@@ -1,8 +1,45 @@
 {
- "updated": "2026-12-22T21:31:53.807093Z",
+ "updated": "2026-12-23T01:48:32.930133Z",
  "generator": "rss",
  "lang": "ru",
  "stories": [
+  {
+   "id": "trump-and-israel-s-eisenkot-meet-to-discuss-iran",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "watch",
+   "category": "World",
+   "headline": "Трамп и израильский Айзенкот встретились, чтобы обсудить Иран, сектор Газа и Сирию в ходе своих первых личных переговоров",
+   "summary": "Айзенкот встретился с Трампом в его доме во Флориде, минуя Белый дом и Вашингтон во время своего первого визита в США.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Трамп и израильский Айзенкот встречаются, чтобы обсудить Иран, сектор Газа и Сирию в ходе своих первых личных переговоров."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Каков эффект?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Айзенкот встретился с Трампом в его доме во Флориде, минуя Белый дом и Вашингтон во время своего первого визита в США."
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+   "type": null,
+   "time": "2026-12-22T23:27:00Z",
+   "countries": [
+    "United States of America",
+    "Israel",
+    "Iran",
+    "Palestine",
+    "Syria"
+   ]
+  },
   {
    "id": "pakistan-pm-shehbaz-sharif-admits-india-moved-ah",
    "country": "Pakistan",
@@ -30,41 +67,6 @@
    ]
   },
   {
-   "id": "us-approves-12bn-ballistic-warning-system-sale-t",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "США одобрили продажу системы баллистического предупреждения Саудовской Аравии на 12 миллиардов долларов",
-   "summary": "Эр-Рияд столкнулся с натиском атак йеменских хуситов, что подняло вопросы о противовоздушной обороне.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "США одобрили продажу Саудовской Аравии системы баллистического предупреждения на сумму 12 миллиардов долларов."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Эр-Рияд столкнулся с натиском атак йеменских хуситов, что подняло вопросы о противовоздушной обороне."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-22T15:06:08Z",
-   "countries": [
-    "United States of America",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
    "id": "iran-blames-us-for-deadly-drone-strike-in-iraq",
    "country": "Iraq",
    "label": "ИРАК",
@@ -82,7 +84,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Кто стоит за этим?"
+     "text": "Это подтверждено?"
     },
     {
      "role": "ANALYST",
@@ -100,80 +102,20 @@
    ]
   },
   {
-   "id": "iran-says-attack-that-killed-iranians-in-iraq-wi",
-   "country": "Iraq",
-   "label": "ИРАК",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Иран заявляет, что нападение, в результате которого погибли иранцы в Ираке, не останется без ответа",
-   "summary": "Иран заявляет, что нападение, в результате которого погибли иранцы в Ираке, не останется без ответа",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Иран заявляет, что нападение, в результате которого погибли иранцы в Ираке, не останется без ответа."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
-   "type": null,
-   "time": "2026-12-22T19:01:37Z",
-   "countries": [
-    "Iraq",
-    "Iran"
-   ]
-  },
-  {
-   "id": "senate-armed-services-to-interrogate-hegseth-on-",
-   "country": "Iran",
-   "label": "ИРАН",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Вооруженные силы Сената проведут допрос Хегсета по поводу войны в Иране в январе",
-   "summary": "Новый председатель комитета по вооруженным силам призывает главу Пентагона дать показания об изменении мотивов войны и причинении вреда гражданскому населению.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Вооруженные силы Сената проведут допрос Хегсета по поводу войны в Иране в январе."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Новый председатель комитета по вооруженным силам призывает главу Пентагона дать показания об изменении мотивов войны и причинении вреда гражданскому населению."
-    }
-   ],
-   "source": "Politico",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
-   "type": null,
-   "time": "2026-12-22T15:11:34Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "new-israeli-pm-eisenkot-to-meet-trump-for-first-",
-   "country": "Israel",
-   "label": "ИЗРАИЛЬ",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
+   "id": "us-approves-12bn-ballistic-warning-system-for-sa",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "info",
-   "category": "Middle East",
-   "headline": "Новый премьер-министр Израиля Айзенкот впервые встретится с Трампом, и Иран будет в центре внимания",
-   "summary": "Новый премьер-министр Израиля летит во Флориду с поездкой, которая задаст тон его отношениям с Дональдом Трампом.",
+   "category": "World",
+   "headline": "США одобрили систему баллистического предупреждения для Саудовской Аравии стоимостью 12 миллиардов долларов: что мы знаем",
+   "summary": "Госдепартамент заявил, что предлагаемая продажа будет способствовать достижению целей внешней политики США и национальной безопасности.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Новый премьер-министр Израиля Айзенкот впервые встретится с Трампом, при этом Иран будет занимать центральное место в повестке дня."
+     "text": "США одобрили систему баллистического предупреждения для Саудовской Аравии стоимостью 12 миллиардов долларов: что мы знаем."
     },
     {
      "role": "COMMANDER",
@@ -181,17 +123,110 @@
     },
     {
      "role": "ANALYST",
-     "text": "Новый премьер-министр Израиля летит во Флориду с поездкой, которая задаст тон его отношениям с Дональдом Трампом."
+     "text": "Госдепартамент заявил, что предлагаемая продажа будет способствовать достижению целей внешней политики США и национальной безопасности."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
    "type": null,
-   "time": "2026-12-22T14:07:48Z",
+   "time": "2026-12-22T22:36:31Z",
    "countries": [
-    "Israel",
     "United States of America",
-    "Iran"
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "ukraine-claims-first-successful-use-of-its-own-b",
+   "country": "Ukraine",
+   "label": "УКРАИНА",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Украина заявила о первом успешном применении собственной баллистической ракеты",
+   "summary": "Президент Зеленский утверждает, что баллистическая ракета, разработанная в стране, впервые успешно поразила российскую цель.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Украина заявляет о первом успешном применении собственной баллистической ракеты."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Что мы знаем на данный момент?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Президент Зеленский утверждает, что баллистическая ракета, разработанная в стране, впервые успешно поразила российскую цель."
+    }
+   ],
+   "source": "dw.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZRE4ybjNxOUktQdIBngFBVV95cUxNekJMRnpjT0FuZ1QyWVpMUmxuTGI1aEFZVnFWV0FiNGc4UUtqNjNadV9NR1huczVsYkRiTUE2MjBCTVY0Q3l0YlhJLW1CYnQ3RUpNQUY1SFRXeG5aMHpsWkZ1OUw0UWFKM09MbGdvdC1aLWFkSS1xNnAteXJ3dkZMOFlFX0NUQ3NPWnZZcXBBUkhnSF9UZUdUMHRaVUJuQQ?oc=5",
+   "type": null,
+   "time": "2026-12-22T20:45:00Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "oman-and-pakistan-affirm-enhanced-trade-investme",
+   "country": "Pakistan",
+   "label": "ПАКИСТАН",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Оман и Пакистан подтверждают расширение сотрудничества в сфере торговли, инвестиций, морских коммуникаций и логистики - Fana News -",
+   "summary": "Оман и Пакистан подтверждают расширение сотрудничества в сфере торговли, инвестиций, морских коммуникаций и логистики - Fana News -",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Оман и Пакистан подтверждают расширение торгового, инвестиционного, морского и логистического сотрудничества - Fana News -."
+    }
+   ],
+   "source": "Fana News -",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXI5YnNVWVRnMlpqSlRPeDNpdnJKUHJlZklNNmJqVGpiUVpSdG9YSzdjZ2RvSTJNOTh1UWY3QlNkRnFFRHYzSFJCY2h6c0ZHLXJzUVZXUlNaOVlxcnpWWnVwY0ltOXRsaUIxTWlpRS1vTXQyWFpySXFINnVHZVZlSmlSNW5ZSEJrblZOOXJtenR5OVdCSE0yNmdWcmJJYVprRlVFVk1sVkI3Q3Z3YTZTSnZOTmprUDVCN082MGlUdGJKT3hocmNGUW9VOGdOci10QXc?oc=5",
+   "type": null,
+   "time": "2026-12-22T13:49:03Z",
+   "countries": [
+    "Pakistan",
+    "Oman"
+   ]
+  },
+  {
+   "id": "hegseth-summoned-to-answer-for-iran-war-when-dem",
+   "country": "Iran",
+   "label": "ИРАН",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Хегсета призвали ответить за войну с Ираном, когда демократы возьмут контроль в Сенате",
+   "summary": "Новый председатель комитета по вооруженным силам призывает главу Пентагона дать показания об изменении мотивов войны и причинении вреда гражданскому населению.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Хегсета призвали ответить за войну с Ираном, когда демократы возьмут контроль над Сенатом."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Кто стоит за этим?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Новый председатель комитета по вооруженным силам призывает главу Пентагона дать показания об изменении мотивов войны и причинении вреда гражданскому населению."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-22T20:57:23Z",
+   "countries": [
+    "Iran",
+    "United States of America"
    ]
   },
   {
@@ -221,97 +256,91 @@
    ]
   },
   {
-   "id": "ukraine-strikes-russia-with-domestically-produce",
-   "country": "Ukraine",
-   "label": "УКРАИНА",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Украина впервые нанесла удар по России баллистической ракетой отечественного производства, заявил Зеленский",
-   "summary": "Президент Зеленский утверждает, что баллистическая ракета, разработанная в стране, впервые успешно поразила российскую цель.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Украина впервые нанесла удар по России баллистической ракетой отечественного производства, заявил Зеленский."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Есть жертвы?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Президент Зеленский утверждает, что баллистическая ракета, разработанная в стране, впервые успешно поразила российскую цель."
-    }
-   ],
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5",
-   "type": null,
-   "time": "2026-12-22T17:59:16Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "pakistan-rejects-india-s-unilateral-legislative-",
-   "country": "Pakistan",
-   "label": "ПАКИСТАН",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Tech",
-   "headline": "Пакистан отвергает «односторонние» законодательные изменения Индии по делимитации оккупированного Кашмира",
-   "summary": "Министерство иностранных дел (FO) во вторник «категорически отвергло» недавний закон, принятый Нью-Дели относительно делимитации границ и законодательного представительства в оккупированном Индией Кашмире.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Пакистан отвергает «односторонние» законодательные изменения Индии по делимитации оккупированного Кашмира."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Министерство иностранных дел (FO) во вторник «категорически отвергло» недавний закон, принятый Нью-Дели относительно делимитации границ и законодательного представительства в оккупированном Индией Кашмире."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053059/pakistan-rejects-indias-unilateral-legislative-changes-on-delimitation-in-occupied-kashmir",
-   "type": null,
-   "time": "2026-12-22T18:57:06Z",
-   "countries": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "at-least-four-oil-tankers-hit-off-iraq-uae-as-at",
+   "id": "tehran-vows-painful-revenge-after-us-strike-kill",
    "country": "Iraq",
    "label": "ИРАК",
    "lat": 33.2,
    "lon": 43.7,
    "flag": "🇮🇶",
    "severity": "critical",
-   "category": "Business",
-   "headline": "По меньшей мере четыре нефтяных танкера атаковали Ирак и ОАЭ, поскольку нападения на суда в Персидском заливе усиливаются",
-   "summary": "По меньшей мере четыре нефтяных танкера атаковали Ирак и ОАЭ, поскольку нападения на суда в Персидском заливе усиливаются",
+   "category": "Middle East",
+   "headline": "Тегеран обещает «болезненную месть» после того, как в Ираке в результате удара США погибли трое иранцев",
+   "summary": "Тегеран обещает «болезненную месть» после того, как в Ираке в результате удара США погибли трое иранцев",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "По меньшей мере четыре нефтяных танкера атаковали Ирак (ОАЭ) на фоне эскалации нападений на суда в Персидском заливе."
+     "text": "Тегеран обещает «болезненную месть» после того, как в результате удара США в Ираке погибли трое иранцев."
     }
    ],
-   "source": "The Jerusalem Post",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbXlJUTJrZW9Da0NpZWNRcTI4SmlfTmU0WmlBX01KRDdCY1JJbFZUVUx0ZkVNaEVLSFVzLUFTWmRYUzdvdXdsRjVQMjQtdlg0MzlTUVlsYXpWYzdp?oc=5",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
    "type": null,
-   "time": "2026-12-22T14:57:48Z",
+   "time": "2026-12-22T23:46:00Z",
    "countries": [
     "Iraq",
-    "United Arab Emirates"
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "russia-and-ukraine-step-up-attacks-on-bridges-ah",
+   "country": "Russia",
+   "label": "РОССИЯ",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "info",
+   "category": "World",
+   "headline": "Россия и Украина активизируют атаки на мосты в преддверии первого рождественского перемирия",
+   "summary": "Удары по мостам произошли после того, как Украина заявила, что успешно запустила новую баллистическую ракету отечественного производства.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Россия и Украина активизируют атаки на мосты в преддверии первого рождественского прекращения огня."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Понял. Продолжать."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Удары по мостам произошли после того, как Украина заявила, что успешно запустила новую баллистическую ракету отечественного производства."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-22T21:32:03Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "oil-tops-us-93-after-houthis-claim-new-strikes-o",
+   "country": "Saudi Arabia",
+   "label": "САУДОВСКАЯ АРАВИЯ",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Нефть выросла до $93 после того, как хуситы заявили о новых ударах по энергетическим объектам Саудовской Аравии",
+   "summary": "Нефть выросла до $93 после того, как хуситы заявили о новых ударах по энергетическим объектам Саудовской Аравии",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Нефть выросла до $93 после того, как хуситы заявили о новых ударах по энергетическим объектам Саудовской Аравии."
+    }
+   ],
+   "source": "International Business Times",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSYUU3emoxYzFVSC1RUGd3enQ4cGNhUXBBOGJ1SFR6YTE4U0xCN05DZnhEQ1BkR2NuNUhIaS15WjhKVHk1dHYyeFpvZWU2R083ZFF2dWxYWm5xQ3lQQVM5QVRFZWg0bmM4WDk1cjlJYTFTajlW?oc=5",
+   "type": null,
+   "time": "2026-12-22T21:53:59Z",
+   "countries": [
+    "Saudi Arabia",
+    "United States of America",
+    "Yemen"
    ]
   },
   {
@@ -332,7 +361,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Это подтверждено?"
+     "text": "Кто стоит за этим?"
     },
     {
      "role": "ANALYST",
@@ -349,186 +378,176 @@
    ]
   },
   {
-   "id": "iran-says-2-tankers-catch-fire-after-hitting-nav",
-   "country": "Iran",
-   "label": "ИРАН",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Иран заявил, что два танкера загорелись после того, как подорвались на минах в Ормузском проливе",
-   "summary": "Иран заявил, что два танкера загорелись после того, как подорвались на минах в Ормузском проливе",
+   "id": "pakistan-hit-by-usd-1-5-billion-trade-loss-from-",
+   "country": "Afghanistan",
+   "label": "АФГАНИСТАН",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Пакистан понес торговые потери в размере 1,5 млрд долларов США из-за закрытия границы с Афганистаном",
+   "summary": "Пакистан понес торговые потери в размере 1,5 млрд долларов США из-за закрытия границы с Афганистаном",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Иран заявляет, что два танкера загорелись после того, как наткнулись на морские мины в Ормузском проливе."
+     "text": "Пакистан понес торговые потери в размере 1,5 миллиарда долларов США из-за закрытия границы с Афганистаном."
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3REazRrenIzWnRxZlJVUUJwcUtjSEFOdjg3M2VQMmNwX3ZmRTlyaXhxdlBGT1BLMGUtdC1KVURNekZHMWZPbU5CS3dnTkNVZ19aX3JSdHdwM0xRZXlQSDJUUUdoa3dHeFZaRmYwRGpTSkhhbHJoODdwY2RwQWJNVEJVaktaZ0d1cGpHSkNiR2U2cVM0WjV5S2dVVWlud01PMWk4dnRnajdWcEQzNU1YcWFWb3ZEM2F5?oc=5",
+   "source": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcU5qY0lmdnVQZV9GWU9uMnVYaU01ZG9PUWRBU3RMR21jWXRvbDFQdzFEejJXYU16M2xJT0F1RERHcW1pcmpIYV83U2dhdDNid2tDSTRPbFZHMEdER1RwdlBEc0dvMFgxTEt2R0dKSkt3Ymo3ZVo5Z3pJZVNfdnhkLXZHck1MUmYzRjRJV2pHWHhyaDhOdXR1ckl2SlZtMTBKYW5IZm92RXlmd0hNX1NTQlRYQ05qUXVOX3VwODUyZXFxNE0?oc=5",
    "type": null,
-   "time": "2026-12-22T21:02:01Z",
+   "time": "2026-12-23T01:00:00Z",
    "countries": [
-    "Iran"
+    "Afghanistan",
+    "Pakistan"
    ]
   },
   {
-   "id": "pakistan-uae-condemn-houthi-attack-on-saudi-arab",
-   "country": "Saudi Arabia",
-   "label": "САУДОВСКАЯ АРАВИЯ",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Пакистан и ОАЭ осуждают нападение хуситов на порт Джазан в Саудовской Аравии - ASHARQ AL-AWSAT",
-   "summary": "Пакистан и ОАЭ осуждают нападение хуситов на порт Джазан в Саудовской Аравии - ASHARQ AL-AWSAT",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Пакистан и ОАЭ осуждают нападение хуситов на порт Джазан в Саудовской Аравии - ASHARQ AL-AWSAT English."
-    }
-   ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONE5ObURPd2xDbHY2M1BFbVVvWmVSNVdMcDF3Vlo5bW8yMU14OW5TWHp2c2lNVHM3MnRLbXJ2S2oyV0dFQUtyWjItNmNyeEt1X3JKbW5FOFUxQVpWUWluSjV5S0hDRU1fS2hYUHpsVUdPU0dyelNLZGZISTQ5Qm9FdmJnNm1XNXJ3SFo3WE1WZ1ozb05FUXR3cDRycUhJUEFOdE9oNjA2QjhVZ2tQ?oc=5",
-   "type": null,
-   "time": "2026-12-22T12:12:13Z",
-   "countries": [
-    "Saudi Arabia",
-    "Pakistan",
-    "United Arab Emirates",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "iran-threatens-bases-after-uae-ex-commander-s-te",
-   "country": "Iran",
-   "label": "ИРАН",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "iran-war-live-irgc-says-four-iranians-killed-in-",
+   "country": "Iraq",
+   "label": "ИРАК",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Иран угрожает базам после заявления экс-командующего ОАЭ об ударе по Тегерану",
-   "summary": "Иран угрожает базам после заявления экс-командующего ОАЭ об ударе по Тегерану",
+   "headline": "Война в Иране в прямом эфире: КСИР заявляет, что в результате нападения в Ираке погибли четыре иранца, обещает ответить",
+   "summary": "Иранский КСИР сообщает, что в результате нападения в Ираке погибли четыре иранца, и предупреждает, что США получат «жесткий ответ».",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Иран угрожает базам после заявления бывшего командующего ОАЭ об ударе по Тегерану."
+     "text": "Война в Иране в прямом эфире: КСИР заявляет, что в результате нападения в Ираке погибли четыре иранца, обещает ответить."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Что мы знаем на данный момент?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Иранский КСИР сообщает, что в результате нападения в Ираке погибли четыре иранца, и предупреждает, что США получат «жесткий ответ»."
     }
    ],
-   "source": "ClashReport",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRThPSlhkcng4VDY3ejdFNTU3X29VSGEwMlJlZ3F5cXVEOWhHdjNBSHBGMVYwb1dwZEY3Z3BaSmJNVWFUZFpSakZDMUQtNHZFMTNPQll1ZGgxOTM2MlBuSDVUZzk3XzRINDc2NUhXS2R5MzdGOF9mMXViVmRRYWxoc2hfOXN5V1o1TF9Ed3hoMjg1UDNPalE0bWhjdHBySE1veGdMdW12WDdtdnZSdVo4WjFuZUoyRkdxNlRtSExsakhRQmdPUE5r?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
    "type": null,
-   "time": "2026-12-22T10:43:00Z",
+   "time": "2026-12-23T00:00:00Z",
    "countries": [
+    "Iraq",
     "Iran",
-    "United Arab Emirates"
+    "United States of America"
    ]
   },
   {
-   "id": "iran-to-refer-uae-to-un-security-council-over-of",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Иран передаст ОАЭ в Совет Безопасности ООН по поводу заявления чиновника о забастовках",
-   "summary": "Иран передаст ОАЭ в Совет Безопасности ООН по поводу заявления чиновника о забастовках",
+   "id": "china-and-eu-criticise-us-move-to-restrict-ai-ch",
+   "country": "China",
+   "label": "КИТАЙ",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "Китай и ЕС критикуют решение США ограничить экспорт чипов искусственного интеллекта",
+   "summary": "Министерство торговли Пекина предупредило, что примет контрмеры, если США будут продвигаться вперед после принятия новых законов.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Иран направит ОАЭ в Совет Безопасности ООН по поводу заявления чиновника о забастовках."
+     "text": "Китай и ЕС критикуют решение США ограничить экспорт чипов искусственного интеллекта."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Понял. Продолжать."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Министерство торговли Пекина предупредило, что примет контрмеры, если США будут продвигаться вперед после принятия новых законов."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWVoaTZNTXgyRFdtX1Q2ZjY1clE0Wkl2SmthMWpZdkIxTGV2RU1QRFJSOXV4OE5aYzZnbjhvT3JLZmJ1X2U3bmhlRWUwbFp0NU1FQVNHX09tcml6bUhYZUhSMlFRYXZtQzhrSlNYTTlnMHhQTFJ0eDBxSC1QaUtVNmctUWNWZmR3TDJKbnVDQ1JDTVZOT3pVaDdYTm9fZmZuSkNxZEJ0RThhVnlzUWYxOG1maWHSAboBQVVfeXFMUHdWblpiR21hajMtQzlCU2xNeWM5UTRwMnFYUGUyMmlIVGMyNTAyS3dhRXFXZUQzQ0MzZVM0U2xYS0x6bmxlMUNkZkg4bDdYcnREM1ByMDFhZmc1Mm1LdTBrYWY4YnlHT21GMFpYT2RMNi10ZDk2V2RXS1owOGs3YzR4SVdDV2pjTmsxc0Q4X0M5Y2xkNEdfR1NVTUhrOVNJcWRkQTJudVlzVlZ6T0FldmFIaTYyd2dzVjRR?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-22T10:19:21Z",
+   "time": "2026-12-22T14:38:28Z",
    "countries": [
-    "United Arab Emirates",
+    "China",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "democrats-plan-to-call-hegseth-other-pentagon-of",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Демократы планируют позвонить Хегсету и другим чиновникам Пентагона для дачи показаний по поводу войны в Иране",
+   "summary": "Демократы планируют позвонить Хегсету и другим чиновникам Пентагона для дачи показаний по поводу войны в Иране",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Демократы планируют позвонить Хегсету и другим чиновникам Пентагона для дачи показаний по поводу войны в Иране."
+    }
+   ],
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0p1OGxPV1I5cWlBUUE2b25nTmdyYl9vcjZIYXp0ZTVCVTdUOEVBNW5KQjI4VVlza0xla2cwd1UyUTBXMTJyS3Y2Z1RLdl92YzgwLXBSaG5Ra0tpeG5WdzhSdWVmMm0ybnhLTENaNE9pWlQzbjR5RVl1dHIxSE9taVFkRkxaWC1kcVlaLTQ5REtQLVRJMGk4aGNOb0xBUW5NbW9VUUU5Yk83bDJXeXhVZWIwYm1ONFNPeU1kUjExT1E?oc=5",
+   "type": null,
+   "time": "2026-12-22T20:24:39Z",
+   "countries": [
+    "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "pakistan-army-backs-saudi-arabia-against-houthi-",
-   "country": "Yemen",
-   "label": "ЙЕМЕН",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Армия Пакистана поддерживает Саудовскую Аравию в борьбе с нападениями хуситов и обещает, что проект Реко Дик будет реализован",
-   "summary": "Армия Пакистана поддерживает Саудовскую Аравию в борьбе с нападениями хуситов и обещает, что проект Реко Дик будет реализован",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Армия Пакистана поддерживает Саудовскую Аравию в борьбе с нападениями хуситов и обещает, что проект Реко Дик будет реализован."
-    }
-   ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOem1ObzJXTlNUenkwVUNxbjlnUHdvS2c0T0cxdkNMRS1hMF92ZE05OXZENnNJX1J5MWpMbUR2UDh4eDhFNU5ranV2THFGblktZWhNc1NuSG8xZXJ5U1lsTldFYnV2OGlhXzdPRlhtaFdXb3ZwMDlPbU0ydUxKS0dKU19QRURuSjR1blNFS0doN0VnM3RSOU1XNDNzTmJxdlU1UGppSl9nS2dvTE4wMGNqVVhXTk5NWDhwZ3dZbHZRMWJGcy1SdjFnUXRIWE4?oc=5",
-   "type": null,
-   "time": "2026-12-22T12:40:38Z",
-   "countries": [
-    "Yemen",
-    "Pakistan",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "fifteen-new-end-user-domain-sales-from-a-dubai-s",
+   "id": "uae-condemns-israeli-opposition-politicians-over",
    "country": "United Arab Emirates",
    "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
    "lat": 25.2,
    "lon": 55.3,
    "flag": "🇦🇪",
-   "severity": "critical",
+   "severity": "info",
    "category": "UAE",
-   "headline": "Продано пятнадцать новых доменов конечных пользователей, от школы в Дубае до открытых рудников.",
-   "summary": "Продано пятнадцать новых доменов конечных пользователей, от школы в Дубае до открытых рудников.",
+   "headline": "ОАЭ осуждают израильских оппозиционных политиков за «расистские» высказывания в адрес арабских граждан",
+   "summary": "ОАЭ осуждают израильских оппозиционных политиков за «расистские» высказывания в адрес арабских граждан",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Продано пятнадцать новых доменов конечных пользователей, от школы в Дубае до открытых шахт."
+     "text": "ОАЭ осуждают израильских оппозиционных политиков за «расистские» высказывания в адрес арабских граждан."
     }
    ],
-   "source": "Domain Name Wire",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUi1pRWZRREkwZUc2dVVZUkpfbm1iY1V0V0Q3LWM4cTFVV0c0eXhsY2xfZm9tZFpkQ3NGMUludVZKdUJEdHZ1UnZodjNZZWpNQ3hYWmdjTmtYbTlsdXNvQnppWldoeWR1X05fV0JOQnJ1VXRPR1pIellQVXFCMFZFSDl4cVFrZFNSYWtOV0xqbTU0a3M4bWRXa1FIRFYybl8wb3lqSV9XQnVBOUpQaFE?oc=5",
+   "source": "Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvZk1QVXQwaWZPOHliR0VaVnRTNlFiWGtOMm1ZWDJwamQxcEtpdS15c1FSdjNnN0NqMmR3WEJvMUVwQnp0SXV1UzBEZTBMbm9Ia2FVdDFn?oc=5",
    "type": null,
-   "time": "2026-12-22T20:33:09Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "uae-blasts-israeli-politicians-for-racist-statem",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "ОАЭ раскритиковали израильских политиков за «расистские заявления» в адрес израильтян арабского происхождения",
-   "summary": "ОАЭ раскритиковали израильских политиков за «расистские заявления» в адрес израильтян арабского происхождения",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ОАЭ критикуют израильских политиков за «расистские заявления» в адрес израильских арабов."
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ1p3N3ZrYlpNbUJkRHdwN1l4b240LVhqUU85MmpjejVSSmtjUFlWUXRuWURuNi04Mnlza2tLaWRJS1RzRWhYMUdtMVJVbTFtNllqTkR5by1vOVUwYThOZUVZY01sMkNrY2wyTC1FV1Fqc2FWVkUza01pSnRNWkdmUWhaQUh1WUU3aHlKdGZrZ2FmY25TVUNaNjlYQ19YdnNBWllTMEtxdzJOME40UWpHVjF0NFFlaDQ1V0s3Tw?oc=5",
-   "type": null,
-   "time": "2026-12-22T20:31:43Z",
+   "time": "2026-12-22T23:25:20Z",
    "countries": [
     "United Arab Emirates",
     "Israel"
+   ]
+  },
+  {
+   "id": "uae-and-canada-seek-deeper-ties-in-economy-and-i",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "ОАЭ и Канада стремятся к более глубоким связям в экономике и инновациях | Gulf Today - газета",
+   "summary": "ОАЭ и Канада стремятся к более глубоким связям в экономике и инновациях | Gulf Today - газета",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ОАЭ и Канада стремятся к более глубоким связям в экономике и инновациях | Gulf Today - газета."
+    }
+   ],
+   "source": "Magzter",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWt0X0ptZm0yOWEzTkg3LWhzTDB2YkhwRGo5NlZPUUFDRjhoM0lyZkdMektoOUV1TnRVb0Y0SVp0WmRrMzVsWGRsdExDMnpqekhUVU1YM0ZxeWVQYkFjRm16cHBaemR2bjB3VjdHcjhvZVZsNXJxSFVLbjgyVEpWc3NidkRYU1ZGNEVGWi1Ma3JnalZWZ2ptbGRWdXJyYVBqcnJjNUd4ZG8xeThkbllZ?oc=5",
+   "type": null,
+   "time": "2026-12-23T00:00:18Z",
+   "countries": [
+    "United Arab Emirates",
+    "Canada"
    ]
   }
  ]

@@ -1,8 +1,45 @@
 {
- "updated": "2026-12-22T21:31:53.807093Z",
+ "updated": "2026-12-23T01:48:32.930133Z",
  "generator": "rss",
  "lang": "hi",
  "stories": [
+  {
+   "id": "trump-and-israel-s-eisenkot-meet-to-discuss-iran",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "watch",
+   "category": "World",
+   "headline": "ट्रम्प और इज़राइल के ईसेनकोट ने अपनी पहली आमने-सामने वार्ता में ईरान, गाजा और सीरिया पर चर्चा की",
+   "summary": "अमेरिका की पहली यात्रा में व्हाइट हाउस और वाशिंगटन को दरकिनार करते हुए ईसेनकोट ने ट्रम्प से उनके फ्लोरिडा स्थित घर पर मुलाकात की।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ट्रम्प और इज़राइल के ईसेनकोट ने अपनी पहली आमने-सामने वार्ता में ईरान, गाजा और सीरिया पर चर्चा की।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "क्या असर है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "अमेरिका की पहली यात्रा में व्हाइट हाउस और वाशिंगटन को दरकिनार करते हुए ईसेनकोट ने ट्रम्प से उनके फ्लोरिडा स्थित घर पर मुलाकात की।"
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+   "type": null,
+   "time": "2026-12-22T23:27:00Z",
+   "countries": [
+    "United States of America",
+    "Israel",
+    "Iran",
+    "Palestine",
+    "Syria"
+   ]
+  },
   {
    "id": "pakistan-pm-shehbaz-sharif-admits-india-moved-ah",
    "country": "Pakistan",
@@ -30,41 +67,6 @@
    ]
   },
   {
-   "id": "us-approves-12bn-ballistic-warning-system-sale-t",
-   "country": "United States of America",
-   "label": "संयुक्त राज्य अमेरिका",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "अमेरिका ने सऊदी अरब को 12 अरब डॉलर की बैलिस्टिक चेतावनी प्रणाली बेचने की मंजूरी दी",
-   "summary": "रियाद ने यमन स्थित हौथिस के हमलों का मुकाबला किया है, जिससे वायु रक्षा पर सवाल उठ रहे हैं।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "अमेरिका ने सऊदी अरब को 12 अरब डॉलर की बैलिस्टिक चेतावनी प्रणाली बेचने की मंजूरी दी।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "हम अब तक क्या जानते हैं?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "रियाद ने यमन स्थित हौथिस के हमलों का मुकाबला किया है, जिससे वायु रक्षा पर सवाल उठ रहे हैं।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-22T15:06:08Z",
-   "countries": [
-    "United States of America",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
    "id": "iran-blames-us-for-deadly-drone-strike-in-iraq",
    "country": "Iraq",
    "label": "इराक",
@@ -82,7 +84,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "इसके पीछे कौन है?"
+     "text": "क्या इसकी पुष्टि हो गई है?"
     },
     {
      "role": "ANALYST",
@@ -100,80 +102,20 @@
    ]
   },
   {
-   "id": "iran-says-attack-that-killed-iranians-in-iraq-wi",
-   "country": "Iraq",
-   "label": "इराक",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "ईरान का कहना है कि इराक में ईरानियों को मारने वाला हमला अनुत्तरित नहीं रहेगा",
-   "summary": "ईरान का कहना है कि इराक में ईरानियों को मारने वाला हमला अनुत्तरित नहीं रहेगा",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ईरान का कहना है कि इराक में ईरानियों को मारने वाला हमला अनुत्तरित नहीं रहेगा।"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
-   "type": null,
-   "time": "2026-12-22T19:01:37Z",
-   "countries": [
-    "Iraq",
-    "Iran"
-   ]
-  },
-  {
-   "id": "senate-armed-services-to-interrogate-hegseth-on-",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "सीनेट सशस्त्र सेवा जनवरी में ईरान युद्ध पर हेगसेथ से पूछताछ करेगी",
-   "summary": "आने वाले सशस्त्र सेवा समिति के अध्यक्ष ने पेंटागन प्रमुख से युद्ध के बदलते तर्क, नागरिक क्षति पर गवाही देने को कहा।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "सीनेट सशस्त्र सेवा जनवरी में ईरान युद्ध पर हेगसेथ से पूछताछ करेगी।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "हम अब तक क्या जानते हैं?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "आने वाले सशस्त्र सेवा समिति के अध्यक्ष ने पेंटागन प्रमुख से युद्ध के बदलते तर्क, नागरिक क्षति पर गवाही देने को कहा।"
-    }
-   ],
-   "source": "Politico",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG43YmJ3X2xhMDlsYl9sdWVMaVRJX1JWQ0VKZ0pzUzhvX28tZ2wta3ppVHVqNzhSeTJfM0hpSGJPaFJRSjdGOGx2ZWFxOTdldE9uZk4xR290SEZ4VEZLc3RsaHVMalhub3J3U0tEaUh3MURoME1YajF3RU9wXzFueEswTlpEV1RTbEdlZENzTHdmbkFQaUpPTjgxaUR4V3BDZXUwejZrMA?oc=5",
-   "type": null,
-   "time": "2026-12-22T15:11:34Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "new-israeli-pm-eisenkot-to-meet-trump-for-first-",
-   "country": "Israel",
-   "label": "इजराइल",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
+   "id": "us-approves-12bn-ballistic-warning-system-for-sa",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "info",
-   "category": "Middle East",
-   "headline": "इजरायल के नए प्रधानमंत्री ईसेनकोट पहली बार ट्रंप से मिलेंगे, एजेंडे में ईरान शीर्ष पर",
-   "summary": "इज़राइल के नए प्रधान मंत्री फ्लोरिडा की यात्रा पर जाएंगे जो डोनाल्ड ट्रम्प के साथ उनके संबंधों की दिशा तय करेगा।",
+   "category": "World",
+   "headline": "अमेरिका ने सऊदी अरब के लिए $12 बिलियन की बैलिस्टिक चेतावनी प्रणाली को मंजूरी दी: हम क्या जानते हैं",
+   "summary": "विदेश विभाग ने कहा कि प्रस्तावित बिक्री अमेरिकी विदेश नीति और राष्ट्रीय सुरक्षा लक्ष्यों को आगे बढ़ाएगी।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "इजरायल के नए प्रधानमंत्री ईसेनकोट पहली बार ट्रंप से मिलेंगे, एजेंडे में ईरान शीर्ष पर।"
+     "text": "अमेरिका ने सऊदी अरब के लिए $12 बिलियन की बैलिस्टिक चेतावनी प्रणाली को मंजूरी दी: हम क्या जानते हैं।"
     },
     {
      "role": "COMMANDER",
@@ -181,17 +123,110 @@
     },
     {
      "role": "ANALYST",
-     "text": "इज़राइल के नए प्रधान मंत्री फ्लोरिडा की यात्रा पर जाएंगे जो डोनाल्ड ट्रम्प के साथ उनके संबंधों की दिशा तय करेगा।"
+     "text": "विदेश विभाग ने कहा कि प्रस्तावित बिक्री अमेरिकी विदेश नीति और राष्ट्रीय सुरक्षा लक्ष्यों को आगे बढ़ाएगी।"
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
    "type": null,
-   "time": "2026-12-22T14:07:48Z",
+   "time": "2026-12-22T22:36:31Z",
    "countries": [
-    "Israel",
     "United States of America",
-    "Iran"
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "ukraine-claims-first-successful-use-of-its-own-b",
+   "country": "Ukraine",
+   "label": "यूक्रेन",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "यूक्रेन ने अपनी बैलिस्टिक मिसाइल के पहले सफल प्रयोग का दावा किया है",
+   "summary": "राष्ट्रपति ज़ेलेंस्की का दावा है कि देश में विकसित बैलिस्टिक मिसाइल ने पहली बार रूसी लक्ष्य पर सफलतापूर्वक हमला किया।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "यूक्रेन ने अपनी बैलिस्टिक मिसाइल के पहले सफल प्रयोग का दावा किया है।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "हम अब तक क्या जानते हैं?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "राष्ट्रपति ज़ेलेंस्की का दावा है कि देश में विकसित बैलिस्टिक मिसाइल ने पहली बार रूसी लक्ष्य पर सफलतापूर्वक हमला किया।"
+    }
+   ],
+   "source": "dw.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZRE4ybjNxOUktQdIBngFBVV95cUxNekJMRnpjT0FuZ1QyWVpMUmxuTGI1aEFZVnFWV0FiNGc4UUtqNjNadV9NR1huczVsYkRiTUE2MjBCTVY0Q3l0YlhJLW1CYnQ3RUpNQUY1SFRXeG5aMHpsWkZ1OUw0UWFKM09MbGdvdC1aLWFkSS1xNnAteXJ3dkZMOFlFX0NUQ3NPWnZZcXBBUkhnSF9UZUdUMHRaVUJuQQ?oc=5",
+   "type": null,
+   "time": "2026-12-22T20:45:00Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "oman-and-pakistan-affirm-enhanced-trade-investme",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "ओमान और पाकिस्तान ने व्यापार, निवेश, समुद्री कनेक्टिविटी और रसद सहयोग बढ़ाने की पुष्टि की - फ़ना न्यूज़ -",
+   "summary": "ओमान और पाकिस्तान ने व्यापार, निवेश, समुद्री कनेक्टिविटी और रसद सहयोग बढ़ाने की पुष्टि की - फ़ना न्यूज़ -",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ओमान और पाकिस्तान ने व्यापार, निवेश, समुद्री कनेक्टिविटी और रसद सहयोग बढ़ाने की पुष्टि की - फ़ना न्यूज़ -।"
+    }
+   ],
+   "source": "Fana News -",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXI5YnNVWVRnMlpqSlRPeDNpdnJKUHJlZklNNmJqVGpiUVpSdG9YSzdjZ2RvSTJNOTh1UWY3QlNkRnFFRHYzSFJCY2h6c0ZHLXJzUVZXUlNaOVlxcnpWWnVwY0ltOXRsaUIxTWlpRS1vTXQyWFpySXFINnVHZVZlSmlSNW5ZSEJrblZOOXJtenR5OVdCSE0yNmdWcmJJYVprRlVFVk1sVkI3Q3Z3YTZTSnZOTmprUDVCN082MGlUdGJKT3hocmNGUW9VOGdOci10QXc?oc=5",
+   "type": null,
+   "time": "2026-12-22T13:49:03Z",
+   "countries": [
+    "Pakistan",
+    "Oman"
+   ]
+  },
+  {
+   "id": "hegseth-summoned-to-answer-for-iran-war-when-dem",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "जब डेमोक्रेट्स ने सीनेट पर कब्ज़ा कर लिया तो हेगसेथ को ईरान युद्ध के लिए जवाब देने के लिए बुलाया गया",
+   "summary": "आने वाले सशस्त्र सेवा समिति के अध्यक्ष ने पेंटागन प्रमुख से युद्ध के बदलते तर्क, नागरिक क्षति पर गवाही देने को कहा।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "जब डेमोक्रेट्स ने सीनेट पर कब्ज़ा कर लिया तो हेगसेथ को ईरान युद्ध के लिए जवाब देने के लिए बुलाया गया।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "इसके पीछे कौन है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "आने वाले सशस्त्र सेवा समिति के अध्यक्ष ने पेंटागन प्रमुख से युद्ध के बदलते तर्क, नागरिक क्षति पर गवाही देने को कहा।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-22T20:57:23Z",
+   "countries": [
+    "Iran",
+    "United States of America"
    ]
   },
   {
@@ -221,97 +256,91 @@
    ]
   },
   {
-   "id": "ukraine-strikes-russia-with-domestically-produce",
-   "country": "Ukraine",
-   "label": "यूक्रेन",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "ज़ेलेंस्की का कहना है कि यूक्रेन ने पहली बार घरेलू स्तर पर निर्मित बैलिस्टिक मिसाइल से रूस पर हमला किया",
-   "summary": "राष्ट्रपति ज़ेलेंस्की का दावा है कि देश में विकसित बैलिस्टिक मिसाइल ने पहली बार रूसी लक्ष्य पर सफलतापूर्वक हमला किया।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ज़ेलेंस्की का कहना है कि यूक्रेन ने पहली बार घरेलू स्तर पर निर्मित बैलिस्टिक मिसाइल से रूस पर हमला किया।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "कोई हताहत?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "राष्ट्रपति ज़ेलेंस्की का दावा है कि देश में विकसित बैलिस्टिक मिसाइल ने पहली बार रूसी लक्ष्य पर सफलतापूर्वक हमला किया।"
-    }
-   ],
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5",
-   "type": null,
-   "time": "2026-12-22T17:59:16Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "pakistan-rejects-india-s-unilateral-legislative-",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Tech",
-   "headline": "पाकिस्तान ने अपने कब्जे वाले कश्मीर में परिसीमन पर भारत के 'एकतरफा' विधायी बदलावों को खारिज कर दिया",
-   "summary": "विदेश कार्यालय (एफओ) ने मंगलवार को भारत के कब्जे वाले कश्मीर में परिसीमन और विधायी प्रतिनिधित्व के संबंध में नई दिल्ली द्वारा लागू किए गए हालिया कानून को \"स्पष्ट रूप से खारिज\" कर दिया।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पाकिस्तान ने अपने कब्जे वाले कश्मीर में परिसीमन पर भारत के 'एकतरफा' विधायी बदलावों को खारिज कर दिया।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "हम अब तक क्या जानते हैं?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "विदेश कार्यालय (एफओ) ने मंगलवार को भारत के कब्जे वाले कश्मीर में परिसीमन और विधायी प्रतिनिधित्व के संबंध में नई दिल्ली द्वारा लागू किए गए हालिया कानून को \"स्पष्ट रूप से खारिज\" कर दिया।"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053059/pakistan-rejects-indias-unilateral-legislative-changes-on-delimitation-in-occupied-kashmir",
-   "type": null,
-   "time": "2026-12-22T18:57:06Z",
-   "countries": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "at-least-four-oil-tankers-hit-off-iraq-uae-as-at",
+   "id": "tehran-vows-painful-revenge-after-us-strike-kill",
    "country": "Iraq",
    "label": "इराक",
    "lat": 33.2,
    "lon": 43.7,
    "flag": "🇮🇶",
    "severity": "critical",
-   "category": "Business",
-   "headline": "खाड़ी जहाजों पर हमले बढ़ने के कारण कम से कम चार तेल टैंकर इराक, संयुक्त अरब अमीरात से टकराए",
-   "summary": "खाड़ी जहाजों पर हमले बढ़ने के कारण कम से कम चार तेल टैंकर इराक, संयुक्त अरब अमीरात से टकराए",
+   "category": "Middle East",
+   "headline": "इराक में अमेरिकी हमले में तीन ईरानियों के मारे जाने के बाद तेहरान ने 'दर्दनाक बदला' लेने की कसम खाई है",
+   "summary": "इराक में अमेरिकी हमले में तीन ईरानियों के मारे जाने के बाद तेहरान ने 'दर्दनाक बदला' लेने की कसम खाई है",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "खाड़ी जहाजों पर हमले बढ़ने के कारण कम से कम चार तेल टैंकर इराक, संयुक्त अरब अमीरात से टकराए।"
+     "text": "इराक में अमेरिकी हमले में तीन ईरानियों के मारे जाने के बाद तेहरान ने 'दर्दनाक बदला' लेने की कसम खाई है।"
     }
    ],
-   "source": "The Jerusalem Post",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbXlJUTJrZW9Da0NpZWNRcTI4SmlfTmU0WmlBX01KRDdCY1JJbFZUVUx0ZkVNaEVLSFVzLUFTWmRYUzdvdXdsRjVQMjQtdlg0MzlTUVlsYXpWYzdp?oc=5",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
    "type": null,
-   "time": "2026-12-22T14:57:48Z",
+   "time": "2026-12-22T23:46:00Z",
    "countries": [
     "Iraq",
-    "United Arab Emirates"
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "russia-and-ukraine-step-up-attacks-on-bridges-ah",
+   "country": "Russia",
+   "label": "रूस",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "info",
+   "category": "World",
+   "headline": "रूस और यूक्रेन ने पहले क्रिसमस युद्धविराम से पहले पुलों पर हमले तेज़ कर दिए हैं",
+   "summary": "पुलों पर हमले तब हुए हैं जब यूक्रेन का कहना है कि उसने एक नई घरेलू स्तर पर निर्मित बैलिस्टिक मिसाइल का सफलतापूर्वक प्रक्षेपण किया है।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "रूस और यूक्रेन ने पहले क्रिसमस युद्धविराम से पहले पुलों पर हमले तेज़ कर दिए हैं।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "समझा। जारी रखें।"
+    },
+    {
+     "role": "ANALYST",
+     "text": "पुलों पर हमले तब हुए हैं जब यूक्रेन का कहना है कि उसने एक नई घरेलू स्तर पर निर्मित बैलिस्टिक मिसाइल का सफलतापूर्वक प्रक्षेपण किया है।"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-22T21:32:03Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "oil-tops-us-93-after-houthis-claim-new-strikes-o",
+   "country": "Saudi Arabia",
+   "label": "सऊदी अरब",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "हौथिस के सऊदी ऊर्जा साइटों पर नए हमलों के दावे के बाद तेल 93 अमेरिकी डॉलर से ऊपर पहुंच गया",
+   "summary": "हौथिस के सऊदी ऊर्जा साइटों पर नए हमलों के दावे के बाद तेल 93 अमेरिकी डॉलर से ऊपर पहुंच गया",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "हौथिस के सऊदी ऊर्जा साइटों पर नए हमलों के दावे के बाद तेल 93 अमेरिकी डॉलर से ऊपर पहुंच गया।"
+    }
+   ],
+   "source": "International Business Times",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSYUU3emoxYzFVSC1RUGd3enQ4cGNhUXBBOGJ1SFR6YTE4U0xCN05DZnhEQ1BkR2NuNUhIaS15WjhKVHk1dHYyeFpvZWU2R083ZFF2dWxYWm5xQ3lQQVM5QVRFZWg0bmM4WDk1cjlJYTFTajlW?oc=5",
+   "type": null,
+   "time": "2026-12-22T21:53:59Z",
+   "countries": [
+    "Saudi Arabia",
+    "United States of America",
+    "Yemen"
    ]
   },
   {
@@ -332,7 +361,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "क्या इसकी पुष्टि हो गई है?"
+     "text": "इसके पीछे कौन है?"
     },
     {
      "role": "ANALYST",
@@ -349,186 +378,176 @@
    ]
   },
   {
-   "id": "iran-says-2-tankers-catch-fire-after-hitting-nav",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "ईरान का कहना है कि होर्मुज जलडमरूमध्य में नौसैनिक खदानों से टकराने के बाद 2 टैंकरों में आग लग गई",
-   "summary": "ईरान का कहना है कि होर्मुज जलडमरूमध्य में नौसैनिक खदानों से टकराने के बाद 2 टैंकरों में आग लग गई",
+   "id": "pakistan-hit-by-usd-1-5-billion-trade-loss-from-",
+   "country": "Afghanistan",
+   "label": "अफ़ग़ानिस्तान",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "अफगान सीमा बंद होने से पाकिस्तान को 1.5 अरब अमेरिकी डॉलर के व्यापार नुकसान का सामना करना पड़ा",
+   "summary": "अफगान सीमा बंद होने से पाकिस्तान को 1.5 अरब अमेरिकी डॉलर के व्यापार नुकसान का सामना करना पड़ा",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ईरान का कहना है कि होर्मुज जलडमरूमध्य में नौसैनिक खदानों से टकराने के बाद 2 टैंकरों में आग लग गई।"
+     "text": "अफगान सीमा बंद होने से पाकिस्तान को 1.5 अरब अमेरिकी डॉलर के व्यापार नुकसान का सामना करना पड़ा।"
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3REazRrenIzWnRxZlJVUUJwcUtjSEFOdjg3M2VQMmNwX3ZmRTlyaXhxdlBGT1BLMGUtdC1KVURNekZHMWZPbU5CS3dnTkNVZ19aX3JSdHdwM0xRZXlQSDJUUUdoa3dHeFZaRmYwRGpTSkhhbHJoODdwY2RwQWJNVEJVaktaZ0d1cGpHSkNiR2U2cVM0WjV5S2dVVWlud01PMWk4dnRnajdWcEQzNU1YcWFWb3ZEM2F5?oc=5",
+   "source": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcU5qY0lmdnVQZV9GWU9uMnVYaU01ZG9PUWRBU3RMR21jWXRvbDFQdzFEejJXYU16M2xJT0F1RERHcW1pcmpIYV83U2dhdDNid2tDSTRPbFZHMEdER1RwdlBEc0dvMFgxTEt2R0dKSkt3Ymo3ZVo5Z3pJZVNfdnhkLXZHck1MUmYzRjRJV2pHWHhyaDhOdXR1ckl2SlZtMTBKYW5IZm92RXlmd0hNX1NTQlRYQ05qUXVOX3VwODUyZXFxNE0?oc=5",
    "type": null,
-   "time": "2026-12-22T21:02:01Z",
+   "time": "2026-12-23T01:00:00Z",
    "countries": [
-    "Iran"
+    "Afghanistan",
+    "Pakistan"
    ]
   },
   {
-   "id": "pakistan-uae-condemn-houthi-attack-on-saudi-arab",
-   "country": "Saudi Arabia",
-   "label": "सऊदी अरब",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "पाकिस्तान, संयुक्त अरब अमीरात ने सऊदी अरब के जाज़ान बंदरगाह पर हौथी हमले की निंदा की - अशार्क अल-अवसैट अंग्रेजी",
-   "summary": "पाकिस्तान, संयुक्त अरब अमीरात ने सऊदी अरब के जाज़ान बंदरगाह पर हौथी हमले की निंदा की - अशार्क अल-अवसैट अंग्रेजी",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पाकिस्तान, संयुक्त अरब अमीरात ने सऊदी अरब के जाज़ान बंदरगाह पर हौथी हमले की निंदा की - अशार्क अल-अवसैट अंग्रेजी।"
-    }
-   ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONE5ObURPd2xDbHY2M1BFbVVvWmVSNVdMcDF3Vlo5bW8yMU14OW5TWHp2c2lNVHM3MnRLbXJ2S2oyV0dFQUtyWjItNmNyeEt1X3JKbW5FOFUxQVpWUWluSjV5S0hDRU1fS2hYUHpsVUdPU0dyelNLZGZISTQ5Qm9FdmJnNm1XNXJ3SFo3WE1WZ1ozb05FUXR3cDRycUhJUEFOdE9oNjA2QjhVZ2tQ?oc=5",
-   "type": null,
-   "time": "2026-12-22T12:12:13Z",
-   "countries": [
-    "Saudi Arabia",
-    "Pakistan",
-    "United Arab Emirates",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "iran-threatens-bases-after-uae-ex-commander-s-te",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "iran-war-live-irgc-says-four-iranians-killed-in-",
+   "country": "Iraq",
+   "label": "इराक",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "यूएई के पूर्व कमांडर के तेहरान हमले के दावे के बाद ईरान ने ठिकानों को धमकी दी",
-   "summary": "यूएई के पूर्व कमांडर के तेहरान हमले के दावे के बाद ईरान ने ठिकानों को धमकी दी",
+   "headline": "ईरान युद्ध लाइव: आईआरजीसी का कहना है कि इराक हमले में चार ईरानी मारे गए, प्रतिक्रिया की प्रतिज्ञा की",
+   "summary": "ईरान के आईआरजीसी का कहना है कि इराक में एक हमले में चार ईरानी मारे गए हैं और चेतावनी दी है कि अमेरिका को 'कड़ी प्रतिक्रिया' मिलेगी।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "यूएई के पूर्व कमांडर के तेहरान हमले के दावे के बाद ईरान ने ठिकानों को धमकी दी।"
+     "text": "ईरान युद्ध लाइव: आईआरजीसी का कहना है कि इराक हमले में चार ईरानी मारे गए, प्रतिक्रिया की प्रतिज्ञा की।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "हम अब तक क्या जानते हैं?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ईरान के आईआरजीसी का कहना है कि इराक में एक हमले में चार ईरानी मारे गए हैं और चेतावनी दी है कि अमेरिका को 'कड़ी प्रतिक्रिया' मिलेगी।"
     }
    ],
-   "source": "ClashReport",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRThPSlhkcng4VDY3ejdFNTU3X29VSGEwMlJlZ3F5cXVEOWhHdjNBSHBGMVYwb1dwZEY3Z3BaSmJNVWFUZFpSakZDMUQtNHZFMTNPQll1ZGgxOTM2MlBuSDVUZzk3XzRINDc2NUhXS2R5MzdGOF9mMXViVmRRYWxoc2hfOXN5V1o1TF9Ed3hoMjg1UDNPalE0bWhjdHBySE1veGdMdW12WDdtdnZSdVo4WjFuZUoyRkdxNlRtSExsakhRQmdPUE5r?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
    "type": null,
-   "time": "2026-12-22T10:43:00Z",
+   "time": "2026-12-23T00:00:00Z",
    "countries": [
+    "Iraq",
     "Iran",
-    "United Arab Emirates"
+    "United States of America"
    ]
   },
   {
-   "id": "iran-to-refer-uae-to-un-security-council-over-of",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "ईरान हमले पर अधिकारी के दावे पर संयुक्त अरब अमीरात को संयुक्त राष्ट्र सुरक्षा परिषद में भेजेगा",
-   "summary": "ईरान हमले पर अधिकारी के दावे पर संयुक्त अरब अमीरात को संयुक्त राष्ट्र सुरक्षा परिषद में भेजेगा",
+   "id": "china-and-eu-criticise-us-move-to-restrict-ai-ch",
+   "country": "China",
+   "label": "चीन",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "चीन और यूरोपीय संघ ने एआई चिप निर्यात को प्रतिबंधित करने के अमेरिकी कदम की आलोचना की",
+   "summary": "बीजिंग के वाणिज्य मंत्रालय ने चेतावनी दी है कि अगर अमेरिका नए कानून पारित करने के बाद आगे बढ़ता है तो वह जवाबी कदम उठाएगा।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ईरान हमले पर अधिकारी के दावे पर संयुक्त अरब अमीरात को संयुक्त राष्ट्र सुरक्षा परिषद में भेजेगा।"
+     "text": "चीन और यूरोपीय संघ ने एआई चिप निर्यात को प्रतिबंधित करने के अमेरिकी कदम की आलोचना की।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "समझा। जारी रखें।"
+    },
+    {
+     "role": "ANALYST",
+     "text": "बीजिंग के वाणिज्य मंत्रालय ने चेतावनी दी है कि अगर अमेरिका नए कानून पारित करने के बाद आगे बढ़ता है तो वह जवाबी कदम उठाएगा।"
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWVoaTZNTXgyRFdtX1Q2ZjY1clE0Wkl2SmthMWpZdkIxTGV2RU1QRFJSOXV4OE5aYzZnbjhvT3JLZmJ1X2U3bmhlRWUwbFp0NU1FQVNHX09tcml6bUhYZUhSMlFRYXZtQzhrSlNYTTlnMHhQTFJ0eDBxSC1QaUtVNmctUWNWZmR3TDJKbnVDQ1JDTVZOT3pVaDdYTm9fZmZuSkNxZEJ0RThhVnlzUWYxOG1maWHSAboBQVVfeXFMUHdWblpiR21hajMtQzlCU2xNeWM5UTRwMnFYUGUyMmlIVGMyNTAyS3dhRXFXZUQzQ0MzZVM0U2xYS0x6bmxlMUNkZkg4bDdYcnREM1ByMDFhZmc1Mm1LdTBrYWY4YnlHT21GMFpYT2RMNi10ZDk2V2RXS1owOGs3YzR4SVdDV2pjTmsxc0Q4X0M5Y2xkNEdfR1NVTUhrOVNJcWRkQTJudVlzVlZ6T0FldmFIaTYyd2dzVjRR?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-22T10:19:21Z",
+   "time": "2026-12-22T14:38:28Z",
    "countries": [
-    "United Arab Emirates",
+    "China",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "democrats-plan-to-call-hegseth-other-pentagon-of",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "डेमोक्रेट्स ने ईरान युद्ध के बारे में गवाही देने के लिए हेगसेथ और पेंटागन के अन्य अधिकारियों को बुलाने की योजना बनाई है",
+   "summary": "डेमोक्रेट्स ने ईरान युद्ध के बारे में गवाही देने के लिए हेगसेथ और पेंटागन के अन्य अधिकारियों को बुलाने की योजना बनाई है",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "डेमोक्रेट्स ने ईरान युद्ध के बारे में गवाही देने के लिए हेगसेथ और पेंटागन के अन्य अधिकारियों को बुलाने की योजना बनाई है।"
+    }
+   ],
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0p1OGxPV1I5cWlBUUE2b25nTmdyYl9vcjZIYXp0ZTVCVTdUOEVBNW5KQjI4VVlza0xla2cwd1UyUTBXMTJyS3Y2Z1RLdl92YzgwLXBSaG5Ra0tpeG5WdzhSdWVmMm0ybnhLTENaNE9pWlQzbjR5RVl1dHIxSE9taVFkRkxaWC1kcVlaLTQ5REtQLVRJMGk4aGNOb0xBUW5NbW9VUUU5Yk83bDJXeXhVZWIwYm1ONFNPeU1kUjExT1E?oc=5",
+   "type": null,
+   "time": "2026-12-22T20:24:39Z",
+   "countries": [
+    "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "pakistan-army-backs-saudi-arabia-against-houthi-",
-   "country": "Yemen",
-   "label": "यमन",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "हौथी हमलों के खिलाफ पाकिस्तानी सेना ने सऊदी अरब का समर्थन किया, रेको दिक परियोजना आगे बढ़ने का वादा किया",
-   "summary": "हौथी हमलों के खिलाफ पाकिस्तानी सेना ने सऊदी अरब का समर्थन किया, रेको दिक परियोजना आगे बढ़ने का वादा किया",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "हौथी हमलों के खिलाफ पाकिस्तानी सेना ने सऊदी अरब का समर्थन किया, रेको दिक परियोजना आगे बढ़ने का वादा किया।"
-    }
-   ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOem1ObzJXTlNUenkwVUNxbjlnUHdvS2c0T0cxdkNMRS1hMF92ZE05OXZENnNJX1J5MWpMbUR2UDh4eDhFNU5ranV2THFGblktZWhNc1NuSG8xZXJ5U1lsTldFYnV2OGlhXzdPRlhtaFdXb3ZwMDlPbU0ydUxKS0dKU19QRURuSjR1blNFS0doN0VnM3RSOU1XNDNzTmJxdlU1UGppSl9nS2dvTE4wMGNqVVhXTk5NWDhwZ3dZbHZRMWJGcy1SdjFnUXRIWE4?oc=5",
-   "type": null,
-   "time": "2026-12-22T12:40:38Z",
-   "countries": [
-    "Yemen",
-    "Pakistan",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "fifteen-new-end-user-domain-sales-from-a-dubai-s",
+   "id": "uae-condemns-israeli-opposition-politicians-over",
    "country": "United Arab Emirates",
    "label": "संयुक्त अरब अमीरात",
    "lat": 25.2,
    "lon": 55.3,
    "flag": "🇦🇪",
-   "severity": "critical",
+   "severity": "info",
    "category": "UAE",
-   "headline": "दुबई के एक स्कूल से लेकर सतही खदानों तक, पंद्रह नए अंतिम उपयोगकर्ता डोमेन की बिक्री",
-   "summary": "दुबई के एक स्कूल से लेकर सतही खदानों तक, पंद्रह नए अंतिम उपयोगकर्ता डोमेन की बिक्री",
+   "headline": "यूएई ने अरब नागरिकों को निशाना बनाने वाली 'नस्लवादी' टिप्पणियों पर इजरायली विपक्षी राजनेताओं की निंदा की",
+   "summary": "यूएई ने अरब नागरिकों को निशाना बनाने वाली 'नस्लवादी' टिप्पणियों पर इजरायली विपक्षी राजनेताओं की निंदा की",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "दुबई के एक स्कूल से लेकर सतही खदानों तक, पंद्रह नए अंतिम उपयोगकर्ता डोमेन की बिक्री।"
+     "text": "यूएई ने अरब नागरिकों को निशाना बनाने वाली 'नस्लवादी' टिप्पणियों पर इजरायली विपक्षी राजनेताओं की निंदा की।"
     }
    ],
-   "source": "Domain Name Wire",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUi1pRWZRREkwZUc2dVVZUkpfbm1iY1V0V0Q3LWM4cTFVV0c0eXhsY2xfZm9tZFpkQ3NGMUludVZKdUJEdHZ1UnZodjNZZWpNQ3hYWmdjTmtYbTlsdXNvQnppWldoeWR1X05fV0JOQnJ1VXRPR1pIellQVXFCMFZFSDl4cVFrZFNSYWtOV0xqbTU0a3M4bWRXa1FIRFYybl8wb3lqSV9XQnVBOUpQaFE?oc=5",
+   "source": "Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvZk1QVXQwaWZPOHliR0VaVnRTNlFiWGtOMm1ZWDJwamQxcEtpdS15c1FSdjNnN0NqMmR3WEJvMUVwQnp0SXV1UzBEZTBMbm9Ia2FVdDFn?oc=5",
    "type": null,
-   "time": "2026-12-22T20:33:09Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "uae-blasts-israeli-politicians-for-racist-statem",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "यूएई ने अरब इजरायलियों के खिलाफ 'नस्लवादी बयानों' के लिए इजरायली राजनेताओं की आलोचना की",
-   "summary": "यूएई ने अरब इजरायलियों के खिलाफ 'नस्लवादी बयानों' के लिए इजरायली राजनेताओं की आलोचना की",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "यूएई ने अरब इजरायलियों के खिलाफ 'नस्लवादी बयानों' के लिए इजरायली राजनेताओं की आलोचना की।"
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ1p3N3ZrYlpNbUJkRHdwN1l4b240LVhqUU85MmpjejVSSmtjUFlWUXRuWURuNi04Mnlza2tLaWRJS1RzRWhYMUdtMVJVbTFtNllqTkR5by1vOVUwYThOZUVZY01sMkNrY2wyTC1FV1Fqc2FWVkUza01pSnRNWkdmUWhaQUh1WUU3aHlKdGZrZ2FmY25TVUNaNjlYQ19YdnNBWllTMEtxdzJOME40UWpHVjF0NFFlaDQ1V0s3Tw?oc=5",
-   "type": null,
-   "time": "2026-12-22T20:31:43Z",
+   "time": "2026-12-22T23:25:20Z",
    "countries": [
     "United Arab Emirates",
     "Israel"
+   ]
+  },
+  {
+   "id": "uae-and-canada-seek-deeper-ties-in-economy-and-i",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "यूएई और कनाडा अर्थव्यवस्था और नवाचार में गहरे संबंध चाहते हैं | गल्फ टुडे - समाचार पत्र",
+   "summary": "यूएई और कनाडा अर्थव्यवस्था और नवाचार में गहरे संबंध चाहते हैं | गल्फ टुडे - समाचार पत्र",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "यूएई और कनाडा अर्थव्यवस्था और नवाचार में गहरे संबंध चाहते हैं | गल्फ टुडे - समाचार पत्र।"
+    }
+   ],
+   "source": "Magzter",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWt0X0ptZm0yOWEzTkg3LWhzTDB2YkhwRGo5NlZPUUFDRjhoM0lyZkdMektoOUV1TnRVb0Y0SVp0WmRrMzVsWGRsdExDMnpqekhUVU1YM0ZxeWVQYkFjRm16cHBaemR2bjB3VjdHcjhvZVZsNXJxSFVLbjgyVEpWc3NidkRYU1ZGNEVGWi1Ma3JnalZWZ2ptbGRWdXJyYVBqcnJjNUd4ZG8xeThkbllZ?oc=5",
+   "type": null,
+   "time": "2026-12-23T00:00:18Z",
+   "countries": [
+    "United Arab Emirates",
+    "Canada"
    ]
   }
  ]
