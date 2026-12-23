@@ -1,68 +1,304 @@
 {
- "updated": "2026-12-23T01:48:32.930133Z",
+ "updated": "2026-12-23T08:52:32.996448Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "trump-and-israel-s-eisenkot-meet-to-discuss-iran",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "watch",
-   "category": "World",
-   "headline": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
-   "summary": "Eisenkot met Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+   "id": "no-immediate-plan-for-further-military-action-in",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks."
+     "text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting."
     },
     {
      "role": "COMMANDER",
-     "text": "What's the impact?"
+     "text": "What's the situation now?"
     },
     {
      "role": "ANALYST",
-     "text": "Eisenkot met Trump at his Florida home, bypassing the White House and Washington in first visit to the US."
+     "text": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
     }
    ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-22T23:27:00Z",
+   "time": "2026-12-23T06:15:28Z",
    "countries": [
-    "United States of America",
-    "Israel",
     "Iran",
-    "Palestine",
-    "Syria"
+    "United States of America",
+    "Israel"
    ]
   },
   {
-   "id": "pakistan-pm-shehbaz-sharif-admits-india-moved-ah",
+   "id": "afghan-officials-say-new-pakistani-airstrikes-ki",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "info",
+   "severity": "critical",
    "category": "Pakistan",
-   "headline": "Pakistan PM Shehbaz Sharif Admits India Moved Ahead Economically: 'We Just Kept Watching'",
-   "summary": "Pakistan PM Shehbaz Sharif Admits India Moved Ahead Economically: 'We Just Kept Watching'",
+   "headline": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
+   "summary": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan PM Shehbaz Sharif Admits India Moved Ahead Economically: 'We Just Kept Watching'."
+     "text": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed."
     }
    ],
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcnl2dmFQOTlKWnBGTXBHMHRoRTVya2d4M2wwRV92eExVZWpITWJxTHlBUXI5TURZTzRab3lLektrZ3JqTFdsNXRwS2tpUG85ejFuckdrbUpiaDNDVXo4QUdXcndTT010M2lIUUZxaWlPRDlycnBvZm1WRlZCeVNrQWxSbXl1bjNMUUU0dVo2eG1DRGtybzNRU3YzTjh2UHA1Qi1TTnladE54SzNlaDNpMW9VejNTQmg1cHNKV0dib0dScFhpc25B?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
    "type": null,
-   "time": "2026-12-22T17:56:50Z",
+   "time": "2026-12-23T07:44:00Z",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "ukraine-war-briefing-kyiv-strikes-russia-with-fi",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+    }
+   ],
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZlVWFlUjYtT0pEU29QbnZzNGV2MWVWQnNzN2tNeWdSMUpqNWs0dExlZ20yZ3kza2R0X1MwcERQdHljWVp1d1A3amJ5by1mdVZVMkZ5Wi1IZ2JHSUpnU08yeG50bDZlVGhYVVZZZ2w2VXZ3TGRkUzZHQUFmRHdORXJUWF8xa0txemFiV2JRVm5jbUN1NXFmUzk5QXRBS1JUbGNqOHIySFYyR3ppeE1RX29XcjlMYUdyQ3pVcEwyMG9RMmE5dFdVVDdZc0piTDNCT0JiSG9GTVZSYmI3cFYtZVc2MFJkeFl6cDlz?oc=5",
+   "type": null,
+   "time": "2026-12-23T04:59:00Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "afghanistan-says-pakistan-airstrike-kills-12-as-",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb",
+   "summary": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb."
+    }
+   ],
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVQ0MExWcDZUN0t5WXdGY1AwRHU1b0hvZ2Vyd09mV3F0UXhpXzZ0NWNfZFNPaVN4T0hTLVlsTFpnbmo1QVdUSF9xS1JQd1ctRkdUWENwWjMxd01zcXo0ZFFJck5qSElwT1BUekpKWFhNRlRJNS05WWdYOHVtcE4wUW5pTlEtbnpZbGQzb1BxOE9XdzhJU1V0S00yc3RRTTZBa1dHbHUzNEpQa3ZTN0czaU5Kcw?oc=5",
+   "type": null,
+   "time": "2026-12-23T05:55:00Z",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russian-strikes-kill-at-least-10-in-ukraine-on-e",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-23T07:21:26Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "pakistan-airstrikes-in-afghanistan-kill-12-mostl",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Pakistan airstrikes in Afghanistan kill 12, mostly women and children: Taliban",
+   "summary": "Pakistan airstrikes in Afghanistan kill 12, mostly women and children: Taliban",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan airstrikes in Afghanistan kill 12, mostly women and children: Taliban."
+    }
+   ],
+   "source": "connectedtoindia.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMUN6SUJSVFZCdm1TWlVVQlR3Z3BsNXhFX0E5amduTGVFczRUY2xxcWlYeEQ0U2xYTDBkZ2RBLUI2djhJRGhZZVNTVmJXeTNPSEF6Q0lDVVo2NHdnNzR4SGpCR1kxU3cyN3FZeGVtWnltcnhiRnVpcWhFeWdpWkFVWFdqZUdBOTZWclh0UzBaMWhIdERDOWticjh3dFZDLXpKamJjdlNPT0sxU2dIZFZN?oc=5",
+   "type": null,
+   "time": "2026-12-23T08:24:51Z",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "pakistan-pm-shahbaz-sharif-praises-india-s-growt",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi",
+   "summary": "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi."
+    }
+   ],
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWVBSRVFVMEZNWXRQRlJGa1lLdVNZZWl4RkJyRngzUWZOZE5PRUdDbFlGZHR6OU1wTVJkMUtVRWxieHJNelYtenlrREVNTEtTVG9Cc0hfeVlzRVc0M3pGQ0tIZUFfdlVoVXV4Z01TMzlmMFR0WURnQjdEVDN4Z3NzOV9TUWJjbXJncDRpVzJMUm8tR0xFcmV1X3ZhNGZnNmdzQmdDVlpVeERYWFhydklPNlFZWWtMRUZNcUNoRkRHUGxzOVgzU1ZyaWhvS2U1VC1udEpfaXQ4aVFkM0k2MDVucm9iU0VQbFA3bkhjb2lhb19EU2JzRndSUzA5QlVnSDJwMlVaTVBtZ2xuX0lHNnpORVo2NmFHeHfSAZwCQVVfeXFMT1ViSGVpdG1DbDdsTFhnelJYSDIteWNTUHRJelBDekRWTi1EUWVwZWtMN0dWYkFLOERRcjNqMmZzaWtzNVl5WUd5TVlEcGVMQUNYekpjdUJIZGJQUU1RdTZPZlVFa1BrR0FfdkdKcjNqcV9LV2hFVGRwRnlBU2I5VEFkdmlFbU1yanFxSEhTbUhRclJvX3Fxc2ZzT2pPLTFQa09LOUpxTXd0VDB2R3pPQWh4Qno2YUc2ZHM1Y1dXSW9ZV0ZkSFJUcHJFa3NwZ0ZKYzFIZDRnMjN3eVA1N1hNSXdIdFpLMXgyYktVU1FCV3hGVWlUbk01a0FwZUFNc0JUVVlLbjA1RngyMTQtM3RwUnp4ZWlEdHJzbnIzOFo?oc=5",
+   "type": null,
+   "time": "2026-12-23T04:02:47Z",
    "countries": [
     "Pakistan",
     "India"
+   ]
+  },
+  {
+   "id": "uae-president-declares-2027-the-year-of-resilien",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "UAE President declares 2027 the ‘Year of Resilience’, February 28 as annual ‘Day of Resilience’",
+   "summary": "UAE President declares 2027 the ‘Year of Resilience’, February 28 as annual ‘Day of Resilience’",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE President declares 2027 the ‘Year of Resilience’, February 28 as annual ‘Day of Resilience’."
+    }
+   ],
+   "source": "Gulf Business",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUmJWVFpZY0pZczlxMW9CWFk5VW5kejJJSmp2dGVITm5EOEJ1TmwyLTYxcHhWUk5MV1FheEFBX1htTGJlN1pmMFRNejhSdUIwX0c4UEhpMUZ1OXdCdUQxTVVSWVllZE52bmpuUE5hVFRqOTE0el9yb2xWNGxDaUZrQ3FwNnVSaUJ2WVdsS3BUYnpCZ21ZNnNmeExXck8wY0kwcldyd0I3Y2wzY1VQMms2TUFGZFBENzlDQjhnSTZ5U2F2TmxiQVVV?oc=5",
+   "type": null,
+   "time": "2026-12-23T07:17:37Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "karachi-s-expanding-urban-sprawl-threatens-sea-t",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "high",
+   "category": "Pakistan",
+   "headline": "Karachi's expanding urban sprawl threatens sea turtle nests",
+   "summary": "In the black of night, dozens of tiny turtles shuffle towards the sea across Pakistan’s sandy southern shoreline, part of a journey repeated each winter that is increasingly under threat from expanding urban areas.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Karachi's expanding urban sprawl threatens sea turtle nests."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What's the situation now?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "In the black of night, dozens of tiny turtles shuffle towards the sea across Pakistan’s sandy southern shoreline, part of a journey repeated each winter that is increasingly under threat from expanding urban areas."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2053220/karachis-expanding-urban-sprawl-threatens-sea-turtle-nests",
+   "type": null,
+   "time": "2026-12-23T05:35:16Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russia-pounds-ukraine-s-kyiv-zaporizhzhia-ahead-",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-23T00:18:25Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
    ]
   },
   {
@@ -83,7 +319,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "Any casualties?"
     },
     {
      "role": "ANALYST",
@@ -101,245 +337,29 @@
    ]
   },
   {
-   "id": "us-approves-12bn-ballistic-warning-system-for-sa",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "uae-condemns-israeli-politicians-racist-remarks-",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "info",
-   "category": "World",
-   "headline": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-   "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+   "category": "UAE",
+   "headline": "UAE condemns Israeli politicians’ racist remarks amid surge in anti-Arab violence",
+   "summary": "UAE condemns Israeli politicians’ racist remarks amid surge in anti-Arab violence",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "US approves $12bn ballistic warning system for Saudi Arabia: What we know."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The State Department said the proposed sale would advance US foreign policy and national security goals."
+     "text": "UAE condemns Israeli politicians’ racist remarks amid surge in anti-Arab violence."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+   "source": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSThQeS04Tzc3Q0xjRVJ5TERjX0xWZUR6ek4xeWQ4dTdJOUMzSndnaWpqZzJFdXdYMzc1bGxsWVJVYzFPVi1hT1RsallTXzh2a01WTl8xU0dpRTB1VVJfMlBUUzhlSDVZTDVTNFJqU3NaZ05PQzBHWS12S2w1WUplWU5oZVdqLXdKV0VGc25sTVhldkpYaDBQR2VadXVpQWlUQU5IMGhIYVdDa2NFUWZEQWg2cVdBRGVoMUVrUmQ4b1NnNnM?oc=5",
    "type": null,
-   "time": "2026-12-22T22:36:31Z",
+   "time": "2026-12-23T06:19:48Z",
    "countries": [
-    "United States of America",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "ukraine-claims-first-successful-use-of-its-own-b",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Ukraine claims first successful use of its own ballistic missile",
-   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Ukraine claims first successful use of its own ballistic missile."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
-    }
-   ],
-   "source": "dw.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZRE4ybjNxOUktQdIBngFBVV95cUxNekJMRnpjT0FuZ1QyWVpMUmxuTGI1aEFZVnFWV0FiNGc4UUtqNjNadV9NR1huczVsYkRiTUE2MjBCTVY0Q3l0YlhJLW1CYnQ3RUpNQUY1SFRXeG5aMHpsWkZ1OUw0UWFKM09MbGdvdC1aLWFkSS1xNnAteXJ3dkZMOFlFX0NUQ3NPWnZZcXBBUkhnSF9UZUdUMHRaVUJuQQ?oc=5",
-   "type": null,
-   "time": "2026-12-22T20:45:00Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "oman-and-pakistan-affirm-enhanced-trade-investme",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Oman and Pakistan Affirm Enhanced Trade, Investment, Maritime Connectivity and Logistics Cooperation - Fana News -",
-   "summary": "Oman and Pakistan Affirm Enhanced Trade, Investment, Maritime Connectivity and Logistics Cooperation - Fana News -",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Oman and Pakistan Affirm Enhanced Trade, Investment, Maritime Connectivity and Logistics Cooperation - Fana News -."
-    }
-   ],
-   "source": "Fana News -",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXI5YnNVWVRnMlpqSlRPeDNpdnJKUHJlZklNNmJqVGpiUVpSdG9YSzdjZ2RvSTJNOTh1UWY3QlNkRnFFRHYzSFJCY2h6c0ZHLXJzUVZXUlNaOVlxcnpWWnVwY0ltOXRsaUIxTWlpRS1vTXQyWFpySXFINnVHZVZlSmlSNW5ZSEJrblZOOXJtenR5OVdCSE0yNmdWcmJJYVprRlVFVk1sVkI3Q3Z3YTZTSnZOTmprUDVCN082MGlUdGJKT3hocmNGUW9VOGdOci10QXc?oc=5",
-   "type": null,
-   "time": "2026-12-22T13:49:03Z",
-   "countries": [
-    "Pakistan",
-    "Oman"
-   ]
-  },
-  {
-   "id": "hegseth-summoned-to-answer-for-iran-war-when-dem",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-   "summary": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Hegseth summoned to answer for Iran war when Democrats take Senate control."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-22T20:57:23Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "india-rejects-pakistan-s-reko-diq-attack-allegat",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "India Rejects Pakistan’s Reko Diq Attack Allegations, Says Islamabad Should ‘Stop Pointing Fingers’",
-   "summary": "India Rejects Pakistan’s Reko Diq Attack Allegations, Says Islamabad Should ‘Stop Pointing Fingers’",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "India Rejects Pakistan’s Reko Diq Attack Allegations, Says Islamabad Should ‘Stop Pointing Fingers’."
-    }
-   ],
-   "source": "Open Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZC0wUVotVzdDWWhCV2Zaenhhazlrbmd3eDk1aWlabHlmR3Bjc2R0bVlHNFBBeTAyc1hZSUh0UmVOUnJYbmdGYkVnSDkzNGZkZXJJZ09SV3RPdHJPV0ROWmZvSGQtU0dmNjRBbmRLSDhfR0hoLWhrd2pPTmNyRnpjUVhQV1NYcDFKbUljVWR0eGpVLWFEQTc1NkVRYnFDMVNycHc3RjR5OGdxUWxTd29OY0YxY1pscGMzd2h3c3dGOXBIRy1OUW42ZQ?oc=5",
-   "type": null,
-   "time": "2026-12-22T12:56:09Z",
-   "countries": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "tehran-vows-painful-revenge-after-us-strike-kill",
-   "country": "Iraq",
-   "label": "IRAQ",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-   "summary": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq."
-    }
-   ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
-   "type": null,
-   "time": "2026-12-22T23:46:00Z",
-   "countries": [
-    "Iraq",
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "russia-and-ukraine-step-up-attacks-on-bridges-ah",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "info",
-   "category": "World",
-   "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Understood. Go on."
-    },
-    {
-     "role": "ANALYST",
-     "text": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-22T21:32:03Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "oil-tops-us-93-after-houthis-claim-new-strikes-o",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Oil Tops US$93 After Houthis Claim New Strikes on Saudi Energy Sites",
-   "summary": "Oil Tops US$93 After Houthis Claim New Strikes on Saudi Energy Sites",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Oil Tops US$93 After Houthis Claim New Strikes on Saudi Energy Sites."
-    }
-   ],
-   "source": "International Business Times",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSYUU3emoxYzFVSC1RUGd3enQ4cGNhUXBBOGJ1SFR6YTE4U0xCN05DZnhEQ1BkR2NuNUhIaS15WjhKVHk1dHYyeFpvZWU2R083ZFF2dWxYWm5xQ3lQQVM5QVRFZWg0bmM4WDk1cjlJYTFTajlW?oc=5",
-   "type": null,
-   "time": "2026-12-22T21:53:59Z",
-   "countries": [
-    "Saudi Arabia",
-    "United States of America",
-    "Yemen"
+    "United Arab Emirates",
+    "Israel"
    ]
   },
   {
@@ -377,102 +397,33 @@
    ]
   },
   {
-   "id": "pakistan-hit-by-usd-1-5-billion-trade-loss-from-",
-   "country": "Afghanistan",
-   "label": "AFGHANISTAN",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
+   "id": "oil-prices-fall-as-trump-plays-down-prospect-of-",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "Pakistan hit by USD 1.5 billion trade loss from Afghan border closure",
-   "summary": "Pakistan hit by USD 1.5 billion trade loss from Afghan border closure",
+   "headline": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran",
+   "summary": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan hit by USD 1.5 billion trade loss from Afghan border closure."
+     "text": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran."
     }
    ],
-   "source": "ANI News",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcU5qY0lmdnVQZV9GWU9uMnVYaU01ZG9PUWRBU3RMR21jWXRvbDFQdzFEejJXYU16M2xJT0F1RERHcW1pcmpIYV83U2dhdDNid2tDSTRPbFZHMEdER1RwdlBEc0dvMFgxTEt2R0dKSkt3Ymo3ZVo5Z3pJZVNfdnhkLXZHck1MUmYzRjRJV2pHWHhyaDhOdXR1ckl2SlZtMTBKYW5IZm92RXlmd0hNX1NTQlRYQ05qUXVOX3VwODUyZXFxNE0?oc=5",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
    "type": null,
-   "time": "2026-12-23T01:00:00Z",
+   "time": "2026-12-23T08:48:00Z",
    "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "iran-war-live-irgc-says-four-iranians-killed-in-",
-   "country": "Iraq",
-   "label": "IRAQ",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-   "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T00:00:00Z",
-   "countries": [
-    "Iraq",
     "Iran",
     "United States of America"
    ]
   },
   {
-   "id": "china-and-eu-criticise-us-move-to-restrict-ai-ch",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "China and EU criticise US move to restrict AI chip exports",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "China and EU criticise US move to restrict AI chip exports."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Understood. Go on."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-22T14:38:28Z",
-   "countries": [
-    "China",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "democrats-plan-to-call-hegseth-other-pentagon-of",
+   "id": "did-trump-and-eisenkot-strike-a-chord-on-iran-wa",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
@@ -480,73 +431,116 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war",
-   "summary": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war",
+   "headline": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+   "summary": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war."
+     "text": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports."
     }
    ],
-   "source": "PBS",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0p1OGxPV1I5cWlBUUE2b25nTmdyYl9vcjZIYXp0ZTVCVTdUOEVBNW5KQjI4VVlza0xla2cwd1UyUTBXMTJyS3Y2Z1RLdl92YzgwLXBSaG5Ra0tpeG5WdzhSdWVmMm0ybnhLTENaNE9pWlQzbjR5RVl1dHIxSE9taVFkRkxaWC1kcVlaLTQ5REtQLVRJMGk4aGNOb0xBUW5NbW9VUUU5Yk83bDJXeXhVZWIwYm1ONFNPeU1kUjExT1E?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
    "type": null,
-   "time": "2026-12-22T20:24:39Z",
+   "time": "2026-12-23T07:55:25Z",
    "countries": [
     "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "uae-condemns-israeli-opposition-politicians-over",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "UAE condemns Israeli opposition politicians over ‘racist’ remarks targeting Arab citizens",
-   "summary": "UAE condemns Israeli opposition politicians over ‘racist’ remarks targeting Arab citizens",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE condemns Israeli opposition politicians over ‘racist’ remarks targeting Arab citizens."
-    }
-   ],
-   "source": "Ynetnews",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvZk1QVXQwaWZPOHliR0VaVnRTNlFiWGtOMm1ZWDJwamQxcEtpdS15c1FSdjNnN0NqMmR3WEJvMUVwQnp0SXV1UzBEZTBMbm9Ia2FVdDFn?oc=5",
-   "type": null,
-   "time": "2026-12-22T23:25:20Z",
-   "countries": [
-    "United Arab Emirates",
+    "Iran",
     "Israel"
    ]
   },
   {
-   "id": "uae-and-canada-seek-deeper-ties-in-economy-and-i",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "UAE and Canada seek deeper ties in economy and innovation | Gulf Today - newspaper",
-   "summary": "UAE and Canada seek deeper ties in economy and innovation | Gulf Today - newspaper",
+   "id": "pakistan-strikes-terrorist-camps-hideouts-in-afg",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "info",
+   "category": "World",
+   "headline": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika",
+   "summary": "Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan’s Paktika province, with initial reports suggesting that 19 terrorists had been killed.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "UAE and Canada seek deeper ties in economy and innovation | Gulf Today - newspaper."
+     "text": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Okay, what else?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan’s Paktika province, with initial reports suggesting that 19 terrorists had been killed."
     }
    ],
-   "source": "Magzter",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWt0X0ptZm0yOWEzTkg3LWhzTDB2YkhwRGo5NlZPUUFDRjhoM0lyZkdMektoOUV1TnRVb0Y0SVp0WmRrMzVsWGRsdExDMnpqekhUVU1YM0ZxeWVQYkFjRm16cHBaemR2bjB3VjdHcjhvZVZsNXJxSFVLbjgyVEpWc3NidkRYU1ZGNEVGWi1Ma3JnalZWZ2ptbGRWdXJyYVBqcnJjNUd4ZG8xeThkbllZ?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
    "type": null,
-   "time": "2026-12-23T00:00:18Z",
+   "time": "2026-12-23T08:20:29Z",
    "countries": [
-    "United Arab Emirates",
-    "Canada"
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "us-approves-12bn-ballistic-warning-system-for-sa",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+   "summary": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "US approves $12bn ballistic warning system for Saudi Arabia: What we know."
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0MyWjdJM2IycWhKbThrSVpOcWU5Y2RuUkt6dFkzSnRyTGNac2ZKY0ZXTm1oanBQZWRJZkZkNWNGUUptZUhhTFZWa3BhUUJSVmFsVl96dTE0MWhvQjk5elRjbGZPa2ZQT08teGZQeng1WERMeFJnSXNCaUoxcVBxdDh2N1hxSVZ5Q3FWb1NWUlFXdmpnaE9SaU1yM3E1T2JFWHRCZFYzLTh3NHFMYndjbXMxUdIBuAFBVV95cUxOMkhpeTFSSHVSYlRMY3lqWFNRLWtYZkd0ZTVPOTFTd09oT3IxMU9WekFmOURoaW5nSHY0LVBjUF8wMGxmOEF2NXYxdmpWRTlGemlMQXJsOE13ZmZWTDBLbUxMS3lOcHh1SGwxUG5XdVh4UTNOckR4WGRITEplS0lPU1ctUjE5RW1MSGdBUVZaWHNVcFNPcEN4TUt4NzZMb2RfLVhFNG44NElGTEt2dkd6c1F1NzBzYnRJ?oc=5",
+   "type": null,
+   "time": "2026-12-22T22:39:30Z",
+   "countries": [
+    "United States of America",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "watch-trump-says-no-immediate-iran-strike-plan-a",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Watch Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+   "summary": "Watch Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Watch Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher."
+    }
+   ],
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWlhQYTBseDNTTDdVcWoxQkxHYmtPNmZ6akczMnctRUFQNGFJdlRJU093UHFkVGpkcW02N29WSnc4clhsUDZZZ18zUUNpUjRhV0pwQ09NOTFtZ0N1dkRoREVVVHo4dGszTTFpc0wxSmQyUTdvT2oxRENWWk1Fd3EtRVZTbERiOVlYVmtoTXVQWWZUNUZsSFdWNA?oc=5",
+   "type": null,
+   "time": "2026-12-23T08:17:07Z",
+   "countries": [
+    "United States of America",
+    "Iran"
    ]
   }
  ]
