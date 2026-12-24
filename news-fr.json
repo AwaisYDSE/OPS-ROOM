@@ -1,527 +1,56 @@
 {
- "updated": "2026-12-23T21:38:15.425072Z",
+ "updated": "2026-12-24T16:36:00.482529Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
   {
-   "id": "uae-investors-are-pulling-stake-in-trump-family-",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "Les investisseurs des Émirats arabes unis retirent leur participation dans la société de cryptographie liée à la famille Trump",
-   "summary": "Les investisseurs des Émirats arabes unis retirent leur participation dans la société de cryptographie liée à la famille Trump",
+   "id": "at-least-19-people-killed-in-suicide-bombing-at-",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Au moins 19 personnes tuées dans un attentat suicide lors de funérailles au Pakistan",
+   "summary": "Les médias locaux suggèrent que le bilan des victimes de l'explosion dans la province de Khyber Pakhtunkhwa pourrait encore s'alourdir.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Les investisseurs des Émirats arabes unis retirent leur participation dans la société de cryptographie liée à la famille Trump."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5",
-   "type": null,
-   "time": "2026-12-23T21:00:00Z",
-   "countries": [
-    "United States of America",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "no-immediate-plan-for-further-military-action-in",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "high",
-   "category": "Middle East",
-   "headline": "Pas de plan immédiat pour une nouvelle action militaire en Iran, déclare Trump après la réunion d'Eizenkot",
-   "summary": "Lors de sa première rencontre avec le président américain, le nouveau Premier ministre israélien a qualifié Trump de « meilleur ami d’Israël ».",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Aucun plan immédiat pour de nouvelles actions militaires en Iran, a déclaré Trump après la réunion d’Eizenkot."
+     "text": "Au moins 19 personnes tuées dans un attentat suicide lors de funérailles au Pakistan."
     },
     {
      "role": "COMMANDER",
-     "text": "Donnez-moi les détails."
+     "text": "Des victimes ?"
     },
     {
      "role": "ANALYST",
-     "text": "Lors de sa première rencontre avec le président américain, le nouveau Premier ministre israélien a qualifié Trump de « meilleur ami d’Israël »."
+     "text": "Les médias locaux suggèrent que le bilan des victimes de l'explosion dans la province de Khyber Pakhtunkhwa pourrait encore s'alourdir."
     }
    ],
    "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-23T15:26:37Z",
+   "time": "2026-12-24T15:31:12Z",
    "countries": [
-    "Iran",
-    "United States of America",
-    "Israel"
-   ]
-  },
-  {
-   "id": "spacex-says-it-throttled-ukraine-s-drone-forces",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "info",
-   "category": "World",
-   "headline": "SpaceX dit avoir étranglé les forces de drones ukrainiennes",
-   "summary": "SpaceX dit avoir étranglé les forces de drones ukrainiennes",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "SpaceX affirme avoir étranglé les forces de drones ukrainiennes."
-    }
-   ],
-   "source": "Politico",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdm1oX0RfSUNYOHZFZGZvU0QzV1d6bmZfMS14MjV5WDh3RGNJbEhpcDlDRGU5SUpnamxCd0I4QkN4TnAwajFHQ0c1aVRzemYyWEMxUjRuWFdxSHNZQjF1bm4zdXJ3V2ttOEhnclJKMEkyODNuNVFWVWV1eUlCSWNQdS13?oc=5",
-   "type": null,
-   "time": "2026-12-23T20:10:00Z",
-   "countries": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "oil-price-falls-after-trump-says-no-immediate-pl",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Le prix du pétrole chute après que Trump ait déclaré qu'il n'y avait aucun projet immédiat de frappe contre l'Iran",
-   "summary": "Le prix du pétrole chute après que Trump ait déclaré qu'il n'y avait aucun projet immédiat de frappe contre l'Iran",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le prix du pétrole chute après que Trump a déclaré qu’il n’avait aucun projet immédiat de frappe contre l’Iran."
-    }
-   ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5",
-   "type": null,
-   "time": "2026-12-23T19:32:00Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "pakistan-carries-out-airstrikes-in-eastern-afgha",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Le Pakistan mène des frappes aériennes dans l'est de l'Afghanistan, faisant de nombreuses victimes",
-   "summary": "Le Pakistan mène des frappes aériennes dans l'est de l'Afghanistan, faisant de nombreuses victimes",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan mène des frappes aériennes dans l’est de l’Afghanistan, faisant de nombreuses victimes."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
-   "type": null,
-   "time": "2026-12-23T17:55:00Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "turkiye-saudi-arabia-seek-joint-production-of-fi",
-   "country": "Saudi Arabia",
-   "label": "ARABIE SAOUDITE",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "La Turquie et l'Arabie Saoudite cherchent à produire conjointement des avions de combat et des drones",
-   "summary": "La Turquie et l'Arabie Saoudite travaillent à la fabrication conjointe d'avions de combat et d'autres équipements militaires, a déclaré l'agence gouvernementale de l'industrie de défense après la visite d'un ministre saoudien chez le fabricant de l'avion de combat Kaan.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La Turquie et l’Arabie Saoudite cherchent à produire conjointement des avions de combat et des drones."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Pourquoi ce déménagement ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "La Turquie et l'Arabie Saoudite travaillent à la fabrication conjointe d'avions de combat et d'autres équipements militaires, a déclaré l'agence gouvernementale de l'industrie de défense après la visite d'un ministre saoudien chez le fabricant de l'avion de combat Kaan."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053259/turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones",
-   "type": null,
-   "time": "2026-12-23T13:27:48Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "russian-strikes-kill-at-least-14-in-ukraine-as-c",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Des frappes russes font au moins 14 morts en Ukraine à l'approche du cessez-le-feu de Noël",
-   "summary": "Parmi les personnes tuées figurent une mère et ses deux filles à Zaporizhzhia, alors qu'une attaque soutenue contre Kiev a coupé l'électricité à des milliers de personnes.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les frappes russes font au moins 14 morts en Ukraine à l'approche du cessez-le-feu de Noël."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Parmi les personnes tuées figurent une mère et ses deux filles à Zaporizhzhia, alors qu'une attaque soutenue contre Kiev a coupé l'électricité à des milliers de personnes."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-23T18:43:15Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "oil-prices-fall-after-trump-says-no-near-plan-to",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Les prix du pétrole chutent après que Trump déclare qu'il n'y a aucun projet de frappe contre l'Iran",
-   "summary": "Les prix du pétrole chutent après que Trump déclare qu'il n'y a aucun projet de frappe contre l'Iran",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les prix du pétrole chutent après que Trump ait déclaré qu’il n’y avait aucun projet imminent de frapper l’Iran."
-    }
-   ],
-   "source": "Transport Topics",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uOHlYMTlkWEpwMU5pSEtKaV9rNml4V05PWjZKbXpmMzFRQ2M2d3l0dlVIVWM2V1V6dFJTdnNCOC05Si1FT1kzcmhyUTdURGpuMXA4Y25IaXctWEV5aGM2LWFqSTAzSFF4RmtZQQ?oc=5",
-   "type": null,
-   "time": "2026-12-23T13:21:45Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "cristiano-ronaldo-goal-helps-al-nassr-beat-al-ah",
-   "country": "Saudi Arabia",
-   "label": "ARABIE SAOUDITE",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "Le but de Cristiano Ronaldo aide Al-Nassr à battre Al-Ahli et à remporter la Super Coupe d'Arabie saoudite",
-   "summary": "Al-Nassr a battu Al-Ahli 3-1 en finale de la Super Coupe d'Arabie Saoudite alors que l'ancienne star de Manchester United et du Real Madrid approche les 1 000 buts.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le but de Cristiano Ronaldo aide Al-Nassr à battre Al-Ahli pour remporter la Super Coupe d'Arabie saoudite."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "D'accord, quoi d'autre ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Al-Nassr a battu Al-Ahli 3-1 en finale de la Super Coupe d'Arabie Saoudite alors que l'ancienne star de Manchester United et du Real Madrid approche les 1 000 buts."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T19:33:44Z",
-   "countries": [
-    "Saudi Arabia",
-    "Spain"
-   ]
-  },
-  {
-   "id": "iran-s-strategy-for-a-wider-war-and-building-eco",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "La stratégie iranienne pour une guerre plus large et le renforcement de la résilience économique",
-   "summary": "Téhéran étend la portée de sa dissuasion militaire tout en restructurant son économie pour résister aux sanctions américaines.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La stratégie de l’Iran pour une guerre plus large et le renforcement de la résilience économique."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Que savons-nous jusqu’à présent ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Téhéran étend la portée de sa dissuasion militaire tout en restructurant son économie pour résister aux sanctions américaines."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T15:43:05Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "-heinous-acts-of-aggression-india-condemns-pakis",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "« Actes d'agression odieux » : l'Inde condamne les frappes aériennes du Pakistan sur l'Afghanistan et soutient la souveraineté de Kaboul...",
-   "summary": "« Actes d'agression odieux » : l'Inde condamne les frappes aériennes du Pakistan sur l'Afghanistan et soutient la souveraineté de Kaboul...",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "« Actes d'agression odieux » : l'Inde condamne les frappes aériennes du Pakistan sur l'Afghanistan et soutient la souveraineté de Kaboul..."
-    }
-   ],
-   "source": "Firstpost",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOWhpOFdBaWZyT1ZMc0ZVREh3dFBSNnNQdE5ZdHBwUXJWaWZ5V0w0d1ZCLTl1WEVJMXE2VlhieUZXbnVWWTB5MW9IancwTmVYblpTeG0xd1JoTE83RXU2anplVFhnY0MyaEVaOVpnSW80RG9wWnpmbGJMQ2hud2NYOTBVaUpQdFVkVmwzOVphdnR0M1ZENzljUVBJZENEd3cyRXY3TzRZOWh1bGJJcDZQNmZ3NWZuem9sbDhRTEhSZElLbXlpSWgwRHFGZUFnNzJVQ1NQMWhrRGx6S3BMTGVqbDVB0gHnAUFVX3lxTE84bzZzeG9NQmNObENmRVBmSjNiVEY3RDd0ek1JZFJCZTlzMHgwNG1lV0tmNkdlSXhUVmVweDBtNE9SNmxyc2t1NEhhb25HYWZfQlhMRHJlRXNnMzQ2bmZEM09wR2tsT1BzOUcyb3hUTmVMbGxuNXo0N0ZCRTJHMmVLZklhSHRseUtpMnYxUUc4NlhJN0FqWi1UVlFoXzA4NGxHVU5LTF9NYkJoWTFRWURqZlFxNDV1ck1nRXZIODhJWTh2MHZKVDdVWmpickpjQlRvREVXUUVINnN2M25CMFZxRUFwYlF5TQ?oc=5",
-   "type": null,
-   "time": "2026-12-23T17:17:47Z",
-   "countries": [
-    "Pakistan",
-    "India",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "pakistan-launches-deadly-air-raids-on-afghanista",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "Le Pakistan lance des raids aériens meurtriers sur l'Afghanistan",
-   "summary": "Le Pakistan lance des raids aériens meurtriers sur l'Afghanistan",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan lance des raids aériens meurtriers sur l'Afghanistan."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5",
-   "type": null,
-   "time": "2026-12-23T11:09:31Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "russia-refuses-to-compromise-ahead-of-ukraine-ch",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "info",
-   "category": "World",
-   "headline": "La Russie refuse de faire des compromis avant le cessez-le-feu de Noël en Ukraine",
-   "summary": "La Russie a lancé une série de missiles balistiques sur l'Ukraine avant le cessez-le-feu de Noël de 48 heures.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La Russie refuse de faire des compromis avant le cessez-le-feu de Noël en Ukraine."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Compris. Continue."
-    },
-    {
-     "role": "ANALYST",
-     "text": "La Russie a lancé une série de missiles balistiques sur l'Ukraine avant le cessez-le-feu de Noël de 48 heures."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T20:45:07Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "drone-attacks-target-three-oil-tankers-near-basr",
-   "country": "Iraq",
-   "label": "IRAK",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Des attaques de drones ciblent trois pétroliers près de Bassorah et l'Irak interrompt ses exportations de pétrole",
-   "summary": "Un responsable de la sécurité a déclaré à Al Jazeera que l'Irak était incapable d'exporter du pétrole alors que les attaques de drones s'intensifient près du port de Bassorah.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Des attaques de drones ciblent trois pétroliers près de Bassorah, l'Irak arrête les exportations de pétrole."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Un responsable de la sécurité a déclaré à Al Jazeera que l'Irak était incapable d'exporter du pétrole alors que les attaques de drones s'intensifient près du port de Bassorah."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T19:50:40Z",
-   "countries": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "pakistan-strikes-terrorist-camps-hideouts-in-afg",
-   "country": "Afghanistan",
-   "label": "AFGHANISTAN",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
-   "severity": "info",
-   "category": "World",
-   "headline": "Le Pakistan frappe des camps et des cachettes terroristes dans le Paktika en Afghanistan",
-   "summary": "Le ministre de l’Information, Attaullah Tarar, a déclaré mercredi que le Pakistan avait ciblé des camps et des cachettes terroristes dans la province afghane de Paktika.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan frappe des camps terroristes et des cachettes dans le Paktika en Afghanistan."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Compris. Continue."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le ministre de l’Information, Attaullah Tarar, a déclaré mercredi que le Pakistan avait ciblé des camps et des cachettes terroristes dans la province afghane de Paktika."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
-   "type": null,
-   "time": "2026-12-23T10:40:25Z",
-   "countries": [
-    "Afghanistan",
     "Pakistan"
    ]
   },
   {
-   "id": "russia-s-oil-revenue-heads-for-six-year-low-desp",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Les revenus pétroliers de la Russie se dirigent vers leur plus bas niveau depuis six ans malgré la flambée des prix",
-   "summary": "Les revenus pétroliers de la Russie se dirigent vers leur plus bas niveau depuis six ans malgré la flambée des prix",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les revenus pétroliers de la Russie se dirigent vers leur plus bas niveau depuis six ans malgré la flambée des prix."
-    }
-   ],
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUNfNUo0NzdZb1JLNlBTTnR5WXRibkRLNTJPc0xBZDdaWFdQaldXWXRmTXFfXzZOZXVpNDI3dnUzdjlpcG5LdWQyTURWcDIybE5rd01TQUktRVpsNFF3bXFpVkZBcjgzMjlwZFJLY1JyeTVZcGo5cS1pVGdFaEdJTWQxNWJBcnU0LVlyZFQ2XzFsQzQ0QjlQRC1EN1hLRjBsell5d0QzLUdoalRXemF3TzJCcjg4XzhhdmfSAb8BQVVfeXFMTldfV0NiUmxPU1BlYTBNZFV6aWxWYkhkS0czY1NvMlJFUDd2MDdYSmR5NUhaZUQ4VDNBSVB2eDFZbjhLbUxXaUo4SnlXNWJheUQzMVZCMGpzY3hmRzdVbGgwQUFJMGVSaEE4TXI0czdEMm1nNEdWREdHRVRfZC1MUlNoQnViNFZCcjVzX05saFJZMDg0S1Jqa0lGTFJLNS1CLTEtdzFTN3NNWWlVT3NIaVZnTWVjY1N3cFVjdjNuUjQ?oc=5",
-   "type": null,
-   "time": "2026-12-23T19:00:00Z",
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "exclusive-china-weighs-broader-rare-earth-export",
+   "id": "us-china-agree-to-extend-trade-truce-for-six-mon",
    "country": "United States of America",
    "label": "ÉTATS-UNIS",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "EXCLUSIF : La Chine envisage des restrictions plus larges sur les exportations de terres rares dans le cadre de la confrontation sur la facture américaine des puces, selon des sources",
-   "summary": "EXCLUSIF : La Chine envisage des restrictions plus larges sur les exportations de terres rares dans le cadre de la confrontation sur la facture américaine des puces, selon des sources",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "EXCLUSIF : La Chine envisage des restrictions plus larges sur les exportations de terres rares dans le cadre de la confrontation sur la facture américaine des puces, selon des sources."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-   "type": null,
-   "time": "2026-12-23T21:19:49Z",
-   "countries": [
-    "United States of America",
-    "China"
-   ]
-  },
-  {
-   "id": "2027-the-year-of-unfinished-wars-",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
    "severity": "markets",
    "category": "Tech",
-   "headline": "2027 : L’année des guerres inachevées ?",
-   "summary": "Le monde aborde l’année 2027 avec des guerres inachevées, des cessez-le-feu fragiles et des adversaires toujours debout, révélant l’incapacité des États-Unis, de leur allié Israël ou de la Russie à transformer leur domination militaire en gains politiques durables.",
+   "headline": "Les États-Unis et la Chine conviennent de prolonger la trêve commerciale de six mois malgré les tensions liées aux puces",
+   "summary": "Cette décision intervient alors que Trump envisage de resserrer les restrictions américaines sur les puces, une décision critiquée par Pékin.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "2027 : L’année des guerres inachevées ?."
+     "text": "Les États-Unis et la Chine conviennent de prolonger la trêve commerciale de six mois malgré les tensions liées aux puces."
     },
     {
      "role": "COMMANDER",
@@ -529,16 +58,480 @@
     },
     {
      "role": "ANALYST",
-     "text": "Le monde aborde l’année 2027 avec des guerres inachevées, des cessez-le-feu fragiles et des adversaires toujours debout, révélant l’incapacité des États-Unis, de leur allié Israël ou de la Russie à transformer leur domination militaire en gains politiques durables."
+     "text": "Cette décision intervient alors que Trump envisage de resserrer les restrictions américaines sur les puces, une décision critiquée par Pékin."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "type": null,
+   "time": "2026-12-24T12:51:26Z",
+   "countries": [
+    "United States of America",
+    "China"
+   ]
+  },
+  {
+   "id": "uae-official-ditches-stake-in-trump-family-crypt",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "Un responsable des Émirats arabes unis abandonne sa participation dans la société de cryptographie de la famille Trump : rapport",
+   "summary": "Un responsable des Émirats arabes unis abandonne sa participation dans la société de cryptographie de la famille Trump : rapport",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Un responsable des Émirats arabes unis abandonne sa participation dans la société de cryptographie de la famille Trump : rapport."
+    }
+   ],
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmY5UXk0MDFGYVdtVm9MMXl6MHhDTlF2YjV3QnZQSWNrV1BEUXpYeU9zNFJQbWljRERIOE1ER0lNbjhGbGVXQTZiYk5uaXk0enpOZldFZk1BNWNKbUNPbVRwZDB6Zm54WmJxNFNBQS1aNExtREpLanFXQnFHTnFaekhoQ2ROc2kwblZF0gGQAUFVX3lxTFBTRlZ1U1VZOFU1YUNBY1p0NXczWG9IN1NXUmt2M3RTYUlKdi15VFhqY0dYRmZIc0FIclk4eW5fYzRsMEtMaWU3bjZhUERDTGNoZzhmVTRyZDVIUUMyQUo1VGhLRmFGZV9abmw0V1BpYk5GUWV0UW4zNXJqcHN1ZnBOYVJZd244a2g5T0EzRTZOMQ?oc=5",
+   "type": null,
+   "time": "2026-12-24T15:30:00Z",
+   "countries": [
+    "United States of America",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "oil-steadies-as-trump-eases-iran-fears-amid-tank",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Le pétrole se stabilise alors que Trump apaise les craintes de l’Iran face aux attaques de pétroliers",
+   "summary": "Le pétrole se stabilise alors que Trump apaise les craintes de l’Iran face aux attaques de pétroliers",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le pétrole se stabilise alors que Trump apaise les craintes de l’Iran face aux attaques de pétroliers."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "type": null,
+   "time": "2026-12-24T12:11:20Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "ukraine-and-russia-trade-blame-over-violations-a",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "L'Ukraine et la Russie échangent leurs responsabilités pour leurs violations alors que la trêve de Noël commence",
+   "summary": "L'Ukraine et la Russie échangent leurs responsabilités pour leurs violations alors que la trêve de Noël commence",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L’Ukraine et la Russie s’échangent la responsabilité de violations alors que la trêve de Noël commence."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+   "type": null,
+   "time": "2026-12-24T15:10:29Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "attacks-hit-gaza-and-saudi-arabia-beirut-christm",
+   "country": "Palestine",
+   "label": "PALESTINE",
+   "lat": 31.6,
+   "lon": 34.6,
+   "flag": "🇵🇸",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Des attaques ont frappé Gaza et l’Arabie Saoudite, l’arbre de Noël de Beyrouth a été remplacé et d’autres actualités au Moyen-Orient",
+   "summary": "Des attaques ont frappé Gaza et l’Arabie Saoudite, l’arbre de Noël de Beyrouth a été remplacé et d’autres actualités au Moyen-Orient",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les attaques ont frappé Gaza et l'Arabie Saoudite, l'arbre de Noël de Beyrouth a été remplacé et d'autres nouvelles du Moyen-Orient."
+    }
+   ],
+   "source": "U.S. News & World Report",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdlZvQy1MMHdvNkR0SWd3ZG50QlRMQnVCNzhpRG5aa011cFdJSjlVd2E3RUtxNmMxakw3WC1SSGI5UTJacEI2bktTOTkyelpnc3VnSDlSYTUtWFZsalpSclM5RG02Ym1jUWhGU0tFZXd2RFpNbTg0dFFRc1BHX3VieEZzMnlpZU5qLVZuRl9KelU2aGV6bFhYMzZyNU5Wb2lPU3ZkZlhRalpkSGxCaENaTzdCbmYyQ29RMWl0bFQ2VlB3Z2lnaUpvQnd6YXZjME9CcWJyQU9XMHAzdw?oc=5",
+   "type": null,
+   "time": "2026-12-24T09:55:00Z",
+   "countries": [
+    "Palestine",
+    "Saudi Arabia",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "saudi-led-coalition-intercepts-houthi-missile-as",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "La coalition dirigée par l'Arabie saoudite intercepte un missile Houthi alors qu'un groupe soutenu par l'Iran revendique des attaques",
+   "summary": "La coalition dirigée par l'Arabie saoudite intercepte un missile Houthi alors qu'un groupe soutenu par l'Iran revendique des attaques",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La coalition dirigée par l'Arabie saoudite intercepte un missile Houthi alors qu'un groupe soutenu par l'Iran revendique des attaques."
+    }
+   ],
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdk5raUNJblZRZFp4ZnhhcjBKdG9ESEJaV3RYYUFlMnUwVWlmRzNVdGNWNVBQZ2hsRDhIUXlPTGZUV2p0WF9iNE5TV0szYUJRRk9zY2xqLXk1NTRQVG9sVGlPWXhkNTBnM3dpZHJoYlRFU2xvRWZ5aEpUQlZJNzhVbndtV3JsY1BrTGw5cWJMa09qTi1BSldyN0VLYnFFZ0xoeWlsdXQwaDRGM3c0eGxXV0ln0gG3AUFVX3lxTE5jcUpBU1R3eUloZHdTbWNhdjRieFpWM0tvbVdfaVI4T1oxNGlCU3hvREpkOVRzT0x5UGNkenJxazIteUdDMnFac1lMQzBhazVLZTJRUTVrUVk3YWZFX0U4YTRaeUh6RTQ4OTU2N2lPY2dpVGIwMzBuVmxDcWZaZ09JMHRPZUJQVlpnRWlybXVaa3dFZUUzMENJU0tsOFhqYmdCNE1wbDRDQUdMeUV0WnM4UXlxbU1tMA?oc=5",
+   "type": null,
+   "time": "2026-12-24T08:08:58Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen",
+    "Iran"
+   ]
+  },
+  {
+   "id": "afghanistan-claims-retaliatory-strikes-on-pakist",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "L'Afghanistan revendique des frappes de représailles contre le Pakistan",
+   "summary": "L'Afghanistan revendique des frappes de représailles contre le Pakistan",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Afghanistan revendique des frappes de représailles contre le Pakistan."
+    }
+   ],
+   "source": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnNOZjdnSWk0QVg5MjVNU1BQbDRYdjI1SUIwUlE0MlpJUjJIanRWSmlVUkRoUzRzdXRmOUJKaHQ0ZXBTelFuckFvRTdIbkVtbDJkQzVrNjYxVGNqaWd1QmF1UWpoSmlyek1HYUlCOGRxTEJCT0tlQzluV2sxYnNiNWdMUU16dWV6QnNr0gGLAUFVX3lxTE5JdzRrYUZSSTJ1S3BfSGF4T2NtUlAzVzAwaXhSZzhVR0pMRE80eGU1QmR0MEZYNUZ4LS16VnNnWGoxU0lWQ0cyRTFqYWZoVllEMnQtTWotWEx1bnBhLXIwR3FHRU0xdjZfZ0Y3TEZfaUNpamRPZUhMdkxycVRYVlNXRWpUXzVtaW80c2M?oc=5",
+   "type": null,
+   "time": "2026-12-24T11:10:43Z",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "suspected-suicide-blast-at-funeral-kills-13-in-n",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Un attentat suicide présumé lors de funérailles fait 13 morts dans le nord-ouest du Pakistan | Sabah quotidien",
+   "summary": "Un attentat suicide présumé lors de funérailles fait 13 morts dans le nord-ouest du Pakistan | Sabah quotidien",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Un attentat suicide présumé lors de funérailles fait 13 morts dans le nord-ouest du Pakistan | Sabah quotidien."
+    }
+   ],
+   "source": "Daily Sabah",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0NDl2U0lKTHcxQU5mQnU2bm1qV1ZyM3oxVmZKYnhuQXNVa2lmbHdYVm9kcHpPdlpmdTJiZE12MGRmVTBFVktOS01qSm9BRkNydjZrclpPWWRRWF8wV3JBYnpBbk16emhXUlBmNWo4VUs2UTdMRmNsb1lhVDgyWmdkS1lQaTQtaVpESDB0ZDE3bDFXUzZKQm1L?oc=5",
+   "type": null,
+   "time": "2026-12-24T08:05:00Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russia-ukraine-ceasefire-begins-history-suggests",
+   "country": "Russia",
+   "label": "RUSSIE",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Début du cessez-le-feu entre la Russie et l’Ukraine. L’histoire suggère que ces accords sont rarement concluants",
+   "summary": "La pause de Noël de 48 heures a commencé quelques heures après que les attaques russes ont tué au moins 20 personnes à travers l'Ukraine.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Début du cessez-le-feu entre la Russie et l’Ukraine. L’histoire suggère que ces accords sont rarement concluants."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce confirmé ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "La pause de Noël de 48 heures a commencé quelques heures après que les attaques russes ont tué au moins 20 personnes à travers l'Ukraine."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-24T10:34:32Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "afghanistan-says-it-struck-a-pakistani-intellige",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "info",
+   "category": "World",
+   "headline": "L'Afghanistan affirme avoir frappé un centre de renseignement pakistanais. Le Pakistan le nie",
+   "summary": "L'Afghanistan affirme avoir frappé un centre de renseignement pakistanais. Le Pakistan le nie",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Afghanistan affirme avoir frappé un centre de renseignement pakistanais. Le Pakistan le nie."
+    }
+   ],
+   "source": "The Mercury",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3UwTmhhTVNhMmU2Qi1na0l1bTU2M3otaFh3YTlXZmJBS3UtTmtrVnZqX0g5c2dLOXhmenB3TUVBUklqclZTUVAzZVk3NXZGNzlSYUZWQTRKbEQ5U3p3QTBKeGs1NThNMkJ1dnJOWjZDTDM2Zy1rU2RKNVhIWWRmZGRqcjVPWVU?oc=5",
+   "type": null,
+   "time": "2026-12-24T14:25:31Z",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "ukraine-and-european-allies-call-for-48-hour-tru",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "high",
+   "category": "World",
+   "headline": "L'Ukraine et ses alliés européens appellent à une trêve de 48 heures jusqu'en janvier",
+   "summary": "Kiev, ainsi que plusieurs pays, dont le Royaume-Uni et la France, proposent que le cessez-le-feu actuel soit prolongé de deux semaines, voire plus.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Ukraine et ses alliés européens appellent à une trêve de 48 heures jusqu'en janvier."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Donnez-moi les détails."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Kiev, ainsi que plusieurs pays, dont le Royaume-Uni et la France, proposent que le cessez-le-feu actuel soit prolongé de deux semaines, voire plus."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-24T13:27:00Z",
+   "countries": [
+    "Ukraine",
+    "United Kingdom",
+    "France"
+   ]
+  },
+  {
+   "id": "two-indian-crew-missing-after-tankers-struck-off",
+   "country": "Oman",
+   "label": "OMAN",
+   "lat": 21.5,
+   "lon": 57.0,
+   "flag": "🇴🇲",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Deux membres d'équipage indiens portés disparus après que des pétroliers ont heurté les côtes d'Oman",
+   "summary": "Les responsables militaires iraniens affirment qu'au moins trois pétroliers ont frappé jeudi des mines navales dans le détroit d'Ormuz.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Deux membres d'équipage indiens portés disparus après la collision de pétroliers au large des côtes d'Oman."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qui est derrière tout ça ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Les responsables militaires iraniens affirment qu'au moins trois pétroliers ont frappé jeudi des mines navales dans le détroit d'Ormuz."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-24T16:04:11Z",
+   "countries": [
+    "Oman",
+    "India",
+    "Iran"
+   ]
+  },
+  {
+   "id": "air-india-expands-mumbai-international-operation",
+   "country": "India",
+   "label": "INDE",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Air India étend ses opérations internationales à Mumbai pour compenser la fermeture de l'espace aérien du Pakistan",
+   "summary": "Air India étendra considérablement ses opérations internationales au départ de Mumbai pour compenser les défis opérationnels et les coûts résultant de la fermeture de l’espace aérien du Pakistan aux transporteurs indiens.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Air India étend ses opérations internationales à Mumbai pour compenser la fermeture de l'espace aérien du Pakistan."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Pourquoi ce déménagement ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Air India étendra considérablement ses opérations internationales au départ de Mumbai pour compenser les défis opérationnels et les coûts résultant de la fermeture de l’espace aérien du Pakistan aux transporteurs indiens."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053293/2027-the-year-of-unfinished-wars",
+   "url": "https://www.dawn.com/news/2053463/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure",
    "type": null,
-   "time": "2026-12-23T20:06:31Z",
+   "time": "2026-12-24T08:27:15Z",
+   "countries": [
+    "India",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russia-and-ukraine-accuse-each-other-of-violatin",
+   "country": "Russia",
+   "label": "RUSSIE",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "high",
+   "category": "World",
+   "headline": "La Russie et l'Ukraine s'accusent mutuellement de violation du cessez-le-feu de Noël",
+   "summary": "La Russie et l'Ukraine s'accusent mutuellement de violation du cessez-le-feu de Noël",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La Russie et l'Ukraine s'accusent mutuellement de violation du cessez-le-feu de Noël."
+    }
+   ],
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUNZTG5UeVFMNFZIa1ZqN25lOFJDZ01KRUVBN3ZpS0c3VGpDYk5TemhZZTBubWpWWVlXV3dJSEU2RXhMLU54SVBjS05kdGd1SDVETzFPWW9zRFNIVUViRlhfNnp0SVpBaW1lVVJiYXdGNmdIU2ZsclM5cnpxVmdUR295QXNXbi10Z2E5SW9UWXU5TEJwUWstbjVsMjRVc3l1SXpHdjZPcFhRR1p1eXVyV1ZucS0?oc=5",
+   "type": null,
+   "time": "2026-12-24T14:40:34Z",
    "countries": [
     "Russia",
-    "Israel"
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "iran-says-3-oil-tankers-explode-after-hitting-na",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "L'Iran affirme que trois pétroliers ont explosé après avoir heurté des mines navales dans le détroit d'Ormuz",
+   "summary": "L'Iran affirme que trois pétroliers ont explosé après avoir heurté des mines navales dans le détroit d'Ormuz",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Iran affirme que trois pétroliers ont explosé après avoir heurté des mines navales dans le détroit d'Ormuz."
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSm10Uko3c3ptU2swSWViQmMxTDEzRzJNZ3RmOWNpQ2lZUVpVekFxWjRQSFA5My1jM0phd1V0eUtGeTZGTWkyeGtnTFJUU0pTZ0pDOXVGclNfY1hlcEZTRlRJTHNpYllTSnllZEhJVG9jcFltbmZJX2RoTWFmd3dUdktWNG1LOEx3LW1LcmtkWUhFVURLa19tLUhqdGRHaXdOLWZSUDg1M2ROU3RfTjZEcE96TEczaUNsWXY3WXFYdw?oc=5",
+   "type": null,
+   "time": "2026-12-24T09:47:42Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "dar-saudi-fm-discuss-convening-of-next-makkah-pa",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Dar et les ministres des Affaires étrangères saoudiens discutent de la convocation de la prochaine réunion du pacte de La Mecque (FO)",
+   "summary": "Le vice-Premier ministre et ministre des Affaires étrangères Ishaq Dar et son homologue saoudien, le prince Faisal bin Farhan Al Saud, ont discuté de la convocation de la prochaine réunion de l'alliance de La Mecque, a annoncé jeudi le ministère des Affaires étrangères (FO).",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Dar et le ministre saoudien des Affaires étrangères discutent de la convocation de la prochaine réunion du pacte de La Mecque : FO."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Que savons-nous jusqu’à présent ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le vice-Premier ministre et ministre des Affaires étrangères Ishaq Dar et son homologue saoudien, le prince Faisal bin Farhan Al Saud, ont discuté de la convocation de la prochaine réunion de l'alliance de La Mecque, a annoncé jeudi le ministère des Affaires étrangères (FO)."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2053454/dar-saudi-fm-discuss-convening-of-next-makkah-pact-meeting-fo",
+   "type": null,
+   "time": "2026-12-24T07:18:09Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "death-toll-from-nepal-flood-disaster-rises-to-4-",
+   "country": "Nepal",
+   "label": "NÉPAL",
+   "lat": 28.4,
+   "lon": 84.1,
+   "flag": "🇳🇵",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Le bilan des inondations catastrophiques au Népal s'élève à 4 568",
+   "summary": "Au moins 541 personnes, dont 38 étrangers, comptent parmi les personnes déclarées mortes après les inondations du mois d'août.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le bilan des inondations catastrophiques au Népal s'élève à 4 568."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce confirmé ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Au moins 541 personnes, dont 38 étrangers, comptent parmi les personnes déclarées mortes après les inondations du mois d'août."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-24T08:57:40Z",
+   "countries": [
+    "Nepal"
    ]
   }
  ]

@@ -1,527 +1,56 @@
 {
- "updated": "2026-12-23T21:38:15.425072Z",
+ "updated": "2026-12-24T16:36:00.482529Z",
  "generator": "rss",
  "lang": "ar",
  "stories": [
   {
-   "id": "uae-investors-are-pulling-stake-in-trump-family-",
-   "country": "United States of America",
-   "label": "الولايات المتحدة",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "يسحب المستثمرون الإماراتيون حصتهم في شركة العملات المشفرة المرتبطة بعائلة ترامب",
-   "summary": "يسحب المستثمرون الإماراتيون حصتهم في شركة العملات المشفرة المرتبطة بعائلة ترامب",
+   "id": "at-least-19-people-killed-in-suicide-bombing-at-",
+   "country": "Pakistan",
+   "label": "باكستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "مقتل 19 شخصا على الأقل في تفجير انتحاري استهدف جنازة في باكستان",
+   "summary": "تشير تقارير وسائل الإعلام المحلية إلى أن عدد القتلى جراء الانفجار الذي وقع في مقاطعة خيبر بختونخوا قد يرتفع أكثر.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "يسحب المستثمرون الإماراتيون حصتهم في شركة العملات المشفرة المرتبطة بعائلة ترامب."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5",
-   "type": null,
-   "time": "2026-12-23T21:00:00Z",
-   "countries": [
-    "United States of America",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "no-immediate-plan-for-further-military-action-in",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "high",
-   "category": "Middle East",
-   "headline": "ترامب يقول بعد اجتماعه مع آيزنكوت: لا توجد خطة فورية لمزيد من العمل العسكري في إيران",
-   "summary": "وفي أول لقاء له مع الرئيس الأمريكي، وصف رئيس الوزراء الإسرائيلي الجديد ترامب بأنه \"أفضل صديق لإسرائيل\".",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ترامب يقول بعد اجتماعه مع آيزنكوت: لا توجد خطة فورية لمزيد من العمل العسكري في إيران."
+     "text": "مقتل 19 شخصا على الأقل في تفجير انتحاري استهدف جنازة في باكستان."
     },
     {
      "role": "COMMANDER",
-     "text": "أعطني التفاصيل."
+     "text": "هل هناك ضحايا؟"
     },
     {
      "role": "ANALYST",
-     "text": "وفي أول لقاء له مع الرئيس الأمريكي، وصف رئيس الوزراء الإسرائيلي الجديد ترامب بأنه \"أفضل صديق لإسرائيل\"."
+     "text": "تشير تقارير وسائل الإعلام المحلية إلى أن عدد القتلى جراء الانفجار الذي وقع في مقاطعة خيبر بختونخوا قد يرتفع أكثر."
     }
    ],
    "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-23T15:26:37Z",
+   "time": "2026-12-24T15:31:12Z",
    "countries": [
-    "Iran",
-    "United States of America",
-    "Israel"
-   ]
-  },
-  {
-   "id": "spacex-says-it-throttled-ukraine-s-drone-forces",
-   "country": "Ukraine",
-   "label": "أوكرانيا",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "info",
-   "category": "World",
-   "headline": "تقول شركة SpaceX إنها خنقت قوات الطائرات بدون طيار في أوكرانيا",
-   "summary": "تقول شركة SpaceX إنها خنقت قوات الطائرات بدون طيار في أوكرانيا",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "تقول شركة SpaceX إنها خنقت قوات الطائرات بدون طيار في أوكرانيا."
-    }
-   ],
-   "source": "Politico",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdm1oX0RfSUNYOHZFZGZvU0QzV1d6bmZfMS14MjV5WDh3RGNJbEhpcDlDRGU5SUpnamxCd0I4QkN4TnAwajFHQ0c1aVRzemYyWEMxUjRuWFdxSHNZQjF1bm4zdXJ3V2ttOEhnclJKMEkyODNuNVFWVWV1eUlCSWNQdS13?oc=5",
-   "type": null,
-   "time": "2026-12-23T20:10:00Z",
-   "countries": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "oil-price-falls-after-trump-says-no-immediate-pl",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "أسعار النفط تنخفض بعد أن قال ترامب إنه لا توجد خطط فورية لشن ضربات على إيران",
-   "summary": "أسعار النفط تنخفض بعد أن قال ترامب إنه لا توجد خطط فورية لشن ضربات على إيران",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "أسعار النفط تنخفض بعد أن قال ترامب إنه لا توجد خطط فورية لشن ضربات على إيران."
-    }
-   ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5",
-   "type": null,
-   "time": "2026-12-23T19:32:00Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "pakistan-carries-out-airstrikes-in-eastern-afgha",
-   "country": "Pakistan",
-   "label": "باكستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "شنت باكستان غارات جوية على شرق أفغانستان، مما أدى إلى سقوط العديد من الضحايا",
-   "summary": "شنت باكستان غارات جوية على شرق أفغانستان، مما أدى إلى سقوط العديد من الضحايا",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "شنت باكستان غارات جوية على شرق أفغانستان، مما أدى إلى سقوط العديد من الضحايا."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
-   "type": null,
-   "time": "2026-12-23T17:55:00Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "turkiye-saudi-arabia-seek-joint-production-of-fi",
-   "country": "Saudi Arabia",
-   "label": "المملكة العربية السعودية",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "تسعى تركيا والمملكة العربية السعودية إلى إنتاج مشترك للطائرات المقاتلة والطائرات بدون طيار",
-   "summary": "قالت وكالة الصناعات الدفاعية الحكومية إن تركيا والمملكة العربية السعودية تعملان على إنتاج طائرات حربية ومعدات عسكرية أخرى بشكل مشترك، وذلك بعد زيارة وزير سعودي للشركة المصنعة لطائرة كان المقاتلة.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "تسعى تركيا والمملكة العربية السعودية إلى إنتاج مشترك للطائرات المقاتلة والطائرات بدون طيار."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "لماذا هذه الخطوة؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "قالت وكالة الصناعات الدفاعية الحكومية إن تركيا والمملكة العربية السعودية تعملان على إنتاج طائرات حربية ومعدات عسكرية أخرى بشكل مشترك، وذلك بعد زيارة وزير سعودي للشركة المصنعة لطائرة كان المقاتلة."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053259/turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones",
-   "type": null,
-   "time": "2026-12-23T13:27:48Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "russian-strikes-kill-at-least-14-in-ukraine-as-c",
-   "country": "Ukraine",
-   "label": "أوكرانيا",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "الغارات الروسية تقتل 14 شخصا على الأقل في أوكرانيا مع اقتراب وقف إطلاق النار في عيد الميلاد",
-   "summary": "ومن بين القتلى أم وابنتيها في زابوريزهيا، حيث تسبب هجوم متواصل على كييف في انقطاع التيار الكهربائي عن الآلاف.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "الغارات الروسية تقتل 14 شخصا على الأقل في أوكرانيا مع اقتراب وقف إطلاق النار في عيد الميلاد."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "هل تم تأكيد ذلك؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ومن بين القتلى أم وابنتيها في زابوريزهيا، حيث تسبب هجوم متواصل على كييف في انقطاع التيار الكهربائي عن الآلاف."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-23T18:43:15Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "oil-prices-fall-after-trump-says-no-near-plan-to",
-   "country": "United States of America",
-   "label": "الولايات المتحدة",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "أسعار النفط تنخفض بعد أن قال ترامب إنه لا توجد خطة قريبة لضرب إيران",
-   "summary": "أسعار النفط تنخفض بعد أن قال ترامب إنه لا توجد خطة قريبة لضرب إيران",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "أسعار النفط تنخفض بعد أن قال ترامب إنه لا توجد خطة قريبة لضرب إيران."
-    }
-   ],
-   "source": "Transport Topics",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uOHlYMTlkWEpwMU5pSEtKaV9rNml4V05PWjZKbXpmMzFRQ2M2d3l0dlVIVWM2V1V6dFJTdnNCOC05Si1FT1kzcmhyUTdURGpuMXA4Y25IaXctWEV5aGM2LWFqSTAzSFF4RmtZQQ?oc=5",
-   "type": null,
-   "time": "2026-12-23T13:21:45Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "cristiano-ronaldo-goal-helps-al-nassr-beat-al-ah",
-   "country": "Saudi Arabia",
-   "label": "المملكة العربية السعودية",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "هدف كريستيانو رونالدو يساعد النصر على الفوز على الأهلي للفوز بكأس السوبر السعودي",
-   "summary": "فاز النصر على الأهلي 3-1 في نهائي كأس السوبر السعودي، ليقترب نجم مانشستر يونايتد وريال مدريد السابق من الألف هدف.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "هدف كريستيانو رونالدو يساعد النصر على الفوز على الأهلي للفوز بكأس السوبر السعودي."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "حسنًا، ماذا أيضًا؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "فاز النصر على الأهلي 3-1 في نهائي كأس السوبر السعودي، ليقترب نجم مانشستر يونايتد وريال مدريد السابق من الألف هدف."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T19:33:44Z",
-   "countries": [
-    "Saudi Arabia",
-    "Spain"
-   ]
-  },
-  {
-   "id": "iran-s-strategy-for-a-wider-war-and-building-eco",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "استراتيجية إيران لحرب أوسع نطاقاً وبناء المرونة الاقتصادية",
-   "summary": "وتقوم طهران بتوسيع نطاق الردع العسكري مع إعادة هيكلة الاقتصاد لتحمل العقوبات الأمريكية.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "استراتيجية إيران لحرب أوسع نطاقاً وبناء المرونة الاقتصادية."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ماذا نعرف حتى الآن؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "وتقوم طهران بتوسيع نطاق الردع العسكري مع إعادة هيكلة الاقتصاد لتحمل العقوبات الأمريكية."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T15:43:05Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "-heinous-acts-of-aggression-india-condemns-pakis",
-   "country": "Pakistan",
-   "label": "باكستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "\"أعمال عدوانية شنيعة\": الهند تدين الغارات الجوية الباكستانية على أفغانستان، وتدعم سيادة كابول...",
-   "summary": "\"أعمال عدوانية شنيعة\": الهند تدين الغارات الجوية الباكستانية على أفغانستان، وتدعم سيادة كابول...",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "\"أعمال عدوانية شنيعة\": الهند تدين الضربات الجوية الباكستانية على أفغانستان وتدعم سيادة كابول."
-    }
-   ],
-   "source": "Firstpost",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOWhpOFdBaWZyT1ZMc0ZVREh3dFBSNnNQdE5ZdHBwUXJWaWZ5V0w0d1ZCLTl1WEVJMXE2VlhieUZXbnVWWTB5MW9IancwTmVYblpTeG0xd1JoTE83RXU2anplVFhnY0MyaEVaOVpnSW80RG9wWnpmbGJMQ2hud2NYOTBVaUpQdFVkVmwzOVphdnR0M1ZENzljUVBJZENEd3cyRXY3TzRZOWh1bGJJcDZQNmZ3NWZuem9sbDhRTEhSZElLbXlpSWgwRHFGZUFnNzJVQ1NQMWhrRGx6S3BMTGVqbDVB0gHnAUFVX3lxTE84bzZzeG9NQmNObENmRVBmSjNiVEY3RDd0ek1JZFJCZTlzMHgwNG1lV0tmNkdlSXhUVmVweDBtNE9SNmxyc2t1NEhhb25HYWZfQlhMRHJlRXNnMzQ2bmZEM09wR2tsT1BzOUcyb3hUTmVMbGxuNXo0N0ZCRTJHMmVLZklhSHRseUtpMnYxUUc4NlhJN0FqWi1UVlFoXzA4NGxHVU5LTF9NYkJoWTFRWURqZlFxNDV1ck1nRXZIODhJWTh2MHZKVDdVWmpickpjQlRvREVXUUVINnN2M25CMFZxRUFwYlF5TQ?oc=5",
-   "type": null,
-   "time": "2026-12-23T17:17:47Z",
-   "countries": [
-    "Pakistan",
-    "India",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "pakistan-launches-deadly-air-raids-on-afghanista",
-   "country": "Pakistan",
-   "label": "باكستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "باكستان تشن غارات جوية قاتلة على أفغانستان",
-   "summary": "باكستان تشن غارات جوية قاتلة على أفغانستان",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "باكستان تشن غارات جوية قاتلة على أفغانستان."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5",
-   "type": null,
-   "time": "2026-12-23T11:09:31Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "russia-refuses-to-compromise-ahead-of-ukraine-ch",
-   "country": "Russia",
-   "label": "روسيا",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "info",
-   "category": "World",
-   "headline": "روسيا ترفض التسوية قبل وقف إطلاق النار في أوكرانيا في عيد الميلاد",
-   "summary": "أطلقت روسيا سلسلة من الصواريخ الباليستية على أوكرانيا قبل وقف إطلاق النار الذي استمر 48 ساعة في عيد الميلاد",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "روسيا ترفض التسوية قبل وقف إطلاق النار في أوكرانيا في عيد الميلاد."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "مفهوم. استمر."
-    },
-    {
-     "role": "ANALYST",
-     "text": "أطلقت روسيا سلسلة من الصواريخ الباليستية على أوكرانيا قبل وقف إطلاق النار الذي استمر 48 ساعة في عيد الميلاد"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T20:45:07Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "drone-attacks-target-three-oil-tankers-near-basr",
-   "country": "Iraq",
-   "label": "العراق",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "هجمات بطائرات بدون طيار تستهدف ثلاث ناقلات نفط قرب البصرة والعراق يوقف صادرات النفط",
-   "summary": "قال مسؤول أمني لقناة الجزيرة إن العراق غير قادر على تصدير النفط مع تصاعد هجمات الطائرات بدون طيار بالقرب من ميناء البصرة.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "هجمات بطائرات بدون طيار تستهدف ثلاث ناقلات نفط قرب البصرة والعراق يوقف صادرات النفط."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "هل تم تأكيد ذلك؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "قال مسؤول أمني لقناة الجزيرة إن العراق غير قادر على تصدير النفط مع تصاعد هجمات الطائرات بدون طيار بالقرب من ميناء البصرة."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T19:50:40Z",
-   "countries": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "pakistan-strikes-terrorist-camps-hideouts-in-afg",
-   "country": "Afghanistan",
-   "label": "أفغانستان",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
-   "severity": "info",
-   "category": "World",
-   "headline": "باكستان تقصف معسكرات ومخابئ الإرهابيين في ولاية باكتيكا الأفغانية",
-   "summary": "قال وزير الإعلام عطاء الله ترار، اليوم الأربعاء، إن باكستان استهدفت معسكرات ومخابئ للإرهابيين في إقليم باكتيكا الأفغاني.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "باكستان تقصف معسكرات ومخابئ الإرهابيين في ولاية باكتيكا الأفغانية."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "مفهوم. استمر."
-    },
-    {
-     "role": "ANALYST",
-     "text": "قال وزير الإعلام عطاء الله ترار، اليوم الأربعاء، إن باكستان استهدفت معسكرات ومخابئ للإرهابيين في إقليم باكتيكا الأفغاني."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
-   "type": null,
-   "time": "2026-12-23T10:40:25Z",
-   "countries": [
-    "Afghanistan",
     "Pakistan"
    ]
   },
   {
-   "id": "russia-s-oil-revenue-heads-for-six-year-low-desp",
-   "country": "Russia",
-   "label": "روسيا",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "إيرادات النفط الروسية تتجه نحو أدنى مستوياتها منذ ست سنوات على الرغم من ارتفاع الأسعار",
-   "summary": "إيرادات النفط الروسية تتجه نحو أدنى مستوياتها منذ ست سنوات على الرغم من ارتفاع الأسعار",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "إيرادات النفط الروسية تتجه نحو أدنى مستوياتها منذ ست سنوات على الرغم من ارتفاع الأسعار"
-    }
-   ],
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUNfNUo0NzdZb1JLNlBTTnR5WXRibkRLNTJPc0xBZDdaWFdQaldXWXRmTXFfXzZOZXVpNDI3dnUzdjlpcG5LdWQyTURWcDIybE5rd01TQUktRVpsNFF3bXFpVkZBcjgzMjlwZFJLY1JyeTVZcGo5cS1pVGdFaEdJTWQxNWJBcnU0LVlyZFQ2XzFsQzQ0QjlQRC1EN1hLRjBsell5d0QzLUdoalRXemF3TzJCcjg4XzhhdmfSAb8BQVVfeXFMTldfV0NiUmxPU1BlYTBNZFV6aWxWYkhkS0czY1NvMlJFUDd2MDdYSmR5NUhaZUQ4VDNBSVB2eDFZbjhLbUxXaUo4SnlXNWJheUQzMVZCMGpzY3hmRzdVbGgwQUFJMGVSaEE4TXI0czdEMm1nNEdWREdHRVRfZC1MUlNoQnViNFZCcjVzX05saFJZMDg0S1Jqa0lGTFJLNS1CLTEtdzFTN3NNWWlVT3NIaVZnTWVjY1N3cFVjdjNuUjQ?oc=5",
-   "type": null,
-   "time": "2026-12-23T19:00:00Z",
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "exclusive-china-weighs-broader-rare-earth-export",
+   "id": "us-china-agree-to-extend-trade-truce-for-six-mon",
    "country": "United States of America",
    "label": "الولايات المتحدة",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "حصريًا: تقول مصادر إن الصين تدرس فرض قيود أوسع على تصدير الأتربة النادرة في المواجهة حول فاتورة الرقائق الأمريكية",
-   "summary": "حصريًا: تقول مصادر إن الصين تدرس فرض قيود أوسع على تصدير الأتربة النادرة في المواجهة حول فاتورة الرقائق الأمريكية",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "حصريًا: تقول مصادر إن الصين تدرس فرض قيود أوسع على تصدير الأتربة النادرة في المواجهة حول فاتورة الرقائق الأمريكية."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-   "type": null,
-   "time": "2026-12-23T21:19:49Z",
-   "countries": [
-    "United States of America",
-    "China"
-   ]
-  },
-  {
-   "id": "2027-the-year-of-unfinished-wars-",
-   "country": "Russia",
-   "label": "روسيا",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
    "severity": "markets",
    "category": "Tech",
-   "headline": "2027: عام الحروب غير المكتملة؟",
-   "summary": "يدخل العالم عام 2027 مع حروب لم تنته، واتفاقات وقف إطلاق النار هشة، وما زال الخصوم قائمين، مما يكشف عجز الولايات المتحدة أو حليفتها إسرائيل أو روسيا عن تحويل الهيمنة العسكرية إلى مكاسب سياسية دائمة.",
+   "headline": "الولايات المتحدة والصين تتفقان على تمديد الهدنة التجارية لمدة ستة أشهر على الرغم من التوترات بشأن الرقائق",
+   "summary": "وتأتي هذه الخطوة في الوقت الذي يدرس فيه ترامب فرض قيود أكثر صرامة على الرقائق الأمريكية، وهي خطوة انتقدتها بكين.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "2027: عام الحروب غير المكتملة؟."
+     "text": "الولايات المتحدة والصين تتفقان على تمديد الهدنة التجارية لمدة ستة أشهر على الرغم من التوترات بشأن الرقائق."
     },
     {
      "role": "COMMANDER",
@@ -529,16 +58,480 @@
     },
     {
      "role": "ANALYST",
-     "text": "يدخل العالم عام 2027 مع حروب لم تنته، واتفاقات وقف إطلاق النار هشة، وما زال الخصوم قائمين، مما يكشف عجز الولايات المتحدة أو حليفتها إسرائيل أو روسيا عن تحويل الهيمنة العسكرية إلى مكاسب سياسية دائمة."
+     "text": "وتأتي هذه الخطوة في الوقت الذي يدرس فيه ترامب فرض قيود أكثر صرامة على الرقائق الأمريكية، وهي خطوة انتقدتها بكين."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "type": null,
+   "time": "2026-12-24T12:51:26Z",
+   "countries": [
+    "United States of America",
+    "China"
+   ]
+  },
+  {
+   "id": "uae-official-ditches-stake-in-trump-family-crypt",
+   "country": "United States of America",
+   "label": "الولايات المتحدة",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "مسؤول إماراتي يتخلى عن حصته في شركة العملات المشفرة التابعة لعائلة ترامب: تقرير",
+   "summary": "مسؤول إماراتي يتخلى عن حصته في شركة العملات المشفرة التابعة لعائلة ترامب: تقرير",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "مسؤول إماراتي يتخلى عن حصته في شركة العملات المشفرة التابعة لعائلة ترامب: تقرير"
+    }
+   ],
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmY5UXk0MDFGYVdtVm9MMXl6MHhDTlF2YjV3QnZQSWNrV1BEUXpYeU9zNFJQbWljRERIOE1ER0lNbjhGbGVXQTZiYk5uaXk0enpOZldFZk1BNWNKbUNPbVRwZDB6Zm54WmJxNFNBQS1aNExtREpLanFXQnFHTnFaekhoQ2ROc2kwblZF0gGQAUFVX3lxTFBTRlZ1U1VZOFU1YUNBY1p0NXczWG9IN1NXUmt2M3RTYUlKdi15VFhqY0dYRmZIc0FIclk4eW5fYzRsMEtMaWU3bjZhUERDTGNoZzhmVTRyZDVIUUMyQUo1VGhLRmFGZV9abmw0V1BpYk5GUWV0UW4zNXJqcHN1ZnBOYVJZd244a2g5T0EzRTZOMQ?oc=5",
+   "type": null,
+   "time": "2026-12-24T15:30:00Z",
+   "countries": [
+    "United States of America",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "oil-steadies-as-trump-eases-iran-fears-amid-tank",
+   "country": "United States of America",
+   "label": "الولايات المتحدة",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "النفط يستقر مع تهدئة ترامب لمخاوف إيران وسط هجمات على ناقلات النفط",
+   "summary": "النفط يستقر مع تهدئة ترامب لمخاوف إيران وسط هجمات على ناقلات النفط",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "النفط يستقر مع تهدئة ترامب لمخاوف إيران وسط هجمات على ناقلات النفط."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "type": null,
+   "time": "2026-12-24T12:11:20Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "ukraine-and-russia-trade-blame-over-violations-a",
+   "country": "Ukraine",
+   "label": "أوكرانيا",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "أوكرانيا وروسيا تتبادلان اللوم بشأن الانتهاكات مع بدء هدنة عيد الميلاد",
+   "summary": "أوكرانيا وروسيا تتبادلان اللوم بشأن الانتهاكات مع بدء هدنة عيد الميلاد",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "أوكرانيا وروسيا تتبادلان اللوم بشأن الانتهاكات مع بدء هدنة عيد الميلاد."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+   "type": null,
+   "time": "2026-12-24T15:10:29Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "attacks-hit-gaza-and-saudi-arabia-beirut-christm",
+   "country": "Palestine",
+   "label": "فلسطين",
+   "lat": 31.6,
+   "lon": 34.6,
+   "flag": "🇵🇸",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "الهجمات تضرب غزة والمملكة العربية السعودية، واستبدال شجرة عيد الميلاد في بيروت، وأخبار أخرى في الشرق الأوسط",
+   "summary": "الهجمات تضرب غزة والمملكة العربية السعودية، واستبدال شجرة عيد الميلاد في بيروت، وأخبار أخرى في الشرق الأوسط",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "الهجمات تضرب غزة والمملكة العربية السعودية، واستبدال شجرة عيد الميلاد في بيروت، وأخبار أخرى في الشرق الأوسط"
+    }
+   ],
+   "source": "U.S. News & World Report",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdlZvQy1MMHdvNkR0SWd3ZG50QlRMQnVCNzhpRG5aa011cFdJSjlVd2E3RUtxNmMxakw3WC1SSGI5UTJacEI2bktTOTkyelpnc3VnSDlSYTUtWFZsalpSclM5RG02Ym1jUWhGU0tFZXd2RFpNbTg0dFFRc1BHX3VieEZzMnlpZU5qLVZuRl9KelU2aGV6bFhYMzZyNU5Wb2lPU3ZkZlhRalpkSGxCaENaTzdCbmYyQ29RMWl0bFQ2VlB3Z2lnaUpvQnd6YXZjME9CcWJyQU9XMHAzdw?oc=5",
+   "type": null,
+   "time": "2026-12-24T09:55:00Z",
+   "countries": [
+    "Palestine",
+    "Saudi Arabia",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "saudi-led-coalition-intercepts-houthi-missile-as",
+   "country": "Saudi Arabia",
+   "label": "المملكة العربية السعودية",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "التحالف الذي تقوده السعودية يعترض صاروخا للحوثيين بينما تتبنى الجماعة المدعومة من إيران الهجمات",
+   "summary": "التحالف الذي تقوده السعودية يعترض صاروخا للحوثيين بينما تتبنى الجماعة المدعومة من إيران الهجمات",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "التحالف الذي تقوده السعودية يعترض صاروخا للحوثيين بينما تتبنى الجماعة المدعومة من إيران الهجمات."
+    }
+   ],
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdk5raUNJblZRZFp4ZnhhcjBKdG9ESEJaV3RYYUFlMnUwVWlmRzNVdGNWNVBQZ2hsRDhIUXlPTGZUV2p0WF9iNE5TV0szYUJRRk9zY2xqLXk1NTRQVG9sVGlPWXhkNTBnM3dpZHJoYlRFU2xvRWZ5aEpUQlZJNzhVbndtV3JsY1BrTGw5cWJMa09qTi1BSldyN0VLYnFFZ0xoeWlsdXQwaDRGM3c0eGxXV0ln0gG3AUFVX3lxTE5jcUpBU1R3eUloZHdTbWNhdjRieFpWM0tvbVdfaVI4T1oxNGlCU3hvREpkOVRzT0x5UGNkenJxazIteUdDMnFac1lMQzBhazVLZTJRUTVrUVk3YWZFX0U4YTRaeUh6RTQ4OTU2N2lPY2dpVGIwMzBuVmxDcWZaZ09JMHRPZUJQVlpnRWlybXVaa3dFZUUzMENJU0tsOFhqYmdCNE1wbDRDQUdMeUV0WnM4UXlxbU1tMA?oc=5",
+   "type": null,
+   "time": "2026-12-24T08:08:58Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen",
+    "Iran"
+   ]
+  },
+  {
+   "id": "afghanistan-claims-retaliatory-strikes-on-pakist",
+   "country": "Pakistan",
+   "label": "باكستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "وتطالب أفغانستان بشن ضربات انتقامية على باكستان",
+   "summary": "وتطالب أفغانستان بشن ضربات انتقامية على باكستان",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "وتطالب أفغانستان بشن ضربات انتقامية على باكستان."
+    }
+   ],
+   "source": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnNOZjdnSWk0QVg5MjVNU1BQbDRYdjI1SUIwUlE0MlpJUjJIanRWSmlVUkRoUzRzdXRmOUJKaHQ0ZXBTelFuckFvRTdIbkVtbDJkQzVrNjYxVGNqaWd1QmF1UWpoSmlyek1HYUlCOGRxTEJCT0tlQzluV2sxYnNiNWdMUU16dWV6QnNr0gGLAUFVX3lxTE5JdzRrYUZSSTJ1S3BfSGF4T2NtUlAzVzAwaXhSZzhVR0pMRE80eGU1QmR0MEZYNUZ4LS16VnNnWGoxU0lWQ0cyRTFqYWZoVllEMnQtTWotWEx1bnBhLXIwR3FHRU0xdjZfZ0Y3TEZfaUNpamRPZUhMdkxycVRYVlNXRWpUXzVtaW80c2M?oc=5",
+   "type": null,
+   "time": "2026-12-24T11:10:43Z",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "suspected-suicide-blast-at-funeral-kills-13-in-n",
+   "country": "Pakistan",
+   "label": "باكستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "مقتل 13 شخصا في تفجير انتحاري خلال جنازة شمال غرب باكستان | ديلي صباح",
+   "summary": "مقتل 13 شخصا في تفجير انتحاري خلال جنازة شمال غرب باكستان | ديلي صباح",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "مقتل 13 شخصا في تفجير انتحاري خلال جنازة شمال غرب باكستان | ديلي صباح."
+    }
+   ],
+   "source": "Daily Sabah",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0NDl2U0lKTHcxQU5mQnU2bm1qV1ZyM3oxVmZKYnhuQXNVa2lmbHdYVm9kcHpPdlpmdTJiZE12MGRmVTBFVktOS01qSm9BRkNydjZrclpPWWRRWF8wV3JBYnpBbk16emhXUlBmNWo4VUs2UTdMRmNsb1lhVDgyWmdkS1lQaTQtaVpESDB0ZDE3bDFXUzZKQm1L?oc=5",
+   "type": null,
+   "time": "2026-12-24T08:05:00Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russia-ukraine-ceasefire-begins-history-suggests",
+   "country": "Russia",
+   "label": "روسيا",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "بدء وقف إطلاق النار بين روسيا وأوكرانيا. ويشير التاريخ إلى أن هذه الصفقات نادرا ما تعقد",
+   "summary": "وبدأت هدنة عيد الميلاد لمدة 48 ساعة بعد ساعات من الهجمات الروسية التي أسفرت عن مقتل ما لا يقل عن 20 شخصًا في جميع أنحاء أوكرانيا.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "بدء وقف إطلاق النار بين روسيا وأوكرانيا. ويشير التاريخ إلى أن هذه الصفقات نادرا ما تعقد."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "هل تم تأكيد ذلك؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "وبدأت هدنة عيد الميلاد لمدة 48 ساعة بعد ساعات من الهجمات الروسية التي أسفرت عن مقتل ما لا يقل عن 20 شخصًا في جميع أنحاء أوكرانيا."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-24T10:34:32Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "afghanistan-says-it-struck-a-pakistani-intellige",
+   "country": "Afghanistan",
+   "label": "أفغانستان",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "info",
+   "category": "World",
+   "headline": "أفغانستان تقول إنها ضربت منشأة استخباراتية باكستانية. وتنفي باكستان ذلك",
+   "summary": "أفغانستان تقول إنها ضربت منشأة استخباراتية باكستانية. وتنفي باكستان ذلك",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "أفغانستان تقول إنها ضربت منشأة استخباراتية باكستانية. وتنفي باكستان ذلك."
+    }
+   ],
+   "source": "The Mercury",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3UwTmhhTVNhMmU2Qi1na0l1bTU2M3otaFh3YTlXZmJBS3UtTmtrVnZqX0g5c2dLOXhmenB3TUVBUklqclZTUVAzZVk3NXZGNzlSYUZWQTRKbEQ5U3p3QTBKeGs1NThNMkJ1dnJOWjZDTDM2Zy1rU2RKNVhIWWRmZGRqcjVPWVU?oc=5",
+   "type": null,
+   "time": "2026-12-24T14:25:31Z",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "ukraine-and-european-allies-call-for-48-hour-tru",
+   "country": "Ukraine",
+   "label": "أوكرانيا",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "high",
+   "category": "World",
+   "headline": "أوكرانيا وحلفاؤها الأوروبيون يدعون إلى هدنة لمدة 48 ساعة تمتد حتى يناير",
+   "summary": "تقترح كييف، إلى جانب العديد من الدول بما في ذلك المملكة المتحدة وفرنسا، تمديد وقف إطلاق النار الحالي لمدة أسبوعين - إن لم يكن أطول.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "أوكرانيا وحلفاؤها الأوروبيون يدعون إلى هدنة لمدة 48 ساعة تمتد حتى يناير"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "أعطني التفاصيل."
+    },
+    {
+     "role": "ANALYST",
+     "text": "تقترح كييف، إلى جانب العديد من الدول بما في ذلك المملكة المتحدة وفرنسا، تمديد وقف إطلاق النار الحالي لمدة أسبوعين - إن لم يكن أطول."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-24T13:27:00Z",
+   "countries": [
+    "Ukraine",
+    "United Kingdom",
+    "France"
+   ]
+  },
+  {
+   "id": "two-indian-crew-missing-after-tankers-struck-off",
+   "country": "Oman",
+   "label": "عمان",
+   "lat": 21.5,
+   "lon": 57.0,
+   "flag": "🇴🇲",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "فقد اثنان من أفراد الطاقم الهندي بعد اصطدام ناقلتين قبالة ساحل عمان",
+   "summary": "قال مسؤولون عسكريون إيرانيون إن ثلاث ناقلات نفط على الأقل ضربت ألغاماً بحرية في مضيق هرمز يوم الخميس.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "فقد اثنان من أفراد الطاقم الهندي بعد اصطدام ناقلتين قبالة سواحل عمان."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "من يقف وراء ذلك؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "قال مسؤولون عسكريون إيرانيون إن ثلاث ناقلات نفط على الأقل ضربت ألغاماً بحرية في مضيق هرمز يوم الخميس."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-24T16:04:11Z",
+   "countries": [
+    "Oman",
+    "India",
+    "Iran"
+   ]
+  },
+  {
+   "id": "air-india-expands-mumbai-international-operation",
+   "country": "India",
+   "label": "الهند",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "تقوم شركة طيران الهند بتوسيع عملياتها الدولية في مومباي لتعويض إغلاق المجال الجوي الباكستاني",
+   "summary": "ستقوم شركة طيران الهند بتوسيع عملياتها الدولية بشكل كبير من مومباي لتعويض التحديات التشغيلية والتكاليف الناشئة عن إغلاق باكستان المجال الجوي أمام شركات الطيران الهندية.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "تقوم شركة طيران الهند بتوسيع عملياتها الدولية في مومباي لتعويض إغلاق المجال الجوي الباكستاني."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "لماذا هذه الخطوة؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ستقوم شركة طيران الهند بتوسيع عملياتها الدولية بشكل كبير من مومباي لتعويض التحديات التشغيلية والتكاليف الناشئة عن إغلاق باكستان المجال الجوي أمام شركات الطيران الهندية."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053293/2027-the-year-of-unfinished-wars",
+   "url": "https://www.dawn.com/news/2053463/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure",
    "type": null,
-   "time": "2026-12-23T20:06:31Z",
+   "time": "2026-12-24T08:27:15Z",
+   "countries": [
+    "India",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russia-and-ukraine-accuse-each-other-of-violatin",
+   "country": "Russia",
+   "label": "روسيا",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "high",
+   "category": "World",
+   "headline": "وتتبادل روسيا وأوكرانيا الاتهامات بانتهاك وقف إطلاق النار في عيد الميلاد",
+   "summary": "وتتبادل روسيا وأوكرانيا الاتهامات بانتهاك وقف إطلاق النار في عيد الميلاد",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "وتتبادل روسيا وأوكرانيا الاتهامات بانتهاك وقف إطلاق النار في عيد الميلاد."
+    }
+   ],
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUNZTG5UeVFMNFZIa1ZqN25lOFJDZ01KRUVBN3ZpS0c3VGpDYk5TemhZZTBubWpWWVlXV3dJSEU2RXhMLU54SVBjS05kdGd1SDVETzFPWW9zRFNIVUViRlhfNnp0SVpBaW1lVVJiYXdGNmdIU2ZsclM5cnpxVmdUR295QXNXbi10Z2E5SW9UWXU5TEJwUWstbjVsMjRVc3l1SXpHdjZPcFhRR1p1eXVyV1ZucS0?oc=5",
+   "type": null,
+   "time": "2026-12-24T14:40:34Z",
    "countries": [
     "Russia",
-    "Israel"
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "iran-says-3-oil-tankers-explode-after-hitting-na",
+   "country": "Iran",
+   "label": "إيران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "إيران تقول إن ثلاث ناقلات نفط انفجرت بعد اصطدامها بلغم بحري في مضيق هرمز",
+   "summary": "إيران تقول إن ثلاث ناقلات نفط انفجرت بعد اصطدامها بلغم بحري في مضيق هرمز",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "إيران تقول إن ثلاث ناقلات نفط انفجرت بعد اصطدامها بلغم بحري في مضيق هرمز."
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSm10Uko3c3ptU2swSWViQmMxTDEzRzJNZ3RmOWNpQ2lZUVpVekFxWjRQSFA5My1jM0phd1V0eUtGeTZGTWkyeGtnTFJUU0pTZ0pDOXVGclNfY1hlcEZTRlRJTHNpYllTSnllZEhJVG9jcFltbmZJX2RoTWFmd3dUdktWNG1LOEx3LW1LcmtkWUhFVURLa19tLUhqdGRHaXdOLWZSUDg1M2ROU3RfTjZEcE96TEczaUNsWXY3WXFYdw?oc=5",
+   "type": null,
+   "time": "2026-12-24T09:47:42Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "dar-saudi-fm-discuss-convening-of-next-makkah-pa",
+   "country": "Saudi Arabia",
+   "label": "المملكة العربية السعودية",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "دار ووزير الخارجية السعودي يبحثان عقد اجتماع ميثاق مكة المقبل: FO",
+   "summary": "قالت وزارة الخارجية يوم الخميس إن نائب رئيس مجلس الوزراء وزير الخارجية إسحاق دار ونظيره السعودي الأمير فيصل بن فرحان آل سعود ناقشا عقد الاجتماع المقبل لتحالف مكة.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "دار ووزير الخارجية السعودي يبحثان عقد اجتماع ميثاق مكة المقبل: FO"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ماذا نعرف حتى الآن؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "قالت وزارة الخارجية يوم الخميس إن نائب رئيس مجلس الوزراء وزير الخارجية إسحاق دار ونظيره السعودي الأمير فيصل بن فرحان آل سعود ناقشا عقد الاجتماع المقبل لتحالف مكة."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2053454/dar-saudi-fm-discuss-convening-of-next-makkah-pact-meeting-fo",
+   "type": null,
+   "time": "2026-12-24T07:18:09Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "death-toll-from-nepal-flood-disaster-rises-to-4-",
+   "country": "Nepal",
+   "label": "نيبال",
+   "lat": 28.4,
+   "lon": 84.1,
+   "flag": "🇳🇵",
+   "severity": "critical",
+   "category": "World",
+   "headline": "ارتفاع عدد قتلى كارثة الفيضانات في نيبال إلى 4568 شخصا",
+   "summary": "وكان ما لا يقل عن 541 شخصًا، من بينهم 38 أجنبيًا، من بين الذين أُعلن عن وفاتهم بعد فيضانات أغسطس.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ارتفاع عدد قتلى كارثة الفيضانات في نيبال إلى 4568 شخصا"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "هل تم تأكيد ذلك؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "وكان ما لا يقل عن 541 شخصًا، من بينهم 38 أجنبيًا، من بين الذين أُعلن عن وفاتهم بعد فيضانات أغسطس."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-24T08:57:40Z",
+   "countries": [
+    "Nepal"
    ]
   }
  ]
