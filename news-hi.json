@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:36:00.482529Z",
+ "updated": "2026-12-24T21:38:33.491580Z",
  "generator": "rss",
  "lang": "hi",
  "stories": [
@@ -37,20 +37,72 @@
    ]
   },
   {
-   "id": "us-china-agree-to-extend-trade-truce-for-six-mon",
-   "country": "United States of America",
-   "label": "संयुक्त राज्य अमेरिका",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "attacks-hit-gaza-and-saudi-arabia-beirut-christm",
+   "country": "Palestine",
+   "label": "फ़िलिस्तीन",
+   "lat": 31.6,
+   "lon": 34.6,
+   "flag": "🇵🇸",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "गाजा और सऊदी अरब पर हमले, बेरूत क्रिसमस ट्री की जगह, और अन्य मध्यपूर्व समाचार",
+   "summary": "गाजा और सऊदी अरब पर हमले, बेरूत क्रिसमस ट्री की जगह, और अन्य मध्यपूर्व समाचार",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "गाजा और सऊदी अरब पर हमले, बेरूत क्रिसमस ट्री की जगह, और अन्य मध्यपूर्व समाचार।"
+    }
+   ],
+   "source": "WTOP News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbThEUk42VjhkTHk1Xy1qSlVtTVpMOFVleFNwcnQ2S3JDWjBzWVpQSnhUQ1d5SFZWYkZnWlVxbEhQSlFvQjhaUTEzN3laUndGbk00ai03TjFqWW9hdjUtTzJWbFpPMG1pZjJuQkFGandaX3d1YWVkYXB5blpqbzRLV2RuX1YydnV2cDhfOUY0SEVMcHEyRjUzd2lpeno3cWo3Y21USUpZZmRnZWhMT0pGRFdNMlRtcmVIQ0tXckljelY?oc=5",
+   "type": null,
+   "time": "2026-12-24T15:19:05Z",
+   "countries": [
+    "Palestine",
+    "Saudi Arabia",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "rare-funeral-attack-in-pakistan-kills-27",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "पाकिस्तान में दुर्लभ अंतिम संस्कार हमले में 27 लोगों की मौत",
+   "summary": "पाकिस्तान में दुर्लभ अंतिम संस्कार हमले में 27 लोगों की मौत",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पाकिस्तान में दुर्लभ अंतिम संस्कार हमले में 27 लोगों की मौत।"
+    }
+   ],
+   "source": "Newser",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUpUMG44bHFxUDV6Q0h3azd2ZlhuWXc4UnNWUjBaTjhxaUxVbnZjUC1pTk9VRDNFYjhCbTJlZFE1RVhSeGJpOGhndGVCTzZ6ZUJDUG5Pc0FmOWpaNEhXVUNOOXZkdDJEbExDcFpLZ0RSV2lfY1FVN0I3TnB1bW9zVnQ5UkJudF9F?oc=5",
+   "type": null,
+   "time": "2026-12-24T19:15:00Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "u-s-and-china-agree-to-extend-their-trade-truce-",
+   "country": "China",
+   "label": "चीन",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
    "severity": "markets",
    "category": "Tech",
-   "headline": "चिप तनाव के बावजूद अमेरिका, चीन व्यापार युद्धविराम को छह महीने के लिए बढ़ाने पर सहमत हुए",
+   "headline": "अमेरिका और चीन अपने व्यापार युद्धविराम को 6 महीने के लिए बढ़ाने पर सहमत हुए",
    "summary": "यह कदम तब आया है जब ट्रम्प अमेरिकी चिप प्रतिबंधों को सख्त करने पर विचार कर रहे हैं, जिसकी बीजिंग ने आलोचना की है।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "चिप तनाव के बावजूद अमेरिका, चीन व्यापार युद्धविराम को छह महीने के लिए बढ़ाने पर सहमत हुए।"
+     "text": "अमेरिका और चीन अपने व्यापार युद्धविराम को 6 महीने के लिए बढ़ाने पर सहमत हुए।"
     },
     {
      "role": "COMMANDER",
@@ -61,13 +113,158 @@
      "text": "यह कदम तब आया है जब ट्रम्प अमेरिकी चिप प्रतिबंधों को सख्त करने पर विचार कर रहे हैं, जिसकी बीजिंग ने आलोचना की है।"
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sNU9QYTdpSU9GUzNlejZjdnBUTk5ETlRYakVWZHZRZjJWZXdyZ0w2ak1GeC05ai1vMF9MMVJSQTJ3NW9TUVlkU1JCbG5VMTRGLWVTaXZWWXBDNFBfLUplZy1ZZ0h1aWt4a0ZyWG1lWlpqdnE5UE1vcDh0NG9XQQ?oc=5",
    "type": null,
-   "time": "2026-12-24T12:51:26Z",
+   "time": "2026-12-24T06:33:05Z",
+   "countries": [
+    "China",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "oil-prices-tumble-more-than-3-after-trump-rules-",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "ट्रम्प द्वारा ईरान पर तत्काल हमले की संभावना से इंकार करने के बाद तेल की कीमतों में 3% से अधिक की गिरावट आई",
+   "summary": "ट्रम्प द्वारा ईरान पर तत्काल हमले की संभावना से इंकार करने के बाद तेल की कीमतों में 3% से अधिक की गिरावट आई",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ट्रम्प द्वारा ईरान पर तत्काल हमले की संभावना से इंकार करने के बाद तेल की कीमतों में 3% से अधिक की गिरावट आई।"
+    }
+   ],
+   "source": "CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaF9xRF9OT2FxNGhvN1pEc2loWlJHdWxhcTZGX0JFYjhsX1gwNzJiMWxkemVUdUpqUWthVXJqNGxRODVLVUhxT0FvSkRhT2otcWdUZGh3QjgzbU9hR1NXWEl2Z2JzWmd3ckNMSEI0UWtJQ3FjenpyWW9vaDNlajFMcWE1SmVVdkwyTDYxSnhCVDlFM3M4VVFHWmJWR0htU2J6T204?oc=5",
+   "type": null,
+   "time": "2026-12-24T05:28:55Z",
    "countries": [
     "United States of America",
-    "China"
+    "Iran"
+   ]
+  },
+  {
+   "id": "-we-re-on-constant-combat-alert-uneasy-christmas",
+   "country": "Ukraine",
+   "label": "यूक्रेन",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "'हम लगातार युद्ध की चेतावनी पर हैं': युद्धविराम शुरू होते ही यूक्रेन की अग्रिम पंक्ति के पास क्रिसमस पर बेचैनी",
+   "summary": "सुमी के पास मौजूद सैनिकों ने बीबीसी को बताया कि अगर रूसी सेना हमले की तैयारी करती दिखेगी तो वे कार्रवाई करने से नहीं हिचकिचाएंगे।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "'हम लगातार युद्ध की चेतावनी पर हैं': युद्धविराम शुरू होते ही यूक्रेन की अग्रिम पंक्ति के पास क्रिसमस पर बेचैनी।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "क्या इसकी पुष्टि हो गई है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "सुमी के पास मौजूद सैनिकों ने बीबीसी को बताया कि अगर रूसी सेना हमले की तैयारी करती दिखेगी तो वे कार्रवाई करने से नहीं हिचकिचाएंगे।"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-24T20:56:02Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "explosion-hits-vehicles-in-former-kataib-hezboll",
+   "country": "Iraq",
+   "label": "इराक",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "इराक में कताइब हिजबुल्लाह के पूर्व गढ़ में विस्फोट से वाहन क्षतिग्रस्त हो गए",
+   "summary": "इराकी सेना ने जुरफ अल-सखार में 'विस्फोट' की रिपोर्ट दी है, जबकि सुरक्षा सूत्रों का कहना है कि कातिब हिजबुल्लाह के सदस्य मारे गए हैं।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "इराक में कताइब हिजबुल्लाह के पूर्व गढ़ में विस्फोट से वाहन क्षतिग्रस्त हो गए।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "इसके पीछे कौन है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "इराकी सेना ने जुरफ अल-सखार में 'विस्फोट' की रिपोर्ट दी है, जबकि सुरक्षा सूत्रों का कहना है कि कातिब हिजबुल्लाह के सदस्य मारे गए हैं।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-24T19:36:19Z",
+   "countries": [
+    "Iraq",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "russia-and-ukraine-accuse-each-other-of-breaking",
+   "country": "Russia",
+   "label": "रूस",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "info",
+   "category": "World",
+   "headline": "रूस और यूक्रेन ने एक-दूसरे पर अवकाश संघर्ष विराम तोड़ने का आरोप लगाया",
+   "summary": "रूस और यूक्रेन ने एक-दूसरे पर अवकाश संघर्ष विराम तोड़ने का आरोप लगाया",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "रूस और यूक्रेन ने एक-दूसरे पर अवकाश संघर्ष विराम तोड़ने का आरोप लगाया।"
+    }
+   ],
+   "source": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXNNU0IySlZ0WWRrOTE4OVRJNkNUV2NXalljWng4Qm1wMDhBTHJOeEQ0TlhFMEotZDJTQWF4TmxwUG9oRHZOZnpVZ2F2WjhnZm9BbHZHQ0RCVlVEWDBrMzFxSEZVSVhNR0RSRDFJMmdPbm1wbVgwdHFSNGJjM0dRYy1DLUZaMk1xeWc?oc=5",
+   "type": null,
+   "time": "2026-12-24T15:32:00Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "oil-steady-as-iran-fears-ease-crude-set-for-40-a",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "ईरान को नरमी का डर, तेल स्थिर; क्रूड 40% वार्षिक लाभ के लिए तैयार है",
+   "summary": "ईरान को नरमी का डर, तेल स्थिर; क्रूड 40% वार्षिक लाभ के लिए तैयार है",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ईरान को नरमी का डर, तेल स्थिर; क्रूड 40% वार्षिक लाभ के लिए तैयार है।"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "type": null,
+   "time": "2026-12-24T20:01:53Z",
+   "countries": [
+    "Iran"
    ]
   },
   {
@@ -97,290 +294,78 @@
    ]
   },
   {
-   "id": "oil-steadies-as-trump-eases-iran-fears-amid-tank",
-   "country": "United States of America",
-   "label": "संयुक्त राज्य अमेरिका",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "टैंकर हमलों के बीच ट्रम्प द्वारा ईरान के डर को कम करने से तेल स्थिर हुआ",
-   "summary": "टैंकर हमलों के बीच ट्रम्प द्वारा ईरान के डर को कम करने से तेल स्थिर हुआ",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "टैंकर हमलों के बीच ट्रम्प द्वारा ईरान के डर को कम करने से तेल स्थिर हुआ।"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "type": null,
-   "time": "2026-12-24T12:11:20Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "ukraine-and-russia-trade-blame-over-violations-a",
-   "country": "Ukraine",
-   "label": "यूक्रेन",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "क्रिसमस संघर्ष विराम शुरू होते ही यूक्रेन और रूस उल्लंघनों पर दोषारोपण कर रहे हैं",
-   "summary": "क्रिसमस संघर्ष विराम शुरू होते ही यूक्रेन और रूस उल्लंघनों पर दोषारोपण कर रहे हैं",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "क्रिसमस संघर्ष विराम शुरू होते ही यूक्रेन और रूस उल्लंघनों पर दोषारोपण कर रहे हैं।"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-   "type": null,
-   "time": "2026-12-24T15:10:29Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "attacks-hit-gaza-and-saudi-arabia-beirut-christm",
-   "country": "Palestine",
-   "label": "फ़िलिस्तीन",
-   "lat": 31.6,
-   "lon": 34.6,
-   "flag": "🇵🇸",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "गाजा और सऊदी अरब पर हमले, बेरूत क्रिसमस ट्री बदला गया, और अन्य मध्यपूर्व समाचार",
-   "summary": "गाजा और सऊदी अरब पर हमले, बेरूत क्रिसमस ट्री बदला गया, और अन्य मध्यपूर्व समाचार",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "गाजा और सऊदी अरब पर हमले, बेरूत क्रिसमस ट्री बदला गया, और अन्य मध्यपूर्व समाचार।"
-    }
-   ],
-   "source": "U.S. News & World Report",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdlZvQy1MMHdvNkR0SWd3ZG50QlRMQnVCNzhpRG5aa011cFdJSjlVd2E3RUtxNmMxakw3WC1SSGI5UTJacEI2bktTOTkyelpnc3VnSDlSYTUtWFZsalpSclM5RG02Ym1jUWhGU0tFZXd2RFpNbTg0dFFRc1BHX3VieEZzMnlpZU5qLVZuRl9KelU2aGV6bFhYMzZyNU5Wb2lPU3ZkZlhRalpkSGxCaENaTzdCbmYyQ29RMWl0bFQ2VlB3Z2lnaUpvQnd6YXZjME9CcWJyQU9XMHAzdw?oc=5",
-   "type": null,
-   "time": "2026-12-24T09:55:00Z",
-   "countries": [
-    "Palestine",
-    "Saudi Arabia",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "saudi-led-coalition-intercepts-houthi-missile-as",
-   "country": "Saudi Arabia",
-   "label": "सऊदी अरब",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "सऊदी नेतृत्व वाले गठबंधन ने हौथी मिसाइल को रोका क्योंकि ईरान समर्थित समूह ने हमले का दावा किया है",
-   "summary": "सऊदी नेतृत्व वाले गठबंधन ने हौथी मिसाइल को रोका क्योंकि ईरान समर्थित समूह ने हमले का दावा किया है",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "सऊदी नेतृत्व वाले गठबंधन ने हौथी मिसाइल को रोका क्योंकि ईरान समर्थित समूह ने हमले का दावा किया है।"
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdk5raUNJblZRZFp4ZnhhcjBKdG9ESEJaV3RYYUFlMnUwVWlmRzNVdGNWNVBQZ2hsRDhIUXlPTGZUV2p0WF9iNE5TV0szYUJRRk9zY2xqLXk1NTRQVG9sVGlPWXhkNTBnM3dpZHJoYlRFU2xvRWZ5aEpUQlZJNzhVbndtV3JsY1BrTGw5cWJMa09qTi1BSldyN0VLYnFFZ0xoeWlsdXQwaDRGM3c0eGxXV0ln0gG3AUFVX3lxTE5jcUpBU1R3eUloZHdTbWNhdjRieFpWM0tvbVdfaVI4T1oxNGlCU3hvREpkOVRzT0x5UGNkenJxazIteUdDMnFac1lMQzBhazVLZTJRUTVrUVk3YWZFX0U4YTRaeUh6RTQ4OTU2N2lPY2dpVGIwMzBuVmxDcWZaZ09JMHRPZUJQVlpnRWlybXVaa3dFZUUzMENJU0tsOFhqYmdCNE1wbDRDQUdMeUV0WnM4UXlxbU1tMA?oc=5",
-   "type": null,
-   "time": "2026-12-24T08:08:58Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen",
-    "Iran"
-   ]
-  },
-  {
-   "id": "afghanistan-claims-retaliatory-strikes-on-pakist",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "अफगानिस्तान ने पाकिस्तान पर जवाबी हमले का दावा किया है",
-   "summary": "अफगानिस्तान ने पाकिस्तान पर जवाबी हमले का दावा किया है",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "अफगानिस्तान ने पाकिस्तान पर जवाबी हमले का दावा किया है."
-    }
-   ],
-   "source": "DW.com",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnNOZjdnSWk0QVg5MjVNU1BQbDRYdjI1SUIwUlE0MlpJUjJIanRWSmlVUkRoUzRzdXRmOUJKaHQ0ZXBTelFuckFvRTdIbkVtbDJkQzVrNjYxVGNqaWd1QmF1UWpoSmlyek1HYUlCOGRxTEJCT0tlQzluV2sxYnNiNWdMUU16dWV6QnNr0gGLAUFVX3lxTE5JdzRrYUZSSTJ1S3BfSGF4T2NtUlAzVzAwaXhSZzhVR0pMRE80eGU1QmR0MEZYNUZ4LS16VnNnWGoxU0lWQ0cyRTFqYWZoVllEMnQtTWotWEx1bnBhLXIwR3FHRU0xdjZfZ0Y3TEZfaUNpamRPZUhMdkxycVRYVlNXRWpUXzVtaW80c2M?oc=5",
-   "type": null,
-   "time": "2026-12-24T11:10:43Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "suspected-suicide-blast-at-funeral-kills-13-in-n",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "उत्तर पश्चिमी पाकिस्तान में अंतिम संस्कार के समय संदिग्ध आत्मघाती विस्फोट में 13 लोगों की मौत | दैनिक सबा",
-   "summary": "उत्तर पश्चिमी पाकिस्तान में अंतिम संस्कार के समय संदिग्ध आत्मघाती विस्फोट में 13 लोगों की मौत | दैनिक सबा",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "उत्तर पश्चिमी पाकिस्तान में अंतिम संस्कार के समय संदिग्ध आत्मघाती विस्फोट में 13 लोगों की मौत | दैनिक सबा."
-    }
-   ],
-   "source": "Daily Sabah",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0NDl2U0lKTHcxQU5mQnU2bm1qV1ZyM3oxVmZKYnhuQXNVa2lmbHdYVm9kcHpPdlpmdTJiZE12MGRmVTBFVktOS01qSm9BRkNydjZrclpPWWRRWF8wV3JBYnpBbk16emhXUlBmNWo4VUs2UTdMRmNsb1lhVDgyWmdkS1lQaTQtaVpESDB0ZDE3bDFXUzZKQm1L?oc=5",
-   "type": null,
-   "time": "2026-12-24T08:05:00Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "russia-ukraine-ceasefire-begins-history-suggests",
-   "country": "Russia",
-   "label": "रूस",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "रूस-यूक्रेन युद्धविराम शुरू. इतिहास बताता है कि ये सौदे शायद ही कभी टिक पाते हैं",
-   "summary": "पूरे यूक्रेन में रूसी हमलों में कम से कम 20 लोगों के मारे जाने के कुछ घंटों बाद 48 घंटे का क्रिसमस विराम शुरू हुआ।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "रूस-यूक्रेन युद्धविराम शुरू. इतिहास बताता है कि ये सौदे शायद ही कभी टिक पाते हैं।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "क्या इसकी पुष्टि हो गई है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "पूरे यूक्रेन में रूसी हमलों में कम से कम 20 लोगों के मारे जाने के कुछ घंटों बाद 48 घंटे का क्रिसमस विराम शुरू हुआ।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-24T10:34:32Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "afghanistan-says-it-struck-a-pakistani-intellige",
-   "country": "Afghanistan",
-   "label": "अफ़ग़ानिस्तान",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
+   "id": "jake-paul-dune-inspired-fight-kit-vs-cedric-doum",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "info",
-   "category": "World",
-   "headline": "अफ़ग़ानिस्तान का कहना है कि उसने पाकिस्तानी ख़ुफ़िया सुविधा पर हमला किया। पाकिस्तान इससे इनकार करता है",
-   "summary": "अफ़ग़ानिस्तान का कहना है कि उसने पाकिस्तानी ख़ुफ़िया सुविधा पर हमला किया। पाकिस्तान इससे इनकार करता है",
+   "category": "UAE",
+   "headline": "दुबई में जेक पॉल 'ड्यून' से प्रेरित फाइट किट बनाम सेड्रिक डौम्बे ने ध्यान खींचा",
+   "summary": "दुबई में जेक पॉल 'ड्यून' से प्रेरित फाइट किट बनाम सेड्रिक डौम्बे ने ध्यान खींचा",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "अफ़ग़ानिस्तान का कहना है कि उसने पाकिस्तानी ख़ुफ़िया सुविधा पर हमला किया। पाकिस्तान इससे इनकार करता है."
+     "text": "दुबई में जेक पॉल 'ड्यून' से प्रेरित फाइट किट बनाम सेड्रिक डौम्बे ने ध्यान खींचा।"
     }
    ],
-   "source": "The Mercury",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3UwTmhhTVNhMmU2Qi1na0l1bTU2M3otaFh3YTlXZmJBS3UtTmtrVnZqX0g5c2dLOXhmenB3TUVBUklqclZTUVAzZVk3NXZGNzlSYUZWQTRKbEQ5U3p3QTBKeGs1NThNMkJ1dnJOWjZDTDM2Zy1rU2RKNVhIWWRmZGRqcjVPWVU?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNlQyWmhpRjNwZksxckw0SFlLME9BWEVBS2N3Y2NaOEZOaGdneHJodGpLZ25oS056R0U5TWZod1p2bEMyQ2gxSHBTUHRzWTh2bWVlQkpFRG5lTW1vdksteVFFZ1cwdS14TTY3STg2N2o5LXhnZVpKSGRyZHJaYVlmbjZBUXZtWlg4bERqZGpWMzBCNnU1enN5eF9SeU1YTWFQSXhrNHppdEpNT1k3Y1JoSkJyNzVCdDlrc1VXM0RtXzhqV0tVUGREZHhoZWctU2haR2VaZmRSUQ?oc=5",
    "type": null,
-   "time": "2026-12-24T14:25:31Z",
+   "time": "2026-12-24T18:11:02Z",
    "countries": [
-    "Afghanistan",
-    "Pakistan"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "ukraine-and-european-allies-call-for-48-hour-tru",
-   "country": "Ukraine",
-   "label": "यूक्रेन",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "high",
-   "category": "World",
-   "headline": "यूक्रेन और यूरोपीय सहयोगियों ने 48 घंटे के संघर्षविराम को जनवरी तक बढ़ाने का आह्वान किया है",
-   "summary": "कीव, यूके और फ्रांस सहित कई देशों के साथ, मौजूदा युद्धविराम को दो सप्ताह के लिए बढ़ाने का प्रस्ताव करता है - यदि अधिक नहीं।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "यूक्रेन और यूरोपीय सहयोगियों ने 48 घंटे के संघर्षविराम को जनवरी तक बढ़ाने का आह्वान किया है।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "मुझे विवरण दीजिए."
-    },
-    {
-     "role": "ANALYST",
-     "text": "कीव, यूके और फ्रांस सहित कई देशों के साथ, मौजूदा युद्धविराम को दो सप्ताह के लिए बढ़ाने का प्रस्ताव करता है - यदि अधिक नहीं।"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-24T13:27:00Z",
-   "countries": [
-    "Ukraine",
-    "United Kingdom",
-    "France"
-   ]
-  },
-  {
-   "id": "two-indian-crew-missing-after-tankers-struck-off",
-   "country": "Oman",
-   "label": "ओमान",
-   "lat": 21.5,
-   "lon": 57.0,
-   "flag": "🇴🇲",
+   "id": "western-oil-firms-profits-likely-to-top-200bn-th",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "ओमान तट पर टैंकरों के टकराने के बाद चालक दल के दो भारतीय लापता",
-   "summary": "ईरान के सैन्य अधिकारियों का कहना है कि गुरुवार को कम से कम तीन टैंकरों ने होर्मुज जलडमरूमध्य में नौसैनिक खदानों पर हमला किया।",
+   "headline": "ईरान युद्ध के बीच पश्चिमी तेल कंपनियों का मुनाफा इस साल 200 अरब डॉलर से अधिक होने की संभावना है",
+   "summary": "ईरान युद्ध के बीच पश्चिमी तेल कंपनियों का मुनाफा इस साल 200 अरब डॉलर से अधिक होने की संभावना है",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ओमान तट पर टैंकरों के टकराने के बाद चालक दल के दो भारतीय लापता।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "इसके पीछे कौन है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ईरान के सैन्य अधिकारियों का कहना है कि गुरुवार को कम से कम तीन टैंकरों ने होर्मुज जलडमरूमध्य में नौसैनिक खदानों पर हमला किया।"
+     "text": "ईरान युद्ध के बीच पश्चिमी तेल कंपनियों का मुनाफा इस साल 200 अरब डॉलर से अधिक होने की संभावना है।"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUs4S05YcHdOSUdNSzFLUVczN3VLOGIyWXpZcW9WRFB6aVVxOWV3Y0VydXBvZlQ1VzUxZ2hjcTBIeXdBbUdneHRoaUMtTXIxSGhfSTZKYVpIUmRRNFhadXV6N0ljTW9RWVNnbmFGT3hGaTVBX2RFeW9NdTNhRmk0SkFQRmhHNFV1azgyNjl0V1E5MF9iM2lTUzg3Nm5CVVE?oc=5",
    "type": null,
-   "time": "2026-12-24T16:04:11Z",
+   "time": "2026-12-24T17:14:00Z",
    "countries": [
-    "Oman",
-    "India",
     "Iran"
+   ]
+  },
+  {
+   "id": "krakow-krk-to-dubai-dxb-december-2027-flight-sch",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "watch",
+   "category": "UAE",
+   "headline": "क्राको (KRK) से दुबई (DXB) दिसंबर 2027 उड़ान अनुसूची",
+   "summary": "क्राको (KRK) से दुबई (DXB) दिसंबर 2027 उड़ान अनुसूची",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "क्राको (KRK) से दुबई (DXB) दिसंबर 2027 उड़ान अनुसूची।"
+    }
+   ],
+   "source": "FlyTeam",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yTC1WckU4X2I0dFdIbnFxRzhqSFhJSkxlTmNXckY0OGNvUVRMdjBDT2JfQm94bklnMElVNTFIeG1XMmd2UUk3Z25UU2NiVml4NFFFUGpMY3F4QTQyQ2phR2RNazlORnV1elBkLVZMbFR0cExGblE?oc=5",
+   "type": null,
+   "time": "2026-12-24T20:36:41Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -418,33 +403,91 @@
    ]
   },
   {
-   "id": "russia-and-ukraine-accuse-each-other-of-violatin",
-   "country": "Russia",
-   "label": "रूस",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "high",
-   "category": "World",
-   "headline": "रूस और यूक्रेन ने एक-दूसरे पर क्रिसमस युद्धविराम का उल्लंघन करने का आरोप लगाया",
-   "summary": "रूस और यूक्रेन ने एक-दूसरे पर क्रिसमस युद्धविराम का उल्लंघन करने का आरोप लगाया",
+   "id": "uae-strongly-condemns-bombing-in-damascus",
+   "country": "Syria",
+   "label": "सीरिया",
+   "lat": 35.0,
+   "lon": 38.5,
+   "flag": "🇸🇾",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "यूएई ने दमिश्क में बमबारी की कड़ी निंदा की",
+   "summary": "यूएई ने दमिश्क में बमबारी की कड़ी निंदा की",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "रूस और यूक्रेन ने एक-दूसरे पर क्रिसमस युद्धविराम का उल्लंघन करने का आरोप लगाया।"
+     "text": "यूएई ने दमिश्क में बमबारी की कड़ी निंदा की।"
     }
    ],
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUNZTG5UeVFMNFZIa1ZqN25lOFJDZ01KRUVBN3ZpS0c3VGpDYk5TemhZZTBubWpWWVlXV3dJSEU2RXhMLU54SVBjS05kdGd1SDVETzFPWW9zRFNIVUViRlhfNnp0SVpBaW1lVVJiYXdGNmdIU2ZsclM5cnpxVmdUR295QXNXbi10Z2E5SW9UWXU5TEJwUWstbjVsMjRVc3l1SXpHdjZPcFhRR1p1eXVyV1ZucS0?oc=5",
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM09QQ0RoRTRXU2cyQVFuaHJackUzb0FFallyN0FFMkZHRXBJSkZ1Umo4cmpaa2FjS1BaWVlIRzNjT3A5bEg3YVo1dnl4dWdPQnJ1cmI4NUR2QlRhYVJIeXZ5QnNaeURFZnBBUmJ6Zm5DVTE5M0Rsdl84VXo3bnRzWkc0TURLMnY4Q2ttem16TGFsOEnSAaYBQVVfeXFMTkF0XzhUVGhNY0xhMVY4R0xuVWxDcnlON09OSTNoMTgyTExBTEhsN2d3QnczSE5IRlFYOU41OFFJSXhIa2NKMXE0MEV5TkwzZWtIeEEzZ01meEZzd2p5Q3ZseGZ3U1hZOEwwWGppSG5DTHlXeXdHdTFzZHF6UlRJUUJjM3VDa0RvVDd6V0hwaGh3SmNuTEZ0MmJIRTFERmprYVRibV9PUQ?oc=5",
    "type": null,
-   "time": "2026-12-24T14:40:34Z",
+   "time": "2026-12-24T19:44:31Z",
    "countries": [
-    "Russia",
-    "Ukraine"
+    "Syria",
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "iran-says-3-oil-tankers-explode-after-hitting-na",
+   "id": "over-20-killed-30-injured-in-suicide-attack-duri",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "केपी के खैबर में अंतिम संस्कार की प्रार्थना के दौरान आत्मघाती हमले में 20 से अधिक की मौत, 30 घायल",
+   "summary": "पेशावर: खैबर जिले की बारा तहसील में गुरुवार को जनाजे की नमाज के दौरान हुए आत्मघाती विस्फोट में 20 से अधिक लोग मारे गए और 30 घायल हो गए। अधिकारियों ने यह जानकारी दी।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "केपी के खैबर में अंतिम संस्कार की प्रार्थना के दौरान आत्मघाती हमले में 20 से अधिक की मौत, 30 घायल।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "इसके पीछे कौन है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "पेशावर: खैबर जिले की बारा तहसील में गुरुवार को जनाजे की नमाज के दौरान हुए आत्मघाती विस्फोट में 20 से अधिक लोग मारे गए और 30 घायल हो गए। अधिकारियों ने यह जानकारी दी।"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2053455/over-20-killed-30-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+   "type": null,
+   "time": "2026-12-24T18:45:03Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "a-lightning-strike-kills-6-and-injures-11-at-a-s",
+   "country": "South Africa",
+   "label": "दक्षिण अफ़्रीका",
+   "lat": -30.6,
+   "lon": 22.9,
+   "flag": "🇿🇦",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "दक्षिण अफ़्रीका में एक फ़ुटबॉल टूर्नामेंट के दौरान बिजली गिरने से 6 लोगों की मौत हो गई और 11 घायल हो गए",
+   "summary": "दक्षिण अफ़्रीका में एक फ़ुटबॉल टूर्नामेंट के दौरान बिजली गिरने से 6 लोगों की मौत हो गई और 11 घायल हो गए",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "दक्षिण अफ़्रीका में एक फ़ुटबॉल टूर्नामेंट के दौरान बिजली गिरने से 6 लोगों की मौत हो गई और 11 घायल हो गए।"
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU3dGLXlfa3Fscl9tcExDcU94YkpxTVJjbHN0dkE3MXBHc3pIWnFELUdXaW1YWnRwMFNmUlJPb2V1QzlRUTBoTDdwRzU5ekZjZElyVk1reUoxbkRSSERJMGxBOFRCVWlkd0pSRTlmVmxrakY1YlQtQ2NZaEwyRkg2OWFMR3FkQ0lFaGVMSlc0SU9SSjJhSEpXSzYtV3J5aGlrdWs0OWVoNXU2ZEk?oc=5",
+   "type": null,
+   "time": "2026-12-24T14:42:00Z",
+   "countries": [
+    "South Africa"
+   ]
+  },
+  {
+   "id": "iran-says-tanker-catches-fire-after-striking-min",
    "country": "Iran",
    "label": "ईरान",
    "lat": 32.4,
@@ -452,86 +495,20 @@
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "ईरान का कहना है कि होर्मुज जलडमरूमध्य में नौसैनिक खदानों से टकराने के बाद 3 तेल टैंकरों में विस्फोट हो गया",
-   "summary": "ईरान का कहना है कि होर्मुज जलडमरूमध्य में नौसैनिक खदानों से टकराने के बाद 3 तेल टैंकरों में विस्फोट हो गया",
+   "headline": "ईरान का कहना है कि होर्मुज जलडमरूमध्य में खदान से टकराने के बाद टैंकर में आग लग गई",
+   "summary": "ईरान का कहना है कि होर्मुज जलडमरूमध्य में खदान से टकराने के बाद टैंकर में आग लग गई",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ईरान का कहना है कि होर्मुज जलडमरूमध्य में नौसैनिक खदानों से टकराने के बाद 3 तेल टैंकरों में विस्फोट हो गया।"
+     "text": "ईरान का कहना है कि होर्मुज जलडमरूमध्य में खदान से टकराने के बाद टैंकर में आग लग गई।"
     }
    ],
    "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSm10Uko3c3ptU2swSWViQmMxTDEzRzJNZ3RmOWNpQ2lZUVpVekFxWjRQSFA5My1jM0phd1V0eUtGeTZGTWkyeGtnTFJUU0pTZ0pDOXVGclNfY1hlcEZTRlRJTHNpYllTSnllZEhJVG9jcFltbmZJX2RoTWFmd3dUdktWNG1LOEx3LW1LcmtkWUhFVURLa19tLUhqdGRHaXdOLWZSUDg1M2ROU3RfTjZEcE96TEczaUNsWXY3WXFYdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3FfRGtVZVZhenl1LUxBTVhORGVYVVVURlZuaU5yWHllMFItMVl6d0J4bk9heUJjTUhSNE9PRFhFQ0tveGVxYTVueHhOQVRyWnFtV0VCZER4ZlFobFBnbnc4NXJDeFJCQUxkaUk5YmJXOHlkLXVMdW14eGNhdkhKTWRQa2Vxa1hnNHhuMGlrSVlrMktXcTdGeXZIUmZ3SnM0cmt4OGR6Rm05d0FNT2UtYlBVdEE?oc=5",
    "type": null,
-   "time": "2026-12-24T09:47:42Z",
+   "time": "2026-12-24T18:33:18Z",
    "countries": [
     "Iran"
-   ]
-  },
-  {
-   "id": "dar-saudi-fm-discuss-convening-of-next-makkah-pa",
-   "country": "Saudi Arabia",
-   "label": "सऊदी अरब",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "डार, सऊदी विदेश मंत्री ने अगली मक्का संधि बैठक बुलाने पर चर्चा की: एफओ",
-   "summary": "विदेश कार्यालय (एफओ) ने गुरुवार को कहा कि उप प्रधान मंत्री और विदेश मंत्री इशाक डार और उनके सऊदी समकक्ष, प्रिंस फैसल बिन फरहान अल सऊद ने मक्का गठबंधन की अगली बैठक बुलाने पर चर्चा की।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "डार, सऊदी विदेश मंत्री ने अगली मक्का संधि बैठक बुलाने पर चर्चा की: एफओ।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "हम अब तक क्या जानते हैं?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "विदेश कार्यालय (एफओ) ने गुरुवार को कहा कि उप प्रधान मंत्री और विदेश मंत्री इशाक डार और उनके सऊदी समकक्ष, प्रिंस फैसल बिन फरहान अल सऊद ने मक्का गठबंधन की अगली बैठक बुलाने पर चर्चा की।"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053454/dar-saudi-fm-discuss-convening-of-next-makkah-pact-meeting-fo",
-   "type": null,
-   "time": "2026-12-24T07:18:09Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "death-toll-from-nepal-flood-disaster-rises-to-4-",
-   "country": "Nepal",
-   "label": "नेपाल",
-   "lat": 28.4,
-   "lon": 84.1,
-   "flag": "🇳🇵",
-   "severity": "critical",
-   "category": "World",
-   "headline": "नेपाल में बाढ़ आपदा से मरने वालों की संख्या बढ़कर 4,568 हो गई है",
-   "summary": "अगस्त में आई बाढ़ के बाद मृत घोषित किए गए लोगों में 38 विदेशियों सहित कम से कम 541 लोग शामिल हैं।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "नेपाल में बाढ़ आपदा से मरने वालों की संख्या बढ़कर 4,568 हो गई है।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "क्या इसकी पुष्टि हो गई है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "अगस्त में आई बाढ़ के बाद मृत घोषित किए गए लोगों में 38 विदेशियों सहित कम से कम 541 लोग शामिल हैं।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-24T08:57:40Z",
-   "countries": [
-    "Nepal"
    ]
   }
  ]
