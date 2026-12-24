@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-24T01:58:34.361153Z",
+ "updated": "2026-12-24T08:57:51.596555Z",
  "generator": "rss",
  "stories": [
+  {
+   "id": "suicide-attack-kills-several-at-funeral-in-pakis",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Suicide attack kills several at funeral in Pakistan",
+   "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Suicide attack kills several at funeral in Pakistan."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-24T08:46:50Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
   {
    "id": "uae-investors-are-pulling-stake-in-trump-family-",
    "country": "United States of America",
@@ -19,77 +52,51 @@
      "text": "UAE investors are pulling stake in Trump family-linked crypto firm."
     }
    ],
-   "source": "PBS",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaUJPTzFDendYcXhucVFSMWFwQ09waU54clFkYWJDdzFGc1p2Qy1hWVlDakVBQk41Z0xtX0JmczF2Q0IwRkJaZVBVR2FRclVwMVhKcTJvaWhjX1Z4Q1Y4ZXRKWEctNktpdWRHdmdEZzZBcG0zTDl5Y1Y4X1RoMG1ueHYzMW9hN1Jzc2NpbnZSVWEtT1M0SzVDaHNuOHVBeEYwdzB6aFJ0bw?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5",
    "type": null,
-   "time": "2026-12-23T18:42:37Z",
+   "time": "2026-12-23T21:00:00Z",
    "countries": [
     "United States of America",
     "United Arab Emirates"
    ]
   },
   {
-   "id": "u-s-and-china-extend-trade-truce-by-6-months-in-",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
+   "id": "us-china-agree-to-extend-trade-truce-for-six-mon",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "markets",
    "category": "Tech",
-   "headline": "U.S. and China extend trade truce by 6 months in surprise announcement",
+   "headline": "US, China agree to extend trade truce for six months despite chip tensions",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "U.S. and China extend trade truce by 6 months in surprise announcement."
+     "text": "US, China agree to extend trade truce for six months despite chip tensions."
     },
     {
      "role": "COMMANDER",
-     "text": "Why the move?"
+     "text": "What does it mean for prices?"
     },
     {
      "role": "ANALYST",
      "text": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
     }
    ],
-   "source": "NBC News",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtla2x6OHlPcTdMVmVPU0c3RU9NcG5ud00tVFVIYVFLYU5CaWs4TDJtU2hIbWNnaWhGWDR3SXNMZmdyR1E1WlhwaURnd0ZKVEJVNHRMS2Fxc3pNT0tmOGZfbG9Ed0NSa0Vsc2huTDQ2bkgwbF9uQTJFUVhlZWJiUjQtTml6UHhORmU1dVFzeDdpTG0wa1F5OG9PeTdsanhpUEo5SndrczJFTXVmQXdF?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
    "type": null,
-   "time": "2026-12-23T21:18:23Z",
+   "time": "2026-12-24T07:46:59Z",
    "countries": [
-    "China",
-    "United States of America"
+    "United States of America",
+    "China"
    ]
   },
   {
-   "id": "news-wrap-pakistan-launches-deadly-airstrikes-on",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
-   "summary": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan."
-    }
-   ],
-   "source": "PBS",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSy1SZ3g3WHpzRmc4Q3lTQlhoN0hGdEMyME5JeUw3QTB4RTFseHltbDNZenMyOUIzczVrT1hVekU2MjQwNXcwYUpFdGRtckxfOFVjZmNXTWVsQ3ltdEZJbjVlTFRPUk9fWnl4ZDI2UUNXQmRMR2M5Qy1rN0xaelNUc0x2X1lTLUl0QTMtT1VfeW8zTGFFcVN0RHh3?oc=5",
-   "type": null,
-   "time": "2026-12-23T23:45:46Z",
-   "countries": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "spacex-says-it-slowed-starlink-in-ukraine-over-u",
+   "id": "musk-s-spacex-says-it-restricted-starlink-in-ukr",
    "country": "Ukraine",
    "label": "UKRAINE",
    "lat": 49.0,
@@ -97,12 +104,12 @@
    "flag": "🇺🇦",
    "severity": "info",
    "category": "Business",
-   "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use."
+     "text": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use."
     },
     {
      "role": "COMMANDER",
@@ -113,46 +120,38 @@
      "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-23T22:40:26Z",
+   "time": "2026-12-23T23:54:02Z",
    "countries": [
     "Ukraine"
    ]
   },
   {
-   "id": "russian-missile-attacks-on-ukraine-kill-at-least",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "saudi-led-coalition-intercepts-houthi-missile-as",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
    "severity": "critical",
-   "category": "World",
-   "headline": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "category": "Middle East",
+   "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+   "summary": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+     "text": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom."
     }
    ],
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
    "type": null,
-   "time": "2026-12-23T21:18:44Z",
+   "time": "2026-12-24T07:14:38Z",
    "countries": [
-    "Ukraine",
-    "Russia"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
@@ -191,274 +190,80 @@
    ]
   },
   {
-   "id": "oil-price-falls-after-trump-says-no-immediate-pl",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-   "summary": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "id": "an-hourslong-russian-barrage-on-the-eve-of-a-chr",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+   "summary": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Oil price falls after Trump says no immediate plans for strikes on Iran."
+     "text": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine."
     }
    ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
    "type": null,
-   "time": "2026-12-23T19:32:00Z",
+   "time": "2026-12-23T21:51:00Z",
    "countries": [
-    "Iran",
-    "United States of America"
+    "Ukraine",
+    "Russia"
    ]
   },
   {
-   "id": "after-great-meeting-with-eisenkot-trump-tells-ax",
+   "id": "oil-falls-on-trump-comments-ruling-out-immediate",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
-   "summary": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Oil falls on Trump comments ruling out immediate Iran action",
+   "summary": "Oil falls on Trump comments ruling out immediate Iran action",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"."
+     "text": "Oil falls on Trump comments ruling out immediate Iran action."
     }
    ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
    "type": null,
-   "time": "2026-12-23T20:10:11Z",
+   "time": "2026-12-24T07:37:35Z",
    "countries": [
     "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "top-uae-official-offloads-49-stake-in-trump-fami",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "info",
-   "category": "World",
-   "headline": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
-   "summary": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial."
-    }
-   ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTU93MTBQR2NDSE5nTGtUU2tpbE8zMjFacHU5VVdvWThQYUhjR2FuRnpFTXlJQzF0d1NQcl9GRjdva2NvZS1BTGdDR3kzQWdVZWFFUW9SbFFJek1mQzdlR3V1cTM0dkJMc0pIVk43dlBpaXA3bW1nSnVNX2dTaVotNmRCR0IzWS1tWDNESUxIWC1GSS16d0JuUTNn?oc=5",
-   "type": null,
-   "time": "2026-12-23T19:51:00Z",
-   "countries": [
-    "United States of America",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "drone-attacks-target-three-oil-tankers-near-basr",
-   "country": "Iraq",
-   "label": "IRAQ",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
+   "id": "iran-war-live-irgc-says-3-tankers-hit-in-hormuz-",
+   "country": "Iran",
+   "label": "STRAIT OF HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-   "summary": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T19:50:40Z",
-   "countries": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "pakistan-strikes-terrorist-camps-hideouts-in-afg",
-   "country": "Afghanistan",
-   "label": "AFGHANISTAN",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
-   "severity": "info",
-   "category": "World",
-   "headline": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika",
-   "summary": "Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan’s Paktika province.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan’s Paktika province."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
-   "type": null,
-   "time": "2026-12-23T10:40:25Z",
-   "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "turkiye-saudi-arabia-seek-joint-production-of-fi",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "Turkiye, Saudi Arabia seek joint production of fighter jets and drones",
-   "summary": "Turkiye and Saudi Arabia are working towards jointly making warplanes and other military equipment, the government’s defence industry agency said after a visit by a Saudi minister to the manufacturer of the Kaan fighter jet.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Turkiye, Saudi Arabia seek joint production of fighter jets and drones."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Why the move?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Turkiye and Saudi Arabia are working towards jointly making warplanes and other military equipment, the government’s defence industry agency said after a visit by a Saudi minister to the manufacturer of the Kaan fighter jet."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053259/turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones",
-   "type": null,
-   "time": "2026-12-23T13:27:48Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "russia-refuses-to-compromise-ahead-of-ukraine-ch",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "info",
-   "category": "World",
-   "headline": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-   "summary": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Understood. Go on."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-23T20:45:07Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "2027-the-year-of-unfinished-wars-",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "2027: The year of unfinished wars?",
-   "summary": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting political gains.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "2027: The year of unfinished wars?."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Why the move?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting political gains."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053293/2027-the-year-of-unfinished-wars",
-   "type": null,
-   "time": "2026-12-23T20:06:31Z",
-   "countries": [
-    "Russia",
-    "Israel"
-   ]
-  },
-  {
-   "id": "iran-war-live-houthi-drones-target-riyadh-4-tank",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
    "category": "Middle East",
-   "headline": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-   "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+   "headline": "Iran war live: IRGC says 3 tankers hit in Hormuz, 2 US drones destroyed",
+   "summary": "The IRGC said one tanker was struck by an explosion east of the strait, while the other two hit mines to its west.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz."
+     "text": "Iran war live: IRGC says 3 tankers hit in Hormuz, 2 US drones destroyed."
     },
     {
      "role": "COMMANDER",
-     "text": "Okay, what else?"
+     "text": "Any casualties?"
     },
     {
      "role": "ANALYST",
-     "text": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz."
+     "text": "The IRGC said one tanker was struck by an explosion east of the strait, while the other two hit mines to its west."
     }
    ],
    "source": "aljazeera.com",
@@ -466,64 +271,12 @@
    "type": null,
    "time": "2026-12-24T00:00:00Z",
    "countries": [
-    "Saudi Arabia",
     "Iran",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "russia-s-oil-revenue-heads-for-six-year-low-desp",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Russia's Oil Revenue Heads for Six-Year Low Despite Price Surge",
-   "summary": "Russia's Oil Revenue Heads for Six-Year Low Despite Price Surge",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russia's Oil Revenue Heads for Six-Year Low Despite Price Surge."
-    }
-   ],
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUNfNUo0NzdZb1JLNlBTTnR5WXRibkRLNTJPc0xBZDdaWFdQaldXWXRmTXFfXzZOZXVpNDI3dnUzdjlpcG5LdWQyTURWcDIybE5rd01TQUktRVpsNFF3bXFpVkZBcjgzMjlwZFJLY1JyeTVZcGo5cS1pVGdFaEdJTWQxNWJBcnU0LVlyZFQ2XzFsQzQ0QjlQRC1EN1hLRjBsell5d0QzLUdoalRXemF3TzJCcjg4XzhhdmfSAb8BQVVfeXFMTldfV0NiUmxPU1BlYTBNZFV6aWxWYkhkS0czY1NvMlJFUDd2MDdYSmR5NUhaZUQ4VDNBSVB2eDFZbjhLbUxXaUo4SnlXNWJheUQzMVZCMGpzY3hmRzdVbGgwQUFJMGVSaEE4TXI0czdEMm1nNEdWREdHRVRfZC1MUlNoQnViNFZCcjVzX05saFJZMDg0S1Jqa0lGTFJLNS1CLTEtdzFTN3NNWWlVT3NIaVZnTWVjY1N3cFVjdjNuUjQ?oc=5",
-   "type": null,
-   "time": "2026-12-23T19:00:00Z",
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "uae-spy-sheikh-gives-up-49-trump-crypto-stake-we",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "summary": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power."
-    }
-   ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmJ5c3hTWkVneEJ3VUd5UElNU2lGeHR2RjgyYW1FbUc2ZUVUQzV4YmVaT2RyRGZlN3libGN3OEo4S0VyV0Z0QTNOODdxcUdDelFncmRRQUs5RHJjQkx5OWdzVHdxQWV1ZHVEYVlJZHBra1BrSERDSGE2aTB0WkdmX2xEZ2tmQ2VmVnZWbXNyQ0hYd9IBlwFBVV95cUxPTmRnLWZlMGQzZjQxS2ZVOXVEbENVMWFIZzVlY2FieHFxSnVMQ3RUeHF1em1NQ1RXRHd2MGNzMFRtSHFqNG8taElRLXlXNWc1ZlJtU3BFdGhGZ04wLUxPNDYxc2tTQ0paYjJRYVlya09LR045bzI4UjNSV0hRaHJqZzc2cV8zVDBiS3F3OWJxVHFSRnd0ZDNn?oc=5",
-   "type": null,
-   "time": "2026-12-23T14:53:32Z",
-   "countries": [
-    "United Arab Emirates",
     "United States of America"
    ]
   },
   {
-   "id": "multiple-deaths-after-pakistan-strikes-two-afgha",
+   "id": "at-least-13-people-killed-in-bombing-in-northwes",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -531,21 +284,257 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "Multiple deaths after Pakistan strikes two Afghan sites",
-   "summary": "Multiple deaths after Pakistan strikes two Afghan sites",
+   "headline": "At least 13 people killed in bombing in northwest Pakistan, police say",
+   "summary": "At least 13 people killed in bombing in northwest Pakistan, police say",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Multiple deaths after Pakistan strikes two Afghan sites."
+     "text": "At least 13 people killed in bombing in northwest Pakistan, police say."
     }
    ],
-   "source": "Arab News",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWDJpU3lEdVJROVpoRS1YT2swNk42MmxEV3BwdHpVRndoUjVPT0RVeEVCX0cxVEQ5a1RtdUdOQVpON25oQ3dqcUdaNDJUWDNGSUFHXzdSaTF2TUN5VkhDUGtIcnhZUWVZTDBmdjBfMFZEN2stMlBQb0pWdEVxdmY4OFpwcWIzSE5fQ3ZWWUt6Y0pnVXNPUHByeDhn?oc=5",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VclE2RGl2WUdUWV93X2JqWDJyRGg4Rk1zOWxWY2FaV0JscGJrTWV6clNheHhVeWNTc0x1enZOWEVwTDY5WWpuZWFKN05ZcEdMR3JxLWkxam44NGZsWU5B?oc=5",
    "type": null,
-   "time": "2026-12-23T11:49:55Z",
+   "time": "2026-12-24T07:40:30Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "two-day-christmas-ceasefire-between-ukraine-and-",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-24T08:44:03Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "pakistan-carries-out-airstrikes-in-eastern-afgha",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties",
+   "summary": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties."
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
+   "type": null,
+   "time": "2026-12-23T17:55:00Z",
    "countries": [
     "Pakistan",
     "Afghanistan"
+   ]
+  },
+  {
+   "id": "afghanistan-claims-retaliatory-overnight-strikes",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site; Islamabad rejects",
+   "summary": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site; Islamabad rejects",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site; Islamabad rejects."
+    }
+   ],
+   "source": "Idaho State Journal",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZ3JxUGJfQjFEb1p1Ny1OUk9FODZUSE5Kczd4MVNOWUhtamg4aFhHSXRGbkhWUndxREg3Rm42a0pUYnJwb1FCVm9ta2pPWkgwUmNOcmp6YTRFeHVjdVJIR29KbkxHQnR6dFJNOWxicUJuNnNabm80T0ZjZEppS1I2UU1aUXNvQ3Q5TjRoTDF5VkcxTnFUQkdfc1JuSGNZSjhXdHJmQzZUUmphOFZ2eWRRTXJJZWQteGk1a3Y1ZjF2THo2cHY5Y3htMk0wRXhzWkxLc0xDT1B6Q29JeGVMNzRfZFN3SERPUGR6UXZYRjRKUndvQXJvMU5mZmQxbGUxS3Vva2s2ZExULXhINFBIR2hkNU51X281ckU?oc=5",
+   "type": null,
+   "time": "2026-12-24T07:44:20Z",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "saudi-forces-down-missile-drones-as-houthis-clai",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "summary": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Saudi forces down missile, drones as Houthis claim hits on energy sites."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-24T04:36:40Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "dar-saudi-fm-discuss-convening-of-next-makkah-pa",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Dar, Saudi FM discuss convening of next Makkah pact meeting: FO",
+   "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar and his Saudi counterpart, Prince Faisal bin Farhan Al Saud, discussed the convening of the next meeting of the Makkah alliance, the Foreign Office (FO) said on Thursday.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Dar, Saudi FM discuss convening of next Makkah pact meeting: FO."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Deputy Prime Minister and Foreign Minister Ishaq Dar and his Saudi counterpart, Prince Faisal bin Farhan Al Saud, discussed the convening of the next meeting of the Makkah alliance, the Foreign Office (FO) said on Thursday."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2053454/dar-saudi-fm-discuss-convening-of-next-makkah-pact-meeting-fo",
+   "type": null,
+   "time": "2026-12-24T07:18:09Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "iran-says-4-more-oil-tankers-caught-fire-after-s",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz",
+   "summary": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz."
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORHpJb3VHNzNGVU1WQmdsOXBXaGpuQzdidG1WZFRWUnlZQi11Q010NlZKNzhsRWI4VnQ3NVB4Um5kVlJqSU5lZXZocGN1c2t5RGdSSUsybnFrVFFaZFZTQkIzNmh6U0pMZFozQUdxbG93UFpXZVRjMUZoTURpTkZxaGdxc2FjaENXRzM2Ul9mR0FtVVY5M2V5VFg0WWVscXQtaVNzV19lQXBORWN4TjZYX2N0NVQyR2Z5QkRGcFdQZUJIN3JfT2d3LWVqM1E?oc=5",
+   "type": null,
+   "time": "2026-12-24T06:06:51Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "air-india-expands-mumbai-international-operation",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Air India expands Mumbai international operations to offset Pakistan airspace closure",
+   "summary": "Air India will significantly expand its international operations from Mumbai to offset operational challenges and costs arising from Pakistan’s closure of airspace to Indian carriers.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Air India expands Mumbai international operations to offset Pakistan airspace closure."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What does it mean for prices?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Air India will significantly expand its international operations from Mumbai to offset operational challenges and costs arising from Pakistan’s closure of airspace to Indian carriers."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2053463/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure",
+   "type": null,
+   "time": "2026-12-24T08:27:15Z",
+   "countries": [
+    "India",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "latest-european-tour-race-to-dubai-show-now-live",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Latest European Tour Race to Dubai Show Now Live",
+   "summary": "Latest European Tour Race to Dubai Show Now Live",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Latest European Tour Race to Dubai Show Now Live."
+    }
+   ],
+   "source": "DP World Tour",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRXVfVUM1aVBYOTQyenhObmNLQ0lwallJX2RnU0VwTkNndDB4WS1hSUtWSGlqZHpsNXRoeGNqX1J5YWhzNXVfSG9aNWJkMXhhbTF3R3czTDJBTWNseGZxZU1ONWpPalUyUmJNTXZoQVl2bkxYajNRY1diRjkwQ1RUM2YwcHUwSHdwYVFtNFVJMURybHVfRFVWa0E3TEowdW04NmxTaEJVZw?oc=5",
+   "type": null,
+   "time": "2026-12-24T06:42:53Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   }
  ]
