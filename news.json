@@ -1,7 +1,74 @@
 {
- "updated": "2026-12-25T16:39:18.762737Z",
+ "updated": "2026-12-25T21:39:35.547811Z",
  "generator": "rss",
  "stories": [
+  {
+   "id": "pakistan-shuts-al-jazeera-bureau-in-islamabad",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan shuts Al Jazeera bureau in Islamabad."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Okay, what else?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-25T19:45:43Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "china-warns-of-global-supply-chain-chaos-if-trum",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "China warns of global supply chain chaos if Trump implements chip export control bill",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "China warns of global supply chain chaos if Trump implements chip export control bill."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+    }
+   ],
+   "source": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0VkUUJIRUJVSThTOGl6XzlqOEs1bloyZTVIWGVOcnNERW5fZXdwNHZiT1hIRDhYSDZEQlg4aXFHVFMyRFBRZnJoSFMzblhRSWxaQ0RXYWZUV2hua3QzTjJWUmhweHVjUmQ5aFdRTl9yNFVfZnBabFljbHZIOWZPOVhRT1BBY2txbnFhWERGdE54eXV6UGtWckg0MUNxMTh3Si1nMkJ6WWNRc29JSVIzUF96VU92YXhTTFBQd1FCWDMxdXAybS0ydmFYU05sY1R6Vk1GX0tRRnM?oc=5",
+   "type": null,
+   "time": "2026-12-25T13:30:10Z",
+   "countries": [
+    "China",
+    "United States of America"
+   ]
+  },
   {
    "id": "at-least-19-people-killed-in-suicide-bombing-at-",
    "country": "Pakistan",
@@ -20,7 +87,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "Is it confirmed?"
     },
     {
      "role": "ANALYST",
@@ -36,37 +103,346 @@
    ]
   },
   {
-   "id": "ukraine-and-russia-trade-blame-over-violations-a",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "finland-says-object-it-shot-down-was-likely-to-h",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+   "category": "World",
+   "headline": "Finland says object it shot down was likely to have been a Russian cruise missile",
+   "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Ukraine and Russia trade blame over violations as Christmas truce begins."
+     "text": "Finland says object it shot down was likely to have been a Russian cruise missile."
     },
     {
      "role": "COMMANDER",
-     "text": "What do we know so far?"
+     "text": "Who is behind it?"
     },
     {
      "role": "ANALYST",
-     "text": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
+     "text": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted."
     }
    ],
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
    "type": null,
-   "time": "2026-12-25T08:39:43Z",
+   "time": "2026-12-25T18:11:14Z",
    "countries": [
-    "Ukraine",
     "Russia"
+   ]
+  },
+  {
+   "id": "christmas-truce-between-russia-and-ukraine-ends-",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Christmas truce between Russia and Ukraine ends with no reports of major strikes."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-25T21:14:34Z",
+   "countries": [
+    "Russia",
+    "Ukraine",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "jake-paul-suffers-knockout-loss-to-cedric-doumbe",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+   "summary": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai."
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXNkcGFyZkhJWk84LU9QTUc2QnN0QksyT3o5ZlVjbWU4Y3ZVMmI3eHRFMndJc1dqVWtSbHF4OURTTUFibUJGUVdJNU5ITWFZQnhrYW01TjFya1FORWZSZ3JVZ2dCdjRUTUNFVVQ4RGVjcUpoOGk4YTR5eTZTVDIydFN2Z1NLekFPM1RiQVpPZFVBZHV3Y2ozT3V4bGJHVVdrNHBfZDNvbXRrUdIBrwFBVV95cUxNd3ZmcjIwYzA3bnFYVzY3NXBFeGVMYnJDXzZsZVlUU1lCaHBlWnRPUEtyMzFvZkJ3bW93Qk9iSHVWTjBGWmc3QmlHSXdQcjZlMWl6TjdXWTI1RFFiRExveVIta2VWMjFrOUxNbmZ4ajB5eVR4VDBiUzRINjJ1WVdzMm5VSnpnMDBJbFE5V29BRUttZFIxS3VMZFNWeUxzWEdRcWtYOS02NjJNNjktbDVZ?oc=5",
+   "type": null,
+   "time": "2026-12-25T15:39:10Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iran-designates-australian-navy-as-terror-group-",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "Iran designates Australian navy as terror group in reciprocal move",
+   "summary": "Iran designates Australian navy as terror group in reciprocal move",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran designates Australian navy as terror group in reciprocal move."
+    }
+   ],
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUUxSGxhWV92UUJnSXViNXNaUjNtb3FfSW5iSkFEQWRCUzlhWUdNQkRjeUsxU0FtMWxTRDd4MUhSUXpQRHNTTW1hZVhRZl84U2NKOFFQcVI5b3p3bXFkTGJxSjZFVmFnQi1kbUJhcDNZYWhJUHN6LUVxVjJQeEt2SjNhVlZlVTN3bi1pOWV4WElzQm5Wc1FxTThYZnZ4d9IBowFBVV95cUxPV3V4eW81V2JEbm1nYWpLTW1leEhNWXJTbnB0ZmFSMEtrU1UxMXR3aDMxVHk2eW9DZ2FoaVdhay1rWHF1c0lLMjFNcXpra0JrdU9tSDhvaEphVlU4ODdrd0xqM3U0ZjFuRU1fZXVjeXZ1cm1BZ2UyeE0tWFdyS1hHc0NTNElPazVRWF83OTdPNFBJYjR6NjUzWDdUcjl6WlZEUHR3?oc=5",
+   "type": null,
+   "time": "2026-12-25T17:53:58Z",
+   "countries": [
+    "Iran",
+    "Australia"
+   ]
+  },
+  {
+   "id": "an-iran-backed-militia-in-iraq-claims-it-targete",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+   "summary": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news."
+    }
+   ],
+   "source": "Sun Sentinel",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2VNRjRvYnNBWC1JQ25wRWEtVEVvakVueENlb3A0ZTZXZkFZRlBUbFB4c2w0bUl1ZnFvdk9SYUFOZHdTR2FaWVI2dDEydEQ3U3EtQVhaQUNxTnFRNEt2OG1RS2llTW1LRUF6RnZPQ000VFRRWlRoT2pFNGtvRmw0MDBkS1U4S00zT3hvNHZSSlM1OXdRWjVFaWlrT3lkSWhHYWh3R3UxRldOZFZXYTd3TXBpU0hwR3RvcVpub19mMm43bmVDS3g2Y2M1bGxIQQ?oc=5",
+   "type": null,
+   "time": "2026-12-25T20:37:30Z",
+   "countries": [
+    "Iraq",
+    "Iran",
+    "United States of America",
+    "Kuwait"
+   ]
+  },
+  {
+   "id": "tanker-struck-by-unknown-projectile-off-saudi-ar",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "Tanker struck by unknown projectile off Saudi Arabia, UKMTO says",
+   "summary": "Tanker struck by unknown projectile off Saudi Arabia, UKMTO says",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Tanker struck by unknown projectile off Saudi Arabia, UKMTO says."
+    }
+   ],
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGNoWTJ2T3M0VDE3X2VZdnlZajcyei1zQWRfNVNfMkltRTZFNnRSWDA4OVpXZmV3SXdOX1BkRmhOYmJyRndYcjNjZmdnZ0U3NnhTS25SQ01YRUY3S2cxekJ2MHA5OUtDS1hkZG40bnNjUGNBSV9FdVUwVm5CR0JJcjRTTy1YbFljZ2ZWYl9YT1NDNzJrUHVNWS00alh5YnhvMm9ZUDhlMWR0M1Zwc05udjFTYw?oc=5",
+   "type": null,
+   "time": "2026-12-25T15:38:00Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "jinnah-at-150",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Jinnah at 150",
+   "summary": "A GREAT constitutional expert, Quaid-i-Azam Mohammad Ali Jinnah stunned the world when he won perhaps the most significant case in history — Pakistan.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Jinnah at 150."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Understood. Go on."
+    },
+    {
+     "role": "ANALYST",
+     "text": "A GREAT constitutional expert, Quaid-i-Azam Mohammad Ali Jinnah stunned the world when he won perhaps the most significant case in history — Pakistan."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2053638/jinnah-at-150",
+   "type": null,
+   "time": "2026-12-25T13:34:33Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "uae-investors-give-up-49-stake-in-trump-s-propos",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "UAE investors give up 49% stake in Trump’s proposed crypto bank ahead of congressional probe",
+   "summary": "UAE investors give up 49% stake in Trump’s proposed crypto bank ahead of congressional probe",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE investors give up 49% stake in Trump’s proposed crypto bank ahead of congressional probe."
+    }
+   ],
+   "source": "Crypto News",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nZVZ5TTlTRi1ZM29xRFpiVms3Zy1wTk9mR0FoYTNZVDVySkd5a1doOHpNU3F2TG90YXpBcG8wWWtwX3hkOWdZbHMydVE1cHZMTUNFS1BnWm81UndFRzRhWDJFVW1qaU9a?oc=5",
+   "type": null,
+   "time": "2026-12-25T20:31:28Z",
+   "countries": [
+    "United States of America",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iran-says-2-tankers-hit-mines-catch-fire-east-of",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran says 2 tankers hit mines, catch fire east of Strait of Hormuz",
+   "summary": "Iran says 2 tankers hit mines, catch fire east of Strait of Hormuz",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran says 2 tankers hit mines, catch fire east of Strait of Hormuz."
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkZaUnh1T0FsMlE0dm5kNHlSX2VuMHJKeW5UV1I1VnJTNFJHdmRELXZKLUh6WTBmMTdobTYyVVdoWXVPbVoxVEtsM0hXdFJGalhMUE1YOFpKNi1DeVRTWWtCanBMNFVSdXdyVlk3ZnlOXzJDV0gxX3JPbUZOcDA1M2tOcUNZUnJveElWYUV4eUVCQmY0bnQ2dExvS0JEQmtXdVBDdUNlNzBYcFZKTTV3?oc=5",
+   "type": null,
+   "time": "2026-12-25T20:12:35Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "uae-saudi-travel-alert-etihad-cancels-riyadh-and",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "watch",
+   "category": "UAE",
+   "headline": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension",
+   "summary": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension."
+    }
+   ],
+   "source": "Gulf Business",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQXzVKRld5UUtYTXZ0Mlo5T0lUbVhpLXhqYjNFZHVrQzFhTnY3cFVud1ctQjN3bDdCbmtmQ3hZeWZKOGxpM0djSk9sRldELUtDcGs0RUhxdG5ndnpBZmNRUE80X282NW9rLVI1RGhsRmJ6SExEeWI0S0g1QkR6MkFBSUlyNm0wT3Fza1B4YXdUMnN0RldEcXRKa1N5djlJQzVfNEJhMGVodHNBb1ZyTHdUNzg2aWZ0d2lFLUxkNWQybFdobXNqMndQSWxxbFFsZw?oc=5",
+   "type": null,
+   "time": "2026-12-25T17:47:23Z",
+   "countries": [
+    "United Arab Emirates",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "as-trump-again-threatens-iran-what-are-the-war-s",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "As Trump again threatens Iran, what are the war’s prospects in 2027?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-25T20:12:52Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "saudi-arabia-condemns-uav-attacks-on-kuwait-laun",
+   "country": "Kuwait",
+   "label": "KUWAIT",
+   "lat": 29.3,
+   "lon": 47.7,
+   "flag": "🇰🇼",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "Saudi Arabia Condemns UAV Attacks on Kuwait Launched from Iraq",
+   "summary": "Saudi Arabia Condemns UAV Attacks on Kuwait Launched from Iraq",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Saudi Arabia Condemns UAV Attacks on Kuwait Launched from Iraq."
+    }
+   ],
+   "source": "وكالة الأنباء السعودية",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GZ0hnNEc4aVVWN0tRVTdWdWd5bDk1ZDliR3VGdUJqb3YzNkQ4ejJMT09jaC03LTVTNE1GV1pfUE5HcHY4bTZKTEhn?oc=5",
+   "type": null,
+   "time": "2026-12-25T20:12:12Z",
+   "countries": [
+    "Kuwait",
+    "Saudi Arabia",
+    "Iraq"
    ]
   },
   {
@@ -97,436 +473,70 @@
    ]
   },
   {
-   "id": "us-says-iran-is-lying-about-tankers-hitting-mine",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz",
-   "summary": "US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz."
-    }
-   ],
-   "source": "The Defense Post",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWRSZGpIWjdBR3lIbkg4alpucnJPUDRiaXByb1V3bnFoMXdFNHpjYjVaMGxUNXVnQzVIRHZKUGJfQll1c0NtcWlKU2x5RzAyUUR4NU5SZGw0cFoxZHltZWx6Y1J4WW11X3I5WlFwTGtXTXR3SnJsVjkzMXRQZm1Mdkl5X1lFb2FZcFVpRVdrTVlSWU40X1ZNeEI1ZHdaeHNRZDluNEhVOV9vTXF5?oc=5",
-   "type": null,
-   "time": "2026-12-25T13:07:02Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "jake-paul-suffers-knockout-loss-to-cedric-doumbe",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-   "summary": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXNkcGFyZkhJWk84LU9QTUc2QnN0QksyT3o5ZlVjbWU4Y3ZVMmI3eHRFMndJc1dqVWtSbHF4OURTTUFibUJGUVdJNU5ITWFZQnhrYW01TjFya1FORWZSZ3JVZ2dCdjRUTUNFVVQ4RGVjcUpoOGk4YTR5eTZTVDIydFN2Z1NLekFPM1RiQVpPZFVBZHV3Y2ozT3V4bGJHVVdrNHBfZDNvbXRrUdIBrwFBVV95cUxNd3ZmcjIwYzA3bnFYVzY3NXBFeGVMYnJDXzZsZVlUU1lCaHBlWnRPUEtyMzFvZkJ3bW93Qk9iSHVWTjBGWmc3QmlHSXdQcjZlMWl6TjdXWTI1RFFiRExveVIta2VWMjFrOUxNbmZ4ajB5eVR4VDBiUzRINjJ1WVdzMm5VSnpnMDBJbFE5V29BRUttZFIxS3VMZFNWeUxzWEdRcWtYOS02NjJNNjktbDVZ?oc=5",
-   "type": null,
-   "time": "2026-12-25T15:39:10Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "finland-says-it-shot-down-a-russian-cruise-missi",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Finland says it shot down a Russian cruise missile that violated its airspace",
-   "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Finland says it shot down a Russian cruise missile that violated its airspace."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted."
-    }
-   ],
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI?oc=5",
-   "type": null,
-   "time": "2026-12-25T12:53:34Z",
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "iran-designates-royal-australian-navy-a-terroris",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "king-charles-iii-says-new-technology-must-not-ec",
+   "country": "United Kingdom",
+   "label": "UNITED KINGDOM",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
    "severity": "high",
-   "category": "Middle East",
-   "headline": "Iran Designates Royal Australian Navy a ‘Terrorist Organization’",
-   "summary": "Iran Designates Royal Australian Navy a ‘Terrorist Organization’",
+   "category": "Tech",
+   "headline": "King Charles III says new technology must not 'eclipse' our humanity",
+   "summary": "New technology should not be allowed to “eclipse” the “light of humanity within us”, King Charles III said in his annual Christmas Day message broadcast Friday, amid growing concerns about the rapid development of artificial intelligence.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran Designates Royal Australian Navy a ‘Terrorist Organization’."
-    }
-   ],
-   "source": "The Defense Post",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1VDeVdROUxFVUlxRF9yYXg5MGVvNVVmdnlTUEZpYkRqdGxxSkExRHNfQkp5NHd0VjdHYXhoRlcyOUVkREFlbXFtaVlBeXdPS0hxODhkLTB4SkczM01fcFBjbW5GdjZXNGFTTU0zY2N5RGNoTVpJd2plSzRrdXJmMW5MYXFydkcxUFhkcFVBb0ZxQkFZVG4zMjdTSU1wXzVPVWdv?oc=5",
-   "type": null,
-   "time": "2026-12-25T14:27:02Z",
-   "countries": [
-    "Iran",
-    "Australia"
-   ]
-  },
-  {
-   "id": "oil-steady-as-iran-fears-ease-crude-set-for-40-a",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-   "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Oil steady as Iran fears ease; crude set for 40% annual gain."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "type": null,
-   "time": "2026-12-24T20:01:53Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "t-rkiye-condemns-deadly-suicide-attack-at-funera",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Türkiye condemns deadly suicide attack at funeral in Pakistan",
-   "summary": "Türkiye condemns deadly suicide attack at funeral in Pakistan",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Türkiye condemns deadly suicide attack at funeral in Pakistan."
-    }
-   ],
-   "source": "Türkiye Today",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSkRVOVpFc3NPaVhqNXAyQjhYWGFLeWRVODhGVjZEUzJFSHhaLUttVXZKdmg0ZEswVS0xYUl4NUoxald0WFRTU3pfU3VtSHRwVGxfTmVuUTFOTGdybTRXWUg0RmJJR1dTQmU4QzFLSDlOTlR6OUo4RUZWWTBxcHRQZXhEbXc3eU5OYnhYSU1OV3VGd0tHV0RrWE1pbWFCaDNmZnlpV1VINA?oc=5",
-   "type": null,
-   "time": "2026-12-25T06:31:21Z",
-   "countries": [
-    "Pakistan",
-    "Turkey"
-   ]
-  },
-  {
-   "id": "jinnah-at-150",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "Jinnah at 150",
-   "summary": "A GREAT constitutional expert, Quaid-i-Azam Mohammad Ali Jinnah stunned the world when he won perhaps the most significant case in history — Pakistan.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Jinnah at 150."
+     "text": "King Charles III says new technology must not 'eclipse' our humanity."
     },
     {
      "role": "COMMANDER",
-     "text": "Okay, what else?"
+     "text": "What's the situation now?"
     },
     {
      "role": "ANALYST",
-     "text": "A GREAT constitutional expert, Quaid-i-Azam Mohammad Ali Jinnah stunned the world when he won perhaps the most significant case in history — Pakistan."
+     "text": "New technology should not be allowed to “eclipse” the “light of humanity within us”, King Charles III said in his annual Christmas Day message broadcast Friday, amid growing concerns about the rapid development of artificial intelligence."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053638/jinnah-at-150",
+   "url": "https://www.dawn.com/news/2053746/king-charles-iii-says-new-technology-must-not-eclipse-our-humanity",
    "type": null,
-   "time": "2026-12-25T13:34:33Z",
+   "time": "2026-12-25T18:54:03Z",
    "countries": [
-    "Pakistan"
+    "United Kingdom"
    ]
   },
   {
-   "id": "pope-leo-prays-for-children-in-ukraine-gaza-and-",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "info",
-   "category": "World",
-   "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Understood. Go on."
-    },
-    {
-     "role": "ANALYST",
-     "text": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-25T16:09:00Z",
-   "countries": [
-    "Ukraine",
-    "Palestine",
-    "Sudan"
-   ]
-  },
-  {
-   "id": "china-warns-of-global-economic-chaos-over-us-chi",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "Tech",
-   "headline": "China warns of global economic chaos over US chip law",
-   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "China warns of global economic chaos over US chip law."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-25T14:01:20Z",
-   "countries": [
-    "United States of America",
-    "China"
-   ]
-  },
-  {
-   "id": "us-storms-leave-over-200-000-without-power-and-t",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "watch",
-   "category": "World",
-   "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US storms leave over 200,000 without power and travel disrupted on Christmas Day."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay. Details?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far."
-    }
-   ],
-   "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5",
-   "type": null,
-   "time": "2026-12-25T13:26:26Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "saudi-led-coalition-says-houthi-drone-intercepte",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Saudi-led coalition says Houthi drone intercepted, destroyed near Riyadh",
-   "summary": "Saudi-led coalition says Houthi drone intercepted, destroyed near Riyadh",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Saudi-led coalition says Houthi drone intercepted, destroyed near Riyadh."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUw5MkJFb1dEZWlYVEZUbllyYTlJYzdIYW9SM3FGNERRTmpzbHhXVUt3cDluRl85UW5rS3dseHdpdmZNSEJDUzZZT0JxSU5QOV9FdWthdUlCc1JPMjFqUUs5QzB0eXFDTlJ3azUwUldHWlkyY1pRSzBRUzNvTzcwTkk5ZWJQUkJaVHJyTEhMb0NrUGhDUXl4NmZTQlpkQ3BMNjVoYXFsb2xZX1hhUUlEVWVB?oc=5",
-   "type": null,
-   "time": "2026-12-25T07:58:33Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "tanker-struck-by-unknown-projectile-off-saudi-ar",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "Tanker struck by unknown projectile off Saudi Arabia, UKMTO says",
-   "summary": "Tanker struck by unknown projectile off Saudi Arabia, UKMTO says",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Tanker struck by unknown projectile off Saudi Arabia, UKMTO says."
-    }
-   ],
-   "source": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGNoWTJ2T3M0VDE3X2VZdnlZajcyei1zQWRfNVNfMkltRTZFNnRSWDA4OVpXZmV3SXdOX1BkRmhOYmJyRndYcjNjZmdnZ0U3NnhTS25SQ01YRUY3S2cxekJ2MHA5OUtDS1hkZG40bnNjUGNBSV9FdVUwVm5CR0JJcjRTTy1YbFljZ2ZWYl9YT1NDNzJrUHVNWS00alh5YnhvMm9ZUDhlMWR0M1Zwc05udjFTYw?oc=5",
-   "type": null,
-   "time": "2026-12-25T15:38:00Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "russia-says-ceasefire-holding-as-both-sides-repo",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "high",
-   "category": "World",
-   "headline": "Russia says ceasefire holding as both sides report thousands of violations",
-   "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russia says ceasefire holding as both sides report thousands of violations."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "How serious is it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-25T13:23:27Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "uae-markets-subdued-as-us-interest-rate-expectat",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "UAE markets subdued as US interest rate expectations weigh",
-   "summary": "UAE markets subdued as US interest rate expectations weigh",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE markets subdued as US interest rate expectations weigh."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
-   "type": null,
-   "time": "2026-12-25T12:46:58Z",
-   "countries": [
-    "United Arab Emirates",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "iraqis-call-for-protest-at-iran-s-embassy-in-bag",
+   "id": "how-is-iran-exporting-oil-despite-the-us-naval-b",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks",
-   "summary": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "How is Iran exporting oil despite the US naval blockade?",
+   "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks."
+     "text": "How is Iran exporting oil despite the US naval blockade?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What does it mean for prices?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports."
     }
    ],
-   "source": "Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cb2lITUk5c2gxRFQ0dlM2WElaSTlxa3BKY0tZMW9nTFNrTDJRWGNKQlRXU0VjTldISDdRQi1WWXZmSzdNMEZmTm9Kc1kwSFVtWlE?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
    "type": null,
-   "time": "2026-12-25T13:03:36Z",
+   "time": "2026-12-25T18:18:20Z",
    "countries": [
     "Iran",
-    "Iraq"
+    "United States of America"
    ]
   }
  ]

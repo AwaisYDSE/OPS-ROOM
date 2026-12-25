@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:39:18.762737Z",
+ "updated": "2026-12-25T21:39:35.547811Z",
  "cities": {
   "sharjah": {
    "name": "Sharjah",
@@ -9,6 +9,32 @@
    "stories": [
     {
      "id": "sharjah-0",
+     "country": null,
+     "label": "SHARJAH",
+     "lat": 25.35,
+     "lon": 55.42,
+     "flag": "🇦🇪",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Pilots conquer winds as Sharjah International Paragliding Championship makes perfect start",
+     "summary": "Pilots conquer winds as Sharjah International Paragliding Championship makes perfect start",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Pilots conquer winds as Sharjah International Paragliding Championship makes perfect start."
+      }
+     ],
+     "source": "Gulf Today",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1c3V2lBYWUxdlZvdDRjSjhyaHJzOUd3S0hpWUcxaGRwbW1TTGpzWVZ0VkozaGdVUmliZWYxamZtUHFjT0x5TDFsLVgweUpYRk5XOFRuTnNfNHVlUi12bndmaGUteVh4SGYzMTdUb0o0VXNHVzhkUlZJODBJTW55TXpHcWQ1UG9OejdLVGNheHBzNnBJV2tjWXAyZXBjR24yYXgwYVpucHFMNzBiSm1VX3E3SGlKSlYydmlfeHRJTWpCaENEbFdfWEhOb2g?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T18:25:30Z",
+     "countries": [
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "id": "sharjah-1",
      "country": null,
      "label": "SHARJAH",
      "lat": 25.35,
@@ -34,7 +60,7 @@
      ]
     },
     {
-     "id": "sharjah-1",
+     "id": "sharjah-2",
      "country": null,
      "label": "SHARJAH",
      "lat": 25.35,
@@ -60,7 +86,7 @@
      ]
     },
     {
-     "id": "sharjah-2",
+     "id": "sharjah-3",
      "country": null,
      "label": "SHARJAH",
      "lat": 25.35,
@@ -83,32 +109,6 @@
      "time": "2026-12-25T13:40:08Z",
      "countries": [
       "Pakistan",
-      "United Arab Emirates"
-     ]
-    },
-    {
-     "id": "sharjah-3",
-     "country": null,
-     "label": "SHARJAH",
-     "lat": 25.35,
-     "lon": 55.42,
-     "flag": "🇦🇪",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Mleiha celebrates Sharjah Ruler’s safe return home",
-     "summary": "Mleiha celebrates Sharjah Ruler’s safe return home",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Mleiha celebrates Sharjah Ruler’s safe return home."
-      }
-     ],
-     "source": "Sharjah24",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLZncwNE1uS2k3UGp5V0xZOE40aHVlWW5waXp3WEcyQlBXM3dMajNaYUFPZFpNNEFneHRMMExfdElPMGdscUZMUlIxaWgtLXFJS1RRZ1l2SmdwQTF1?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T12:41:42Z",
-     "countries": [
       "United Arab Emirates"
      ]
     },
@@ -183,32 +183,6 @@
      "flag": "🇦🇪",
      "severity": "info",
      "category": "Local",
-     "headline": "Jake Paul hospitalised after spectacular knockout loss in Dubai but next fight becomes clear",
-     "summary": "Jake Paul hospitalised after spectacular knockout loss in Dubai but next fight becomes clear",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Jake Paul hospitalised after spectacular knockout loss in Dubai but next fight becomes clear."
-      }
-     ],
-     "source": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObThkZWxtWFc4QUJTLV9SNDFla0tFWEhzRk1YWDNMQk8tVVRneG0tZGVTZHRITFVtUnNoMGc3WkQ1R1ZvZlc5V2tPajMwUnZmY3FqbU5BMDhrRU5ibDh0eGVhalU2LXB6SVJHaG1aRGRwQjdRX3VIWUtERzFUS0ZTYXlMQlc5cWJrZnN0akhCazFBTUJST0N6X3ptNVY1bkti?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T08:46:48Z",
-     "countries": [
-      "United Arab Emirates"
-     ]
-    },
-    {
-     "id": "dubai-1",
-     "country": null,
-     "label": "DUBAI",
-     "lat": 25.2,
-     "lon": 55.27,
-     "flag": "🇦🇪",
-     "severity": "info",
-     "category": "Local",
      "headline": "Dubai Open 2027 Secures World Aquatics Approval as Olympic Champions Tom Dean and Tatjana Smith Confirm",
      "summary": "Dubai Open 2027 Secures World Aquatics Approval as Olympic Champions Tom Dean and Tatjana Smith Confirm",
      "lines": [
@@ -222,6 +196,32 @@
      "forceLang": "en",
      "type": null,
      "time": "2026-12-25T16:29:05Z",
+     "countries": [
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "id": "dubai-1",
+     "country": null,
+     "label": "DUBAI",
+     "lat": 25.2,
+     "lon": 55.27,
+     "flag": "🇦🇪",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Jake Paul hospitalised after spectacular knockout loss in Dubai but next fight becomes clear",
+     "summary": "Jake Paul hospitalised after spectacular knockout loss in Dubai but next fight becomes clear",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Jake Paul hospitalised after spectacular knockout loss in Dubai but next fight becomes clear."
+      }
+     ],
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObThkZWxtWFc4QUJTLV9SNDFla0tFWEhzRk1YWDNMQk8tVVRneG0tZGVTZHRITFVtUnNoMGc3WkQ1R1ZvZlc5V2tPajMwUnZmY3FqbU5BMDhrRU5ibDh0eGVhalU2LXB6SVJHaG1aRGRwQjdRX3VIWUtERzFUS0ZTYXlMQlc5cWJrZnN0akhCazFBTUJST0N6X3ptNVY1bkti?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T08:46:48Z",
      "countries": [
       "United Arab Emirates"
      ]
@@ -347,19 +347,19 @@
      "flag": "🇦🇪",
      "severity": "info",
      "category": "Local",
-     "headline": "Redrawing geography of art: Guggenheim Abu Dhabi | Daily Sabah",
-     "summary": "Redrawing geography of art: Guggenheim Abu Dhabi | Daily Sabah",
+     "headline": "Mick Schumacher: 'We can be happy' with today after P14 finish in Abu Dhabi",
+     "summary": "Mick Schumacher: 'We can be happy' with today after P14 finish in Abu Dhabi",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Redrawing geography of art: Guggenheim Abu Dhabi | Daily Sabah."
+       "text": "Mick Schumacher: 'We can be happy' with today after P14 finish in Abu Dhabi."
       }
      ],
-     "source": "Daily Sabah",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHVGNnpLeFF5eHJxTUJEeHp1N2Z4aFV2Wk5aeTNHcXRnWW9WQnRTNHF0RUVaMUFlY3YzdjNYWGhIWjU0WlZLR1BzVXNVaHBpdThqZElNeVFsaUgwQlozenhOM3UteDBCeUZzVkNOdE9DYWhYcFpoaFFrb2JVeEJja3k1TG1HY0hmQzlWdtIBkgFBVV95cUxORUVsMGNId3ZoaUxvODVpaFlIeld2R1BUY1BZYXlaRmRYSXZlSHZtNkh1RUtwaDBQSFBEbThsdXNzSVVPaGxsZlo2TWVYVHgtcXh3Nlp3SDNOZUFYMUFhMk9tMUV1SWgzMjVuR0Y2eWNsdFJ1dHUyQmtmdVhHVkhVM1dKQnYwT2tzSnFsS3J4ZWFmQQ?oc=5",
+     "source": "Formula 1",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWGF4U0szdGdiX19xQjBjMmk1Q0Vyd3BNZ2JwMjJSNndBS3g4M0FWVlJYSGhQRUs4WWNiVHE0blY0R25JdmxNOEU4Qy0zaVBoQ0stM241Z1YwSC1Ra3cxb200S3dBbk5FbjYzT2xWZlR6amdaOFB5MXRNenRFZmNQdGxUbklOV0szZWNWVWlHUzcyakZJckVHSGxOTGNSSGdoVmZFeGUzTWlsd1RpNXZTOXBqV1lZRG9xUXZQOUZkVEQtbnZESVpPeg?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T12:26:00Z",
+     "time": "2026-12-25T19:58:27Z",
      "countries": [
       "United Arab Emirates"
      ]
@@ -400,25 +400,51 @@
      "flag": "🇦🇪",
      "severity": "info",
      "category": "Local",
-     "headline": "What makes the Abu Dhabi Grand Prix special – and why you should see it",
-     "summary": "What makes the Abu Dhabi Grand Prix special – and why you should see it",
+     "headline": "Redrawing geography of art: Guggenheim Abu Dhabi | Daily Sabah",
+     "summary": "Redrawing geography of art: Guggenheim Abu Dhabi | Daily Sabah",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "What makes the Abu Dhabi Grand Prix special – and why you should see it."
+       "text": "Redrawing geography of art: Guggenheim Abu Dhabi | Daily Sabah."
       }
      ],
-     "source": "Formula 1",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYVF6cE1zOE1laXlkd3NibEpZWjFic3ZvMm9GUFZjQkdKbGlqM0haMVNEVklfTXEyZzhsczNKdnFyd0dxVTB1OFpCUXR0V25Leno0SU1jTWlLTWJXeE1IYm1TdHRqcGs4d3hXUkRsS3V1RzEwcm84NXJaUGM1Szk5TWIyMUZyTXExMHJDV1QxUDdjYVlBX1pGSlFRbjBaWFZfRThjZnROOEVQdWk4bFJvakZpbDhSSk12b0RHTUx1RWYwTVpoMmpmcUUzRjA5RlNI?oc=5",
+     "source": "Daily Sabah",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHVGNnpLeFF5eHJxTUJEeHp1N2Z4aFV2Wk5aeTNHcXRnWW9WQnRTNHF0RUVaMUFlY3YzdjNYWGhIWjU0WlZLR1BzVXNVaHBpdThqZElNeVFsaUgwQlozenhOM3UteDBCeUZzVkNOdE9DYWhYcFpoaFFrb2JVeEJja3k1TG1HY0hmQzlWdtIBkgFBVV95cUxORUVsMGNId3ZoaUxvODVpaFlIeld2R1BUY1BZYXlaRmRYSXZlSHZtNkh1RUtwaDBQSFBEbThsdXNzSVVPaGxsZlo2TWVYVHgtcXh3Nlp3SDNOZUFYMUFhMk9tMUV1SWgzMjVuR0Y2eWNsdFJ1dHUyQmtmdVhHVkhVM1dKQnYwT2tzSnFsS3J4ZWFmQQ?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-23T20:24:34Z",
+     "time": "2026-12-25T12:26:00Z",
      "countries": [
       "United Arab Emirates"
      ]
     },
     {
      "id": "abudhabi-3",
+     "country": null,
+     "label": "ABU DHABI",
+     "lat": 24.45,
+     "lon": 54.38,
+     "flag": "🇦🇪",
+     "severity": "info",
+     "category": "Local",
+     "headline": "My journey with Guggenheim Abu Dhabi, from its conception to opening day",
+     "summary": "My journey with Guggenheim Abu Dhabi, from its conception to opening day",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "My journey with Guggenheim Abu Dhabi, from its conception to opening day."
+      }
+     ],
+     "source": "The National",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTY3QkU3djBPZ0JWNWRvM1libkxhLTdNUzhYaV9idDN0T2hUTnBNU2tvVTY1UkoxYzB1ai0wSVpSRHRzZmdHWDc4OVk5bndGZHVGR3VfWElmcVFPN0pDaXdyX2txb2ZPQ3JvRGN4TW9KS242aTQxaEdBMEpramVSbzdKdGdoS0xPYTM3QjZOek5OZ1BGRHhBQTVwbUM4cVZ2SWNySmItbHVXbmhjLXZia3c2QmYyZTZGSmRBQnNRdjhUNlRuQlZnNFdSVjRGcnQwRUNjSDNR?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T16:51:25Z",
+     "countries": [
+      "United Arab Emirates"
+     ]
+    },
+    {
+     "id": "abudhabi-4",
      "country": null,
      "label": "ABU DHABI",
      "lat": 24.45,
@@ -444,7 +470,7 @@
      ]
     },
     {
-     "id": "abudhabi-4",
+     "id": "abudhabi-5",
      "country": null,
      "label": "ABU DHABI",
      "lat": 24.45,
@@ -468,32 +494,6 @@
      "countries": [
       "United Arab Emirates",
       "United States of America"
-     ]
-    },
-    {
-     "id": "abudhabi-5",
-     "country": null,
-     "label": "ABU DHABI",
-     "lat": 24.45,
-     "lon": 54.38,
-     "flag": "🇦🇪",
-     "severity": "info",
-     "category": "Local",
-     "headline": "'Act responsibly': Abu Dhabi Police warn of double danger of tailgating and failing to give way",
-     "summary": "'Act responsibly': Abu Dhabi Police warn of double danger of tailgating and failing to give way",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "'Act responsibly': Abu Dhabi Police warn of double danger of tailgating and failing to give way."
-      }
-     ],
-     "source": "www.thenationalnews.com",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcmwtc1V3SS1Pd1VKM1BsTDBHc1dqZkZsOFN1aE5BY04xQVlmQUhBWTdhMHZGcm9fcXBjVmd6NzZzT01TWHVYcEZxdzJzeTQ0MnU5V2gtc29XZDRkd09VT2p4RVI5LUw0eWJPZV8tWG1FYXhlR3FCUjdFd1NQVU1jRnp3Z1hCMW8wSWlyaUtsRkU3MzJrSk1EbmFDUDM5c1FHSmhoa0t1S0VPTVFNaDdYWV84c2hOMVREeG90ZkJJTjNEbHNiQkI5XzljVWoxSm1UZXV5U0pZemh0bHgyVVE?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T13:37:39Z",
-     "countries": [
-      "United Arab Emirates"
      ]
     }
    ]
@@ -551,7 +551,7 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNzJOQng3T29adF9ZZWtoX2NpMkJiRVFseksxay16QnlOREJIbUlXSk5ZX3JOTnBBLXhDa2ZreElCUjczcFZyeFR5Y0kzZ256ZmxCSl9abmNTTlRDaGFPNkpmTFJHRVpYUWRJUWlHRmJFcVV6SUdsQlI2ZHQ5a2dqSUhMVEJJbjhyQmtzVFRsS1d0ZUdrNHNpcnJlWXRLVUwwcENfMXVOckdRVHFOMERHZ3YxYUZtMWxPMGdUZGx1aw?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T13:13:44Z",
+     "time": "2026-12-25T13:20:59Z",
      "countries": [
       "Kenya",
       "United Arab Emirates"
@@ -590,24 +590,24 @@
      "lat": 25.41,
      "lon": 55.51,
      "flag": "🇦🇪",
-     "severity": "info",
+     "severity": "critical",
      "category": "Local",
-     "headline": "Study From UAE Publishes 2027 UAE Study Guide for Indian Students",
-     "summary": "Study From UAE Publishes 2027 UAE Study Guide for Indian Students",
+     "headline": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
+     "summary": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Study From UAE Publishes 2027 UAE Study Guide for Indian Students."
+       "text": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles."
       }
      ],
-     "source": "The Detroit News",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdmU2Q1N5YXlVbGZsY0xIWUx1aEV5SmhBREpDcXhTaGNQclRMQ1dtd3IwUE9xaEYyQUtjUDV6aW1EWTMtZEhXZkhkVWFKcUNoRzRvT1AzYU11alBLbE95U2lqOXZSN3luMThJaV9fZWpNQkdsVjE5R0NNcFpkWVo5Z0xieGJYLWxLR1o3Z1dvOWNjbkNpZENsVFVEX1lsc2ZheEowcmFac1Nsay15NUpJUEtJS3hKMmdkYTFZUVR3?oc=5",
+     "source": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-23T20:52:02Z",
+     "time": "2026-12-24T16:10:30Z",
      "countries": [
       "United Arab Emirates",
-      "India"
+      "Iran"
      ]
     },
     {
@@ -619,19 +619,19 @@
      "flag": "🇦🇪",
      "severity": "info",
      "category": "Local",
-     "headline": "Sharjah Ruler receives Umm Al Quwain Ruler following return from abroad",
-     "summary": "Sharjah Ruler receives Umm Al Quwain Ruler following return from abroad",
+     "headline": "Seven Districts Ground, Ajman details, matches, stats",
+     "summary": "Seven Districts Ground, Ajman details, matches, stats",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Sharjah Ruler receives Umm Al Quwain Ruler following return from abroad."
+       "text": "Seven Districts Ground, Ajman details, matches, stats."
       }
      ],
-     "source": "Gulf Today",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS2VMd0dPamp4LUh6VDlkZDF4N19LZmYtNks0YnBwejlpTEJQX2d0TUY5S2xocGFuVjQ1amhDeFdhMXpIQTAzWlIzSHBqeFllc0NpYk9hRjBNbVY2UnlhN1BhenVueVVHdVQtcEJpU1Q2RF95SjZ1MWlpcnRtR092TzY4R2M5VURYd3IwWTVDZ1huMnZJUXBPVF9uMmkyVU9fSW5TZnpDYmFnY0x4bDlfN0dR?oc=5",
+     "source": "Cricbuzz",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkZlT084aHlBUEZxbjlIT3M2UjhuamJlVEFJMVYzN3dKSFVaR3RDdGxJSW1nY0pyWjREQ0ZRMmZ5aTJTYnFUTG1mWmtyVzM2MWRiVy1IRzlDMnZXM1JlZUxZa19mdFZxWFh1Y3A2RHR1b3ZEajdJblFpeXVHMlY0QllsNHJqQ2RVeWxXU1Q1WXpkX0lwdTN3SjRwUzNkYnR5cUVfazJKNEJJeFAycnJvQm80bDJaVzczSHR2R29iYXc?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-23T19:02:04Z",
+     "time": "2026-12-24T15:14:48Z",
      "countries": [
       "United Arab Emirates"
      ]
@@ -645,22 +645,20 @@
      "flag": "🇦🇪",
      "severity": "info",
      "category": "Local",
-     "headline": "Ajman vs Al-Wasl Lineups - UAE League 2026/27",
-     "summary": "Ajman vs Al-Wasl Lineups - UAE League 2026/27",
+     "headline": "Melo powers Al Jazira past Al Dhafra in ADNOC Pro League",
+     "summary": "Melo powers Al Jazira past Al Dhafra in ADNOC Pro League",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Ajman vs Al-Wasl Lineups - UAE League 2026/27."
+       "text": "Melo powers Al Jazira past Al Dhafra in ADNOC Pro League."
       }
      ],
-     "source": "BeSoccer Livescore",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rRV82dlpjTHl4SF9Ic2J1c2YtWWw0RHpoMXh6dGlucWtBUWkwN3FRSUNCZDc0MkYyZEpfN2ktRFdFckUzdHo4dlVqYlRZZ2dURWtBUkZYOUxVQkZ3cmhBMEFXeUgtNW54Q2tiMlE0QnU?oc=5",
+     "source": "Sharjah24",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFBvcTZhY29jQ0tuM1BUc2k1OUZVMUs0TXFDSmV6cllyQkZzTks2akNocjcxY0FWS2hLT2tKREZ1YlFrNk4tMV9VVFF2UTN1d0VoZEdZSTlmZk12NkJiNFZUcS04YkhHYnc5WVNQcmJ1a2dUajBIRTBuckNxWnlJTXJMXzQyUFhIS3hIOHdYOF9hTzJOWUdtRzB1b0ZuOXZmdlE?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-23T17:34:41Z",
-     "countries": [
-      "United Arab Emirates"
-     ]
+     "time": "2026-12-25T16:53:27Z",
+     "countries": []
     }
    ]
   },
@@ -672,6 +670,32 @@
    "stories": [
     {
      "id": "rak-0",
+     "country": null,
+     "label": "RAS AL KHAIMAH",
+     "lat": 25.79,
+     "lon": 55.94,
+     "flag": "🇦🇪",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Watch Al Arabi vs. Forte Virtus Live Stream Online | DAZN US",
+     "summary": "Watch Al Arabi vs. Forte Virtus Live Stream Online | DAZN US",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Watch Al Arabi vs. Forte Virtus Live Stream Online | DAZN US."
+      }
+     ],
+     "source": "DAZN",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNnZJS1EteVl3c1Qxcmp5WFg4QmFUUi0wal9MLUdsRlVLVk5EZFlTa2hjdnlKdXkxUGJwdG1jcjJsVWtwQWpFSWxWTEpIbzJ0bS12V3pTM0hULVpEbXh1M2p5QjhWdzRidE9ONUJJUHNDMGhmR241Uy1xMmdOMkhNYWtleXRaaHVkUjdXOA?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T12:50:00Z",
+     "countries": [
+      "United States of America"
+     ]
+    },
+    {
+     "id": "rak-1",
      "country": null,
      "label": "RAS AL KHAIMAH",
      "lat": 25.79,
@@ -697,33 +721,6 @@
      ]
     },
     {
-     "id": "rak-1",
-     "country": null,
-     "label": "RAS AL KHAIMAH",
-     "lat": 25.79,
-     "lon": 55.94,
-     "flag": "🇦🇪",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Ver Emirates Club vs. Dibba Al Hisn Online en Vivo | DAZN US",
-     "summary": "Ver Emirates Club vs. Dibba Al Hisn Online en Vivo | DAZN US",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Ver Emirates Club vs. Dibba Al Hisn Online en Vivo | DAZN US."
-      }
-     ],
-     "source": "DAZN",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0pwa2Y3U1Vkd05UVDhHSUNLbk56alV5VF9uY09MQnpETTB0YTZRVkhVSThHSHBUYnRERE5xWmRrSGRBQ29HYU5qZ1dkVEZtN1NQc21fOXh0d09hZldvdi03Z0VfZW1XWTV0MDRIa1NxelRzQlhfX0J0eHlaRGdwcGRKS1poY21XOVU0c25B?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T12:31:33Z",
-     "countries": [
-      "United Arab Emirates",
-      "United States of America"
-     ]
-    },
-    {
      "id": "rak-2",
      "country": null,
      "label": "RAS AL KHAIMAH",
@@ -732,51 +729,26 @@
      "flag": "🇦🇪",
      "severity": "critical",
      "category": "Local",
-     "headline": "Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally",
-     "summary": "Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally",
+     "headline": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
+     "summary": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally."
+       "text": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles."
       }
      ],
      "source": "EnergyNow.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkp0Q2hNMmJIWS1RLTBFWUNVZnlydF9NemhEVEVhcWJzV29TX1huZGlNUUpFRFMxSkljQkY0RUxlVmxKUThDWlJHRFJXcXdVdVF5a2hINlV5NlEtSG1rR05zMGtUb2VUbEJoTUFZUERJRE1Oc1hIUmlzU3l5UEpSeG5Xc1BVNUI1TFFUekVfVGdqcDhvQ2VfOXZhbXR0OTExNGJJRF9oOHdqbUpKZGc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-23T21:24:11Z",
+     "time": "2026-12-24T16:10:30Z",
      "countries": [
-      "United Arab Emirates"
+      "United Arab Emirates",
+      "Iran"
      ]
     },
     {
      "id": "rak-3",
-     "country": null,
-     "label": "RAS AL KHAIMAH",
-     "lat": 25.79,
-     "lon": 55.94,
-     "flag": "🇦🇪",
-     "severity": "critical",
-     "category": "Local",
-     "headline": "Shipowners refuse UAE Fujairah port calls over war risks",
-     "summary": "Shipowners refuse UAE Fujairah port calls over war risks",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Shipowners refuse UAE Fujairah port calls over war risks."
-      }
-     ],
-     "source": "Howl.link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE44d3VoMzdnWEZraFBDVGowWWliMTdpUU5RbGoxelpDbzJvcEJrb0YzeXhuTHFXYk12NFlN?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T21:29:50Z",
-     "countries": [
-      "United Arab Emirates"
-     ]
-    },
-    {
-     "id": "rak-4",
      "country": null,
      "label": "RAS AL KHAIMAH",
      "lat": 25.79,
@@ -802,6 +774,32 @@
      ]
     },
     {
+     "id": "rak-4",
+     "country": null,
+     "label": "RAS AL KHAIMAH",
+     "lat": 25.79,
+     "lon": 55.94,
+     "flag": "🇦🇪",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Ras Al Khaimah is hosting a massive free art festival next month",
+     "summary": "Ras Al Khaimah is hosting a massive free art festival next month",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Ras Al Khaimah is hosting a massive free art festival next month."
+      }
+     ],
+     "source": "What's On",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1oyVXVqUTFwZFBHblRaUjFzV1p1SWpVYzE4MGp4NndfTS1sNm45dC1QVzZYSE91QUtONUp1am54cU43dXpiMllxVUhZWnczRnR0SmQ3bWxESlNjOElZMnpsQjBLakVXUnZJcjBvclNoeVlMVU9TMUtTRzV5Umh6bGtPenNrNC1hd0RoYktpUWY4Y3F5SlRN?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T14:06:58Z",
+     "countries": [
+      "United Arab Emirates"
+     ]
+    },
+    {
      "id": "rak-5",
      "country": null,
      "label": "RAS AL KHAIMAH",
@@ -810,19 +808,19 @@
      "flag": "🇦🇪",
      "severity": "markets",
      "category": "Local",
-     "headline": "FUJAIRAH DATA: Oil product stocks fall 24% led by fuel oils",
-     "summary": "FUJAIRAH DATA: Oil product stocks fall 24% led by fuel oils",
+     "headline": "Fujairah fuel oil inventories rise 39% in December",
+     "summary": "Fujairah fuel oil inventories rise 39% in December",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "FUJAIRAH DATA: Oil product stocks fall 24% led by fuel oils."
+       "text": "Fujairah fuel oil inventories rise 39% in December."
       }
      ],
-     "source": "S&P Global",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNamxkQW5QTzJoM0NGb2ZYaEp0TGsySm9hdHRVMTBWQklINUUwNklodGhQUkxsSjBDUHVEcFRGdmp3MUFlRVJ0OUtiT0RvSm9SUy1GNDhhR2pJdWNmbTlMY0NEcWhZMW1ZZGVZWWI1ZWI1bTEyV2VHQlJIaC1tbXZsMVgxbWV0Y08tOTF2cTlvbmxDTnJPdWRjeWxVU2NwMW4wYVQ4eWhzZkNXS3Nld19JYTZvdXY2TVdmR1ZsUmM2andzWUx4MTVadU5WTERRZ3dE?oc=5",
+     "source": "https://www.engine.online/",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdjZKTkJybUcxUXZIUGJHVGRPQ1NWcnd6WGlaLWVMdXJrcHhjS09FOGhEZlVqOE1ib3BDQ0xyVFhDbmlZVDdnelJTVk5YSXV5S3ZiNHRyaHRqWnQ3UHdQdFpLLV9KeDN3Y3Q2XzJKNUhCaV9USjRxZ2JzOXNvZHdKQ19Lb3U1Z0c4N0dUTF9UMmhZdw?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-23T19:18:45Z",
+     "time": "2026-12-24T10:45:52Z",
      "countries": [
       "United Arab Emirates"
      ]
@@ -868,6 +866,30 @@
      "lat": 24.21,
      "lon": 55.74,
      "flag": "🇦🇪",
+     "severity": "markets",
+     "category": "Local",
+     "headline": "Al Ain Alahlia Insurance Co. Market Cap – ADX:ALAIN",
+     "summary": "Al Ain Alahlia Insurance Co. Market Cap – ADX:ALAIN",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Al Ain Alahlia Insurance Co. Market Cap – ADX:ALAIN."
+      }
+     ],
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fb1ZNM3lJNHBmbUJlR1hpX1BtRTh3aGVPZjBCeEpaTGh6M0phQTFyTGtVVUNDUHRvQUhsMl9tS1NwUFVMdDJVMEEzWnhHbS1LTTJqV0h6a3lZOGZfS1JEU0hmcE50dFlja1FndmhMdWZLZm9LVk4w?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-24T14:23:00Z",
+     "countries": []
+    },
+    {
+     "id": "alain-2",
+     "country": null,
+     "label": "AL AIN",
+     "lat": 24.21,
+     "lon": 55.74,
+     "flag": "🇦🇪",
      "severity": "info",
      "category": "Local",
      "headline": "AL Ain FC vs Sharjah FC on 25 Dec, 12:50 in United Arab Emirates U23 Pro League | Football.com Ghana Live Betting",
@@ -888,55 +910,7 @@
      ]
     },
     {
-     "id": "alain-2",
-     "country": null,
-     "label": "AL AIN",
-     "lat": 24.21,
-     "lon": 55.74,
-     "flag": "🇦🇪",
-     "severity": "markets",
-     "category": "Local",
-     "headline": "Al Ain Alahlia Insurance Co. Market Cap – ADX:ALAIN",
-     "summary": "Al Ain Alahlia Insurance Co. Market Cap – ADX:ALAIN",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Al Ain Alahlia Insurance Co. Market Cap – ADX:ALAIN."
-      }
-     ],
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fb1ZNM3lJNHBmbUJlR1hpX1BtRTh3aGVPZjBCeEpaTGh6M0phQTFyTGtVVUNDUHRvQUhsMl9tS1NwUFVMdDJVMEEzWnhHbS1LTTJqV0h6a3lZOGZfS1JEU0hmcE50dFlja1FndmhMdWZLZm9LVk4w?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T14:23:00Z",
-     "countries": []
-    },
-    {
      "id": "alain-3",
-     "country": null,
-     "label": "AL AIN",
-     "lat": 24.21,
-     "lon": 55.74,
-     "flag": "🇦🇪",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Al Ain court orders worker to pay colleague AED 10,000 for slapping him at workplace",
-     "summary": "Al Ain court orders worker to pay colleague AED 10,000 for slapping him at workplace",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Al Ain court orders worker to pay colleague AED 10,000 for slapping him at workplace."
-      }
-     ],
-     "source": "Emirates 24|7",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPamIyM0FrY1ZmVnF0eS1RRHlzWnE0MkFkLXJyOGpZeVYwMHdxaV8yOFd5TFpyTENMeTBndHQzdzh6TnZ6dDVnQlJhaFIxNUVZZnctMGJ0MmJHVDA2elFZVUY3eHpFWXZoQnlSZmRBTmV1QVctQzJ6OENGTTh5WUNrczZmby0tV2VZanY3U29qOThzcFB0Ykl5WVBXQlJlZ2VmclRWM1d4cG9uNFpseHk5THpDcHYxRFNJeG1BMtIB1wFBVV95cUxQbTRyYm83c2xybjlXMFNzbEYtMFExb2pCMVFKSFNpVEplU1BtZU9wc0NxZFctQTBtaXFWX2lXejNVaFN4MFNnNE1YbUtZOUxWZ3cwdHFZcU5OX0Z5V1JTQm9yUzFGc1dKYmV0aV9OeW5pU0prcDFhaWE2Rkl0TzR1azlsdXBpOXplcU1rekFPUE16Z2k5dWI0Zm9tbDl1d25NQ0RoWGUxRWJ0R2Rmbm9ZdHZoVU9STkVhVlN2RUZaeWg5RTViaVhrRTJKdTJHNGtVNzJ4R3FKTQ?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T06:05:00Z",
-     "countries": []
-    },
-    {
-     "id": "alain-4",
      "country": null,
      "label": "AL AIN",
      "lat": 24.21,
@@ -962,7 +936,7 @@
      ]
     },
     {
-     "id": "alain-5",
+     "id": "alain-4",
      "country": null,
      "label": "AL AIN",
      "lat": 24.21,
@@ -983,6 +957,30 @@
      "forceLang": "en",
      "type": null,
      "time": "2026-12-24T16:27:45Z",
+     "countries": []
+    },
+    {
+     "id": "alain-5",
+     "country": null,
+     "label": "AL AIN",
+     "lat": 24.21,
+     "lon": 55.74,
+     "flag": "🇦🇪",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Al Ain court orders worker to pay colleague AED 10,000 for slapping him at workplace",
+     "summary": "Al Ain court orders worker to pay colleague AED 10,000 for slapping him at workplace",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Al Ain court orders worker to pay colleague AED 10,000 for slapping him at workplace."
+      }
+     ],
+     "source": "Emirates 24|7",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPamIyM0FrY1ZmVnF0eS1RRHlzWnE0MkFkLXJyOGpZeVYwMHdxaV8yOFd5TFpyTENMeTBndHQzdzh6TnZ6dDVnQlJhaFIxNUVZZnctMGJ0MmJHVDA2elFZVUY3eHpFWXZoQnlSZmRBTmV1QVctQzJ6OENGTTh5WUNrczZmby0tV2VZanY3U29qOThzcFB0Ykl5WVBXQlJlZ2VmclRWM1d4cG9uNFpseHk5THpDcHYxRFNJeG1BMtIB1wFBVV95cUxQbTRyYm83c2xybjlXMFNzbEYtMFExb2pCMVFKSFNpVEplU1BtZU9wc0NxZFctQTBtaXFWX2lXejNVaFN4MFNnNE1YbUtZOUxWZ3cwdHFZcU5OX0Z5V1JTQm9yUzFGc1dKYmV0aV9OeW5pU0prcDFhaWE2Rkl0TzR1azlsdXBpOXplcU1rekFPUE16Z2k5dWI0Zm9tbDl1d25NQ0RoWGUxRWJ0R2Rmbm9ZdHZoVU9STkVhVlN2RUZaeWg5RTViaVhrRTJKdTJHNGtVNzJ4R3FKTQ?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T06:05:00Z",
      "countries": []
     }
    ]
@@ -1028,19 +1026,19 @@
      "flag": "🇵🇰",
      "severity": "critical",
      "category": "Local",
-     "headline": "12 suspects arrested over suicide attack in Pak's Khyber Pakhtunkhwa",
-     "summary": "12 suspects arrested over suicide attack in Pak's Khyber Pakhtunkhwa",
+     "headline": "12 suspects arrested in connection with suicide attack in Pakistan’s Khyber Pakhtunkhwa",
+     "summary": "12 suspects arrested in connection with suicide attack in Pakistan’s Khyber Pakhtunkhwa",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "12 suspects arrested over suicide attack in Pak's Khyber Pakhtunkhwa."
+       "text": "12 suspects arrested in connection with suicide attack in Pakistan’s Khyber Pakhtunkhwa."
       }
      ],
-     "source": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2NxSjBZckR5TjZxRGE3aTMxSEV5OGFmZjVfam1QWEpFcGxIVk1obm96VkFPSGQ3YTh3ejhMWS1BWjlVcm56SjZuZHlCaWtTRVgwOGhkZXh5QjRycGlnTEhwUy1FdVZJN2twRXp4WnU0cFBTOTBoUEkzLUdzeEJmMzluSlpHamRzd3NENEFnMU01Z3NyUzdObmNVODZXT2Z3TlB2TGk4dDZfYjg2NWkxeU0tYzI1R0ZkQ1FnMWxKUmNieWFIMXQ3MlpxVmdnZ9IB0wFBVV95cUxQVzk4azdJRW8tUl9QV2FXaVJwUGxMVUhIQU1IalZTTjRzOWxabmoxS2FueDJtNHAxTjFuMUNRaW5aWTliYUtvUVJHeDhpb04waUEtckwtcDRsUzRsellwbUxEazF3VERhV3hERHNwbGxzM0hLb2tSck14VmRUekZ4LUJTYWEzY3NXWXVnMUk5QjhYWHh6Q29zb2FDWF9ZS1FPaTd5ZFp4VTdNQjAzSHRDRDlNUVJBU0FJZjY2d0VvUWNRbm55dWdGcjhIYzM3b2JtUUZV?oc=5",
+     "source": "Deccan Herald",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM1pkVk1zSHRmelhTZllhaUZjWTlJVmlObWcwSGxxSGtieW5NS05Ob2RTMllfcXFfTDBzMjhncTZwTkd4TUY5UFFBS2VzNHFQMl9GcUVQQVlfSnRzcVYzUzF6NFZGa2hoU0h2Mlp1LVZmM0pWRWxBeDJEZTd5TnFSUmo5MXFqNUI2dFc3N2NkTmhFYUhPLUJneVJjT1lUdjBVSVlvcWdkV3d2SVVYaklkcUtrUzlpUzZ1LW50NjhkQkFXYUV2Z01SQ2JJSHdwbUl2Z1JWTA?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T16:05:45Z",
+     "time": "2026-12-25T11:44:44Z",
      "countries": [
       "Pakistan"
      ]
@@ -1107,32 +1105,6 @@
      "flag": "🇵🇰",
      "severity": "critical",
      "category": "Local",
-     "headline": "22 Killed in Suicide Bombing Targeting Funeral Procession in Pakistan's Peshawar",
-     "summary": "22 Killed in Suicide Bombing Targeting Funeral Procession in Pakistan's Peshawar",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "22 Killed in Suicide Bombing Targeting Funeral Procession in Pakistan's Peshawar."
-      }
-     ],
-     "source": "Modern Ghana",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qaVdVckJHSWU4eWRmSUsyVW9yR0FzeDM4VGpCQ0Z0VFZJN0ZTWXJsekJmaUpFdFpWVTBSc3BhS05hNGhFdm1odkVlS1dDcjlCdXlESi1rdjRDTWdJcjVZRW8xR1JJbDTSAVxBVV95cUxNOWE2TGRyZ2NwaVdueVNEc2hxWWU0cXRDUGp6d09xekROMkFwVTJJaUV2dXl2YzFpNF93TTJBczRrQlEwTW9mT0I4eFA4SkJGLTAtVklMMV9QbUhNbw?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T08:30:00Z",
-     "countries": [
-      "Pakistan"
-     ]
-    },
-    {
-     "id": "peshawar-5",
-     "country": null,
-     "label": "PESHAWAR / KP",
-     "lat": 34.01,
-     "lon": 71.58,
-     "flag": "🇵🇰",
-     "severity": "critical",
-     "category": "Local",
      "headline": "Blast in Pakistan’s Khyber Pakhtunkhwa province injures at least 20: Rescue agency",
      "summary": "Blast in Pakistan’s Khyber Pakhtunkhwa province injures at least 20: Rescue agency",
      "lines": [
@@ -1149,6 +1121,32 @@
      "countries": [
       "Pakistan"
      ]
+    },
+    {
+     "id": "peshawar-5",
+     "country": null,
+     "label": "PESHAWAR / KP",
+     "lat": 34.01,
+     "lon": 71.58,
+     "flag": "🇵🇰",
+     "severity": "markets",
+     "category": "Local",
+     "headline": "Double delight for Peshawar as Panthers, Markhors qualify for National T20 Cup Gold",
+     "summary": "Double delight for Peshawar as Panthers, Markhors qualify for National T20 Cup Gold",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Double delight for Peshawar as Panthers, Markhors qualify for National T20 Cup Gold."
+      }
+     ],
+     "source": "Pakistan Cricket Board (PCB)",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVjlyOEpuZFNPM2FMZG1WYnBXQjhTakFqMVZpRHpac25RN0hMMVktQXFJcjZxNXNKN0h2X0tDS3lWRkN3X2dIRlhMSzctNzFBcGZZX0laSnN6WVExYkczbWV4Z0xoSkk4bmZOV0N1VDhTczRreXUtbkNzSnpEU3pPUF9HUmRPRHI0d1lFZkpEcGZSNGxCRHJiV3lRNE5NMTRXNnZMNUdKT2wzRHY2VDVVeVRLR3J4eUpwU0pvRnczZw?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T14:16:15Z",
+     "countries": [
+      "Pakistan"
+     ]
     }
    ]
   },
@@ -1160,6 +1158,58 @@
    "stories": [
     {
      "id": "islamabad-0",
+     "country": null,
+     "label": "ISLAMABAD",
+     "lat": 33.68,
+     "lon": 73.05,
+     "flag": "🇵🇰",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+     "summary": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau."
+      }
+     ],
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDQ4VDNBTkw3WGNVU2UzRVpaVHBEbWp6QzNLVVB4M3FZQXNTYk41V0pwT3dNdjRfTHJFV0NXMm9YWVlUNVZsdndiTldjRy1uQnVrZmgzR21Qems1NlU3T0sxcVozZUkyTkM1RVlCMzgyMF9hZTVWdk1iOTdET1d1T2ZlOFkxR3BIZHVST00xRml2QVdNX1dHT2FhQzZsRjRzdTBEcDlWaFAzMjFWQnfSAbMBQVVfeXFMUHZTNmMwcDBDcVJlb3k5LWktNFhhZV9LLVhYeG1melBsbVVSRVRxenFQSDVmV1BRaDhud3hVYUxnS2NYYjJFX0JraXVCb2Y0TU9COGFIdTJWTFFQR2FMZ1ZfZThhbTZLSW94VjVLVl8zVVE0RFhJeFh3V0todHphTE5HRGNHendadHB1X1hjNjNwYnBocGZ6MEdiVVhMMGxWREg3Yy0yaFJURUJlQkhqTF9pb3M?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T21:09:29Z",
+     "countries": [
+      "Pakistan"
+     ]
+    },
+    {
+     "id": "islamabad-1",
+     "country": null,
+     "label": "ISLAMABAD",
+     "lat": 33.68,
+     "lon": 73.05,
+     "flag": "🇵🇰",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Pakistan Withdraws Al Jazeera’s Permission to Operate Islamabad Office: how 32 outlets framed it",
+     "summary": "Pakistan Withdraws Al Jazeera’s Permission to Operate Islamabad Office: how 32 outlets framed it",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Pakistan Withdraws Al Jazeera’s Permission to Operate Islamabad Office: how 32 outlets framed it."
+      }
+     ],
+     "source": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdHU3QWg2TC10MURrY0dyT1hjS1FrNFZrSHpJUFd4dEYxTjlLd2oya1FScVNZZkNEbkNrVDlzejdiSjBoYnZER2pDWk9oU3YtM1Ytc09VSVZnVmhQWlQtb3N4cm8zeE55V0tubHYwOGpCVEVaejNJMHQ0MnJ2bFMtVHNOM1Z4QlZaaFZPcmcwTDZvY0llUTM4aWZWUnlKX05VT2JHb0ozM1ZqN05SdDNUNHRmeUV5QWNobEVxcTJFSWd2VDI0cmlZVllxXzFsc1RXZG94OHlnaFpFX2s?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T20:20:31Z",
+     "countries": [
+      "Pakistan"
+     ]
+    },
+    {
+     "id": "islamabad-2",
      "country": null,
      "label": "ISLAMABAD",
      "lat": 33.68,
@@ -1185,7 +1235,59 @@
      ]
     },
     {
-     "id": "islamabad-1",
+     "id": "islamabad-3",
+     "country": null,
+     "label": "ISLAMABAD",
+     "lat": 33.68,
+     "lon": 73.05,
+     "flag": "🇵🇰",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Pakistan orders Al Jazeera to shut Islamabad office; network calls it a serious escalation against press freedom",
+     "summary": "Pakistan orders Al Jazeera to shut Islamabad office; network calls it a serious escalation against press freedom",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Pakistan orders Al Jazeera to shut Islamabad office; network calls it a serious escalation against press freedom."
+      }
+     ],
+     "source": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcVFNLUg2S1ZFOGdOeDEzUnRsd3JJYzNpTjVRRG8zU2E2aDJvYm9nNEplbEdhM3F5aGcxb2hUYnYzNndFUUs4YjV5LXdhOVdLUTY4VjBLQmthcWJWa1VyLVJxdTBaQnZRbUNFMTRjUnpfc2lWS0ZmdldybTIyNW9UcTl6V1h3dHRmTU9HbHhuU3lDVDhxcXplRG16eTlDQnZNWjN1UWJLVE40Rm5YZnpzM2ZkWGRzdU5odFk2dzVOZE1fWkktYzlnLVpNYmxveFlTVF9N?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T19:12:21Z",
+     "countries": [
+      "Pakistan"
+     ]
+    },
+    {
+     "id": "islamabad-4",
+     "country": null,
+     "label": "ISLAMABAD",
+     "lat": 33.68,
+     "lon": 73.05,
+     "flag": "🇵🇰",
+     "severity": "critical",
+     "category": "Local",
+     "headline": "Pakistan revokes Al Jazeera's Islamabad office permits after dispute over Balochistan attack coverage",
+     "summary": "Pakistan revokes Al Jazeera's Islamabad office permits after dispute over Balochistan attack coverage",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Pakistan revokes Al Jazeera's Islamabad office permits after dispute over Balochistan attack coverage."
+      }
+     ],
+     "source": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYm53ZkRLd3R0ZkMzd3EyS3VVNG9vUkRyWkJQRkdKOTFrSkdEVDhYejV2bkdfUGFSRDF3bXRuMklDUWtnYVBEaWJYWXQ2ekNUVlZ0bVFIZkc1UE5Jb1JOZ2dkY3pmRFJYdThyS3N4RUUxeUVqX2dqZUNUa0RtMzB2cElZeXBZOWRJMjlMNTRnR2pjOEtjeWZ4dUtMc1NsXzQzWG1WWjVVMW1DU2R2dklFRG9QNDloa3g2cHZtVGUyY2tZVTNWb1RfV19mMGJDdjdBZ01iUjhRX0VfbloxTGZYN2VHTmpCTk5UUkF0bnhfMVRWYjJOU2VJSDFRbFpHanpBbU1sc2ItSDk3ZWEwY1RuSG9n0gGXAkFVX3lxTE9ldmEzc2FLUGRWcTJ2VTItWFlWT1FxRzVfblBueDhXeWlhX05OVW42N3RHUEJ2M0tENEtUZTIxSVJmM0ZfMXB4aXFGMGhXU29yZHdBckVpNWpXLUFrcnNPaWFSa1FFUWttOUNMWWRKUjBPQ3B0UlFKY2JodU9fZ29ULUJlVDV3Q2NyZldqLWVKQ3lxZ2dsWUdxdmg1LXM4TzRjT2pGM1A1WjE5Qkg4U1F5cmhLbnBoclh1UUhrMUtuVVRnRGdpXzVqTTkzQkhlOHlValFmX2JjSVJQd01FN24weDhaUGRwQ3hIdnVCY1JVWGFqQlItQTFaOG91cUI4V1NKYVRxTlBrNjE5SFo4S2pqWG5NQVJvaw?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T16:35:45Z",
+     "countries": [
+      "Pakistan"
+     ]
+    },
+    {
+     "id": "islamabad-5",
      "country": null,
      "label": "ISLAMABAD",
      "lat": 33.68,
@@ -1210,111 +1312,6 @@
       "Afghanistan",
       "Pakistan"
      ]
-    },
-    {
-     "id": "islamabad-2",
-     "country": null,
-     "label": "ISLAMABAD",
-     "lat": 33.68,
-     "lon": 73.05,
-     "flag": "🇵🇰",
-     "severity": "watch",
-     "category": "Local",
-     "headline": "Baghdad (BGW) to Islamabad (ISB) January 2027 Flight Schedule",
-     "summary": "Baghdad (BGW) to Islamabad (ISB) January 2027 Flight Schedule",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Baghdad (BGW) to Islamabad (ISB) January 2027 Flight Schedule."
-      }
-     ],
-     "source": "FlyTeam",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZTUdSSWFxa0tQMjUzYTNfZncxOG5hUzg0NlNLelowZTczZk9GOVpqTU5jZ1JFNnF5aUpGb19hVko2aDhURlJ0dWotbmRuWXF3M2xWTjNTaTBoQmNSTUJpWWlJb1FZRkIzNHdocWJPN0FGYWdjYUE?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T07:06:46Z",
-     "countries": [
-      "Iraq",
-      "Pakistan"
-     ]
-    },
-    {
-     "id": "islamabad-3",
-     "country": null,
-     "label": "ISLAMABAD",
-     "lat": 33.68,
-     "lon": 73.05,
-     "flag": "🇵🇰",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Group B, National T20 Cup Silver League at Rawalpindi, Dec 24 2026",
-     "summary": "Group B, National T20 Cup Silver League at Rawalpindi, Dec 24 2026",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Group B, National T20 Cup Silver League at Rawalpindi, Dec 24 2026."
-      }
-     ],
-     "source": "ESPN",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVnZsMEVyclRBNDliNU1zeUo0NTJvOG1ETHdsRHFlSDVDNXJyMm5yYXVGNmtNUGRnblNlZVlwcGdqV3N6SXNuTkVrSE5STkh5d2U0LTB4MWlBd1FrT1pEdkNiOGUwQ0RyRXZIV1k1bzRzakxMbVY3WUF2RDFkSkRvQlBWVVh5NVFfbWNaTDBuZEtkSjA5eGlUSE1xVDFaeWc?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T15:11:51Z",
-     "countries": [
-      "Pakistan"
-     ]
-    },
-    {
-     "id": "islamabad-4",
-     "country": null,
-     "label": "ISLAMABAD",
-     "lat": 33.68,
-     "lon": 73.05,
-     "flag": "🇵🇰",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Cricket Video - Islamabad Leopards vs Lahore Eagles Group A 2026 Match Highlights | ESPN.com",
-     "summary": "Cricket Video - Islamabad Leopards vs Lahore Eagles Group A 2026 Match Highlights | ESPN.com",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Cricket Video - Islamabad Leopards vs Lahore Eagles Group A 2026 Match Highlights | ESPN.com."
-      }
-     ],
-     "source": "ESPN",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUlKVkttMjhBZjNTSThZNEluUEFhZW55SU9LMEh6X2czUzRZOW5ZbmNSQVZ0YVhXWUVRUXlIcXNlSEEtaFdMaXU5bDRGM3pfaERQQmlXRFJLNXZxNm1xNVZIRGp5NTZvaVlxaUFDNnliSk5hMkFQQWpKZC1LdTdUWkZhZFl2WDA1Q0g5dXZyWG1kM0dZTkFGUzFETExjM0stRGhNeQ?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T07:23:07Z",
-     "countries": [
-      "Pakistan"
-     ]
-    },
-    {
-     "id": "islamabad-5",
-     "country": null,
-     "label": "ISLAMABAD",
-     "lat": 33.68,
-     "lon": 73.05,
-     "flag": "🇵🇰",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Jofra Archer shuts down Islamabad United rumours, says RR retention takes him out of IPL-PSL debate | Cricket",
-     "summary": "Jofra Archer shuts down Islamabad United rumours, says RR retention takes him out of IPL-PSL debate | Cricket",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Jofra Archer shuts down Islamabad United rumours, says RR retention takes him out of IPL-PSL debate | Cricket."
-      }
-     ],
-     "source": "Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY2w2NU1WSFhtcWJ5MmpwY2ozVFhYamgyODkwMVZFM1NOM2dkUzEwYnZmNkxRcnJES3JzTHhmQUhJTTBNRllCNldvb1BmMkNTMW9GZHpMSTRIZDdGbUtkc2JaVG53enk0X2hGSkJIcUxGRXJWcXp0S0hIR1Q2UnY1MTBTYXdMa3FrRGlMWDBOMjFlODByMHJJWmhFTldydWkzNThfMEU2ME1seDBaUU9TenlXMzgtWnB2R2kwQ0VxcXJaMUQ3aHNoUnNicFpNMVhtS0lQMTU0RlUxTjNwN05BZklNOTNteHhKcFV4V0Qtd9IB9AFBVV95cUxPNlZoNTAzajJVcFU2Zk5RcUNLNFVYZDVObTZMLUpOaE1kdzIxV0lYVWJDOVhRejhfTkFZMnlIRlM5ZFFXQi1Sa2VCb3IycUtlNWgxVjRyZjVjLS11SkFLMXVsUVdsQmlYb2VEdHk5MUxsUWFWMjROODJFaHdPQWl0b2RmT2swWml3WE14MXFTeE9mdVoxQUN0ZzliMmxEdF9JaEtGVkY3TjRVc3RBbHNKRUpkOUVIdzVEQ0ZwQWJONkNRUjFJWExsN3pCaGtPUENGT0NKeXJMWkJSVWg2UHJRWnJvQ18zbjlPMzFSbDJTUWNOSUhp?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T16:07:47Z",
-     "countries": [
-      "Pakistan"
-     ]
     }
    ]
   },
@@ -1333,19 +1330,19 @@
      "flag": "🇵🇰",
      "severity": "info",
      "category": "Local",
-     "headline": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive",
-     "summary": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive",
+     "headline": "Accelerating Lahore smog",
+     "summary": "Accelerating Lahore smog",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive."
+       "text": "Accelerating Lahore smog."
       }
      ],
-     "source": "Arab News PK",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFMwM3FNSE80V1BuanpqWnlWMUF1YmFGSkJndXN1U1MzVkJrTFphOHZPNnFVU1ZURmVLcUtoM2tXd3ZGSWhtWHVxYU9hdGtFVUZ4cmh5eG9EalhjaWpkZGZ0WnJVelg1QlExaXpQaG1qZlZFWjNaNTc2NzNHUUVzSlVOcHlCckI5SVBlRDg5ZkpMbnNvejVoQW1HcWtIN0J5eFlEbHEybkJweFFKTkZNdVBVOC1CYl9Yb0FrRmJVRlN2OW9Q?oc=5",
+     "source": "The Express Tribune",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nclFrYXNsOXRxaE5RVjhfdlFjUW9WcUdNSzdSa0dZX2tDTEZQLVV4YUNTVlNOVGhtZjVRbHRYd0ZQNGtfRHBiZExMa0JhTFVrSHBESmU3MTdHSV8wX1pqV3ZLSmRiczlmUVhRYXZ30gF2QVVfeXFMUEV6eGVoRGN2OTBWMXV0Yi1BeXR4Vzh6TE5VYWJ4cVRGdkhKT25YYU4yZ0dXZS1PYU1JTkZ6TC0tMFdURGRHd1FWQlhBNFNTUnFDakRUbm5HUXhKaEtnS2lSUU90NmJyUy1PR05sUzR5UHU1UG5YZw?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T10:45:23Z",
+     "time": "2026-12-25T19:53:08Z",
      "countries": [
       "Pakistan"
      ]
@@ -1385,6 +1382,32 @@
      "flag": "🇵🇰",
      "severity": "info",
      "category": "Local",
+     "headline": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive",
+     "summary": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive."
+      }
+     ],
+     "source": "Arab News PK",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFMwM3FNSE80V1BuanpqWnlWMUF1YmFGSkJndXN1U1MzVkJrTFphOHZPNnFVU1ZURmVLcUtoM2tXd3ZGSWhtWHVxYU9hdGtFVUZ4cmh5eG9EalhjaWpkZGZ0WnJVelg1QlExaXpQaG1qZlZFWjNaNTc2NzNHUUVzSlVOcHlCckI5SVBlRDg5ZkpMbnNvejVoQW1HcWtIN0J5eFlEbHEybkJweFFKTkZNdVBVOC1CYl9Yb0FrRmJVRlN2OW9Q?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T10:45:23Z",
+     "countries": [
+      "Pakistan"
+     ]
+    },
+    {
+     "id": "lahore-3",
+     "country": null,
+     "label": "LAHORE",
+     "lat": 31.55,
+     "lon": 74.34,
+     "flag": "🇵🇰",
+     "severity": "info",
+     "category": "Local",
      "headline": "PSL pay disparity: Lahore Qalandars co-owner okay to pay Shaheen Afridi same as Marsh if rules allow",
      "summary": "PSL pay disparity: Lahore Qalandars co-owner okay to pay Shaheen Afridi same as Marsh if rules allow",
      "lines": [
@@ -1403,229 +1426,11 @@
      ]
     },
     {
-     "id": "lahore-3",
-     "country": null,
-     "label": "LAHORE",
-     "lat": 31.55,
-     "lon": 74.34,
-     "flag": "🇵🇰",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Hamza’s 79 powers Lahore Eagles to victory",
-     "summary": "Hamza’s 79 powers Lahore Eagles to victory",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Hamza’s 79 powers Lahore Eagles to victory."
-      }
-     ],
-     "source": "The Nation (Pakistan )",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnpPc2FTVjZaUmtLbDFRdlBOSzNkY1VjWUFMLVdoSzJtNnpTak1WOUlrZm5OVWFpOU9ManQ4dFhuUF9KS3Y2MDNJcUpRNF9OQkpEWEtCS2Zjak9zZWcxbjdLYWNyelFxT0VoQWZkSVQ3UTJ0cmtBZ0VEU1I1OERDTEdLOA?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T15:50:38Z",
-     "countries": [
-      "Pakistan"
-     ]
-    },
-    {
      "id": "lahore-4",
      "country": null,
      "label": "LAHORE",
      "lat": 31.55,
      "lon": 74.34,
-     "flag": "🇵🇰",
-     "severity": "watch",
-     "category": "Local",
-     "headline": "Lahore Allama Iqbal International Airport Arrivals",
-     "summary": "Lahore Allama Iqbal International Airport Arrivals",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Lahore Allama Iqbal International Airport Arrivals."
-      }
-     ],
-     "source": "Flightradar24",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcmVSNzhqNURfV0ZLQmtMX25YMVZRNm9hTUE0VlJ4QmR0eEhLa1ZaS1pUb2J0VlllSjZ4a3hQZlM4bTIxaC0wRTdWa1hCVTl4TGhudTZteXBMZEkyVDFhc0cySmp0OGo0OFZibnBreDBuTVUyS3djc043X1FxR19mZlJJcXo0OWVhNThWYnlValdEOFRVN2RCcnVJYlg2TVgyS3FEU05CYllOb1RSdGtuM1dRczhJWVhPQmFRbzRKbw?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T08:34:28Z",
-     "countries": [
-      "Pakistan"
-     ]
-    },
-    {
-     "id": "lahore-5",
-     "country": null,
-     "label": "LAHORE",
-     "lat": 31.55,
-     "lon": 74.34,
-     "flag": "🇵🇰",
-     "severity": "watch",
-     "category": "Local",
-     "headline": "Baghdad (BGW) to Lahore (LHE) January 2027 Flight Schedule",
-     "summary": "Baghdad (BGW) to Lahore (LHE) January 2027 Flight Schedule",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Baghdad (BGW) to Lahore (LHE) January 2027 Flight Schedule."
-      }
-     ],
-     "source": "FlyTeam",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPR2J1OE1FMGdqQTg1UFVqc053SFpEbVlIQnFsX1ZrVVJoTmc3bkgyTTItbWktdG5uTE5xUERQWmQ0Q19ma3JEaU1GZU91TlVVZnRqNVN1enJCLXdNQzVQbHR5T2ZFSGI3d1JFQ09aa3Q2Vl9xaWc?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T19:37:38Z",
-     "countries": [
-      "Iraq",
-      "Pakistan"
-     ]
-    }
-   ]
-  },
-  "karachi": {
-   "name": "Karachi",
-   "lat": 24.86,
-   "lon": 67.01,
-   "flag": "🇵🇰",
-   "stories": [
-    {
-     "id": "karachi-0",
-     "country": null,
-     "label": "KARACHI",
-     "lat": 24.86,
-     "lon": 67.01,
-     "flag": "🇵🇰",
-     "severity": "info",
-     "category": "Local",
-     "headline": "From vintage cars to tailored suits, Karachi museum reveals Jinnah’s private life",
-     "summary": "From vintage cars to tailored suits, Karachi museum reveals Jinnah’s private life",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "From vintage cars to tailored suits, Karachi museum reveals Jinnah’s private life."
-      }
-     ],
-     "source": "Arab News PK",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmlybFJZSkFoRmpIeWtRZC1oaTI3elpkVU51SlNocElqQXZTd0cwVkhyWWYtRlE2am1lYVYxeFFXdFc4dE5uNl9tendEX2VsdVJldjBhOTZubUR0SFd6UnpEQURXeGI0U0xIZ2o5OS02S0JxRHY2M2lDSHhhQzdPUXpEcFZGZUF2ZUk5NHE3TjdUZlpQZ1RCcXg5cmVaYnlNdVhWNW1vdF9CYTFJOFA2cUtvd0FIemQyZ3JFXw?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T12:15:43Z",
-     "countries": [
-      "Pakistan"
-     ]
-    },
-    {
-     "id": "karachi-1",
-     "country": null,
-     "label": "KARACHI",
-     "lat": 24.86,
-     "lon": 67.01,
-     "flag": "🇵🇰",
-     "severity": "high",
-     "category": "Local",
-     "headline": "Karachi police arrest house help for triple murder in PECHS",
-     "summary": "Karachi police arrest house help for triple murder in PECHS",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Karachi police arrest house help for triple murder in PECHS."
-      }
-     ],
-     "source": "The Express Tribune",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmYwRHJxeVcwbEpYRmtmbWltNjVpeTlkTnR5TUd0S2Y5QzRmU0hiZWRkWU9jTHA0aWl5YVhkdWF1NHltRUc3YlBNT3JkZUE1V0xxd3d3eE1wYkhnOW9rQmh3V09nRDVIOHYxUjVQaHBhY0VwaEx4RENDUGt4N2FkV1BlZ05UTktTcE1qSF83V3FQTnd6enpBbHgtbzk?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T15:36:15Z",
-     "countries": [
-      "Pakistan"
-     ]
-    },
-    {
-     "id": "karachi-2",
-     "country": null,
-     "label": "KARACHI",
-     "lat": 24.86,
-     "lon": 67.01,
-     "flag": "🇵🇰",
-     "severity": "watch",
-     "category": "Local",
-     "headline": "Karachi (KHI) to Sharjah (SHJ) August 2027 Flight Schedule",
-     "summary": "Karachi (KHI) to Sharjah (SHJ) August 2027 Flight Schedule",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Karachi (KHI) to Sharjah (SHJ) August 2027 Flight Schedule."
-      }
-     ],
-     "source": "FlyTeam",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42eGt1WHJXdFhMZzBtdnFiZDBLRzRDbDF3RnVickc0TU1TMUJNTjFFUG5PMmZubVZOTExTd01GYnNreEh3UHhGeG14SVRpV1NfZ3dXejhxRlNXQjF1dW93ZGR5WU5VVzZPaDNNUExjcFowb1VWekE?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T13:40:08Z",
-     "countries": [
-      "Pakistan",
-      "United Arab Emirates"
-     ]
-    },
-    {
-     "id": "karachi-3",
-     "country": null,
-     "label": "KARACHI",
-     "lat": 24.86,
-     "lon": 67.01,
-     "flag": "🇵🇰",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Karachi Study Links Political Engagement to Polio Vaccination Coverage",
-     "summary": "Karachi Study Links Political Engagement to Polio Vaccination Coverage",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Karachi Study Links Political Engagement to Polio Vaccination Coverage."
-      }
-     ],
-     "source": "Bioengineer.org",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMU00YnNwcHBrTHIwX1pOVnk5VUFQYkp6Sksxb2JtYk5WZnloZndESkl3ZDdIMlFld2ZaSnJXTWp3eUJUR2ktcFRnb1QxRlJRbl9ETG5RNVdETllfdkFwejdUNkF0Y1A4Z2NqTGZVWFNIeE1XSHJVcFh1QkVLYThMSW8wWlZLcnUxaHZCWnhTTFNoNDZPa0ZrZDRvYw?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T09:04:01Z",
-     "countries": [
-      "Pakistan"
-     ]
-    },
-    {
-     "id": "karachi-4",
-     "country": null,
-     "label": "KARACHI",
-     "lat": 24.86,
-     "lon": 67.01,
-     "flag": "🇵🇰",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Beaconhouse School Karachi wins Sindh Provincial final of Allied Rising Star PCB Talent Hunt",
-     "summary": "Beaconhouse School Karachi wins Sindh Provincial final of Allied Rising Star PCB Talent Hunt",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Beaconhouse School Karachi wins Sindh Provincial final of Allied Rising Star PCB Talent Hunt."
-      }
-     ],
-     "source": "Pakistan Cricket Board (PCB)",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlp4eXp3VC1ONkV5NjNzc0UtMllQSDU4Q2xZdEgzMEVucURRdE5JNWE0LTQzMU0ySEI2Wko2V0FONWRPbVozMmVhQk05OHZ5Mk9LVDZ3aGp1YzZ6THVVRF9SbkZPc3BUR1NUM2NlbVhKV0M3YXZCU0hXQjg1bEYwWkM2bUp5NjlxaEVScDNOaFNreGVDNVNNaUw3cVBLWkRhSzdpZXFESVYwWWRlV2hZU3gyZDZiN0lNQjZPNlVlOEN5djRuaXJFTHh3ajM?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T11:35:56Z",
-     "countries": [
-      "Pakistan"
-     ]
-    },
-    {
-     "id": "karachi-5",
-     "country": null,
-     "label": "KARACHI",
-     "lat": 24.86,
-     "lon": 67.01,
      "flag": "🇵🇰",
      "severity": "info",
      "category": "Local",
@@ -1642,6 +1447,32 @@
      "forceLang": "en",
      "type": "PHOTOS",
      "time": "2026-12-25T14:28:53Z",
+     "countries": [
+      "Pakistan"
+     ]
+    },
+    {
+     "id": "lahore-5",
+     "country": null,
+     "label": "LAHORE",
+     "lat": 31.55,
+     "lon": 74.34,
+     "flag": "🇵🇰",
+     "severity": "info",
+     "category": "Local",
+     "headline": "DevFest Lahore 2026 draws 3,000 participants to explore what they can build with AI",
+     "summary": "DevFest Lahore 2026 draws 3,000 participants to explore what they can build with AI",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "DevFest Lahore 2026 draws 3,000 participants to explore what they can build with AI."
+      }
+     ],
+     "source": "The Nation (Pakistan )",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMlg5dW9FcHN1dVhrQjNKWHR4T3MxZl9jdHhyQlpjTjRmWEtpMzZwQkJqMUUxVVFGNUNydmRBSVRMMkMwYzl5QzRRd2ppaVVlVDlCLUJvOVFiZkMyYjA3eEUzWmpRYmVkQXV0MTRXWXpwMzZ1SVk5SUp0RUg0dWRFRnVfUjZxSExtUnRwcVJoWUNRVV8tRFI3ZnlqWGtKdzNTN0gwQV9B?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T10:23:00Z",
      "countries": [
       "Pakistan"
      ]
@@ -1701,7 +1532,7 @@
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUEs5RFFrcGp0VkNrWWdtRWJJV3hNaUd2SlF1YzhkZVNJdkJ0S1h1b1VoWTRwWnotbHdRS0ZVWi1NeE0tTHlTR0NrMV9tR1NkUXFXLUJQQlJYUWRibHgwQlh3SC1kX1JBZUp2cXc1ZWNyX2tJMmJxcElabTh4UFlxR0phNm1mcy1XcUxKWlJ4V3MxZ2trNlBESVJGSlBUQW03TEs0bXh3?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T15:34:29Z",
+     "time": "2026-12-25T15:49:07Z",
      "countries": [
       "Pakistan"
      ]
@@ -1715,21 +1546,20 @@
      "flag": "🇵🇰",
      "severity": "critical",
      "category": "Local",
-     "headline": "Canada’s Barrick Mining Could Exit Pakistan Project Following Deadly Attack",
-     "summary": "Canada’s Barrick Mining Could Exit Pakistan Project Following Deadly Attack",
+     "headline": "Pakistan Revokes Al Jazeera Office Permits Over Coverage Of Balochistan Mine Attack",
+     "summary": "Pakistan Revokes Al Jazeera Office Permits Over Coverage Of Balochistan Mine Attack",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Canada’s Barrick Mining Could Exit Pakistan Project Following Deadly Attack."
+       "text": "Pakistan Revokes Al Jazeera Office Permits Over Coverage Of Balochistan Mine Attack."
       }
      ],
-     "source": "INDIA New England News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUU9fMWlodVU3azkxVVNlSi1xRWpZdzNGZlVHenhjOTZqU0s2a05sUVM3bDdCV01lVHB6ZnBrVkxyejM5dkczRFVqMVdRWGpCQy00UlJ2MXRpNzhJcGxQRWJMQ3hIUDZyNzBDaWQyeE5XUTV2TGtmQnl2ZzZkMWRORHo3YmJRbGdnMkxHcDg1b1ZOd2FOb0l1NXl2UmZ3blA4Yy1zQmV3?oc=5",
+     "source": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamtYYzhtb1RSUjJmMl9OcUFfVnlBbTZuLV9zT2d2alNSemRIQWFqcmVOc3pqTWNhZHNZcG50ZkRBRFlvS09IUVc0cEUtS1pSQk1JX010RmZwZUNoWTZnOHMtZlRiLU1GSnE2eVlERk14dS1jdG9WQmVuNDdwN2wxM0xabEJZT21leGt3M0FiUmlTZjh2aWU0UTQ5RF94UHB2eDM1VFNvaXFQanVMWVB2NWZUOFhDNlNoWnd0SUFRcXdyd9IBygFBVV95cUxNRkxzNnZhOG1EbkNjMVFBU25jeGRaa0VzM2R3SFphY1VWc3NhZHBsNnJwajVHZ2ZBOGlDRWZlNGxLOGoxN3VDU2ZXdEhHR2VPTjd0dm1WWXRmZ0dZbmpPdGtzUUdqRm9TZEsxbFZKcTZVQkk5aGxUSEw1M3l3T01sOHpzTy0zQ1J5cVFjczZuSW1PUmgxd1hCbXNkaUVCV0FHSlBzVWtmV2oyQlBBbU1GUjZPUUZCTGlVTFZXM3EyaDMyUUxPRFRVdE9B?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T14:33:41Z",
+     "time": "2026-12-25T18:39:21Z",
      "countries": [
-      "Canada",
       "Pakistan"
      ]
     },
@@ -1740,23 +1570,22 @@
      "lat": 30.18,
      "lon": 66.98,
      "flag": "🇵🇰",
-     "severity": "critical",
+     "severity": "info",
      "category": "Local",
-     "headline": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours",
-     "summary": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours",
+     "headline": "Balochistan marks Jinnah's anniversary",
+     "summary": "Balochistan marks Jinnah's anniversary",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours."
+       "text": "Balochistan marks Jinnah's anniversary."
       }
      ],
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON00xaTZ4VW9iY2xuTGJ3TGlRTk0zUEJQQVdXZ0VEUjd0QVFuRW5KYVFlUUJpS3RTZ2tGWUs5TnYtQnUyWW9PZGNmV284WEdYTE9sT0NiU3dFeW0zbDdubUNmRVFRemtWNWhBank1X0ZieTVHZGdmdnpPcm44OExUaFhtR1htcjFmbGctVk15NjItOUZVVER5TUd3MUJ6NDFmZXJ2bUdqWFF2VkEtcnhKYjF3?oc=5",
+     "source": "The Express Tribune",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ObnBEbGVfbms5eUQwaV9FMXJ4ejYxSVBicmtPaTU2cy1INjlKREF5M3lPZW5SYWZnbVFmTG5USnFva2J3TUsxaGt5bTcwekFpNXFDY09GVU5xSnBBWVVsd1RKdzVEUzhyQmJKcHhCR1BCdko5UklpdWs2SVFaNU3SAYcBQVVfeXFMUE9oZHhTaWNhTHFMTkpWbDNVZk9RdHRfZkNZNndfVmQ4WTNCSmpvVG05YUROVEE1bEVuS0FIWms4WURFclBPeFQ4bXB0b2RQaWhSZFdOUEZxTTk5Q1VHbUs5WGxmUkc3ZGdwOGVKN3REdFQ0VWZ4R1d4X3p3b1hOS1pkak1vQWQw?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-24T23:08:24Z",
+     "time": "2026-12-25T20:27:32Z",
      "countries": [
-      "Australia",
       "Pakistan"
      ]
     },
@@ -1769,19 +1598,19 @@
      "flag": "🇵🇰",
      "severity": "info",
      "category": "Local",
-     "headline": "Balochistan sees 128,915 CNIC cancellations, Quetta tops district-wise list",
-     "summary": "Balochistan sees 128,915 CNIC cancellations, Quetta tops district-wise list",
+     "headline": "nadra-cnic-cancellations-balochistan-quetta.webp",
+     "summary": "nadra-cnic-cancellations-balochistan-quetta.webp",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Balochistan sees 128,915 CNIC cancellations, Quetta tops district-wise list."
+       "text": "nadra-cnic-cancellations-balochistan-quetta.webp."
       }
      ],
      "source": "Balochistan Pulse",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNakpKenVSOVFLRVlEdHl4OWxFSXZ6Z2pyRS1ReGQ2T3RWMlprQndRc05ncTFleTVKN2ZpTXg2aFgtUGZ0MHk0X2l2TTMzdlFqSTM3T3A3WVdlOXl0YlEyRVl3LTBzSVdwRGx2SHpRWjFLSjJzNEZZUERmZl9VMzhkTXZIZkJicUdldHlXeHM0YkxiN0doc2l1ZmNSZlMwRGFZT0xSYmV30gGmAUFVX3lxTE1qSkp6dVI5UUtFWUR0eXg5bEVJdnpnanJFLVF4ZDZPdFYyWmtCd1FzTmdxMWV5NUo3ZmlNeDZoWC1QZnQweTRfaXZNMzN2UWpJMzdPcDdZV2U5eXRiUTJFWXctMHNJV3BEbHZIelFaMUtKMnM0RllQRGZmX1UzOGRNdkhmQmJxR2V0eVd4czRiTGI3R2hzaXVmY1JmUzBEYVlPTFJiZXc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZ3g1Q01tT3J3V0cyY0FoelEzajhjNDZjdWdyZXVsc0dNQlg3VUFqM0hCWXh5UmIxSzUzSzBRSG44SGo2SHpfZkdvZDhVZld6cmNhT2pqVkk0QTVHdWVTTktQNFNRVU1Pd1kxS1pEdGNzYzBvamt3c0p5Z2dTWTllQTRaQUlEb3pJOXhZTFJHRDZQdE5UU2d1TC1SaXEwMWVzM2FfQk1ENXMzYVRHYzlkV3pnQTMtSGpFdDBXanhEeTJOZ3BZazhOeWZDNUdxS3pNc21abUo4ZmhlT2locXZBQkdibWdvLUU?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T08:13:25Z",
+     "time": "2026-12-25T18:48:14Z",
      "countries": [
       "Pakistan"
      ]
@@ -1793,21 +1622,21 @@
      "lat": 30.18,
      "lon": 66.98,
      "flag": "🇵🇰",
-     "severity": "high",
+     "severity": "info",
      "category": "Local",
-     "headline": "When Truth Becomes a Crime: Dr Pervez Hoodbhoy, Balochistan and Pakistan’s Politics of Military Control",
-     "summary": "When Truth Becomes a Crime: Dr Pervez Hoodbhoy, Balochistan and Pakistan’s Politics of Military Control",
+     "headline": "Pakistan’s $14 Billion Mineral Dream Runs Into A Wall Of Conflict And Mistrust",
+     "summary": "Pakistan’s $14 Billion Mineral Dream Runs Into A Wall Of Conflict And Mistrust",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "When Truth Becomes a Crime: Dr Pervez Hoodbhoy, Balochistan and Pakistan’s Politics of Military Control."
+       "text": "Pakistan’s $14 Billion Mineral Dream Runs Into A Wall Of Conflict And Mistrust."
       }
      ],
-     "source": "Countercurrents",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS1FPS1VJOW1Qdkl1WUNvVFg0RXdaRWk4ZUZUY0JmTnA0cG5GeWFhYTFHc0FIYy1YRHdRR25ZZ3YwNkFqVDBoMm9ZdGM4LVByRHhZVEwtYWdxTGlKdGQwUUZqMXBwYWJ5Uk1HbFF6S29XTFIxNlFreXVVNlJpc3pxc1NLbEZkbVBuYVNTXy1XMW5hSFRJRFBoc2YyX245cm5LZHRKVzdRSHpmblpmZ2lPMU9VcTdKTFFBNVR1WDNqamR3QUprWjM3Um1hZXpDMFF2cDc0?oc=5",
+     "source": "Foreign Policy Journal",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVU5wb0ZtcldVa3RkOFlNUVpjNzVMYUhucHJRT1NYZHVfLVA4NThZYXVDcExVR1BPTkk3NVcwWS13bTlRWkpiT0V6RktobzdTSXQ1SktvbnlIT1pYMDY2WHY2X2dWaFZYZzVPMXppNlZWS1lxUnhkZzdYTUwyREZDZmZhVEZ6Wmk2dV92Vll4eFFjVVZXNFFobnJxcEUyM0J6WU44UVVqXzB3UFBpS19vWldqZWt4c09nalhpUVM1d1kyd28?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-24T16:08:59Z",
+     "time": "2026-12-25T21:04:00Z",
      "countries": [
       "Pakistan"
      ]
@@ -1822,6 +1651,32 @@
    "stories": [
     {
      "id": "riyadh-0",
+     "country": null,
+     "label": "RIYADH",
+     "lat": 24.71,
+     "lon": 46.68,
+     "flag": "🇸🇦",
+     "severity": "info",
+     "category": "Local",
+     "headline": "What Strategy is at Play Behind Abiy’s Call to Riyadh?",
+     "summary": "What Strategy is at Play Behind Abiy’s Call to Riyadh?",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "What Strategy is at Play Behind Abiy’s Call to Riyadh?."
+      }
+     ],
+     "source": "horn review",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2VGejFXR0l6czN6UHpHclJFQ0pSNVdCWFdKZGp4OFlvSXdEcklWZ1E5cDZWUXEyWkhpcnNSWS02amFFdDhETEhkSFZMZTgzOWVkNEMwNkw0VHBLYVpQbGx0eGtGWmJNbGlTNU5PejVfM2tzTU9sRXlzVnF6SGZ6cVhYWWlrbkpXaW80d0FkMlE?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T13:49:51Z",
+     "countries": [
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "id": "riyadh-1",
      "country": null,
      "label": "RIYADH",
      "lat": 24.71,
@@ -1848,32 +1703,6 @@
      ]
     },
     {
-     "id": "riyadh-1",
-     "country": null,
-     "label": "RIYADH",
-     "lat": 24.71,
-     "lon": 46.68,
-     "flag": "🇸🇦",
-     "severity": "info",
-     "category": "Local",
-     "headline": "What Strategy is at Play Behind Abiy’s Call to Riyadh?",
-     "summary": "What Strategy is at Play Behind Abiy’s Call to Riyadh?",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "What Strategy is at Play Behind Abiy’s Call to Riyadh?."
-      }
-     ],
-     "source": "horn review",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2VGejFXR0l6czN6UHpHclJFQ0pSNVdCWFdKZGp4OFlvSXdEcklWZ1E5cDZWUXEyWkhpcnNSWS02amFFdDhETEhkSFZMZTgzOWVkNEMwNkw0VHBLYVpQbGx0eGtGWmJNbGlTNU5PejVfM2tzTU9sRXlzVnF6SGZ6cVhYWWlrbkpXaW80d0FkMlE?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T13:41:15Z",
-     "countries": [
-      "Saudi Arabia"
-     ]
-    },
-    {
      "id": "riyadh-2",
      "country": null,
      "label": "RIYADH",
@@ -1894,7 +1723,7 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNWQteGpBOUE5cm1LNFR4UEsxMm0xeTRsaDdCaVh0cjdtaldGNjFaUTAzeXJ3NVlfZzM5VmRfXzB3bVdlcGItUTN4WnkyMEtuVTV1TmtZcjJSaGNPUTZncHFPakVEaGVfdmJiUzdRMzBoZlJ3NEUxaTlEdXNWNEtWZ3NLZEFJczR0dHdCVnUzSmRPem44Z1loQjl6c0gwNFJ5dVd6UlZvQThiZXNoLTYwS2JZTVJfaEpa?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T15:09:10Z",
+     "time": "2026-12-25T20:52:50Z",
      "countries": [
       "Yemen",
       "Saudi Arabia"
@@ -1935,32 +1764,6 @@
      "flag": "🇸🇦",
      "severity": "info",
      "category": "Local",
-     "headline": "Saudi Crown Prince meets FIFA President Gianni Infantino in Riyadh",
-     "summary": "Saudi Crown Prince meets FIFA President Gianni Infantino in Riyadh",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Saudi Crown Prince meets FIFA President Gianni Infantino in Riyadh."
-      }
-     ],
-     "source": "Al Arabiya English",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUnJsbGtIeHdhNHFkaE5nTElqOVRqc3B0LVpUelFfZmJPNXBaeTl1R2lmcGRLVjlTMzlWXzkyTThtUWFyQmxVM1Bpbm5lUHRoNFhmM3k1cnBKenhOLUFFY2lkOFEtX3dOLTRReDcyV2ZpMjhHWFJ2OW9uMDh2Rkh5cEh5Y0RuallKOGVLTWMyUTAyVUVsX2w4bDNIUW9EVmdldS1ueDJXSjIwNV9fSEVlYkQxZTJQeXZLR2ZsNkxlN0VYd3PSAcgBQVVfeXFMUEtoNWNadVo5ZUFacWtOOWVjd3BqZk8wT19SZ3luejdWb2lmeldNREtUNG9ZSi1Fc1dERXplaGZ4YTZmRURhd1dwWlFHS1kzOGxqYXJTdHNDTE9aLWJMRVVmWHZrTkNOQVN2eW5KeDBWWmxNNU5mWGtDT3dsbXU1YWhKSWZGVEstM2xBajlJR2dWTklYUmFHWmVUVXJ2c2V5UUdBQjZzNnFPdWtXRlM5MXhyR19NdkdmTS0xeHliV1p3TjlnQXgwejI?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T09:27:00Z",
-     "countries": [
-      "Saudi Arabia"
-     ]
-    },
-    {
-     "id": "riyadh-5",
-     "country": null,
-     "label": "RIYADH",
-     "lat": 24.71,
-     "lon": 46.68,
-     "flag": "🇸🇦",
-     "severity": "info",
-     "category": "Local",
      "headline": "Zverev and tennis stars take Riyadh risks for Six Kings Slam millions",
      "summary": "Zverev and tennis stars take Riyadh risks for Six Kings Slam millions",
      "lines": [
@@ -1974,6 +1777,32 @@
      "forceLang": "en",
      "type": null,
      "time": "2026-12-25T15:12:11Z",
+     "countries": [
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "id": "riyadh-5",
+     "country": null,
+     "label": "RIYADH",
+     "lat": 24.71,
+     "lon": 46.68,
+     "flag": "🇸🇦",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Saudi Crown Prince meets FIFA President Gianni Infantino in Riyadh",
+     "summary": "Saudi Crown Prince meets FIFA President Gianni Infantino in Riyadh",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Saudi Crown Prince meets FIFA President Gianni Infantino in Riyadh."
+      }
+     ],
+     "source": "Al Arabiya English",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUnJsbGtIeHdhNHFkaE5nTElqOVRqc3B0LVpUelFfZmJPNXBaeTl1R2lmcGRLVjlTMzlWXzkyTThtUWFyQmxVM1Bpbm5lUHRoNFhmM3k1cnBKenhOLUFFY2lkOFEtX3dOLTRReDcyV2ZpMjhHWFJ2OW9uMDh2Rkh5cEh5Y0RuallKOGVLTWMyUTAyVUVsX2w4bDNIUW9EVmdldS1ueDJXSjIwNV9fSEVlYkQxZTJQeXZLR2ZsNkxlN0VYd3PSAcgBQVVfeXFMUEtoNWNadVo5ZUFacWtOOWVjd3BqZk8wT19SZ3luejdWb2lmeldNREtUNG9ZSi1Fc1dERXplaGZ4YTZmRURhd1dwWlFHS1kzOGxqYXJTdHNDTE9aLWJMRVVmWHZrTkNOQVN2eW5KeDBWWmxNNU5mWGtDT3dsbXU1YWhKSWZGVEstM2xBajlJR2dWTklYUmFHWmVUVXJ2c2V5UUdBQjZzNnFPdWtXRlM5MXhyR19NdkdmTS0xeHliV1p3TjlnQXgwejI?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T09:27:00Z",
      "countries": [
       "Saudi Arabia"
      ]
@@ -2022,19 +1851,19 @@
      "flag": "🇸🇦",
      "severity": "watch",
      "category": "Local",
-     "headline": "Jeddah King Abdulaziz International Airport Departures",
-     "summary": "Jeddah King Abdulaziz International Airport Departures",
+     "headline": "Jeddah King Abdulaziz International Airport Arrivals",
+     "summary": "Jeddah King Abdulaziz International Airport Arrivals",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Jeddah King Abdulaziz International Airport Departures."
+       "text": "Jeddah King Abdulaziz International Airport Arrivals."
       }
      ],
      "source": "Flightradar24",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV1JfeGpzYU1SZzA5bHBuSVF2QUZza3RlYlg0NFhRQ1dYU0Y3bm04akRvVGpuTWNNVzJnLXBrOHZZZDNiZXpxbEI1R05CcmFTNGVHeXY3Q2xqdWhjZ2VxbW1lRzRqZ21jWnFWRzJHckVOTWFwQk9FWV9vLUkxakFsX1l2ZkdZZ05DTTRwRFROVmNSV0hETUV0cDF3RXVVVXRBcEtOejFtWWZhWkJGaTFWem81ZVhnOW41LXlMcVFrT2dqWHQ0Qnc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa1NneWlUWXNfeFhsT19lMXVEd0Q0TXVJeWY3RzlPSXpKVmdYbEMwZWQ1MTJYeGE0Z1gtam9QZkVDX1g3R3hiYWpCZVk3emhjUndWa25yR3JYWVJPY2VQamlkRks0V25FZ1BBRlVHNElRbG5rS0dyQnVVWFY0TnFNS2ZhR1RLOGNnN0FFS2pZVUU0ZEUwMjVVUzBwY2p4QUpucW1vMUp3NlotT1NIanBrRUp3TW04djY3WktDZU85LWZ5Zw?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T16:36:13Z",
+     "time": "2026-12-25T21:28:07Z",
      "countries": [
       "Saudi Arabia"
      ]
@@ -2048,19 +1877,19 @@
      "flag": "🇸🇦",
      "severity": "info",
      "category": "Local",
-     "headline": "Ocon eyeing podium after qualifying P5 with ‘extremely strong’ pace at Jeddah",
-     "summary": "Ocon eyeing podium after qualifying P5 with ‘extremely strong’ pace at Jeddah",
+     "headline": "Horner says it feels ‘great to rebound’ with Saudi Arabian win – but Perez ‘desperately unlucky’",
+     "summary": "Horner says it feels ‘great to rebound’ with Saudi Arabian win – but Perez ‘desperately unlucky’",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Ocon eyeing podium after qualifying P5 with ‘extremely strong’ pace at Jeddah."
+       "text": "Horner says it feels ‘great to rebound’ with Saudi Arabian win – but Perez ‘desperately unlucky’."
       }
      ],
      "source": "Formula 1",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUHpGOW5lZ0Z6ZGNzaUgxQUl2WUh5eEtKb2YxYzJ2ekcwUnFva3padDZQU2hJMUlPd3FIQUxDUjBGQmZMTkJVbVljR1hzS0FSLVl3YVB4d3lTT0YwdkJyWGI5M1FlQUhIYXdXLUtxSFJKUllBUVJkcUYwZWd6WVBLZWxSZmF1Y3cwdUNjaUpKSGM1LU8zWm01SUVrYWk2cGtPUDZDcEpiaEduVGJNaXlMbVpkODVCbHc0MkFhVXFrVGctU1R2eTU3NzRBXy1lVU5KUndLb3hYQjMyRVg2?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPREVWQ0VNeWZ5MnZLU3pkT2tyUzFzaDVXMDhYenpCSWlGcjBqWXMwRXdGREtHMFFFdmJHM0lvMlZrelgwRGZpN3lCRzJsZlNBRWxMbWdXR1UwQ0tlOU80dnF4MXdfbFd1ejlfVWN6SjdHNEVsSzNhT29uNnVFRGNZemYybzJFTEpZbXNwMkVJQ0Nub3prQ015b2tJcTJnSWw2YTQ0LUdWZDBrMGNRVnNFLW9xUmtFOEN2TjRGeGxuVkw4YnBBa1N0eTBrY0xMcDh6QXpRX0FLVWRidmVySUtFaHNhZDAyMnF4c0FkQWkwS0sydw?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-24T22:56:30Z",
+     "time": "2026-12-25T15:15:13Z",
      "countries": [
       "Saudi Arabia"
      ]
@@ -2072,23 +1901,23 @@
      "lat": 21.49,
      "lon": 39.19,
      "flag": "🇸🇦",
-     "severity": "watch",
+     "severity": "markets",
      "category": "Local",
-     "headline": "Saudi Arabia flight cancellations: Indigo, Cathay Pacific and KLM extend suspensions",
-     "summary": "Saudi Arabia flight cancellations: Indigo, Cathay Pacific and KLM extend suspensions",
+     "headline": "Madinah Chamber Receives Uzbek Business Delegation to Explore Trade, Investment Ties",
+     "summary": "Madinah Chamber Receives Uzbek Business Delegation to Explore Trade, Investment Ties",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Saudi Arabia flight cancellations: Indigo, Cathay Pacific and KLM extend suspensions."
+       "text": "Madinah Chamber Receives Uzbek Business Delegation to Explore Trade, Investment Ties."
       }
      ],
-     "source": "The National",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWh3QkVxZlA5LUp6QlJOUjB0cFhlTE1TdVRBRHZFNjZtbnM1eGJFTGpuOEtXMGtoVXZvM1IxSHRacGRhYmw4YzVnbWZOVF9WZzZOSlVScElFeFNpVGU0cDhVUGo5LTFRMHM3b0FRVEsyYTJOeVZLYlJJT2hSV1BvT1ExU2x1RGx6cndNODk3THJsd09sRllNMUlmVEFXcnc?oc=5",
+     "source": "وكالة الأنباء السعودية",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nNlBFOUdxcDF5LW0tYkxUaktXc2VZclN2LVIxMi0xT3hhUFpGZ0o2S2Frbk9VYjlvdjdVcFZJLXJCR0R2WURKUkJ3?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T11:11:30Z",
+     "time": "2026-12-25T19:40:15Z",
      "countries": [
-      "Saudi Arabia"
+      "Uzbekistan"
      ]
     },
     {
@@ -2098,22 +1927,24 @@
      "lat": 21.49,
      "lon": 39.19,
      "flag": "🇸🇦",
-     "severity": "watch",
+     "severity": "info",
      "category": "Local",
-     "headline": "Madinah (MED) to Hurghada (HRG) August 2027 Flight Schedule",
-     "summary": "Madinah (MED) to Hurghada (HRG) August 2027 Flight Schedule",
+     "headline": "Saudi Downtown and Dar Wa Emaar Sign Madinah Residential Agreement",
+     "summary": "Saudi Downtown and Dar Wa Emaar Sign Madinah Residential Agreement",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Madinah (MED) to Hurghada (HRG) August 2027 Flight Schedule."
+       "text": "Saudi Downtown and Dar Wa Emaar Sign Madinah Residential Agreement."
       }
      ],
-     "source": "FlyTeam",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzOTlUUDVaYzlnQmJLaDBFSzBLQ3RGTkN4MWw3WFRXcWtlWHR3eWNpekV2eW5GSWNtZ0JVS2lSVXUwTUZsS1VDUGRRd0lsMnB0M0R5WUNHWVQzc3hLa3k5SlRZV1VvUFdoeDgyZXNrdGFWTjFGVnc?oc=5",
+     "source": "Saudi Gulf Projects",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU0xEbzVXSVc0ME1hWV8tdy1TV0NyZXZ5SnRlVXdOV0tUUl9YSVY3TzQ4WElrUERYbE5wTWNaczlTUUJoZTQ5dEIxR1M1QWE2SUVQUnNiVVZQSmpqaXRiMHpJTmJwUlRZV2YwN3Eybktfa0lsaFBPWXpCc2YyUDd4SEZrQllZNUw0Ulp5aWZiMGhsUWp4anJIek1mLU9lRWp6ZlgyS2JOTnRheXcwVlhfZVd5QmJ4ejQ?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T13:51:59Z",
-     "countries": []
+     "time": "2026-12-25T16:38:52Z",
+     "countries": [
+      "Saudi Arabia"
+     ]
     },
     {
      "id": "jeddah-5",
@@ -2122,21 +1953,21 @@
      "lat": 21.49,
      "lon": 39.19,
      "flag": "🇸🇦",
-     "severity": "critical",
+     "severity": "info",
      "category": "Local",
-     "headline": "Saudi Arabia Issues Security Alerts in Mecca, Jeddah and Other Cities; Air Defences Intercept Missiles",
-     "summary": "Saudi Arabia Issues Security Alerts in Mecca, Jeddah and Other Cities; Air Defences Intercept Missiles",
+     "headline": "Jeddah initiative brings Arabic language, community and well-being together",
+     "summary": "Jeddah initiative brings Arabic language, community and well-being together",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Saudi Arabia Issues Security Alerts in Mecca, Jeddah and Other Cities; Air Defences Intercept Missiles."
+       "text": "Jeddah initiative brings Arabic language, community and well-being together."
       }
      ],
-     "source": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUxZUG43QURheDU1eGt5OXJCWi1YMmU1SG1mQ1JkUkhYN3lhWlhuSHFqTEV6WFJWWGs0OGU3OXZKQ2JXMmlVRUtQZ3hKc0VrTmJVNXFlMkJSOWdWRnBqRVVpLUl2aWZnUDZyaTlpeHN3dXBNOXV0TVJSbmN5RFpBeGZlNmk3Y09CR1lNS0RrdUxySVlqMWlheEYtZDlhM0l2eFdTQVFDdzlZUGtzY0MzSVpaQkw0V3ltZVJwd20wMnFSQ0Jy?oc=5",
+     "source": "Arab News",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0QxLUtyelZzdXYyYUc2eUFGYjR1T1BMUzhxcllvbmhNMzFXcEhBUHluaFp4cDRKc2RLY0hCbmtRNkVsM1FuV2Q5cUROSUowc3VJMmRyWEUwV19ka2FlZXN1Rjc2SFJ4R1lCQmMzcTJfWS1XSWxfYldOcElRanpmQ1ZROVdxV2tpdnFTN01fckduMXQ3LTRPZHo4RVk5Q1JLSmtKUy10dmtvdE9wTzVQRFNVZDFqRW9JTUdqaA?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T04:58:37Z",
+     "time": "2026-12-25T20:34:42Z",
      "countries": [
       "Saudi Arabia"
      ]
@@ -2151,6 +1982,33 @@
    "stories": [
     {
      "id": "dammam-0",
+     "country": null,
+     "label": "DAMMAM",
+     "lat": 26.43,
+     "lon": 50.1,
+     "flag": "🇸🇦",
+     "severity": "watch",
+     "category": "Local",
+     "headline": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension",
+     "summary": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension."
+      }
+     ],
+     "source": "Gulf Business",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQXzVKRld5UUtYTXZ0Mlo5T0lUbVhpLXhqYjNFZHVrQzFhTnY3cFVud1ctQjN3bDdCbmtmQ3hZeWZKOGxpM0djSk9sRldELUtDcGs0RUhxdG5ndnpBZmNRUE80X282NW9rLVI1RGhsRmJ6SExEeWI0S0g1QkR6MkFBSUlyNm0wT3Fza1B4YXdUMnN0RldEcXRKa1N5djlJQzVfNEJhMGVodHNBb1ZyTHdUNzg2aWZ0d2lFLUxkNWQybFdobXNqMndQSWxxbFFsZw?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T17:47:23Z",
+     "countries": [
+      "United Arab Emirates",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "id": "dammam-1",
      "country": null,
      "label": "DAMMAM",
      "lat": 26.43,
@@ -2176,7 +2034,7 @@
      ]
     },
     {
-     "id": "dammam-1",
+     "id": "dammam-2",
      "country": null,
      "label": "DAMMAM",
      "lat": 26.43,
@@ -2202,7 +2060,7 @@
      ]
     },
     {
-     "id": "dammam-2",
+     "id": "dammam-3",
      "country": null,
      "label": "DAMMAM",
      "lat": 26.43,
@@ -2226,7 +2084,7 @@
      "countries": []
     },
     {
-     "id": "dammam-3",
+     "id": "dammam-4",
      "country": null,
      "label": "DAMMAM",
      "lat": 26.43,
@@ -2250,33 +2108,6 @@
      "countries": [
       "Saudi Arabia",
       "Yemen"
-     ]
-    },
-    {
-     "id": "dammam-4",
-     "country": null,
-     "label": "DAMMAM",
-     "lat": 26.43,
-     "lon": 50.1,
-     "flag": "🇸🇦",
-     "severity": "watch",
-     "category": "Local",
-     "headline": "UAE - Saudi Arabia travel update: Etihad extends flight cancellations to Riyadh, Dammam until January 20",
-     "summary": "UAE - Saudi Arabia travel update: Etihad extends flight cancellations to Riyadh, Dammam until January 20",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "UAE - Saudi Arabia travel update: Etihad extends flight cancellations to Riyadh, Dammam until January 20."
-      }
-     ],
-     "source": "Gulf News",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY0s4NXZ3bExXb25qMkdLWWpkLWdlcUlVZzZqX3drd0ZGN3I3Y3Q2aHN5V2psY0czT01kQU45WVhHMnNZbWNQeS1qNVUzdnRtVEN2THp1SldVUlgxOVhOT1dzQmIxaTRYMlFQU2tpRmFlVGpjcVNzTWc5VnRaMjVENFhrNUJuT3BsVDVlVkpfdkh5UnRXY3BSUmxOZzJQZWlaN0VRRUtZSDNhbnVNd2dXWDVmWWZMYUFOU0JWUC0zTThSWjhPd3F3TEFQZ1VwZE5PXzVpZWc2V1hfbW9mWlN2bUp1MjRtQdIB-AFBVV95cUxNRm1vQTVyTHBlS3FZVWVFSWxIeEM0YW9ubTNPTUlaVHRMWHhMVUZpYk5aNHpXblEtai02cGlGTHFfcjZYeVRxLTBnSUx2ME1FVmd1UXRQSDZOSkNXU1Rob0h4VXlwbkd2OE5rUXQ1M3ZCeU9PVTdWeFRxOVFyZDFwZ0lndnh6bFF6Q0pta2pUclBOajRnZWxzUkc5YmhLbUJkSHJWR1NtN2NBam82ZzBNTy1TdHJVUURZejRMbzJHQTA3TktBYVlGNlJmRUFTYnZIZXA0a3FVX3RuQ0l4X1RuQ1d1eUlZNXdoZTdGdGRVeVZ3SWU1M0toZQ?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T06:35:55Z",
-     "countries": [
-      "United Arab Emirates",
-      "Saudi Arabia"
      ]
     },
     {
@@ -2347,6 +2178,34 @@
      "lat": 25.29,
      "lon": 51.53,
      "flag": "🇶🇦",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Iran Reports Three Tanker Fires in Hormuz as Qatar Turns to US Gas amid Mounting Losses",
+     "summary": "Iran Reports Three Tanker Fires in Hormuz as Qatar Turns to US Gas amid Mounting Losses",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Iran Reports Three Tanker Fires in Hormuz as Qatar Turns to US Gas amid Mounting Losses."
+      }
+     ],
+     "source": "Palestine Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMXFfTUFvdmhuMEt4aDNzM1YtQmVBRXZNVFRVTndnSWhRZmlXb0VYb3FUNXRfYWs1eTB2TnprZlpUZXI4Z1dQemFzZFZsS05KVnBMSTQ2eDlGdHdZMDFvWmItdEVUeEljLWY5QWZnZEFaUk42dWx6QjhYN3RZZ2k4OGVmUVh1UkhUYmI4N2VOOHJzdUk3LUNNR1FIMHh5V0ZTeUZRa2lWZ3ZXZzV0Wms4YnFCQ2YtcXQybUtSRmlvSEY?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T19:09:26Z",
+     "countries": [
+      "Iran",
+      "Qatar",
+      "United States of America"
+     ]
+    },
+    {
+     "id": "doha-2",
+     "country": null,
+     "label": "DOHA",
+     "lat": 25.29,
+     "lon": 51.53,
+     "flag": "🇶🇦",
      "severity": "critical",
      "category": "Local",
      "headline": "'We failed spectacularly': Barnea says unsuccessful strike on Hamas leaders in Qatar was 'catastrophe,' but led to hostage deal; Qatargate 'troubling,' but not espionage",
@@ -2368,7 +2227,7 @@
      ]
     },
     {
-     "id": "doha-2",
+     "id": "doha-3",
      "country": null,
      "label": "DOHA",
      "lat": 25.29,
@@ -2376,25 +2235,49 @@
      "flag": "🇶🇦",
      "severity": "info",
      "category": "Local",
-     "headline": "Doha peace process: DR Congo sends 2 envoys to Qatar",
-     "summary": "Doha peace process: DR Congo sends 2 envoys to Qatar",
+     "headline": "DR Congo sends envoys over stalled Doha peace process",
+     "summary": "DR Congo sends envoys over stalled Doha peace process",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Doha peace process: DR Congo sends 2 envoys to Qatar."
+       "text": "DR Congo sends envoys over stalled Doha peace process."
       }
      ],
      "source": "DNE Africa",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DajRfaEVhM2t2bUQ4dFE3eVE4ZDkzalN5OVdvMk9GZG5WeF9vUFJrVFNiMXpSamU0WU1Lb05ZUGJrWmtXTFF2NVBtSk5BQ05VdU9fNldnMWU3ME11R2FSazYxaFgyNDZkb3JvUjREbjBMMUU?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T14:31:00Z",
+     "time": "2026-12-25T16:21:00Z",
      "countries": [
       "Qatar"
      ]
     },
     {
-     "id": "doha-3",
+     "id": "doha-4",
+     "country": null,
+     "label": "DOHA",
+     "lat": 25.29,
+     "lon": 51.53,
+     "flag": "🇶🇦",
+     "severity": "watch",
+     "category": "Local",
+     "headline": "Guarulhos passengers get Christmas relief after weather disruptions leave travelers stranded in airport queues",
+     "summary": "Guarulhos passengers get Christmas relief after weather disruptions leave travelers stranded in airport queues",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Guarulhos passengers get Christmas relief after weather disruptions leave travelers stranded in airport queues."
+      }
+     ],
+     "source": "Latin Times",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNek5GS3R2c3lrMTRLUGptMmlxSHpYS3ZNQmhMZXJmOFk0RjNnVWRFUkFRZTNRak5teXlHN00yR3RGYnIxMTZ5S1pwb0U4RzI1bGgxUWJRcVVESHZ5MWE2Z2JRTURhT2I5MGRsN2E5OWZVSEgxXzU1LXVFTVZxc0tsLVh1NXNuN3c?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T17:15:19Z",
+     "countries": []
+    },
+    {
+     "id": "doha-5",
      "country": null,
      "label": "DOHA",
      "lat": 25.29,
@@ -2417,57 +2300,6 @@
      "time": "2026-12-25T10:31:00Z",
      "countries": [
       "Qatar"
-     ]
-    },
-    {
-     "id": "doha-4",
-     "country": null,
-     "label": "DOHA",
-     "lat": 25.29,
-     "lon": 51.53,
-     "flag": "🇶🇦",
-     "severity": "info",
-     "category": "Local",
-     "headline": "T100 'on course' to turn a profit (and then some)",
-     "summary": "T100 'on course' to turn a profit (and then some)",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "T100 'on course' to turn a profit (and then some)."
-      }
-     ],
-     "source": "Inside The Games",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYlVLNGh4VXVXQ3NZdF9OcXB6WUJ1eUZoR2xuVG9CbnJ0RWUwUVZjV0NPS2JaS015QkFvbWdocG5HRWFUWW83X1J4UEhSVk0yZl9sSmYwQk5Sd05BSHp5dVhybi1SSVpKUjdralhiTnpmUE1qdkpncDB2T2Z5U2tlRXJLdzdFVWY2eTlVNVpB?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T09:59:57Z",
-     "countries": []
-    },
-    {
-     "id": "doha-5",
-     "country": null,
-     "label": "DOHA",
-     "lat": 25.29,
-     "lon": 51.53,
-     "flag": "🇶🇦",
-     "severity": "critical",
-     "category": "Local",
-     "headline": "State of Qatar Condemns Bombing Targeting a Security Checkpoint in Damascus - Fana News -",
-     "summary": "State of Qatar Condemns Bombing Targeting a Security Checkpoint in Damascus - Fana News -",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "State of Qatar Condemns Bombing Targeting a Security Checkpoint in Damascus - Fana News -."
-      }
-     ],
-     "source": "Fana News -",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjRLTzYxSVpJY09vcjNxZGhyV2djQzEtOFE5d3hrajBPdDBueVgyQjZwSXN0LWd5WUN5bmlqTy1xaWJKaktWVDlkZzRVYWpkVzdhWXNpSk9ieW56SVh4VGxJZTZpcnBTd2NSSmFsOHZLMEdMQmpzc0djM2pKMzZkZEN1YVVVdHJQX1Y5dGhuYV9tQnlVUXhENlNHV0ktR091Z3lQN3BPbXJlSFdoSTg0Ukl6bw?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T10:52:37Z",
-     "countries": [
-      "Qatar",
-      "Syria"
      ]
     }
    ]
@@ -2592,32 +2424,6 @@
      "flag": "🇴🇲",
      "severity": "info",
      "category": "Local",
-     "headline": "UTAS Celebrates Graduation of Its 2nd Cohort in Muscat",
-     "summary": "UTAS Celebrates Graduation of Its 2nd Cohort in Muscat",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "UTAS Celebrates Graduation of Its 2nd Cohort in Muscat."
-      }
-     ],
-     "source": "وكالة الأنباء العمانية (العمانية)",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GMEVLMWFlZGw2NE5ncERXdTRSRWtrblFuRDJQbE52bjZ5NUFoSGFRVHlSQUxTYmFiN2s4UUdVS3BPVGRtSXg5SE5palBwWVp5ZG5hNnZGbTFWLU1KWW05aGRxV3Nydw?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T10:19:49Z",
-     "countries": [
-      "Oman"
-     ]
-    },
-    {
-     "id": "muscat-5",
-     "country": null,
-     "label": "MUSCAT",
-     "lat": 23.59,
-     "lon": 58.41,
-     "flag": "🇴🇲",
-     "severity": "info",
-     "category": "Local",
      "headline": "15 coaches attend WABC Level 2 course in Muscat",
      "summary": "15 coaches attend WABC Level 2 course in Muscat",
      "lines": [
@@ -2634,6 +2440,32 @@
      "countries": [
       "Oman"
      ]
+    },
+    {
+     "id": "muscat-5",
+     "country": null,
+     "label": "MUSCAT",
+     "lat": 23.59,
+     "lon": 58.41,
+     "flag": "🇴🇲",
+     "severity": "info",
+     "category": "Local",
+     "headline": "UTAS Celebrates Graduation of Its 2nd Cohort in Muscat",
+     "summary": "UTAS Celebrates Graduation of Its 2nd Cohort in Muscat",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "UTAS Celebrates Graduation of Its 2nd Cohort in Muscat."
+      }
+     ],
+     "source": "وكالة الأنباء العمانية (العمانية)",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NZFc5TjZLdVRGN3FkSUpCUVUwNUVLRjhoUG9Ma1BTdE9yMDAzZW9GdWlnN21GUDY1ZE1EZEJ5MHJsekRFcXBmZWNycHRoNzZZTHlrV3hXcFNIYmVKd0JnV0xSTlM?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T07:27:36Z",
+     "countries": [
+      "Oman"
+     ]
     }
    ]
   },
@@ -2645,6 +2477,145 @@
    "stories": [
     {
      "id": "kuwait-0",
+     "country": null,
+     "label": "KUWAIT CITY",
+     "lat": 29.37,
+     "lon": 47.98,
+     "flag": "🇰🇼",
+     "severity": "critical",
+     "category": "Local",
+     "headline": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
+     "summary": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait."
+      }
+     ],
+     "source": "Middle East Eye",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDczcjl4YnVyVUJoeWtYUXgzYUh6aEY2V011a1BYb0xRWFhKYXUzdEQ3MW9xVTQ5QWVrdlNoUkJlcHM0NUhUcngzOUVaQ0l4MnE3bkxRaFNxdk5XS0hsWG9zMS1iMTBVLU4wNmM5YkZPWktKd3VaQW0zdi0xR3BfWENBLWUzQ3FOWDVFSFg2N2k0NmRXTldMYXh1b0RCSGJtVFpfYUNzWnhMZll1bXc?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T20:03:00Z",
+     "countries": [
+      "Iraq",
+      "Lebanon",
+      "Kuwait"
+     ]
+    },
+    {
+     "id": "kuwait-1",
+     "country": null,
+     "label": "KUWAIT CITY",
+     "lat": 29.37,
+     "lon": 47.98,
+     "flag": "🇰🇼",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Drone attacks on Kuwait were launched from armed groups and militias in Iraq: officials",
+     "summary": "Drone attacks on Kuwait were launched from armed groups and militias in Iraq: officials",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Drone attacks on Kuwait were launched from armed groups and militias in Iraq: officials."
+      }
+     ],
+     "source": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSEZEeVhNc3ZYalQyU3BQMFp4emlVWXRVcVlucXprYWdLZ0NmbnBSM193U1A1bUxpR2hwbGtValppVnh4N2dIUjJ0VGc3enU0N0gyWFZTa1p5S2dwWjlhb09rVXlWRWVLWi0tc2sxQTNjUHVIN2E3d090ZS1ZZjM0aDNrVUNZdGdRV0JWdWNnVjBaN1o5N1E5NDBRV2ZBQlA0QWRQT3Vmbk9yVzFNZ3pjbFU0ZmJYUGEzQUdxOVZ1bjdoQ2xOZ21N?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T20:59:00Z",
+     "countries": [
+      "Kuwait",
+      "Iraq"
+     ]
+    },
+    {
+     "id": "kuwait-2",
+     "country": null,
+     "label": "KUWAIT CITY",
+     "lat": 29.37,
+     "lon": 47.98,
+     "flag": "🇰🇼",
+     "severity": "critical",
+     "category": "Local",
+     "headline": "Iraqi Katayib Hezbollah attacks U.S. base in Kuwait",
+     "summary": "Iraqi Katayib Hezbollah attacks U.S. base in Kuwait",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Iraqi Katayib Hezbollah attacks U.S. base in Kuwait."
+      }
+     ],
+     "source": "Mehr News Agency",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRnQ2cTE1RUk4MGlhWk1sUWhzcFVoWWlJWFhTZnNiUC1rRGZqUFo4bVNxMzMxT0FIUEg0dElFellhV1ZrektVV1RZaHhfc0x1aHBRdElPMUlQdVpRbm9RZGptQlBwTS1OYkc5bGZjaWlCQ05LMmUyUlMtQ1VLM0dESXA2THV6SWNDbVdkMzgyM2I5QQ?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T20:37:00Z",
+     "countries": [
+      "Iraq",
+      "Lebanon",
+      "United States of America",
+      "Kuwait"
+     ]
+    },
+    {
+     "id": "kuwait-3",
+     "country": null,
+     "label": "KUWAIT CITY",
+     "lat": 29.37,
+     "lon": 47.98,
+     "flag": "🇰🇼",
+     "severity": "critical",
+     "category": "Local",
+     "headline": "Iowa soldier killed in Kuwait remembered by family as ‘smart and kind’ - ABC News",
+     "summary": "Iowa soldier killed in Kuwait remembered by family as ‘smart and kind’ - ABC News",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Iowa soldier killed in Kuwait remembered by family as ‘smart and kind’ - ABC News."
+      }
+     ],
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmhSc1ppX0FVX205Q2cybEwwMjhkWkhsbGZjb1k5Mnc4S2swVGZoa3p5UnhOWlItYmtrVmY2Mi10SkY3VUhaWHctY1Q4MGlVSVJjU1lTNUN0TGhPbVB5aXN1Y244UU0yUHV3djRXeE5JaGV0dFJ4blZXUXgwal85RE5jWXpndVBrdU1VX3FUVjdmQkN6cm1iSUFZdDM1UdIBowFBVV95cUxOT1ZSMzQwYTFHWWJWaldRQzN6NXQzMlJSb3pyTFJTTDc4Zkgzd3hCQlliZGtWQ0JGdE1fR202Z24zYzI4M1JOSDZKVGZDWnhEVnRzVC1BZjBzbGNoS09iZ3JsVHJGTklrMDhvWDdmYkY4cTcwaUlvV1F0ZjNrZ2V6YjNoNlBjSWsyQkVVcVRjUXJ5dHRoV3hoMWFtNmlGY3BUTGNJ?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T09:27:38Z",
+     "countries": [
+      "Kuwait"
+     ]
+    },
+    {
+     "id": "kuwait-4",
+     "country": null,
+     "label": "KUWAIT CITY",
+     "lat": 29.37,
+     "lon": 47.98,
+     "flag": "🇰🇼",
+     "severity": "critical",
+     "category": "Local",
+     "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait By Reuters",
+     "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait By Reuters",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Iran-backed Iraq militia says it attacked US base in Kuwait By Reuters."
+      }
+     ],
+     "source": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTV9xU2t3NGJlVDNtc2VraVJtaDdIZUdFTnFneS1KcmlCUFlYbUplVkp5OWdCVzhkZ1MxV1l3dWJlQnk4eEhKWkFwRWRwWU5PcU4wcHRUVkF6MDdyOGtDRFVsWXJVSmdYTGxMZHdZYUl4T1NVVXZza1VISzFiWF9Ob0hRYVp2Q1JMSzhiWGFZbU1ld19MZFdxd3dRSDRfQ1dfNDI5OUE5cGkzSEFfUnNyUWNDNEU?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T20:41:51Z",
+     "countries": [
+      "Iran",
+      "Iraq",
+      "United States of America",
+      "Kuwait"
+     ]
+    },
+    {
+     "id": "kuwait-5",
      "country": null,
      "label": "KUWAIT CITY",
      "lat": 29.37,
@@ -2668,139 +2639,6 @@
      "countries": [
       "Kuwait"
      ]
-    },
-    {
-     "id": "kuwait-1",
-     "country": null,
-     "label": "KUWAIT CITY",
-     "lat": 29.37,
-     "lon": 47.98,
-     "flag": "🇰🇼",
-     "severity": "critical",
-     "category": "Local",
-     "headline": "Shafaq News..Kuwait’s air defenses respond to new drone attacks",
-     "summary": "Shafaq News..Kuwait’s air defenses respond to new drone attacks",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Shafaq News..Kuwait’s air defenses respond to new drone attacks."
-      }
-     ],
-     "source": "شفق نيوز",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWhPZUpjbFNKdFkyVjM1MjRpTUFaSms1eG55R2NTallEODRRU2dRZG1GTld6WVhZOUVvYWt6RXhTRW1heUNsbVdJMEowWnYyRjBTS3hrRVF6X0RDX01CX3JtcXJBdTRubFRldGJvX09YdnlWRkRBVFRDUTUydEloNmszbnI?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T18:40:13Z",
-     "countries": [
-      "Kuwait"
-     ]
-    },
-    {
-     "id": "kuwait-2",
-     "country": null,
-     "label": "KUWAIT CITY",
-     "lat": 29.37,
-     "lon": 47.98,
-     "flag": "🇰🇼",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Secretary-General Holds Telephone Call with Foreign Minister of Kuwait and Reaffirms OIC's Full Solidarity with the Country",
-     "summary": "Secretary-General Holds Telephone Call with Foreign Minister of Kuwait and Reaffirms OIC's Full Solidarity with the Country",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Secretary-General Holds Telephone Call with Foreign Minister of Kuwait and Reaffirms OIC's Full Solidarity with the Country."
-      }
-     ],
-     "source": "Organisation of Islamic Cooperation — OIC",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03dkd1MlRKUC1reWNKYkdBQkg3MXJOWEF3OG93REJ1UkNlRWhaN2ptTTNSYVFDd0tJTXBYSTRTRUp6RG5IY1JMNUNqTkQ?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T18:36:58Z",
-     "countries": [
-      "Kuwait"
-     ]
-    },
-    {
-     "id": "kuwait-3",
-     "country": null,
-     "label": "KUWAIT CITY",
-     "lat": 29.37,
-     "lon": 47.98,
-     "flag": "🇰🇼",
-     "severity": "markets",
-     "category": "Local",
-     "headline": "Kuwait Could Recover 70% of Oil Production in 6-8 Weeks After Hormuz Reopens, KPC Executive Says",
-     "summary": "Kuwait Could Recover 70% of Oil Production in 6-8 Weeks After Hormuz Reopens, KPC Executive Says",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Kuwait Could Recover 70% of Oil Production in 6-8 Weeks After Hormuz Reopens, KPC Executive Says."
-      }
-     ],
-     "source": "EnergyNow.com",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQellYZENNaHpRd1ZHTDJaaTk2TDl0azEycnJFX1FtekxBQ2hpczV3TU44VmRMM29hZGpsSHdOVm43UldPWUw3a1ZnSk5IVEc4NVBVWUxnX0ZHbkdOeWRONDRZVW1VS3g0aVdERUFtdzE3bnp3RnA5V1Jaa1lKQVB2Rzk2dUcxNE1peDg0WF9ycms3MDZBZjNOLWdYaXdjX0hNcnMtT25TM2YxUnB1eVJxNHEzZzVRTThDbEtYeXozaGg4cGM?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T16:08:12Z",
-     "countries": [
-      "Kuwait"
-     ]
-    },
-    {
-     "id": "kuwait-4",
-     "country": null,
-     "label": "KUWAIT CITY",
-     "lat": 29.37,
-     "lon": 47.98,
-     "flag": "🇰🇼",
-     "severity": "critical",
-     "category": "Local",
-     "headline": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
-     "summary": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman."
-      }
-     ],
-     "source": "The Jerusalem Post",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qY0h6ZUp0UWRJSGE2VW1nU1FmVy1HRXFvNzNIYmpWd3FKTDNrbWZMbXBhaHFpZFdOQ1IwdUpObjVtcGtDaWhwLU9Yc0RlS0tzXzVLWlJ5eS0tbTlW?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T20:40:16Z",
-     "countries": [
-      "Iraq",
-      "Kuwait",
-      "Oman"
-     ]
-    },
-    {
-     "id": "kuwait-5",
-     "country": null,
-     "label": "KUWAIT CITY",
-     "lat": 29.37,
-     "lon": 47.98,
-     "flag": "🇰🇼",
-     "severity": "markets",
-     "category": "Local",
-     "headline": "Li Auto Launches Li L Series in Kuwait and Announces Lebanon Market Entry",
-     "summary": "Li Auto Launches Li L Series in Kuwait and Announces Lebanon Market Entry",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Li Auto Launches Li L Series in Kuwait and Announces Lebanon Market Entry."
-      }
-     ],
-     "source": "MetroWest Daily News",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTkVTdV8zbWMtZnR3Rjh2Z0lGbnJGZXhGYWtaNFJzQ3FXaTlSalZJSkxnWWhTRlE5WXBwc0dnQlFfYzZkMDBHYTJWbGJER002andtNkxuQlA0Y3I4UFhrcEtieVJBVjRRWTI2SHYzaU9NN2dmS1c5YjJvSnU0N19jLWg4YldWOXdvN0l4cjdZSXItRVphNWkyN3lYZ2psY3djckpCZTZINHJ0UFBObWhuZmVSenFoRFZ5SlNGOTdDcXRlZDhlblM4WDBiUjIzOGFyTWc?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T16:02:02Z",
-     "countries": [
-      "Kuwait",
-      "Lebanon"
-     ]
     }
    ]
   },
@@ -2812,6 +2650,32 @@
    "stories": [
     {
      "id": "manama-0",
+     "country": null,
+     "label": "MANAMA",
+     "lat": 26.23,
+     "lon": 50.59,
+     "flag": "🇧🇭",
+     "severity": "markets",
+     "category": "Local",
+     "headline": "National Bank of Bahrain BSC Market Cap – BAHRAIN:NBB",
+     "summary": "National Bank of Bahrain BSC Market Cap – BAHRAIN:NBB",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "National Bank of Bahrain BSC Market Cap – BAHRAIN:NBB."
+      }
+     ],
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBZG9Qbm9zX1lBSDlfTWd1M1d3d1FuTHYyYlB1RW52QjZvUFFMQkgwWjZxZWhiMERMMThyVmhTVnNtQWxwTkZVeVZJX1ZJWlVNV3dIMl9xQ2NBS0xGSk5wLVJ0dnI5WUFyLUF6cXRGRVI4RWVQWW1xQXpn?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T18:08:42Z",
+     "countries": [
+      "Bahrain"
+     ]
+    },
+    {
+     "id": "manama-1",
      "country": null,
      "label": "MANAMA",
      "lat": 26.23,
@@ -2838,7 +2702,7 @@
      ]
     },
     {
-     "id": "manama-1",
+     "id": "manama-2",
      "country": null,
      "label": "MANAMA",
      "lat": 26.23,
@@ -2864,7 +2728,7 @@
      ]
     },
     {
-     "id": "manama-2",
+     "id": "manama-3",
      "country": null,
      "label": "MANAMA",
      "lat": 26.23,
@@ -2891,7 +2755,7 @@
      ]
     },
     {
-     "id": "manama-3",
+     "id": "manama-4",
      "country": null,
      "label": "MANAMA",
      "lat": 26.23,
@@ -2899,25 +2763,25 @@
      "flag": "🇧🇭",
      "severity": "info",
      "category": "Local",
-     "headline": "Vasseur urges Ferrari to ‘stay calm’ after mixed fortunes in Bahrain as he explains why Hamilton’s frustration was ‘appreciated’",
-     "summary": "Vasseur urges Ferrari to ‘stay calm’ after mixed fortunes in Bahrain as he explains why Hamilton’s frustration was ‘appreciated’",
+     "headline": "McLaren and Honda upbeat after ‘positive’ end to Bahrain test",
+     "summary": "McLaren and Honda upbeat after ‘positive’ end to Bahrain test",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Vasseur urges Ferrari to ‘stay calm’ after mixed fortunes in Bahrain as he explains why Hamilton’s frustration was ‘appreciated’."
+       "text": "McLaren and Honda upbeat after ‘positive’ end to Bahrain test."
       }
      ],
      "source": "Formula 1",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTmFBYmZWd0RqangwcnpoaFNaT2hjQk1tVTBEN3NodmJ2MVZIT1JpSThYbFlfdmlxOWlNSU5SdEVhUXA1Um0zdGtJMHM5aWNjQzRXeXJXcm0tdTF3Y091ay1SRzRWaGJpZGZEc2owNDdNT2dKcE1USVVrNDBDNVdRNC1WMXhSS29FdjBvQXVjZl82SVVJOG1EcDFOQlo3X2RxZGJob3h3b1VDRG5RY1ZyemdyQjQ3UjhyNFJEZHZZRk1xMUFjNEYwODF2OFBhS3ZtOVJ2SmIxaUY?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS0dJUHhSX0Mwb29zdnF0OHUxTXh4ZjBidDJ5NEFDQThlcUtEeEZQTnhxSTFkcEJ2RzUxV09fYU05RkF2dHIyN0VyUm9qU0NNenE5UEVNS3VsNTRQb3k5cktxbTZlOU9NQ2poaENKT2FGTzlHUERuVnItN1ZWMUQ5Z01ySzBZY2liRDJxc1dQZDBUaTBhR1JyNTJ5RjhJTUc3WFc4a0NNQmdNcEw4N2MzZERNNkNKU0JzQi1xNl9xekhpeVhIRFlR?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T01:21:56Z",
+     "time": "2026-12-25T01:32:31Z",
      "countries": [
       "Bahrain"
      ]
     },
     {
-     "id": "manama-4",
+     "id": "manama-5",
      "country": null,
      "label": "MANAMA",
      "lat": 26.23,
@@ -2944,32 +2808,6 @@
       "Kuwait",
       "United States of America"
      ]
-    },
-    {
-     "id": "manama-5",
-     "country": null,
-     "label": "MANAMA",
-     "lat": 26.23,
-     "lon": 50.59,
-     "flag": "🇧🇭",
-     "severity": "info",
-     "category": "Local",
-     "headline": "McLaren and Honda upbeat after ‘positive’ end to Bahrain test",
-     "summary": "McLaren and Honda upbeat after ‘positive’ end to Bahrain test",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "McLaren and Honda upbeat after ‘positive’ end to Bahrain test."
-      }
-     ],
-     "source": "Formula 1",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS0dJUHhSX0Mwb29zdnF0OHUxTXh4ZjBidDJ5NEFDQThlcUtEeEZQTnhxSTFkcEJ2RzUxV09fYU05RkF2dHIyN0VyUm9qU0NNenE5UEVNS3VsNTRQb3k5cktxbTZlOU9NQ2poaENKT2FGTzlHUERuVnItN1ZWMUQ5Z01ySzBZY2liRDJxc1dQZDBUaTBhR1JyNTJ5RjhJTUc3WFc4a0NNQmdNcEw4N2MzZERNNkNKU0JzQi1xNl9xekhpeVhIRFlR?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T01:32:31Z",
-     "countries": [
-      "Bahrain"
-     ]
     }
    ]
   },
@@ -2988,22 +2826,22 @@
      "flag": "🇮🇶",
      "severity": "critical",
      "category": "Local",
-     "headline": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks",
-     "summary": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks",
+     "headline": "Kuwait condemns drone attacks from Iraq, urges Baghdad to act",
+     "summary": "Kuwait condemns drone attacks from Iraq, urges Baghdad to act",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks."
+       "text": "Kuwait condemns drone attacks from Iraq, urges Baghdad to act."
       }
      ],
-     "source": "Iran International",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cb2lITUk5c2gxRFQ0dlM2WElaSTlxa3BKY0tZMW9nTFNrTDJRWGNKQlRXU0VjTldISDdRQi1WWXZmSzdNMEZmTm9Kc1kwSFVtWlE?oc=5",
+     "source": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOczg1Z1AwRm1POHEzWDBzLW04b0h6Y0xfTkw1R0FPNHpKamJDeTJzX0IwbmpsdDd0eWlLSkp6VG00TDJ4UzZvcl9ISlU5ZUc4SnRCclNHM3VFTHJwSmhVY1JRZkU1cUZlM1VtSmtoSTAyNFpXZ0lnTGs4TGF2ZXpfSXJZWnQyWFNNXy1iX3lyZlFuS3RZY2tiYTVTQzFHazMwajB4bWViVEc?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T13:03:36Z",
+     "time": "2026-12-25T17:52:44Z",
      "countries": [
-      "Iraq",
-      "Iran"
+      "Kuwait",
+      "Iraq"
      ]
     },
     {
@@ -3039,6 +2877,33 @@
      "lat": 33.31,
      "lon": 44.36,
      "flag": "🇮🇶",
+     "severity": "critical",
+     "category": "Local",
+     "headline": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks",
+     "summary": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks."
+      }
+     ],
+     "source": "Iran International",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cb2lITUk5c2gxRFQ0dlM2WElaSTlxa3BKY0tZMW9nTFNrTDJRWGNKQlRXU0VjTldISDdRQi1WWXZmSzdNMEZmTm9Kc1kwSFVtWlE?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T13:03:36Z",
+     "countries": [
+      "Iraq",
+      "Iran"
+     ]
+    },
+    {
+     "id": "baghdad-3",
+     "country": null,
+     "label": "BAGHDAD",
+     "lat": 33.31,
+     "lon": 44.36,
+     "flag": "🇮🇶",
      "severity": "info",
      "category": "Local",
      "headline": "Did the US Leave Iraq or Take Baghdad’s Sovereignty Hostage?",
@@ -3060,7 +2925,7 @@
      ]
     },
     {
-     "id": "baghdad-3",
+     "id": "baghdad-4",
      "country": null,
      "label": "BAGHDAD",
      "lat": 33.31,
@@ -3087,7 +2952,7 @@
      ]
     },
     {
-     "id": "baghdad-4",
+     "id": "baghdad-5",
      "country": null,
      "label": "BAGHDAD",
      "lat": 33.31,
@@ -3112,33 +2977,6 @@
       "Iraq",
       "United States of America"
      ]
-    },
-    {
-     "id": "baghdad-5",
-     "country": null,
-     "label": "BAGHDAD",
-     "lat": 33.31,
-     "lon": 44.36,
-     "flag": "🇮🇶",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Hadi Al-Amiri: Relations Between Baghdad, Iran Are a Fateful, Enduring Bond",
-     "summary": "Hadi Al-Amiri: Relations Between Baghdad, Iran Are a Fateful, Enduring Bond",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Hadi Al-Amiri: Relations Between Baghdad, Iran Are a Fateful, Enduring Bond."
-      }
-     ],
-     "source": "www.taghribnews.com",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaTlwRUtxR0FxZmNIQWxlb1A3aWM4OGRabFdPTTRJQmVzdjdkbl9XRlhRV3Q3RkFaRUE2ZFZTZXdxbFd2eFgtbC0xeWlZTlR2dy1LREdUYktWSjl4ZEw0NHJRM3hSN1V6QzJ3YlFvamZfVndhd3UyTW1Ccl9LVEw2RkZubVQxLVM3U0JIQ3JMMGdJaVRWYTZZbHVSbk10a182V1V5M2tpQVQ1eWp6UHJ6VFlLRVVZUlE?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T05:37:30Z",
-     "countries": [
-      "Iraq",
-      "Iran"
-     ]
     }
    ]
   },
@@ -3150,32 +2988,6 @@
    "stories": [
     {
      "id": "basra-0",
-     "country": null,
-     "label": "BASRA",
-     "lat": 30.51,
-     "lon": 47.81,
-     "flag": "🇮🇶",
-     "severity": "critical",
-     "category": "Local",
-     "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-     "summary": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports."
-      }
-     ],
-     "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2JSX0NmMnRJbUF5T0ZPUm5haURWMVRfVTY2dGV1SFByYUlsSFJpSUJKdDI2RDlzNW5ncVBUOTg5ODVGbW9fNFkwZnJ4THBhcnMxWTR6OVJMenpLQ0V4bXNQYVJxc1B3OFZyeGhvb3dqWkdRVjY4VlZ1UDdXalY3QnF3Z0xnN0hZT2VHYlJkNGw4WERSMkppYlN1Y0Z6UXRFUXRsVGZWQlZFWmpsYlVkR0ItX3TSAboBQVVfeXFMTWVDSG1sUkZGM3ItSEZwcTZGVFo4dEdIV3ZNRmpZc0QtWVpkVWZ3RGlzcklYcVk5cWh2ejVaSmVPVVh1ZVRjTllodEVlaHA1MTVCOW1wWVZvOHBxUUZEcEVXV1NZTnFRQWZiWHBmeVdYM3ctb1JodmxlSlFzc0tyNGtBclA4eHVudzJzd1ZjT3JETF9DT0F3aDBMcUJ5TWpDSnZPbWd2bF9PVU5DVU9xU29SODd6XzRuYzJB?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-23T19:58:40Z",
-     "countries": [
-      "Iraq"
-     ]
-    },
-    {
-     "id": "basra-1",
      "country": null,
      "label": "BASRA",
      "lat": 30.51,
@@ -3199,6 +3011,30 @@
      "countries": [
       "Iraq"
      ]
+    },
+    {
+     "id": "basra-1",
+     "country": null,
+     "label": "BASRA",
+     "lat": 30.51,
+     "lon": 47.81,
+     "flag": "🇮🇶",
+     "severity": "high",
+     "category": "Local",
+     "headline": "Shafaq News..Al-Zaidi: no difference between army, Peshmerga and PMF",
+     "summary": "Shafaq News..Al-Zaidi: no difference between army, Peshmerga and PMF",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Shafaq News..Al-Zaidi: no difference between army, Peshmerga and PMF."
+      }
+     ],
+     "source": "شفق نيوز",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZkpTNkVmalJ5dEJpUURjVXdnV0JBczhtUVhINC1uUDFRTDRTdVlWaHA5S2xDZy0yR3FVWkNTakdmSVh1RUtBWGhDaXBjTjEtNUpYZEhhYmFSMHYyM0FFbExYT1NwYUJDQlNRbTlaTzhRR0pnQWlvMTVsbnlFLW4tNWtpQkowdEk?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T21:06:10Z",
+     "countries": []
     },
     {
      "id": "basra-2",
@@ -3236,25 +3072,53 @@
      "flag": "🇮🇶",
      "severity": "info",
      "category": "Local",
-     "headline": "UKMTO says another vessel hit near Iraq’s Basra",
-     "summary": "UKMTO says another vessel hit near Iraq’s Basra",
+     "headline": "Qatar's Al-Khulaifi In Erbil To Meet Prime Minister Barzani",
+     "summary": "Qatar's Al-Khulaifi In Erbil To Meet Prime Minister Barzani",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "UKMTO says another vessel hit near Iraq’s Basra."
+       "text": "Qatar's Al-Khulaifi In Erbil To Meet Prime Minister Barzani."
       }
      ],
-     "source": "Middle East Eye",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXF2MndrdlFGVVgydjFiZTlmQXJCRGVDTVRKcFFfVlRjMnduZm9mSzFiWTk4Z19nTkxDcWNMcVhQYk5TMnJCbV92bnpwWDctZEwtVEFDalpiVmh3dHplUURMNjY0di1USTZGRmF4b3k1WmIwNDZpM3ZLYUktSUtlbk1UX2FVOS12ZXNCNmtzRmdsNDB6dXFMQTFLNDlIcHlQNjU1SXpR?oc=5",
+     "source": "Kurdistan24",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50bUhSLW1Yd29zbmpXSHNRWkM0WkJGU205X2x3SVp6X2VBa1IxTGI0MGdwSks3U051bEViYmo5dnV6cFY5dnZyeWt4SlRQUExXVTR2MFBn?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-23T17:12:00Z",
+     "time": "2026-12-24T13:52:22Z",
      "countries": [
+      "Qatar",
       "Iraq"
      ]
     },
     {
      "id": "basra-4",
+     "country": null,
+     "label": "BASRA",
+     "lat": 30.51,
+     "lon": 47.81,
+     "flag": "🇮🇶",
+     "severity": "critical",
+     "category": "Local",
+     "headline": "Egyptian sailors safe after armed attack on tanker off Iraq’s Basra: Foreign ministry",
+     "summary": "Egyptian sailors safe after armed attack on tanker off Iraq’s Basra: Foreign ministry",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Egyptian sailors safe after armed attack on tanker off Iraq’s Basra: Foreign ministry."
+      }
+     ],
+     "source": "Egypt Today",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR002eVoxN1pET0syR3N0dS0zbjhIeVBjaXg3Z1dRYmUta3FJNy04OEx6VjJ2bXI5bklVZkZBVmpFd09BWXFFSEFUMHljX285SWZKS3BERExyalkyMnk5ZXlyLUFwWkprSDljZjFra2pacE1RY2NzaWdEc0xfV0p0Vk00VVhJalRkTDJobFZ6MFFDUEd1azh1cm53a0Z0UHpZcGVEYjRHZTIwM28tekJPOVBRcw?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-24T08:42:00Z",
+     "countries": [
+      "Egypt",
+      "Iraq"
+     ]
+    },
+    {
+     "id": "basra-5",
      "country": null,
      "label": "BASRA",
      "lat": 30.51,
@@ -3279,33 +3143,6 @@
       "Egypt",
       "Iraq"
      ]
-    },
-    {
-     "id": "basra-5",
-     "country": null,
-     "label": "BASRA",
-     "lat": 30.51,
-     "lon": 47.81,
-     "flag": "🇮🇶",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Qatar's Al-Khulaifi In Erbil To Meet Prime Minister Barzani",
-     "summary": "Qatar's Al-Khulaifi In Erbil To Meet Prime Minister Barzani",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Qatar's Al-Khulaifi In Erbil To Meet Prime Minister Barzani."
-      }
-     ],
-     "source": "Kurdistan24",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50bUhSLW1Yd29zbmpXSHNRWkM0WkJGU205X2x3SVp6X2VBa1IxTGI0MGdwSks3U051bEViYmo5dnV6cFY5dnZyeWt4SlRQUExXVTR2MFBn?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T13:52:22Z",
-     "countries": [
-      "Qatar",
-      "Iraq"
-     ]
     }
    ]
   },
@@ -3324,19 +3161,19 @@
      "flag": "🇬🇪",
      "severity": "info",
      "category": "Local",
-     "headline": "Georgia increases gas and water tariffs",
-     "summary": "Georgia increases gas and water tariffs",
+     "headline": "LIVE! ALF League Results: Khamzat vs. MVP",
+     "summary": "LIVE! ALF League Results: Khamzat vs. MVP",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Georgia increases gas and water tariffs."
+       "text": "LIVE! ALF League Results: Khamzat vs. MVP."
       }
      ],
-     "source": "OC Media",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53RWtEc3V6Vy1pT29qNEJzcnAzSkNEc2wxU0x0NkRyeU44V1RuM2VocU1Sem9IemUwaGh5OXFFSzZvRXhhVDlBSXduMXl3RnlvSDNXd1pLZGJDUzRTb2luaElFT3QwcVVBNWV5WjFR?oc=5",
+     "source": "MMA Fighting",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQURVdXd2UTJBLWREQ3pqTnpPUXgxSTlXc3A1aXQ3RFZtSkJNbFZzejNoeVdIdTQtZ192YjE5Z0NUcy1Nd29aZzhXb3JiRmlqRUFRYXVvSl9MLWpuSzRKckQ0Y0h1NFZTaHNPcURhTVdGSVIyRFk1ZVVrZHJ0U0tWdXJwOA?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T08:07:20Z",
+     "time": "2026-12-25T18:14:54Z",
      "countries": []
     },
     {
@@ -3372,6 +3209,30 @@
      "lat": 41.72,
      "lon": 44.79,
      "flag": "🇬🇪",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Georgia increases gas and water tariffs",
+     "summary": "Georgia increases gas and water tariffs",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Georgia increases gas and water tariffs."
+      }
+     ],
+     "source": "OC Media",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53RWtEc3V6Vy1pT29qNEJzcnAzSkNEc2wxU0x0NkRyeU44V1RuM2VocU1Sem9IemUwaGh5OXFFSzZvRXhhVDlBSXduMXl3RnlvSDNXd1pLZGJDUzRTb2luaElFT3QwcVVBNWV5WjFR?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T08:07:20Z",
+     "countries": []
+    },
+    {
+     "id": "tbilisi-3",
+     "country": null,
+     "label": "TBILISI",
+     "lat": 41.72,
+     "lon": 44.79,
+     "flag": "🇬🇪",
      "severity": "watch",
      "category": "Local",
      "headline": "Brussels Moves to Tighten Visa Restrictions on Georgian Officials as Relations Deteriorate",
@@ -3392,7 +3253,7 @@
      ]
     },
     {
-     "id": "tbilisi-3",
+     "id": "tbilisi-4",
      "country": null,
      "label": "TBILISI",
      "lat": 41.72,
@@ -3418,7 +3279,7 @@
      ]
     },
     {
-     "id": "tbilisi-4",
+     "id": "tbilisi-5",
      "country": null,
      "label": "TBILISI",
      "lat": 41.72,
@@ -3440,32 +3301,6 @@
      "type": null,
      "time": "2026-12-25T08:03:01Z",
      "countries": []
-    },
-    {
-     "id": "tbilisi-5",
-     "country": null,
-     "label": "TBILISI",
-     "lat": 41.72,
-     "lon": 44.79,
-     "flag": "🇬🇪",
-     "severity": "watch",
-     "category": "Local",
-     "headline": "Flights between Azerbaijan and Georgia face delays - UPDATED",
-     "summary": "Flights between Azerbaijan and Georgia face delays - UPDATED",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Flights between Azerbaijan and Georgia face delays - UPDATED."
-      }
-     ],
-     "source": "Apa.az",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQzNXOGRsZm0wX1FhX0huM2tqS1kybWFpQ2RmLWwxYXBTd2JGUW1EakhtR0d0OHU3N2tseDZqbGxqVXJscnJpLTI0TUVTMHdfM0pTX2l0bllneVVnSFlETERNdmNGaHZVaFV3dlVQQ0xpZHh2ZE80RVBwbDh6aG1uS3JjLVh3YVF1dk81cGVmWTMzcnpO?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T10:14:00Z",
-     "countries": [
-      "Azerbaijan"
-     ]
     }
    ]
   },
@@ -3536,19 +3371,19 @@
      "flag": "🇺🇿",
      "severity": "info",
      "category": "Local",
-     "headline": "Development of New Corridors on Agenda of Tehran, Tashkent, FM Says",
-     "summary": "Development of New Corridors on Agenda of Tehran, Tashkent, FM Says",
+     "headline": "Cooperation Program Between Foreign Ministries of Iran and Uzbekistan Signed",
+     "summary": "Cooperation Program Between Foreign Ministries of Iran and Uzbekistan Signed",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Development of New Corridors on Agenda of Tehran, Tashkent, FM Says."
+       "text": "Cooperation Program Between Foreign Ministries of Iran and Uzbekistan Signed."
       }
      ],
      "source": "www.taghribnews.com",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTdPMGF5dlNvOVdUSVRTbmgtb1FSTVVGZzdRWno3enNwNmRnX3VBN1Z3Q1doZ19kZnpWOUprYi1ZMDhHYlNrNG9BVG5uSWxUSEJNSThva3FjTTJzRkFIcFVBR2RlQW01RW93dzVOLVZ2TUVEUDlvVFpqSlkxT0ZIcERSMnl4TVpSQWctaG1VWGpINzREQmVfSUVudlkxTk1BWnNLUi1WUmo?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN3FDZmVBWFd2R0U1cWJELW9jMzdrdkRaRDJONWg4SVVMbWlfaHp1OXE1SlZBRHJ2NFIwRHNQeDBraDA1Y3dFczYtaGF6Mi1rdGtXY2haa2JmR3Q1UWNWMHFTZ2tNWS1yUjRwSGkxSHVyMXBGcTMtY0xKSWNoNnB1VEJDU19DUTdONFhmSE9UY3I4TVJBMnpMN3YtYVplUno3SnZ6MlN2TmIxdDlhRVpNaXllY0oyYmY3TDJWVGdaNA?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T14:46:46Z",
+     "time": "2026-12-25T19:07:30Z",
      "countries": [
       "Iran",
       "Uzbekistan"
@@ -3556,6 +3391,59 @@
     },
     {
      "id": "tashkent-3",
+     "country": null,
+     "label": "TASHKENT",
+     "lat": 41.3,
+     "lon": 69.24,
+     "flag": "🇺🇿",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Araghchi’s Uzbekistan visit advances Iran’s push for regional cooperation and stronger ties",
+     "summary": "Araghchi’s Uzbekistan visit advances Iran’s push for regional cooperation and stronger ties",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Araghchi’s Uzbekistan visit advances Iran’s push for regional cooperation and stronger ties."
+      }
+     ],
+     "source": "Tehran Times",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMl82cWlBUmV6Q3d1amhZZ2Q3RW9ydm9UelY0cWMxZzNyYVd6M0xmVFhHeXNNYU00SWoxOS1TRS02LTVjZlJrb1dwdkN4blpEdVVfTVc2ZUNCcEMxcWwyUU82NVc5VVFUc0RhLVZwWGQ4cWtaNmphdFlCUlg4SEhsUDdrSzFYTTlPd0Jwd0JXREVrVWtjbXJydkdvMlBwVVN1U01F?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T17:58:57Z",
+     "countries": [
+      "Iran",
+      "Uzbekistan"
+     ]
+    },
+    {
+     "id": "tashkent-4",
+     "country": null,
+     "label": "TASHKENT",
+     "lat": 41.3,
+     "lon": 69.24,
+     "flag": "🇺🇿",
+     "severity": "watch",
+     "category": "Local",
+     "headline": "Tashkent International Airport Departures",
+     "summary": "Tashkent International Airport Departures",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Tashkent International Airport Departures."
+      }
+     ],
+     "source": "Flightradar24",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObUc5WmNiVS1hM1hUaHJyR2NxX2xHbUJualVPREFwbHJBZ0lXX3NkOUo4WlRTNlh0Y0F5OTBjNUhMa0poVXdoNHhEV0tKRi05U1YwQVV6QjFUSGZGOU9kbEc2MjZvT0RhZHhSR2NLYW5QTWtSdDRlVXJ1LTNrMWxDeEY1YTg3Ql9DWE94ZzBmZDJvTnhsV25BSTZSNDA3clFVbWJvSUtfTmd3Qk50czVDQ2tLNUQ?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T18:50:45Z",
+     "countries": [
+      "Uzbekistan"
+     ]
+    },
+    {
+     "id": "tashkent-5",
      "country": null,
      "label": "TASHKENT",
      "lat": 41.3,
@@ -3579,58 +3467,6 @@
      "countries": [
       "Uzbekistan"
      ]
-    },
-    {
-     "id": "tashkent-4",
-     "country": null,
-     "label": "TASHKENT",
-     "lat": 41.3,
-     "lon": 69.24,
-     "flag": "🇺🇿",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Uzbek president promises banking privatisations and IPOs in 2027",
-     "summary": "Uzbek president promises banking privatisations and IPOs in 2027",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Uzbek president promises banking privatisations and IPOs in 2027."
-      }
-     ],
-     "source": "101 WIXX",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORlNSQ2tPWEp0MTlTWHZWeXA3SkkycVhmZDJKMHVYelQyTmNOcUJkRHg0ZFNBQ1hJdGRaOWIyZjZoTVpuVlZNNWxkbmFYcUJSMmx1WE1tOUdkWldKUjVPOVoydy1wclN2ZnAwTjh1X1JBWVJBYkwzMi11dFloZGZpd0RWY1NRcUZjMjJxZ0k2aTBreHRjZHZldQ?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T14:55:19Z",
-     "countries": [
-      "Uzbekistan"
-     ]
-    },
-    {
-     "id": "tashkent-5",
-     "country": null,
-     "label": "TASHKENT",
-     "lat": 41.3,
-     "lon": 69.24,
-     "flag": "🇺🇿",
-     "severity": "markets",
-     "category": "Local",
-     "headline": "Uzbekistan's Oil and Gas Investment: What Are the Key Projects?",
-     "summary": "Uzbekistan's Oil and Gas Investment: What Are the Key Projects?",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Uzbekistan's Oil and Gas Investment: What Are the Key Projects?."
-      }
-     ],
-     "source": "Caspian Post",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWNIWlBtelA0ZFV0azNoYm1pdHBtYkxnVTkzTzJBQXpQcTJJV1EwMHFTQjI1ME1HODBNMTNuYVFkQmpHZ0RvX2UxNmRwdjYwN3E0Q3pfSURPRGtNLUVXU0FDaGtVMWRMdTdxUUZQNGpOck4ydW9yYW1wRjluR0ZOYmJNUnlYWjBHd2RaeS1CNHJNellEeXJGYVI5SHQ?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T16:24:04Z",
-     "countries": [
-      "Uzbekistan"
-     ]
     }
    ]
   },
@@ -3642,6 +3478,32 @@
    "stories": [
     {
      "id": "dushanbe-0",
+     "country": null,
+     "label": "DUSHANBE",
+     "lat": 38.56,
+     "lon": 68.79,
+     "flag": "🇹🇯",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Which crops are most important in Tajikistan’s agriculture?",
+     "summary": "Which crops are most important in Tajikistan’s agriculture?",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Which crops are most important in Tajikistan’s agriculture?."
+      }
+     ],
+     "source": "Britannica",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdmt5VG03aGlTVGRSVjJYOU1mX1VHWGM1RWhZN21FYjJocjRlRFJuRHpmRDhsTEZHdE9RVndlZFUycnNMTUdLZ21vVW1zUmtpOVF1WHB5cW9IU2hQRWc0SzM2WWl3SEphT3VmX2twZEhDR0VraW1tTXZURklURkEtaThrdlRFT0cwczc0Z0NoSGJ0VzNa?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T16:46:15Z",
+     "countries": [
+      "Tajikistan"
+     ]
+    },
+    {
+     "id": "dushanbe-1",
      "country": null,
      "label": "DUSHANBE",
      "lat": 38.56,
@@ -3662,32 +3524,6 @@
      "forceLang": "en",
      "type": null,
      "time": "2026-12-25T16:07:34Z",
-     "countries": [
-      "Tajikistan"
-     ]
-    },
-    {
-     "id": "dushanbe-1",
-     "country": null,
-     "label": "DUSHANBE",
-     "lat": 38.56,
-     "lon": 68.79,
-     "flag": "🇹🇯",
-     "severity": "info",
-     "category": "Local",
-     "headline": "What role does the president have in Tajikistan’s government?",
-     "summary": "What role does the president have in Tajikistan’s government?",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "What role does the president have in Tajikistan’s government?."
-      }
-     ],
-     "source": "Britannica",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMDhqUnp2TlFLSklKc0VGUUVPVXhtN2pxQm9IY3ljVDVySE1oaWZVSEhBaEdtc05WZm1XcG5vaTF3SEd3WjlZYlN2YU14RVRIYURraHpuMEJaNVB5VXNHOHV0akNBLWhpZnJGQnY3MHliTXdGMWNrZ0ZHeEl5ZmhqVzFNMHhGVjIzY2xXUVJTLTZzdkZ6dEhJ?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T18:53:24Z",
      "countries": [
       "Tajikistan"
      ]
@@ -3725,21 +3561,21 @@
      "lat": 38.56,
      "lon": 68.79,
      "flag": "🇹🇯",
-     "severity": "markets",
+     "severity": "info",
      "category": "Local",
-     "headline": "ADB Offers Tajikistan $8 Million as Fuel Prices Surge",
-     "summary": "ADB Offers Tajikistan $8 Million as Fuel Prices Surge",
+     "headline": "Tajikistan’s National Disaster Risk Reduction Platform works through priorities for 2027",
+     "summary": "Tajikistan’s National Disaster Risk Reduction Platform works through priorities for 2027",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "ADB Offers Tajikistan $8 Million as Fuel Prices Surge."
+       "text": "Tajikistan’s National Disaster Risk Reduction Platform works through priorities for 2027."
       }
      ],
-     "source": "Caspian Post",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0ZqSTJzcHVnMnpteDFNbnZuQnY0MEhid1RzUTNqSTVjMXpmWGpqazJiV0JrdUFaYldteDdTRDBvNGE5MURia0daLXJUSUVNYmUtNkxtNkVnX2EtMENmaDBvc2xLeDFDSFI3Si1mNkxYdlp2QTBxSF9UWVlmdk1pRUN6U183T0s1LWNxT0Q0Rm8?oc=5",
+     "source": "PreventionWeb.net",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUtlV3I0NGRLN0Rlc2FJaXc0a205S0ZYWEtwc0gyZUFRY0xKdk00bXluQXc3R1BQU0xpZHZNWHh1Z0xyRzliQkt6cjlMUkJ3YzV2MmdBYWRpeVpXSHg0SGtFT2kzSzVKR2JQS21oWF9hRXZqbFJLSTBMY1hETVVsb3NqYjU1d01DVTladDRLY0lsWHJCVzBvSTBEREpESDR1bzJHOURmUXVaM1NyN2lndjNRNXBaMzllWFE?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T05:44:08Z",
+     "time": "2026-12-24T12:00:00Z",
      "countries": [
       "Tajikistan"
      ]
@@ -3779,19 +3615,19 @@
      "flag": "🇹🇯",
      "severity": "info",
      "category": "Local",
-     "headline": "Tajikistan’s National Disaster Risk Reduction Platform works through priorities for 2027",
-     "summary": "Tajikistan’s National Disaster Risk Reduction Platform works through priorities for 2027",
+     "headline": "Dushanbe International (DYU) (UTDD) live arrivals",
+     "summary": "Dushanbe International (DYU) (UTDD) live arrivals",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Tajikistan’s National Disaster Risk Reduction Platform works through priorities for 2027."
+       "text": "Dushanbe International (DYU) (UTDD) live arrivals."
       }
      ],
-     "source": "PreventionWeb.net",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUtlV3I0NGRLN0Rlc2FJaXc0a205S0ZYWEtwc0gyZUFRY0xKdk00bXluQXc3R1BQU0xpZHZNWHh1Z0xyRzliQkt6cjlMUkJ3YzV2MmdBYWRpeVpXSHg0SGtFT2kzSzVKR2JQS21oWF9hRXZqbFJLSTBMY1hETVVsb3NqYjU1d01DVTladDRLY0lsWHJCVzBvSTBEREpESDR1bzJHOURmUXVaM1NyN2lndjNRNXBaMzllWFE?oc=5",
+     "source": "Flightradar24",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQV9hYXotM0NwcHVFMWEwWnBvbDFXQ1d1MDgyNEpUOG5KRE5PUFk0QWNMMVBYemJPb1YzWVotR0tiYjlGM0Zsekp6X01yREpNcXBSd1ptVk12UnJId2N5Sm9ta0pXX09yYTZvRzNackFPNE1yWTQxMVl3US03VmZnOF9kbS1IUVdDSERZRm5peUZDOWs0YkIxN3d1QUh1T0h1WUJCakpIajgxRklqSUQydw?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-24T12:00:00Z",
+     "time": "2026-12-25T07:32:56Z",
      "countries": [
       "Tajikistan"
      ]
@@ -3806,32 +3642,6 @@
    "stories": [
     {
      "id": "nairobi-0",
-     "country": null,
-     "label": "NAIROBI",
-     "lat": -1.29,
-     "lon": 36.82,
-     "flag": "🇰🇪",
-     "severity": "watch",
-     "category": "Local",
-     "headline": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-     "summary": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel."
-      }
-     ],
-     "source": "NPR",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNEwtYWhVMWRxZ0E4bFJDSzd6bEN2dzRwWjAwNkxMUGdEdHhHMkRwX2U0dnMyam44SGVxUVZtTW0tOHhZSkViSWJsM0xxYTVYOUtQNmc1NnFMVlE4WnpxdlZOZ3FqSTFQUWZkOGF6azNOODJZX3gwM0ZqamdmNlFjcVpXQ2FRQmwwZzVYbG5yamxlMnNXNU9seTUyaUZuNHRZV3dNOEctdTJKa3A5?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T21:27:24Z",
-     "countries": [
-      "Kenya"
-     ]
-    },
-    {
-     "id": "nairobi-1",
      "country": null,
      "label": "NAIROBI",
      "lat": -1.29,
@@ -3852,6 +3662,32 @@
      "forceLang": "en",
      "type": null,
      "time": "2026-12-25T00:09:13Z",
+     "countries": [
+      "Kenya"
+     ]
+    },
+    {
+     "id": "nairobi-1",
+     "country": null,
+     "label": "NAIROBI",
+     "lat": -1.29,
+     "lon": 36.82,
+     "flag": "🇰🇪",
+     "severity": "watch",
+     "category": "Local",
+     "headline": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+     "summary": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel."
+      }
+     ],
+     "source": "NPR",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNEwtYWhVMWRxZ0E4bFJDSzd6bEN2dzRwWjAwNkxMUGdEdHhHMkRwX2U0dnMyam44SGVxUVZtTW0tOHhZSkViSWJsM0xxYTVYOUtQNmc1NnFMVlE4WnpxdlZOZ3FqSTFQUWZkOGF6azNOODJZX3gwM0ZqamdmNlFjcVpXQ2FRQmwwZzVYbG5yamxlMnNXNU9seTUyaUZuNHRZV3dNOEctdTJKa3A5?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-24T21:27:24Z",
      "countries": [
       "Kenya"
      ]
@@ -3889,27 +3725,54 @@
      "lat": -1.29,
      "lon": 36.82,
      "flag": "🇰🇪",
-     "severity": "watch",
+     "severity": "info",
      "category": "Local",
-     "headline": "Kigali (KGL) to Nairobi (NBO) June 2027 Flight Schedule",
-     "summary": "Kigali (KGL) to Nairobi (NBO) June 2027 Flight Schedule",
+     "headline": "Kenya declared Ebola-free after 42 days with no new infections",
+     "summary": "Kenya declared Ebola-free after 42 days with no new infections",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Kigali (KGL) to Nairobi (NBO) June 2027 Flight Schedule."
+       "text": "Kenya declared Ebola-free after 42 days with no new infections."
       }
      ],
-     "source": "FlyTeam",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Zd3c1cDZKRnY3LU1XYkM2eUY5UWthSndHSTRoN1Y2MDl3YnlEcUxrSHgtV1NIdm9FRnlBVHJMc1VqVXBrNUlaelgtTkpiejRWaDVYTnM1NHVuRlN6aTE4YkN2NGhCTWZ0RERfRS1YRkhNeTZ5d3c?oc=5",
+     "source": "Denver Gazette",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc2pZeXZPSUhaNWN3dnE4N1NrWG43WS1qMF8wNXFsR2lYQm1RZHRSZlYwUGtRUExGdFFRQWU0bjVlYmktM0V6UGwzdm5sUWJ6S1RycmdYU3dTVTAtRXZLTzVyU3B6OTg5OFFlZFROS0RzQWNQRE1qQ215dl9wTE9COVd5ekEydUw0MFA3YXNZQnB0OVVTdEc0b3BiQ2JObDh0OFhuQnVQcw?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T13:42:09Z",
+     "time": "2026-12-24T15:03:12Z",
      "countries": [
       "Kenya"
      ]
     },
     {
      "id": "nairobi-4",
+     "country": null,
+     "label": "NAIROBI",
+     "lat": -1.29,
+     "lon": 36.82,
+     "flag": "🇰🇪",
+     "severity": "info",
+     "category": "Local",
+     "headline": "China Roads and Bridge Company makes major return to Nairobi-Mombasa SGR",
+     "summary": "China Roads and Bridge Company makes major return to Nairobi-Mombasa SGR",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "China Roads and Bridge Company makes major return to Nairobi-Mombasa SGR."
+      }
+     ],
+     "source": "People Daily",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMDFFMVRVb1pKWEsxcmxoZHVwUVBaYjVTYW5YeU9qUlRSV294NE1uQjlhSEJ4ODZPd3hsM3Z6bHJTTlRSOWdjb2hXUlJjWTFLMkp5Z0M2dEhLMGt0VHoyajEwaVhLVFhUY3NmaTVZZVdoVFRZQkNqMHFtTkZ2aE0zVE5XelNnR3BuR0xjbTVSZFFib25DMW40a0gycmJlT3RQODN3UF9SVUw?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T17:15:48Z",
+     "countries": [
+      "China",
+      "Kenya"
+     ]
+    },
+    {
+     "id": "nairobi-5",
      "country": null,
      "label": "NAIROBI",
      "lat": -1.29,
@@ -3930,32 +3793,6 @@
      "forceLang": "en",
      "type": null,
      "time": "2026-12-24T08:27:28Z",
-     "countries": [
-      "Kenya"
-     ]
-    },
-    {
-     "id": "nairobi-5",
-     "country": null,
-     "label": "NAIROBI",
-     "lat": -1.29,
-     "lon": 36.82,
-     "flag": "🇰🇪",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Young ballet dancers celebrate Christmas in Nairobi, in photos",
-     "summary": "Young ballet dancers celebrate Christmas in Nairobi, in photos",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Young ballet dancers celebrate Christmas in Nairobi, in photos."
-      }
-     ],
-     "source": "Beaumont Enterprise",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPazdudTNBd04yY2RreDU2ZGJnSVpfUGRBazdwSGlQcmRyaEpSS3lCYlF5MHZZU1VHbGczVnFkcGFLRVB6R3BnMERaV3VWVi1MYlNRaUV1VDBoR0t2ZEk2c3VBSkhlRXYwY1hqTzNPTWJoRk5aeEZoalhaVWpNMHJ6MGRqbm5TVjVIQjBLQ243R3lCWUJoQ0R2WkFRZEVydGNfMmMzWnVmWXp4TFZWT0Q0?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T04:56:48Z",
      "countries": [
       "Kenya"
      ]
@@ -4001,6 +3838,32 @@
      "lat": 6.52,
      "lon": 3.38,
      "flag": "🇳🇬",
+     "severity": "critical",
+     "category": "Local",
+     "headline": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+     "summary": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead."
+      }
+     ],
+     "source": "Jamaica Gleaner",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEh2S1FXMl9ZbFRlSXZFRmJaZ0pTeDVjbHVqd2NqcWZSakg4VkszbjNEbGxpYVc3bWRCOXR0NDJQbko3UU5IVG9sazRfX3JJdzB0cVZBbXB3bjY4VXpWaHQ2YzgzNFotcjlmaUlCVmVmLWpKcXUwaEZpSTZmOXJhemJQblN2R2QxbDNNMURreUJCVVBfUzRBRnUyVXBJMGJ4VkJPLWJKX2xyM2dMbWd4Qi1ZblFmSGp5?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T21:00:03Z",
+     "countries": [
+      "Nigeria"
+     ]
+    },
+    {
+     "id": "lagos-2",
+     "country": null,
+     "label": "LAGOS",
+     "lat": 6.52,
+     "lon": 3.38,
+     "flag": "🇳🇬",
      "severity": "watch",
      "category": "Local",
      "headline": "Afrobeats and parties: Lagos revels in 'Detty December' before Nigeria election",
@@ -4016,32 +3879,6 @@
      "forceLang": "en",
      "type": null,
      "time": "2026-12-25T06:13:29Z",
-     "countries": [
-      "Nigeria"
-     ]
-    },
-    {
-     "id": "lagos-2",
-     "country": null,
-     "label": "LAGOS",
-     "lat": 6.52,
-     "lon": 3.38,
-     "flag": "🇳🇬",
-     "severity": "info",
-     "category": "Local",
-     "headline": "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’",
-     "summary": "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’."
-      }
-     ],
-     "source": "IndieWire",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0d3WTNjMmRRSlpWamMtRVFnTnB3eEUtTmFTRWUwcTNpc2xZd20yaElTNGZ5N1J5TzBLWUo1Q0ZxU1E4UkNJanBrSW9mMHhlSlJENlhwTlR0aTFZNm9IUjU4bkZkcWtUd2F5M2liMWlXaHhPaXhOcXFLVFd6WkpOSzRONHVHcTEwc0k1VlpJY2VPdkloQWh4NHhoeHlDMEVub0dMWUM1WEpNT1p5Vi1rZnFNQy1oUQ?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T21:30:00Z",
      "countries": [
       "Nigeria"
      ]
@@ -4081,19 +3918,19 @@
      "flag": "🇳🇬",
      "severity": "info",
      "category": "Local",
-     "headline": "Tony Elumelu hosts star-studded 2026 White Party in Lagos",
-     "summary": "Tony Elumelu hosts star-studded 2026 White Party in Lagos",
+     "headline": "Detty December: Lagos streets are dirty – Rhodes-Vivour",
+     "summary": "Detty December: Lagos streets are dirty – Rhodes-Vivour",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Tony Elumelu hosts star-studded 2026 White Party in Lagos."
+       "text": "Detty December: Lagos streets are dirty – Rhodes-Vivour."
       }
      ],
-     "source": "Capital FM Africa",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVlZoVzlIV2lrUC1WSzFBQ1RJV3lkZWtTbnpINTNCTzhfdlpOMi03MkloNzVLMHVLYmFsVTBFV194NW81NktENEdocWlCVzZVc0lwLWFnOHI2R0thd3A2LXgyMVdFellwS0hIcVNpNUpvUk9kMV9XWl9nSlFJRmtzS1htVXpsMUZuVmg4?oc=5",
+     "source": "Galaxy Television",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUUkzQmx3TFRYVkJNV01EZ0w0bzhqdmRuSUtCRG9OdUdublZzVHRFRkpjZm5zS3JVNHRQTS12ZGFocHprZ0t3WFg2dlRCbDg0TGpsZW1ZelFkcmJvbTQxQk8yWktOTHRPSTNOTjNjb2IyZXZpSzAxMFRBMlNqdkJtQWlBVDJHWC1MZFg1dFhKSzhPSXZTSzFGbnczOVNiUENJ?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T11:04:31Z",
+     "time": "2026-12-25T17:01:57Z",
      "countries": [
       "Nigeria"
      ]
@@ -4107,19 +3944,19 @@
      "flag": "🇳🇬",
      "severity": "info",
      "category": "Local",
-     "headline": "Rhodes-Vivour faults Lagos street conditions during Detty December",
-     "summary": "Rhodes-Vivour faults Lagos street conditions during Detty December",
+     "headline": "NOSTALGIA unites Ayuba, Mayorkun, Naeto C in Lagos",
+     "summary": "NOSTALGIA unites Ayuba, Mayorkun, Naeto C in Lagos",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Rhodes-Vivour faults Lagos street conditions during Detty December."
+       "text": "NOSTALGIA unites Ayuba, Mayorkun, Naeto C in Lagos."
       }
      ],
-     "source": "Galaxy Television",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1kycExQaGxVSVE4bU9PVnFpQm42Z2JfUEx3LTRPMHhWRUVrSm5BQUpmVFkyNUhzSkVseFEyTWxxT0o5OWhPd3hYWXdzcFhwNlFZMlBIWlRYMnB5dnZpMUNXX1EteTQwVktGcEgyUHUyVU5ucFdndlZuQ3RJNklmd01hTWtmenVsU0k2QjlEd1AxLUo2blFfUGFzeVBhMjdPUVR5aE9nNWZTT3luN3FkN2QzTQ?oc=5",
+     "source": "Peoples Gazette Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5bHV5UUNKenRib1E1N1ZtY05yNF9mUU5oVllhVHA2bm83ZWwzRHdxa2N3Z2llVm9lTERXNE56NEhsbjM3Y211S3ZvZDBlZFhsVENwUkg5ajFqU3RjOUhmQXBKN3REZ1JTTzBqZ3Z0YVFWdUVpbzdPTEsybEc?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T16:02:07Z",
+     "time": "2026-12-25T11:56:47Z",
      "countries": [
       "Nigeria"
      ]
@@ -4141,19 +3978,19 @@
      "flag": "🇨🇳",
      "severity": "markets",
      "category": "Local",
-     "headline": "Guangzhou Hexin Instrument Co., Ltd. Class A Market Cap – SSE:688622",
-     "summary": "Guangzhou Hexin Instrument Co., Ltd. Class A Market Cap – SSE:688622",
+     "headline": "Guangzhou Zhiguang Electric Co., Ltd. Class A Market Cap – SZSE:002169",
+     "summary": "Guangzhou Zhiguang Electric Co., Ltd. Class A Market Cap – SZSE:002169",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Guangzhou Hexin Instrument Co., Ltd. Class A Market Cap – SSE:688622."
+       "text": "Guangzhou Zhiguang Electric Co., Ltd. Class A Market Cap – SZSE:002169."
       }
      ],
      "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qSlMxNkZkWG41cVJVM3FhZm5uX3pITFJ4MTd6bnktaFRmOEhVTVdWakxyYlA1Nkd1TTlfd09ORzBSSWNUSXVHd2RGeDh4SmdzZ0lsc1NhXzBxY2RZU3RKUXVpUEtOQThoSkpyNnh4aG9mTFpGZUtIWA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbXBfOHFoa1hvOUhYZjJIYVBfbDFTS3ZHcXRpN1BZcTB4RjZNd21HcjNPTFdoaXZPbUNWdWFPSDE1cmtWZTBIajBtZURKQjhYVHRPamxaVl9vcV9vaExPOVFfUzJEV2FpazRZN3BBUUJZTFhhamZqdnVB?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T14:09:01Z",
+     "time": "2026-12-25T18:09:44Z",
      "countries": [
       "China"
      ]
@@ -4165,27 +4002,53 @@
      "lat": 23.13,
      "lon": 113.26,
      "flag": "🇨🇳",
-     "severity": "watch",
+     "severity": "info",
      "category": "Local",
-     "headline": "Guangzhou (CAN) to New York/JFK (JFK) April 2027 Flight Schedule",
-     "summary": "Guangzhou (CAN) to New York/JFK (JFK) April 2027 Flight Schedule",
+     "headline": "CONFIRMED: Talisca signs for Guangzhou FC",
+     "summary": "CONFIRMED: Talisca signs for Guangzhou FC",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Guangzhou (CAN) to New York/JFK (JFK) April 2027 Flight Schedule."
+       "text": "CONFIRMED: Talisca signs for Guangzhou FC."
       }
      ],
-     "source": "FlyTeam",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfMnpfSzdkQTFGWE9HZjFaYWppVGxlNEhCX0k3WGwyaXhvbUw4MktYYXpVa1BQTFFoQWhqQXlTbEM4UlQwdHRFVjBsRUZIWnNuZk5YWTcwcjI3d1RBNjdzaVJmN1FTZWVTbGs3QkRZS3QtVzZpbmc?oc=5",
+     "source": "www.footballtransfers.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHhwRHZQbFFIVTVXT2RHOXI4ZGxvLWxOSlRXUklKdjltendNMHRodlNJU3doai1STkEtOFV2NjlNYm5US1diclIya1J0RFhFTmp5Z3pyajNxMGlkOUNfM3I3X3VnZ0JIaDZDbFNKeEdKVzFrQlRwY2ZGQlJJY3JkMklfMWpsM3E2WVdwY3NGMTVJSVhPSzhvT3Q2czlCeXRw?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T13:28:00Z",
+     "time": "2026-12-25T20:41:37Z",
      "countries": [
       "China"
      ]
     },
     {
      "id": "guangzhou-2",
+     "country": null,
+     "label": "GUANGZHOU",
+     "lat": 23.13,
+     "lon": 113.26,
+     "flag": "🇨🇳",
+     "severity": "watch",
+     "category": "Local",
+     "headline": "Guangzhou (CAN) to New York/JFK (JFK) June 2027 Flight Schedule",
+     "summary": "Guangzhou (CAN) to New York/JFK (JFK) June 2027 Flight Schedule",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Guangzhou (CAN) to New York/JFK (JFK) June 2027 Flight Schedule."
+      }
+     ],
+     "source": "FlyTeam",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KbkF3WnVJTXR0eXZFV3hiREl6TllKcGNvYTd0ZnFlS0lYQXZmNEZ6MmNjV2tsUHl3ZlpNYW04eURLWUFsYUlkYUQ3UGhsUTZ3RTRCV2VGYVhDWm5KVDZ1ZUpGdHMzZXpibXMxbU8tWkRfN2hpT3c?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T13:20:03Z",
+     "countries": [
+      "China"
+     ]
+    },
+    {
+     "id": "guangzhou-3",
      "country": null,
      "label": "GUANGZHOU",
      "lat": 23.13,
@@ -4211,7 +4074,33 @@
      ]
     },
     {
-     "id": "guangzhou-3",
+     "id": "guangzhou-4",
+     "country": null,
+     "label": "GUANGZHOU",
+     "lat": 23.13,
+     "lon": 113.26,
+     "flag": "🇨🇳",
+     "severity": "watch",
+     "category": "Local",
+     "headline": "Guangzhou Baiyun International Airport Departures",
+     "summary": "Guangzhou Baiyun International Airport Departures",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Guangzhou Baiyun International Airport Departures."
+      }
+     ],
+     "source": "Flightradar24",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT29nZ1lFTmdvNVNic0RKVVpXSmdtaS00bVRzLUl6SzhVb2xwVXNRTERhVGtwc085RFJoTFNUR1E1amMtSGxsNjlZNU14VTBHOTd0NlJlUUpuZ2FXYUNHSXlTRWpPblUwNUlMM25ybUlpZEZoU00yLXlYS0FDTXRadWxLcEtfSG42NVB4LVVxX09Uem9WTHgwOGdLVVluQkZOeWJwV1NxeHhWdjRvRFhyazltTElZZTlsLUo0MmV3?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T12:01:49Z",
+     "countries": [
+      "China"
+     ]
+    },
+    {
+     "id": "guangzhou-5",
      "country": null,
      "label": "GUANGZHOU",
      "lat": 23.13,
@@ -4232,58 +4121,6 @@
      "forceLang": "en",
      "type": null,
      "time": "2026-12-25T06:01:47Z",
-     "countries": [
-      "China"
-     ]
-    },
-    {
-     "id": "guangzhou-4",
-     "country": null,
-     "label": "GUANGZHOU",
-     "lat": 23.13,
-     "lon": 113.26,
-     "flag": "🇨🇳",
-     "severity": "markets",
-     "category": "Local",
-     "headline": "AI helps boost Guangzhou's trade volume to record high",
-     "summary": "AI helps boost Guangzhou's trade volume to record high",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "AI helps boost Guangzhou's trade volume to record high."
-      }
-     ],
-     "source": "China Daily",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8teUZvY0Y3MXlHdGx3ZzZkU2M0Mm1RRnE5dUJPRDQ3QlV4LUY2Z1JZbUhubjZIZXY4dlp1Q0JXeU9zLUJJcThhdjViVVVMWVVHcFBhM0MzeVdMd3dKRzlrSk5lanM5ZEptUHhEQ285RUpUa0pEVHZabFRvSFZFUQ?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T03:27:18Z",
-     "countries": [
-      "China"
-     ]
-    },
-    {
-     "id": "guangzhou-5",
-     "country": null,
-     "label": "GUANGZHOU",
-     "lat": 23.13,
-     "lon": 113.26,
-     "flag": "🇨🇳",
-     "severity": "watch",
-     "category": "Local",
-     "headline": "Guangzhou Baiyun International Airport Arrivals",
-     "summary": "Guangzhou Baiyun International Airport Arrivals",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Guangzhou Baiyun International Airport Arrivals."
-      }
-     ],
-     "source": "Flightradar24",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUdqeUxkZWdaMDlJenB4ZU1BcTdNWW1aUTRMQmcxZ1p5RHVyOFdKekxYbnduYURFRGZ1S05fZ21QZl92UXQza3J6NU8xR3Y2bXdmdGNxbDM2T1FYcGY0YTVMVDBoWGlQUWowQklwNTdwZmRlcllFelYxaDI0ZHBnVUhyS1NJWTlPS3BVdUtXYzN4TkZHZWdwVmpwa3lGc3d3d0FMTGhDeU1WM1R6Vi15bXUtZkFCNUg4TXVn?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T08:04:10Z",
      "countries": [
       "China"
      ]
@@ -4330,6 +4167,58 @@
      "lat": 31.23,
      "lon": 121.47,
      "flag": "🇨🇳",
+     "severity": "markets",
+     "category": "Local",
+     "headline": "December 25, 2026: Shandong Kirin vs Shanghai Sharks Men's Pro Basketball Prediction Market",
+     "summary": "December 25, 2026: Shandong Kirin vs Shanghai Sharks Men's Pro Basketball Prediction Market",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "December 25, 2026: Shandong Kirin vs Shanghai Sharks Men's Pro Basketball Prediction Market."
+      }
+     ],
+     "source": "Robinhood",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2V4RG9yeVE2R2lpUVRlQjBNbkJVUzdQMEVERHJ1RUYtcmNYUFhfWUgzemlfTnloaTlPYzRKbGxyVjl4QzJMd1hFYV9hSTg5N0htTW44eDBpUXJGSWxVbjhUanY3Qms5NlhCVF9VZFRiNkZDV3BNZlVCMDdHUEtCcVMwcmRCS1paREVkczR2azBCUnhac2xHQzV0U2h1cWhYN2liMlc5MU5jZXdGYmJOTXg4TVdfUzJ2TkozbA?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T19:45:21Z",
+     "countries": [
+      "China"
+     ]
+    },
+    {
+     "id": "shanghai-2",
+     "country": null,
+     "label": "SHANGHAI",
+     "lat": 31.23,
+     "lon": 121.47,
+     "flag": "🇨🇳",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Burberry Celebrates 170 Years with “Ever Forward: The Archive on Stage” in Shanghai",
+     "summary": "Burberry Celebrates 170 Years with “Ever Forward: The Archive on Stage” in Shanghai",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Burberry Celebrates 170 Years with “Ever Forward: The Archive on Stage” in Shanghai."
+      }
+     ],
+     "source": "whitewall.art",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kVVpkTkl4X3RhS3JmOTV3bU9VbGJiSVdDZDZCcWU3LTUwdkhPMjEwYmJoQURZQk9icXVkQmdKX21PRnhEMzlzR290cDhobTJZRmpRYjNLdHpUSWVPeU9uSDJhNm9Lc0R5QjZUS193cENOQzZWN1lxRWV1SFRJQQ?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T16:39:09Z",
+     "countries": [
+      "China"
+     ]
+    },
+    {
+     "id": "shanghai-3",
+     "country": null,
+     "label": "SHANGHAI",
+     "lat": 31.23,
+     "lon": 121.47,
+     "flag": "🇨🇳",
      "severity": "info",
      "category": "Local",
      "headline": "Fewer Cars, Higher Fares: Is Shanghai’s Ride-Hailing Crunch Finally Easing?",
@@ -4350,7 +4239,7 @@
      ]
     },
     {
-     "id": "shanghai-2",
+     "id": "shanghai-4",
      "country": null,
      "label": "SHANGHAI",
      "lat": 31.23,
@@ -4376,33 +4265,7 @@
      ]
     },
     {
-     "id": "shanghai-3",
-     "country": null,
-     "label": "SHANGHAI",
-     "lat": 31.23,
-     "lon": 121.47,
-     "flag": "🇨🇳",
-     "severity": "markets",
-     "category": "Local",
-     "headline": "Shanghai Lujiazui Finance & Trade Zone Development Co.,Ltd. (900932.SS) Seasonal returns chart",
-     "summary": "Shanghai Lujiazui Finance & Trade Zone Development Co.,Ltd. (900932.SS) Seasonal returns chart",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Shanghai Lujiazui Finance & Trade Zone Development Co.,Ltd. (900932.SS) Seasonal returns chart."
-      }
-     ],
-     "source": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQSE5RMGtNb0VVYVV3eXRhOXMxb3ptV2l4QjNVUkRPOGdtd1lpRlpYT0VHa2xvN1FWVms0UEViVDlnWE9hV3l1cXNPX2VuOVltQXE0cm8yY1J6amtEYm02a2Z4NjFQeElo?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T12:20:40Z",
-     "countries": [
-      "China"
-     ]
-    },
-    {
-     "id": "shanghai-4",
+     "id": "shanghai-5",
      "country": null,
      "label": "SHANGHAI",
      "lat": 31.23,
@@ -4426,32 +4289,6 @@
      "countries": [
       "China"
      ]
-    },
-    {
-     "id": "shanghai-5",
-     "country": null,
-     "label": "SHANGHAI",
-     "lat": 31.23,
-     "lon": 121.47,
-     "flag": "🇨🇳",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Shanghai Electric completes first 25 MW offshore wind turbine in Guangdong",
-     "summary": "Shanghai Electric completes first 25 MW offshore wind turbine in Guangdong",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Shanghai Electric completes first 25 MW offshore wind turbine in Guangdong."
-      }
-     ],
-     "source": "Windtech International",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQckJIc0xlTVY3RHdJWWV3T3RTNEtqMm8tdGdiMkpOaHBnampka3ZIamFXOE9qNVk4SmFGRDJaakZCZFY0WVhVQmR2T1RqYm5ZMTlKWF9RQ2txcU5sX3c3TllsWExYS1JQY3BwbW1Sb1QzOFBNeVdmVFFwS3RpUUU1MmRTUlVxVWxhd1NOMGVVdmhkSFhQNkkwOEV3M3NUWnh5aVZQNFFiWkRfNUlHSWJCSk9ZOVZIb1ZKeVljdzJNM3RXZDJF?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T10:01:59Z",
-     "countries": [
-      "China"
-     ]
     }
    ]
   },
@@ -4463,33 +4300,6 @@
    "stories": [
     {
      "id": "beijing-0",
-     "country": null,
-     "label": "BEIJING",
-     "lat": 39.9,
-     "lon": 116.4,
-     "flag": "🇨🇳",
-     "severity": "high",
-     "category": "Local",
-     "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-     "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation."
-      }
-     ],
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T12:30:34Z",
-     "countries": [
-      "United States of America",
-      "China"
-     ]
-    },
-    {
-     "id": "beijing-1",
      "country": null,
      "label": "BEIJING",
      "lat": 39.9,
@@ -4515,7 +4325,60 @@
      ]
     },
     {
+     "id": "beijing-1",
+     "country": null,
+     "label": "BEIJING",
+     "lat": 39.9,
+     "lon": 116.4,
+     "flag": "🇨🇳",
+     "severity": "info",
+     "category": "Local",
+     "headline": "December 25th : Win tickets to attend the WCH Beijing 27",
+     "summary": "December 25th : Win tickets to attend the WCH Beijing 27",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "December 25th : Win tickets to attend the WCH Beijing 27."
+      }
+     ],
+     "source": "World Athletics",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdDJfN0RqTnFzNHhab3BjLUlCVW1OekRzRXVHS0RIOFMwQ1dTT0lpOVZOYlNiRTRKd3hQS2dCZU42U0lMUGl6VS1RZ09UdHZKb1hReExUWjJkdU84ZTVsS185cDFpa0c0QXBydkdPclhPTlVZQWRYS3BFb3F1OER3V0ctRDk5Nk5seV80bGQ0VEs5b3dyRUgxWQ?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T09:10:24Z",
+     "countries": [
+      "China"
+     ]
+    },
+    {
      "id": "beijing-2",
+     "country": null,
+     "label": "BEIJING",
+     "lat": 39.9,
+     "lon": 116.4,
+     "flag": "🇨🇳",
+     "severity": "high",
+     "category": "Local",
+     "headline": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+     "summary": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation."
+      }
+     ],
+     "source": "The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQczRMVmkwVnBNZERtZ1hiMURjYkw5MGljaVFMX3BwWkNVN201QzhFSzdjNU5qM0t2eFpCUlRlMV85MHJ3Q3otY1pXa1ZBRDVRRDhjb0tETnFpaWFDX0dmTC1odm5KR1Boc0ltWkdVUHFtYlViTVpMaFNxU3FybHhhcA?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T08:25:45Z",
+     "countries": [
+      "United States of America",
+      "China"
+     ]
+    },
+    {
+     "id": "beijing-3",
      "country": null,
      "label": "BEIJING",
      "lat": 39.9,
@@ -4541,7 +4404,7 @@
      ]
     },
     {
-     "id": "beijing-3",
+     "id": "beijing-4",
      "country": null,
      "label": "BEIJING",
      "lat": 39.9,
@@ -4568,7 +4431,7 @@
      ]
     },
     {
-     "id": "beijing-4",
+     "id": "beijing-5",
      "country": null,
      "label": "BEIJING",
      "lat": 39.9,
@@ -4594,32 +4457,6 @@
       "Israel",
       "Palestine"
      ]
-    },
-    {
-     "id": "beijing-5",
-     "country": null,
-     "label": "BEIJING",
-     "lat": 39.9,
-     "lon": 116.4,
-     "flag": "🇨🇳",
-     "severity": "info",
-     "category": "Local",
-     "headline": "What If ASML Needed Beijing’s Permission to Sell Lithography Machines?",
-     "summary": "What If ASML Needed Beijing’s Permission to Sell Lithography Machines?",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "What If ASML Needed Beijing’s Permission to Sell Lithography Machines?."
-      }
-     ],
-     "source": "Pekingnology",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WZlR5dWFtU09LS0tPd3VBc1d1aFNibTFoaEFERFFtVXRSdGJlM3VIY1I2THBlZ0hpWThsd2U3RkJjVXVOTENJamc0X2gxUkFjWnRXYWZzSE56Q0U4QXB3Q2U4aE5nQVE0enlFVkxZVjc5elNoMTRKUDRR?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-24T21:13:41Z",
-     "countries": [
-      "China"
-     ]
     }
    ]
   },
@@ -4631,6 +4468,32 @@
    "stories": [
     {
      "id": "london-0",
+     "country": null,
+     "label": "LONDON",
+     "lat": 51.51,
+     "lon": -0.13,
+     "flag": "🇬🇧",
+     "severity": "info",
+     "category": "Local",
+     "headline": "Falcons injury report: Bijan Robinson, Drake London ruled out vs. Buccaneers",
+     "summary": "Falcons injury report: Bijan Robinson, Drake London ruled out vs. Buccaneers",
+     "lines": [
+      {
+       "role": "OPERATOR",
+       "text": "Falcons injury report: Bijan Robinson, Drake London ruled out vs. Buccaneers."
+      }
+     ],
+     "source": "Atlanta Falcons",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkdmc2ROcUlOOEJjZVg3blZONHdhXzluekRxbHNZTElvODZVNkhOVGY4c0Q1OW9kUTZCUHpMMTJadW9lQkoyMzJuYnJ4VjduaVlCcWdJMTlMU1g1UF9JeXJMUUZqc1ZNLXB0M0JUTVFJMWw3V3VtVmxZQzVUYVhsS1N1UDV3NnhRY3R4ckdsUHVlTGNJZ29ZOGl2WWc4dDE2OWc?oc=5",
+     "forceLang": "en",
+     "type": null,
+     "time": "2026-12-25T20:31:10Z",
+     "countries": [
+      "United Kingdom"
+     ]
+    },
+    {
+     "id": "london-1",
      "country": null,
      "label": "LONDON",
      "lat": 51.51,
@@ -4650,33 +4513,7 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGMtM3FtRmZGV3hTWXQzMWxCenpZSW5aUjhtaF91Q2xFNHBwOWlxMHh4V2kxZ1M1RTlyQTFIT2pUWUhYcURXRUdnTlh4TFFuQlR4NjFIVHFZdmpwRUFYUjBYMnpxU1pEa0ZmN0E1YWt4V1gtWkthX2lfVUdnSDlFM2JZVlU?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T13:12:57Z",
-     "countries": [
-      "United Kingdom"
-     ]
-    },
-    {
-     "id": "london-1",
-     "country": null,
-     "label": "LONDON",
-     "lat": 51.51,
-     "lon": -0.13,
-     "flag": "🇬🇧",
-     "severity": "info",
-     "category": "Local",
-     "headline": "Bijan Robinson, Drake London injury updates: Falcons vs. Buccaneers injury report",
-     "summary": "Bijan Robinson, Drake London injury updates: Falcons vs. Buccaneers injury report",
-     "lines": [
-      {
-       "role": "OPERATOR",
-       "text": "Bijan Robinson, Drake London injury updates: Falcons vs. Buccaneers injury report."
-      }
-     ],
-     "source": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0g5aFZZQVRia0pWT1o2Vng0dkQxRWtMekJNa1ZpbXB2NnhRancxVHZpTy04ZWxwN1g4Z05XSkRVZDlNcV9JY2d0U2lOWTQ0T3ZacU1vTGpiS3hlUEE1cFZKWW5CN05iUnVadERHSlhqNzVVcWswbUF4QnRFVHFqNnNNTHhyYmtDUjNVZGpvS1Y?oc=5",
-     "forceLang": "en",
-     "type": null,
-     "time": "2026-12-25T13:54:33Z",
+     "time": "2026-12-25T13:12:58Z",
      "countries": [
       "United Kingdom"
      ]
@@ -4688,21 +4525,21 @@
      "lat": 51.51,
      "lon": -0.13,
      "flag": "🇬🇧",
-     "severity": "info",
+     "severity": "critical",
      "category": "Local",
-     "headline": "Drake London (concussion) practicing again Thursday",
-     "summary": "Drake London (concussion) practicing again Thursday",
+     "headline": "Police investigate after man found dead in New London apartment on Christmas morning",
+     "summary": "Police investigate after man found dead in New London apartment on Christmas morning",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Drake London (concussion) practicing again Thursday."
+       "text": "Police investigate after man found dead in New London apartment on Christmas morning."
       }
      ],
-     "source": "NBC Sports",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbFRuWFRYQzhHMkFuOEZ4Z2VpOFk5UTUtQ0NBdkt6STBqWEI5MXVES0xHaWNaRVJPQzRuVE9DOEpCNmVVYmJtajRfckR4cUFTUjhiTkx3OEZVMU9DcXFEM0RlT0pGSW9pNmdHaXNNaFRIeWlFOFpYNjY2VkU1NEZzbTU5T1BXOTJFTWlBMnRjV2VfWUFnOTN6N2tpZWtDWFU2MlBFdE5WMXZMMU1xYXdEU1p4Yw?oc=5",
+     "source": "NBC Connecticut",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdmtCa2hGVkJwMndseXY5SE5ZdnI4R3YyXy1NTGhzMUQzM3ZsY3NNeUpzeW5LY0N6REZ4SC1oRGcwek5fRWxpemN0WnVFREF4UzNZSkdVV0kzYUE5YzhMZkNIblRCeXREaXV0SVBiVW9NeGo5S01kbjh0RE9vRDV1V1p5ajJDTHI1eFRyTVlMb2tPdGNQWHhJNjNlNkpkME1fT2xUa0hFZ0E4dEJweUsxNGRaU09lUGNUY19Wc0lrbWhHQU9hTlRvc1B4WlJGV0RS0gHYAUFVX3lxTE05bzg2d3p2MXd6MW9sWGUxbUZWVkdXZWpvaEpNa1FIU1NMWXp6WkJqYkFDSzdnUFRVQmo2cmVoZ2VKY1ljTHktSjB4WUFMUER0VVpnektRdmlSdXpES1Y3bEFWZENfNkVDVUk2X01KT3VGcE9ZTHA5M3VLcm52WkV5TktZSlQ0ZnE1TFg3ZTE5Z1ZNRDZfbU5WYnBMWDJlRWh0czFOY3RabVBWbGExc002VFhRZVgwMjFDMnBWODZVOFlqY0tURE1nOThySWEwY0tzS3o2ZXNJVg?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T01:27:05Z",
+     "time": "2026-12-25T20:16:42Z",
      "countries": [
       "United Kingdom"
      ]
@@ -4716,21 +4553,20 @@
      "flag": "🇬🇧",
      "severity": "info",
      "category": "Local",
-     "headline": "Operation Greased Lightning: The B-58 Tokyo to London Dash, 1963",
-     "summary": "Operation Greased Lightning: The B-58 Tokyo to London Dash, 1963",
+     "headline": "Omaha family surprises daughter home from London with holiday welcome",
+     "summary": "Omaha family surprises daughter home from London with holiday welcome",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Operation Greased Lightning: The B-58 Tokyo to London Dash, 1963."
+       "text": "Omaha family surprises daughter home from London with holiday welcome."
       }
      ],
-     "source": "MiGFlug",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHlCd2VXX2E0OXhYX09LTEhvbW91Y3padXVoT0ZRV1FKNHNHcUMwUlpNamxpenVmUG1NTVhzQ25tV2RvYmJJcVp0VVMtQmFfaWRGY2FqRVhxSlJSa2xiMWRoUHZNWXMzeG43djMwZk9ZYkZlWldWcG16cE9KUFdZSWNJSTBLVEhrQlBqSDM0VlItMDJVSEt2NmVwdVFvNmlELXhR?oc=5",
+     "source": "WOWT",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMlhNdm56aWpiRmZXZE5GWXpEU2tNaWh1V3Q0LXk3Wnpwd1hLRmNua2J5UVJMamgzdHllaS1heWhRMXFORTJsR21tcnpyUlRrcnlxanh1UUozTkNMa2p2VDlGaDBrRDdxYkpGUjI5N1dYWkFFdDEzb3ZGcWhvNTFZTGwzZS1IVDRscmZZM09HZWdvOWszYTZOa3NvbGFRQdIBsgFBVV95cUxNTk9SNVNoSEpFMGg1LUhJR0hWWFNhc0xyWVY0eDdwY1dwR3BaTV81aWlncjd3MmUwYWMxN2lIeHRTbUEwZjBuYlFoXy16Nm1kY2hmdGd6RjBWMWdWYmYzTWZVa3NhUFA4dUhqV19KeWlXQktaM0ROaVhLWWNzT29xMGpLeGx6dEN3ZXdsR1VQbkc3RXdCNkMzWk1fYml5V3dCcXZjNW1OSGxWUU5veWI3TTV3?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T10:34:40Z",
+     "time": "2026-12-25T16:36:00Z",
      "countries": [
-      "Japan",
       "United Kingdom"
      ]
     },
@@ -4743,19 +4579,19 @@
      "flag": "🇬🇧",
      "severity": "info",
      "category": "Local",
-     "headline": "PREP FOOTBALL: Liberty-Eylau’s Jeremiah London announces himself, earns Gazette Newcomer of the Year",
-     "summary": "PREP FOOTBALL: Liberty-Eylau’s Jeremiah London announces himself, earns Gazette Newcomer of the Year",
+     "headline": "Drake London Won't play Sunday",
+     "summary": "Drake London Won't play Sunday",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "PREP FOOTBALL: Liberty-Eylau’s Jeremiah London announces himself, earns Gazette Newcomer of the Year."
+       "text": "Drake London Won't play Sunday."
       }
      ],
-     "source": "Texarkana Gazette",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa202dWlwN2JzUHBNVHlnNF81bTBBdDVlbFI4VnFabVlWTEgtbEVGOHVNdUpWakZXeTdFalQ3V0RBcFVnY2Z6cU5XT3dHc3RySWUySWktbmlkS09IUHVtdVJ2VkdVaU9BZFVaTlBobWZEYVFYdVF6ZjA1YmpVN0hJejE3NGNDNjNYOEJJeUVyVTE1QzlMeEZkZ3MzUQ?oc=5",
+     "source": "Fantasy Footballers Podcast",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaEp3Sl8yZFZBeWx4V1BGcS16ZnZockRqb1VGR3VFdS1OeEVwRGRiclRrYkhFMjNsanpQcmduWE1lR2JReUlQNjU2ZTNSZDZxc3JLaFV3U2NSZWxTbmowQXZVeV9GQmpjdlI4cjQ5QVNrOGM5cS01X3k5ZjZhcm5ubktwcUxyakU?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-25T10:00:00Z",
+     "time": "2026-12-25T20:46:36Z",
      "countries": [
       "United Kingdom"
      ]
@@ -4769,19 +4605,19 @@
      "flag": "🇬🇧",
      "severity": "info",
      "category": "Local",
-     "headline": "Drake London Stays limited at practice",
-     "summary": "Drake London Stays limited at practice",
+     "headline": "A Very Johnston Christmas 2026 From New York To London",
+     "summary": "A Very Johnston Christmas 2026 From New York To London",
      "lines": [
       {
        "role": "OPERATOR",
-       "text": "Drake London Stays limited at practice."
+       "text": "A Very Johnston Christmas 2026 From New York To London."
       }
      ],
-     "source": "Fantasy Footballers Podcast",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVzRPc2g2VlBKMC15bEx3MFBXREgxU0FJNW9fQlkyazhZX29GMU5hRUQ1Q2pUZmVGbUl6czI0OEdZZHFCczF3U09qU0ZRa0N1eHcwcnloR1JWaEpaU282SXRyNG5DdFhZdk1KdndoOVc4bkNzbE9jelFxdWw3Uk9JQWlZZEpvU1Z3Ung2dEE5ZUY2Tlk?oc=5",
+     "source": "Bleeding Cool News",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2piVTVjMGtZdk1BcF96WUpRdHVFdy1rZUFibENQLW9vVkdjY3MxUmlrMWY4T3pocU9md0lybmRBcXpjanQ4YVBfZjdaU3FQWGpaTG1UWUt2SFJUZGF0azV6Zy1HUnhrZi1FeTRIUF8tUmVNcl9mMzZZRUtmZmJ4WU83RXpZbGxnWjdkOVNVQUs?oc=5",
      "forceLang": "en",
      "type": null,
-     "time": "2026-12-24T23:30:49Z",
+     "time": "2026-12-25T17:27:09Z",
      "countries": [
       "United Kingdom"
      ]
