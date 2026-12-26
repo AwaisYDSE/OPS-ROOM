@@ -1,30 +1,116 @@
 {
- "updated": "2026-12-26T15:22:13.572146Z",
+ "updated": "2026-12-26T19:45:13.631576Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "pakistan-shuts-al-jazeera-s-islamabad-bureau-aft",
+   "id": "al-jazeera-responds-to-pakistan-s-closure-of-its",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
+   "severity": "info",
    "category": "Pakistan",
-   "headline": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
-   "summary": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+   "headline": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "summary": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage."
+     "text": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau."
     }
    ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEF4RzVQLTdTVFR3aWVKQzJEb1FoN0NOVHYyNDlmRkphOWVma1kyd3p0cUZuUzJWN0NJUE5sVFJENlZMRUUyUnczMGkzeWlBREtqSkVrazBGYTdYRE4zREhGTG9aT1lYbmpocmpMeEZHbGd6ejRmX0p4ejlSOEMta2JSMHRIc25DRG9GMHliS1l3eGlQNHhYNTZTSi1TblNkM3RhS3kyb0tPQ2FRQURWMkZVRnVoM0lobi1qLVV4RVJMU2pIZGJzejBjVTBINGV0WldzQXF3dw?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
    "type": null,
-   "time": "2026-12-26T13:58:29Z",
+   "time": "2026-12-26T15:46:05Z",
    "countries": [
     "Pakistan"
+   ]
+  },
+  {
+   "id": "missile-debris-kills-two-women-in-riyadh-as-yeme",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Missile debris kills two women in Riyadh as Yemen fighting intensifies."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-26T17:54:47Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "two-women-killed-from-intercepted-houthi-missile",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+   "summary": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says."
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
+   "type": null,
+   "time": "2026-12-26T16:45:53Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "russia-pounds-kyiv-with-missiles-shortly-after-f",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+   "summary": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+   "type": null,
+   "time": "2026-12-26T17:35:47Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
    ]
   },
   {
@@ -61,6 +147,58 @@
    ]
   },
   {
+   "id": "russia-unleashes-attacks-on-ukraine-as-christmas",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Russia unleashes attacks on Ukraine as Christmas truce ends",
+   "summary": "Russia unleashes attacks on Ukraine as Christmas truce ends",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russia unleashes attacks on Ukraine as Christmas truce ends."
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnFvSDVSZklyWUNJR3drbFowTWljWlZmX0dLYkpCVGhLd1NsQ2hlZXJMQ3dwZXpmaHE5eXU1YzkxU285YnRGMDRFMGFzdnhqQkJ5a0pRRGdiM1RvWlNVbkswMnE4SENoWXY4V3FjQ0FGNDRsbk56U3cwWFVSUlNhNVhJTnlQRW02Rk1nTjRkendrUDh2U2RPSTJWQ2FwRGMwUmczaVQ3a1pvOHc?oc=5",
+   "type": null,
+   "time": "2026-12-26T14:24:00Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "iraq-puts-security-forces-on-highest-alert-after",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "Iraq Puts Security Forces on Highest Alert After Iran-Backed Militia Threat",
+   "summary": "Iraq Puts Security Forces on Highest Alert After Iran-Backed Militia Threat",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iraq Puts Security Forces on Highest Alert After Iran-Backed Militia Threat."
+    }
+   ],
+   "source": "GV Wire",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVU9KenRURXlmZWJHTFJreFdsd1A0eUk3d3NzNlVad2lQOHJyQkRKTTdVRWNGTlZDc0pGdzllaXlZdTRqUlNQUmx4SXFwb3BDZ2o1MkFHOGhSWXQtSXpuVV9lVE1hejViT0ViSkJJXzVqQW9NOElHbWE2XzBqQjFKa1QyQkRLSXh5TS1OUTcwdVNpeEFhbjdRUHdoeGlYanV1Y3FlZHU4T3Z3QQ?oc=5",
+   "type": null,
+   "time": "2026-12-26T17:34:59Z",
+   "countries": [
+    "Iraq",
+    "Iran"
+   ]
+  },
+  {
    "id": "uae-petrol-prices-for-january-2027-could-ease-as",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
@@ -83,6 +221,219 @@
    "time": "2026-12-26T07:52:00Z",
    "countries": [
     "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "russian-strikes-pummel-ukraine-as-christmas-ceas",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "summary": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russian strikes pummel Ukraine as Christmas ceasefire expires."
+    }
+   ],
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5",
+   "type": null,
+   "time": "2026-12-26T14:45:49Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "iran-says-oil-tanker-ablaze-after-sea-mine-colli",
+   "country": "Iran",
+   "label": "STRAIT OF HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran says oil tanker ablaze after sea mine collision in Hormuz."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-26T16:55:29Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "ukraine-accuses-russia-of-firing-north-korean-mi",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-26T18:44:12Z",
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "North Korea"
+   ]
+  },
+  {
+   "id": "deepest-draft-vessel-in-karachi-port-s-history-b",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
+   "summary": "ISLAMABAD: The deepest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ISLAMABAD: The deepest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2053913/deepest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
+   "type": null,
+   "time": "2026-12-26T16:02:58Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "the-uae-strongly-condemns-the-terrorist-attack-t",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "The UAE strongly condemns the terrorist attack that targeted a military patrol in Chad",
+   "summary": "The UAE strongly condemns the terrorist attack that targeted a military patrol in Chad",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "The UAE strongly condemns the terrorist attack that targeted a military patrol in Chad."
+    }
+   ],
+   "source": "صوت الإمارات",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVXVBMUtjZ0N2VFhMdmhRSFhXd3lnNHUxV043VHhvak1teEVxN0VoRGlLME91cEgzdXJKS19BaXBDSDVyX1ItTWRfZ3FPcWIwSzlBaUN1dkx3TUY1QTBwSTV2U21vNWg2UnZ0TVgyU1ZsNmRvUTRQdXR3NTBPel9qclF0aC1HQ2RLYzkxcnpCTGRuZ2pESm51TThFOXVFZV95aWpBWWtGTElMVHN5eWhhVUJmU0xWOVJPdzRGZ2FzNEFxTGEtNjRSNVJ0NEhhS0JFbU4wdA?oc=5",
+   "type": null,
+   "time": "2026-12-26T19:29:01Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "how-trump-eased-g42-s-access-to-nvidia-ai-chips-",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "How Trump Eased G42’s Access to Nvidia AI Chips After the $500 Million UAE Crypto Deal",
+   "summary": "How Trump Eased G42’s Access to Nvidia AI Chips After the $500 Million UAE Crypto Deal",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "How Trump Eased G42’s Access to Nvidia AI Chips After the $500 Million UAE Crypto Deal."
+    }
+   ],
+   "source": "fish4news.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YYjBYQUdfWHQ3MnNLelhZN0ZhR0EwZzJrN21WVEs5NV9GQ0FOelNhRUZUc1djVnh3aU1ZdEdoTXRRYVBxUkl3M1JmN29xbWhkREtSV1J6Y3JuN1VlUm1hZWFETFo0TTYybjJ1czVNUGplZlZ5?oc=5",
+   "type": null,
+   "time": "2026-12-26T17:09:00Z",
+   "countries": [
+    "United States of America",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iraq-tightens-security-across-baghdad-as-iran-ba",
+   "country": "Iraq",
+   "label": "IRAQ",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+   "summary": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "How serious is it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-26T12:38:46Z",
+   "countries": [
+    "Iraq",
+    "Iran",
+    "Lebanon"
    ]
   },
   {
@@ -115,7 +466,7 @@
    ]
   },
   {
-   "id": "2-women-killed-24-people-injured-by-debris-from-",
+   "id": "houthi-attack-kills-2-in-saudi-capital",
    "country": "Saudi Arabia",
    "label": "SAUDI ARABIA",
    "lat": 24.7,
@@ -123,383 +474,47 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "2 women killed, 24 people injured by debris from intercepted Houthi missile in Riyadh",
-   "summary": "2 women killed, 24 people injured by debris from intercepted Houthi missile in Riyadh",
+   "headline": "Houthi Attack Kills 2 in Saudi Capital",
+   "summary": "Houthi Attack Kills 2 in Saudi Capital",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "2 women killed, 24 people injured by debris from intercepted Houthi missile in Riyadh."
+     "text": "Houthi Attack Kills 2 in Saudi Capital."
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2U3YW5IRkN4dlU5WnlGX0xSM1hQYks1NXpfVkphQ0VfdHRudExLemUtY3VuUkpOcW01UFYzMmtDZU1wbDZud2E1bVZZa3F3eHVIdm5xSzljSzlXazc4Q1BkZ1NiX0RMdFRxWXpzUWZSRG5CajY2VExRTkhDQ3JPR0cyTGRMaHVqX196ZGw2MkdjZFF6T0ZlUFBLcF8zZ2tQWVh3MFpOcnk5dk4xUHpMeURDVElXREViRDRmeGlIeWNJZ2c?oc=5",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX250cHJBTlY5RkVYRzg5TW9EN0g5R3FZV2dkUHlMdlZfTWdlbFlicDlWdEZNQWZ4QV9ERVl2NnVBa0NxYjJxNHJSRElmTTZYWmVYcVJFRU5wempjTVFGMENMT2NnQVRYRXFSQTVjZU5JbUV2Zjd5MXFraDB4MDVmXzFrY014SktTUEdkSjZB?oc=5",
    "type": null,
-   "time": "2026-12-26T15:07:15Z",
+   "time": "2026-12-26T16:49:00Z",
    "countries": [
     "Saudi Arabia",
     "Yemen"
    ]
   },
   {
-   "id": "russian-strikes-pummel-ukraine-as-christmas-ceas",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-   "summary": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russian strikes pummel Ukraine as Christmas ceasefire expires."
-    }
-   ],
-   "source": "NBC News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5",
-   "type": null,
-   "time": "2026-12-26T14:45:49Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "russia-hammers-kyiv-after-christmas-cease-fire-e",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "info",
-   "category": "World",
-   "headline": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-   "summary": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russia Hammers Kyiv After Christmas Cease-Fire Ends."
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWlFa0xLYkN0ejhkMDNIaGJfUmdVcVZtaXJ4Wmo5TktiWXQtdkJjUzQ3RE9zQ2NDQ2xzdmtOWVRtdWlEUHFqOXNWNFB1M0ZwaDdsNkYtZTFuZVZmYWRDSmVIcWFQQmFUYVhIZ196RW44S0lkM2kyQU85OVdwd3BmNDJ6Y3o?oc=5",
-   "type": null,
-   "time": "2026-12-26T13:11:00Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "russia-resumes-strikes-across-ukraine-after-ceas",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russia resumes strikes across Ukraine after ceasefire ends."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-26T13:05:14Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "iraq-tightens-security-across-baghdad-as-iran-ba",
-   "country": "Iraq",
-   "label": "IRAQ",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
+   "id": "kata-ib-hezbollah-threatens-us-embassy-zaidi-s-b",
+   "country": "Lebanon",
+   "label": "LEBANON",
+   "lat": 33.9,
+   "lon": 35.8,
+   "flag": "🇱🇧",
    "severity": "high",
-   "category": "Middle East",
-   "headline": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-   "summary": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+   "category": "Business",
+   "headline": "Kata’ib Hezbollah threatens US embassy, Zaidi’s business interests and UAE",
+   "summary": "Kata’ib Hezbollah threatens US embassy, Zaidi’s business interests and UAE",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What's the situation now?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy."
+     "text": "Kata’ib Hezbollah threatens US embassy, Zaidi’s business interests and UAE."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+   "source": "Rudaw",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX3pxREI4RFYxeEZza3g3Mk5uMm53a0cwNThwc3d0V2dNLUQxd016b1lKZEFaZ1VoM1dVbTlsblp0RkRvREwzclJoMXJQOFd6OV9BTlh1ZEVZSGk4OUIyODhTX1FlQU5Uc1gxeVkyUTRoRUx5RjFic2RQZi10a0E3YmV2M0pxZFVIcGpWXzE4c3JCRlp0TXd1Z3VPclBTNklSTkJmSmhObmJhekJCY3BuaEpsQlNIUzFXM0ZQR3NjYkdBb2tDT1E?oc=5",
    "type": null,
-   "time": "2026-12-26T12:38:46Z",
+   "time": "2026-12-26T12:00:16Z",
    "countries": [
-    "Iraq",
-    "Iran",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "iran-backed-iraqi-militia-warns-residents-to-mov",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "Iran-Backed Iraqi Militia Warns Residents to Move Away From U.S. Embassy",
-   "summary": "Iran-Backed Iraqi Militia Warns Residents to Move Away From U.S. Embassy",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran-Backed Iraqi Militia Warns Residents to Move Away From U.S. Embassy."
-    }
-   ],
-   "source": "Haaretz",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUS1jWi1oekFDNGZjRmctMTM2TmlnM1pDYTNIRWVzRXh2d25qcEE4SjNJcDExN1dDdzJMWUtEZHNrNkZ4aWRSY0N2c0Vib0h4aDdPUEh1RUUwc1BOV2JPR1pJX1hIN2p4S2tiX1pIRk56VWdiY19mcmNLLWNTY3pLenJEZ2JuVUdCSi1HTm5GTEVMNThUUmRDWC13VVRjMXB3Y1ZrU1BWb1VlUEpLYjNTa1cxVEhWSGFINjlzUTV5Sm0wbUFWRC1aRUxyNGtvZDVLdm53WDFCVF90NFFCNGhnNnZPWDllZVZ5cnpKVDhncFdwM1JnQ05wallkTlNJUEJncVFGVEJCMA?oc=5",
-   "type": null,
-   "time": "2026-12-26T13:26:00Z",
-   "countries": [
-    "Iran",
-    "Iraq",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "largest-draft-vessel-in-karachi-port-s-history-b",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
-   "summary": "ISLAMABAD: The largest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ISLAMABAD: The largest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053913/largest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
-   "type": null,
-   "time": "2026-12-26T08:40:47Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "iran-says-no-serious-ceasefire-talks-underway-wi",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran says no serious ceasefire talks underway with US as war passes 300 days",
-   "summary": "Iran says no serious ceasefire talks underway with US as war passes 300 days",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran says no serious ceasefire talks underway with US as war passes 300 days."
-    }
-   ],
-   "source": "Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5",
-   "type": "LIVE",
-   "time": "2026-12-26T12:06:11Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "iran-says-another-oil-tanker-catches-fire-after-",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz",
-   "summary": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLTBCRjZXZGdtRmlyOHNpeXoxaFB0MUdGdzQ0RHMtU2o3eUNaM0phNUxQbWkyZVV6WDZveDBUNjR6c2dCM0xVYzYxd2t2RFpnWGk2VVRqTWZ6UEJTbGZUZ0RrVDdOc0lCUkVKeTFEbDhSNFZpSTVKeGFWTjBTTmhhdU5uaENWMUtjd1VIV3FmX3lPeFFNN1gzdXBDZ0hPUXhhOVZtZUhVUVpaM1NfcC16Tk85a0tPcklnM05WVnhHekxNY1R1WTB3?oc=5",
-   "type": null,
-   "time": "2026-12-26T09:11:59Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "russia-attacks-kyiv-after-christmas-ceasefire-on",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-   "summary": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russia attacks Kyiv after Christmas ceasefire, one person killed."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-   "type": null,
-   "time": "2026-12-26T12:02:44Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "saudi-led-coalition-intercepts-houthi-cruise-mis",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Saudi-led coalition intercepts Houthi cruise missile targeting Riyadh region",
-   "summary": "Saudi-led coalition intercepts Houthi cruise missile targeting Riyadh region",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Saudi-led coalition intercepts Houthi cruise missile targeting Riyadh region."
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTjFnU3BFd2lBejBaWTczQXJRN1VndnRpVUhDcmI0aFBwYktqRjRONVM4TDFXWjAtd3o0NUc3Uk9OdDVmRUt6cFhtdzdIT1VZaTFucWhmdkl1dFNTbk9aT0dqOUhKRC1IOTAwdnFwUFlPcWNMSHdwanR3RDJoS0JGRHIteWNMbHdoSFctZExEQXNBbE5GT1BNd3lOeUhxUG9QaG5LT3NjdGxVNFNVcWtfa0xFODltTHI4c201NDJB?oc=5",
-   "type": null,
-   "time": "2026-12-26T11:55:31Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "russian-missile-attack-kills-one-in-ukraine-afte",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Russian missile attack kills one in Ukraine after Christmas truce ends",
-   "summary": "Russian missile attack kills one in Ukraine after Christmas truce ends",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russian missile attack kills one in Ukraine after Christmas truce ends."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3k4ODFxZUZGMzNuTHZZOG5KdDZaNmNxVmxBNnA4NDczQXphZGJ2dFJsUkZ1dXk2WnJDbl9KTkJiN0I3ODdIOXZHRGctQnZjVmhGNVdDd2ZpQlpVSXZkaWZQNlcweklTSGtHY0IzdTkwNWUwaU9RM1VoU293RnI0R2ZmckhnUGVCczROODFJektXeEZxejN0elA3cjBDcS15MjBEMkxnWHI5akh4alo3b1Bn0gG3AUFVX3lxTE5SbTNrODZaaXh5c2kwTUQwWXpkY0pNVF9GME9jZ3ByYmdOT0JHYjRNWHNZeHZlX0dERnJSdHdGbkFHbEpNTGJfVy03VU9XUjFiVGUzMkZpSGJ1Y0pTNzdWNTluUlhFUFdaY3JsOGRpV2ozX1RNaDNtcDU0TXp3cGVDdmJPTDYybG9qOHZvTGI2NXZBSXBZOG96bHZkcGg0MFpldzhsTFBWYXhacmhGVm1MNncwQjFrYw?oc=5",
-   "type": null,
-   "time": "2026-12-26T10:35:17Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "middle-east-war-from-kuwait-drone-attacks-to-hor",
-   "country": "Kuwait",
-   "label": "KUWAIT",
-   "lat": 29.3,
-   "lon": 47.7,
-   "flag": "🇰🇼",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Middle East war: From Kuwait drone attacks to Hormuz tensions, the latest updates for UAE residents",
-   "summary": "Middle East war: From Kuwait drone attacks to Hormuz tensions, the latest updates for UAE residents",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Middle East war: From Kuwait drone attacks to Hormuz tensions, the latest updates for UAE residents."
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZVVRQmxpLTMycnhkbFdmX25CS0RZWDkwYVlBd05fbzR5aENFeHNLaGhycVdnQmsyUDctdFJ2VFMxbnU3NHpKZXp0dUh0a0xBNmJla3hLY2dzQ01OWFByNi1Lc3VoZFU5bmRrQVVmd0o1MldJSm5NdWFEdkd0YWJSMEV6UmpORDBBY3hhVk5JOFJWWTlUUk1sV2poNTBnME5feHpjU01iT1FfbVM1RWNoaXZub1FONzZPVjZwM3dEN21sZmNsR3Z1cmlsdE5MbVd3d0tVSXczcErSAesBQVVfeXFMTkt5Q0xnN0RBOHlSNWtTTnp0YlpILWhkRmNIQ3FTSE1fYjBGZ1BZYUZyVVJHY1lpYmpEZ3lKdXlqS0hVY1RfaHhWU1BUdXBUTTNNVlVfVHB2aWM5dEROazJPNENyZ3YtZkNPMXZXVlBUSFRBNENEeG1mU3IxX243NERYTm9JanF4NG9KM2lZV1NBTG02eGNKcDFGYXlrTW5PaUthZGpWVXZKMVhzV3k4bHpzRUp5VDI2aUNuWjA0UUs3aG1nelFrdi1vOHo0VGdaN0ZXU2hIODVkdDFBRm5XTmdvRkVydnlnbU9rcw?oc=5",
-   "type": null,
-   "time": "2026-12-26T05:52:57Z",
-   "countries": [
-    "Kuwait",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "pakistan-customs-arrests-two-over-saudi-uae-curr",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "high",
-   "category": "Middle East",
-   "headline": "Pakistan Customs arrests two over Saudi, UAE currency smuggling bid at Islamabad airport",
-   "summary": "Pakistan Customs arrests two over Saudi, UAE currency smuggling bid at Islamabad airport",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan Customs arrests two over Saudi, UAE currency smuggling bid at Islamabad airport."
-    }
-   ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVjl2bHV3V3p6SkE5RURTLThTd2c4bXotZlFhX0IxMHlaem9WMWRoa1kxTEY1NVdjTVNaSmphcE8xd0cyTjhTWElFcjQ0UlM4MTlYckVNMGFvcjZOR3Etb28yeGtobGNiLW9YWi1tRTNxaEtWSzdxLWlOVVZoOHdzVEpJNWxXemQ4NHJkN1RQQ1VkdzZXOVdlWTdHcnhoUWVfSU1rel9vbjRMZ2kydlVJT2pqWE40RDgteWtzRmh4VG51bVlZNXBz?oc=5",
-   "type": null,
-   "time": "2026-12-26T13:10:27Z",
-   "countries": [
-    "Saudi Arabia",
-    "Pakistan",
+    "Lebanon",
+    "United States of America",
     "United Arab Emirates"
    ]
   }

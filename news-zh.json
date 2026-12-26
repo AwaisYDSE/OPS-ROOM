@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T01:50:21.841030Z",
+ "updated": "2026-12-26T19:45:13.631576Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
   {
-   "id": "pakistan-shuts-al-jazeera-bureau-in-islamabad",
+   "id": "al-jazeera-responds-to-pakistan-s-closure-of-its",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
@@ -12,59 +12,110 @@
    "flag": "🇵🇰",
    "severity": "info",
    "category": "Pakistan",
-   "headline": "巴基斯坦关闭半岛电视台伊斯兰堡分社",
-   "summary": "闭路电视捕捉到安全官员参与关闭半岛电视台伊斯兰堡分社的画面。",
+   "headline": "半岛电视台回应巴基斯坦关闭伊斯兰堡分社",
+   "summary": "半岛电视台回应巴基斯坦关闭伊斯兰堡分社",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "巴基斯坦关闭半岛电视台伊斯兰堡分社。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "好吧，还有什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "闭路电视捕捉到安全官员参与关闭半岛电视台伊斯兰堡分社的画面。"
+     "text": "半岛电视台对巴基斯坦关闭伊斯兰堡分社做出回应。"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
    "type": null,
-   "time": "2026-12-25T19:45:43Z",
+   "time": "2026-12-26T15:46:05Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "iran-backed-militia-claims-attack-on-us-base-in-",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "missile-debris-kills-two-women-in-riyadh-as-yeme",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
    "severity": "critical",
-   "category": "World",
-   "headline": "伊朗支持的民兵声称袭击了美国驻科威特基地，引起地区谴责",
-   "summary": "伊朗支持的民兵声称袭击了美国驻科威特基地，引起地区谴责",
+   "category": "Middle East",
+   "headline": "也门战斗加剧，导弹碎片在利雅得造成两名妇女死亡",
+   "summary": "随着新一轮战斗加剧也门的人道主义危机，利雅得出现了自 10 月份以来首例与冲突有关的死亡事件。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "伊朗支持的民兵声称袭击了美国驻科威特基地，引发地区谴责。"
+     "text": "随着也门战斗的加剧，导弹碎片在利雅得造成两名妇女死亡。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "随着新一轮战斗加剧也门的人道主义危机，利雅得出现了自 10 月份以来首例与冲突有关的死亡事件。"
     }
    ],
-   "source": "Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
-   "type": "LIVE",
-   "time": "2026-12-26T00:55:34Z",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-26T17:54:47Z",
    "countries": [
-    "United States of America",
-    "Iran",
-    "Kuwait"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
-   "id": "at-least-19-people-killed-in-suicide-bombing-at-",
+   "id": "two-women-killed-from-intercepted-houthi-missile",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "沙特阿拉伯称，两名妇女在利雅得地区拦截的胡塞导弹中丧生",
+   "summary": "沙特阿拉伯称，两名妇女在利雅得地区拦截的胡塞导弹中丧生",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "沙特阿拉伯称，两名妇女因利雅得地区上空拦截的胡塞武装导弹而丧生。"
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
+   "type": null,
+   "time": "2026-12-26T16:45:53Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "russia-pounds-kyiv-with-missiles-shortly-after-f",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "第一次圣诞节停火结束后不久，俄罗斯用导弹袭击基辅",
+   "summary": "第一次圣诞节停火结束后不久，俄罗斯用导弹袭击基辅",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "第一次圣诞节停火结束后不久，俄罗斯用导弹袭击了基辅。"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+   "type": null,
+   "time": "2026-12-26T17:35:47Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "al-jazeera-network-banned-from-operating-in-paki",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
@@ -72,45 +123,148 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "巴基斯坦葬礼上发生自杀式爆炸事件 至少19人死亡",
-   "summary": "当地媒体报道称，开伯尔-普赫图赫瓦省爆炸造成的死亡人数可能会进一步上升。",
+   "headline": "半岛电视台网络被禁止在巴基斯坦运营",
+   "summary": "该广播公司表示，此举部分是因为其报道了武装袭击事件，破坏了新闻自由。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "巴基斯坦葬礼上发生自杀式爆炸事件，造成至少19人死亡。"
+     "text": "半岛电视台网络被禁止在巴基斯坦运营。"
     },
     {
      "role": "COMMANDER",
-     "text": "确认了吗？"
+     "text": "到目前为止我们知道什么？"
     },
     {
      "role": "ANALYST",
-     "text": "当地媒体报道称，开伯尔-普赫图赫瓦省爆炸造成的死亡人数可能会进一步上升。"
+     "text": "该广播公司表示，此举部分是因为其报道了武装袭击事件，破坏了新闻自由。"
     }
    ],
    "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-24T15:31:12Z",
+   "time": "2026-12-26T07:05:51Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "iran-threatens-us-ai-infrastructure-if-war-resum",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
+   "id": "russia-unleashes-attacks-on-ukraine-as-christmas",
+   "country": "Ukraine",
+   "label": "乌克兰",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
    "severity": "critical",
-   "category": "Tech",
-   "headline": "如果战争重新爆发，伊朗将威胁美国的人工智能基础设施。有什么利害关系？",
-   "summary": "伊朗发言人威胁海湾地区与美国相关的人工智能基础设施，警告不要采取新的军事行动。",
+   "category": "World",
+   "headline": "圣诞节休战结束后俄罗斯对乌克兰发动袭击",
+   "summary": "圣诞节休战结束后俄罗斯对乌克兰发动袭击",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "如果战争重新爆发，伊朗将威胁美国的人工智能基础设施。有什么危险？"
+     "text": "圣诞节休战结束后，俄罗斯对乌克兰发动袭击。"
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnFvSDVSZklyWUNJR3drbFowTWljWlZmX0dLYkpCVGhLd1NsQ2hlZXJMQ3dwZXpmaHE5eXU1YzkxU285YnRGMDRFMGFzdnhqQkJ5a0pRRGdiM1RvWlNVbkswMnE4SENoWXY4V3FjQ0FGNDRsbk56U3cwWFVSUlNhNVhJTnlQRW02Rk1nTjRkendrUDh2U2RPSTJWQ2FwRGMwUmczaVQ3a1pvOHc?oc=5",
+   "type": null,
+   "time": "2026-12-26T14:24:00Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "iraq-puts-security-forces-on-highest-alert-after",
+   "country": "Iraq",
+   "label": "伊拉克",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "伊朗支持的民兵威胁后伊拉克安全部队处于最高戒备状态",
+   "summary": "伊朗支持的民兵威胁后伊拉克安全部队处于最高戒备状态",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "在伊朗支持的民兵威胁后，伊拉克将安全部队置于最高戒备状态。"
+    }
+   ],
+   "source": "GV Wire",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVU9KenRURXlmZWJHTFJreFdsd1A0eUk3d3NzNlVad2lQOHJyQkRKTTdVRWNGTlZDc0pGdzllaXlZdTRqUlNQUmx4SXFwb3BDZ2o1MkFHOGhSWXQtSXpuVV9lVE1hejViT0ViSkJJXzVqQW9NOElHbWE2XzBqQjFKa1QyQkRLSXh5TS1OUTcwdVNpeEFhbjdRUHdoeGlYanV1Y3FlZHU4T3Z3QQ?oc=5",
+   "type": null,
+   "time": "2026-12-26T17:34:59Z",
+   "countries": [
+    "Iraq",
+    "Iran"
+   ]
+  },
+  {
+   "id": "uae-petrol-prices-for-january-2027-could-ease-as",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "随着石油价格回落，2027 年 1 月阿联酋汽油价格可能会下跌",
+   "summary": "随着石油价格回落，2027 年 1 月阿联酋汽油价格可能会下跌",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "随着石油价格回落，2027 年 1 月阿联酋汽油价格可能会下跌。"
+    }
+   ],
+   "source": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUllhR0FJcVFKb3pGSnhKM0JZSEMwRFVscnliNnczS05XZGQ3YzlzbFpQZmZBTDhhQVRudHJWU0xpS245Y3BXLTM1RjdqZnc5cVo2RzV0UE1FSlJzSnpQT2w1VHhKVTJnd2JXZW93THlwblhnTG9sc1R3NHdTckt4djg5bDZSTjNvd00teE1BR3ZwV3J2UVM4a3ZmMkVBaEFydUpFWDJ2TkhLei10N1Z6LUhTZDVKN1MwVFlPQg?oc=5",
+   "type": null,
+   "time": "2026-12-26T07:52:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "russian-strikes-pummel-ukraine-as-christmas-ceas",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "圣诞停火到期后俄罗斯空袭乌克兰",
+   "summary": "圣诞停火到期后俄罗斯空袭乌克兰",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "圣诞节停火到期后，俄罗斯对乌克兰发动袭击。"
+    }
+   ],
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5",
+   "type": null,
+   "time": "2026-12-26T14:45:49Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "iran-says-oil-tanker-ablaze-after-sea-mine-colli",
+   "country": "Iran",
+   "label": "霍尔木兹海峡",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "伊朗称霍尔木兹海雷碰撞后油轮起火",
+   "summary": "伊朗海军表示，一艘油轮在霍尔木兹海峡触雷后起火。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "伊朗称霍尔木兹海雷碰撞后油轮起火。"
     },
     {
      "role": "COMMANDER",
@@ -118,33 +272,32 @@
     },
     {
      "role": "ANALYST",
-     "text": "伊朗发言人威胁海湾地区与美国相关的人工智能基础设施，警告不要采取新的军事行动。"
+     "text": "伊朗海军表示，一艘油轮在霍尔木兹海峡触雷后起火。"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
    "type": null,
-   "time": "2026-12-25T22:13:39Z",
+   "time": "2026-12-26T16:55:29Z",
    "countries": [
-    "Iran",
-    "United States of America"
+    "Iran"
    ]
   },
   {
-   "id": "china-warns-of-chaos-if-trump-signs-chip-exports",
-   "country": "China",
-   "label": "中国",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
+   "id": "ukraine-accuses-russia-of-firing-north-korean-mi",
+   "country": "Ukraine",
+   "label": "乌克兰",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
    "severity": "critical",
-   "category": "Tech",
-   "headline": "中国警告特朗普签署芯片出口法案将引发“混乱”",
-   "summary": "特朗普承认，该立法“可能会引发大规模贸易战，甚至更糟”。",
+   "category": "World",
+   "headline": "乌克兰指责俄罗斯向基辅核电站发射朝鲜导弹",
+   "summary": "泽连斯基警告称，莫斯科正在储备导弹，以便在年底前发动新的“大规模”袭击。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "中国警告称，如果特朗普签署芯片出口法案，将会出现“混乱”。"
+     "text": "乌克兰指责俄罗斯向基辅核电站发射朝鲜导弹。"
     },
     {
      "role": "COMMANDER",
@@ -152,50 +305,136 @@
     },
     {
      "role": "ANALYST",
-     "text": "特朗普承认，该立法“可能会引发大规模贸易战，甚至更糟”。"
+     "text": "泽连斯基警告称，莫斯科正在储备导弹，以便在年底前发动新的“大规模”袭击。"
     }
    ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
    "type": null,
-   "time": "2026-12-25T21:25:32Z",
+   "time": "2026-12-26T18:44:12Z",
    "countries": [
-    "China",
-    "United States of America"
+    "Ukraine",
+    "Russia",
+    "North Korea"
    ]
   },
   {
-   "id": "russia-launches-missile-attack-on-kyiv-after-chr",
-   "country": "Ukraine",
-   "label": "乌克兰",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "info",
-   "category": "World",
-   "headline": "圣诞节停火到期后俄罗斯对基辅发动导弹袭击",
-   "summary": "基辅市长维塔利·克里琴科报告了该市发生爆炸事件，敦促居民避难。",
+   "id": "deepest-draft-vessel-in-karachi-port-s-history-b",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "卡拉奇港历史上吃水最深的船舶停泊在南亚巴基斯坦码头",
+   "summary": "伊斯兰堡：卡拉奇港历史上吃水最深的船舶周六成功靠泊南亚巴基斯坦码头（SAPT）。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "圣诞节停火期满后，俄罗斯对基辅发动导弹袭击。"
+     "text": "卡拉奇港历史上吃水最深的船舶停泊在南亚巴基斯坦码头。"
     },
     {
      "role": "COMMANDER",
-     "text": "明白了。继续。"
+     "text": "到目前为止我们知道什么？"
     },
     {
      "role": "ANALYST",
-     "text": "基辅市长维塔利·克里琴科报告了该市发生爆炸事件，敦促居民避难。"
+     "text": "伊斯兰堡：卡拉奇港历史上吃水最深的船舶周六成功靠泊南亚巴基斯坦码头（SAPT）。"
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2053913/deepest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
    "type": null,
-   "time": "2026-12-26T01:15:47Z",
+   "time": "2026-12-26T16:02:58Z",
    "countries": [
-    "Ukraine",
-    "Russia"
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "the-uae-strongly-condemns-the-terrorist-attack-t",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "阿联酋强烈谴责针对乍得军事巡逻队的恐怖袭击",
+   "summary": "阿联酋强烈谴责针对乍得军事巡逻队的恐怖袭击",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "阿联酋强烈谴责针对乍得军事巡逻队的恐怖袭击。"
+    }
+   ],
+   "source": "صوت الإمارات",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVXVBMUtjZ0N2VFhMdmhRSFhXd3lnNHUxV043VHhvak1teEVxN0VoRGlLME91cEgzdXJKS19BaXBDSDVyX1ItTWRfZ3FPcWIwSzlBaUN1dkx3TUY1QTBwSTV2U21vNWg2UnZ0TVgyU1ZsNmRvUTRQdXR3NTBPel9qclF0aC1HQ2RLYzkxcnpCTGRuZ2pESm51TThFOXVFZV95aWpBWWtGTElMVHN5eWhhVUJmU0xWOVJPdzRGZ2FzNEFxTGEtNjRSNVJ0NEhhS0JFbU4wdA?oc=5",
+   "type": null,
+   "time": "2026-12-26T19:29:01Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "how-trump-eased-g42-s-access-to-nvidia-ai-chips-",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "在阿联酋 5 亿美元加密货币交易之后，特朗普如何放宽 G42 使用 Nvidia AI 芯片的权限",
+   "summary": "在阿联酋 5 亿美元加密货币交易之后，特朗普如何放宽 G42 使用 Nvidia AI 芯片的权限",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "在 5 亿美元的阿联酋加密交易之后，特朗普如何放宽 G42 使用 Nvidia AI 芯片的权限。"
+    }
+   ],
+   "source": "fish4news.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YYjBYQUdfWHQ3MnNLelhZN0ZhR0EwZzJrN21WVEs5NV9GQ0FOelNhRUZUc1djVnh3aU1ZdEdoTXRRYVBxUkl3M1JmN29xbWhkREtSV1J6Y3JuN1VlUm1hZWFETFo0TTYybjJ1czVNUGplZlZ5?oc=5",
+   "type": null,
+   "time": "2026-12-26T17:09:00Z",
+   "countries": [
+    "United States of America",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iraq-tightens-security-across-baghdad-as-iran-ba",
+   "country": "Iraq",
+   "label": "伊拉克",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "由于伊朗支持的武装分子发出威胁，伊拉克加强了巴格达的安全",
+   "summary": "在卡塔布真主党威胁美国大使馆后，内政部长下令部署安全部队。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "由于伊朗支持的武装分子发出威胁，伊拉克加强了巴格达的安全。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有多严重？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "在卡塔布真主党威胁美国大使馆后，内政部长下令部署安全部队。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-26T12:38:46Z",
+   "countries": [
+    "Iraq",
+    "Iran",
+    "Lebanon"
    ]
   },
   {
@@ -228,323 +467,54 @@
    ]
   },
   {
-   "id": "jake-paul-knocked-out-by-cedric-doumbe-in-dubai",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "杰克·保罗 (Jake Paul) 在迪拜被塞德里克·杜姆 (Cedric Doumbe) 击倒",
-   "summary": "杰克·保罗 (Jake Paul) 在迪拜被塞德里克·杜姆 (Cedric Doumbe) 击倒",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "杰克·保罗 (Jake Paul) 在迪拜被塞德里克·杜姆 (Cedric Doumbe) 击倒。"
-    }
-   ],
-   "source": "iHeart",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUJnQ0JHQ0VlY28wQUR6NUxqYXB1eGZTWDFReUp5akZ5TENIMkdXWFJYUVVCclBrX3piV0ZjT1lnSmxiZUp2OXJaZlg1SFNRVUt3R3FGS2Jfekk1ZFN4cGg2VTlscDdRY3RFNEozQ3gxSnVtV09mSlVlV2xCbU1QNkxvNVRzcGZTczB1c01XU3A2V0dv0gGcAUFVX3lxTE5DNVVVdHM2aGRWRE4ySTF0d2huQkF1X0lqaEUyR041OGhsNVZ0emlMNnNScTVlSVB1U09Sc2xvRUJ2dFlCWnFheVJlNTBMa3dTeUdfeXFmZkVFcnpwN1N3dzZaTmFGT08wM2VLbEFSME5scVdxVUVGTWR0VzZnTl9Xd2R1WlA4cmF2RmE5cG50a3VhR21nZlRKMThiTA?oc=5",
-   "type": null,
-   "time": "2026-12-25T12:47:07Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "iran-war-live-air-strike-hits-vessel-at-yemen-s-",
-   "country": "Yemen",
-   "label": "也门",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "伊朗战争实况：空袭袭击了也门胡塞武装控制的拉斯伊萨港口的船只",
-   "summary": "伊朗海军表示，霍尔木兹附近的两艘油轮因地雷起火，胡塞武装控制的也门加油站遭到空袭。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "伊朗战争实况：空袭袭击也门胡塞武装控制的拉斯伊萨港口的船只。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "伊朗海军表示，霍尔木兹附近的两艘油轮因地雷起火，胡塞武装控制的也门加油站遭到空袭。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-26T00:00:00Z",
-   "countries": [
-    "Yemen",
-    "Iran"
-   ]
-  },
-  {
-   "id": "pope-leo-xiv-laments-suffering-of-children-in-uk",
-   "country": "Ukraine",
-   "label": "乌克兰",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "info",
-   "category": "World",
-   "headline": "教皇利奥十四世在圣诞致辞中对乌克兰、加沙和苏丹儿童遭受的苦难表示哀悼",
-   "summary": "教宗谈到了持续冲突的黑暗，以及孤独者和无家可归者所经历的一切。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "教皇利奥十四世在圣诞致辞中对乌克兰、加沙和苏丹儿童遭受的苦难表示哀悼。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "明白了。继续。"
-    },
-    {
-     "role": "ANALYST",
-     "text": "教宗谈到了持续冲突的黑暗，以及孤独者和无家可归者所经历的一切。"
-    }
-   ],
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kanhoU3ZRZ2Ftc1dEZHI0R3JaT0RmYnJNYUgxRXYzUGI1TWlJQjFablVid01FSGJnYm84R1JtNFpkSnVyZFlaVzNwT3VCMDJoMlhYeDBUMWliT1lHN2l5b0pVUFRycjBudGVubE4tRmVFZC0xWUdtMQ?oc=5",
-   "type": null,
-   "time": "2026-12-25T12:21:37Z",
-   "countries": [
-    "Ukraine",
-    "Palestine",
-    "Sudan"
-   ]
-  },
-  {
-   "id": "finland-says-object-it-shot-down-was-highly-like",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "芬兰称其击落的物体“极有可能”是俄罗斯巡航导弹，并报告了新的领空侵犯事件",
-   "summary": "芬兰称其击落的物体“极有可能”是俄罗斯巡航导弹，并报告了新的领空侵犯事件",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "芬兰表示，其击落的物体“极有可能”是俄罗斯巡航导弹，并报告了新的领空侵犯事件。"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "type": null,
-   "time": "2026-12-25T21:40:21Z",
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "two-tankers-hit-mines-east-of-hormuz-iranian-nav",
-   "country": "Iran",
-   "label": "霍尔木兹海峡",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "伊朗海军称两艘油轮在霍尔木兹以东触雷",
-   "summary": "伊朗海军称两艘油轮在霍尔木兹以东触雷",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "伊朗海军称，两艘油轮在霍尔木兹以东触雷。"
-    }
-   ],
-   "source": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMzlycjJtOU5jWVJDTWdNVmUzV1N6ajE4bkprRkJ2LVVudlBMcFZFa1BNOVFaQld4dTdSNVB0WmdQYVBJenhXVmxSRk9TMmZGQVY4MzJKV1h1VFpPRlFLYzdKRWxldXlaRndncDl6QWJZMmFkUVVkV2Y3QWtvZ0p5WVc4XzItTkFsMUdYOGFfNUlUNTZSR21pRUJMbV94aUw4cmJBSmNXWVVfSTlP?oc=5",
-   "type": null,
-   "time": "2026-12-25T22:26:00Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "russian-attack-kills-2-as-moscow-and-kyiv-trade-",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "俄罗斯袭击造成两人死亡，莫斯科和基辅相互指责违反圣诞休战协议",
-   "summary": "市长维塔利·克里琴科 (Vitali Klitschko) 在 48 小时停火期满后表示，弹道导弹袭击了基础设施。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "莫斯科和基辅相互指责违反圣诞休战协议，俄罗斯袭击造成两人死亡。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "市长维塔利·克里琴科 (Vitali Klitschko) 在 48 小时停火期满后表示，弹道导弹袭击了基础设施。"
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
-   "type": null,
-   "time": "2026-12-25T17:05:00Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "unidentified-projectile-sets-tanker-ablaze-off-s",
+   "id": "houthi-attack-kills-2-in-saudi-capital",
    "country": "Saudi Arabia",
    "label": "沙特阿拉伯",
    "lat": 24.7,
    "lon": 46.7,
    "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "身份不明的射弹在沙特阿拉伯朱拜勒海岸附近点燃了油轮",
-   "summary": "身份不明的射弹在沙特阿拉伯朱拜勒海岸附近点燃了油轮",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "身份不明的射弹在沙特阿拉伯朱拜勒海岸附近点燃了油轮。"
-    }
-   ],
-   "source": "Türkiye Today",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUFZkWVBPOXZ6Wm1vT1lPZEZZYUU1Zlo2czdBVzFhZy1NTGM2ZTR0RUN0MHhCLXhsVnIyWHVKdVFDVGY1akxEcExQa0tDNHBOaU55MnR3TVNjR3lLNm5TaC1zbnNjSHotcG9NazBrOG1DOURHdU1IcElhNV9UQXVlVEVwN2N0UEM4clBlWDhQa0trc2ROdDBRajAxdzZTRzladGV5enZlbUt2eVlaYWx5VC1YSGs0NmlR?oc=5",
-   "type": null,
-   "time": "2026-12-25T15:59:25Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "iran-condemns-deadly-terrorist-attack-in-pakista",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
    "severity": "critical",
-   "category": "Pakistan",
-   "headline": "伊朗谴责巴基斯坦发生的致命恐怖袭击",
-   "summary": "伊朗谴责巴基斯坦发生的致命恐怖袭击",
+   "category": "Middle East",
+   "headline": "沙特首都胡塞武装袭击造成2人死亡",
+   "summary": "沙特首都胡塞武装袭击造成2人死亡",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "伊朗谴责巴基斯坦发生的致命恐怖袭击。"
+     "text": "沙特首都胡塞武装袭击造成两人死亡。"
     }
    ],
-   "source": "Tasnim",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTBQQlh1WHc2OFBuZ3ZBZ1M1MFBrZmVfT2Q1ZEtBdzk4RVRhYUdxQWxqWUx6emZialJDV3ZPbkdVUkNsYjVMWWU3NllicFFpajRpd0hhX1BfLUxTNGF2bm1OVl9Nd0RWcnQ3UUlnOTBLeV92bEdhdGdSM0FVZDUzaFBEUGktZk5JQ3pNVm4yYjE2Tm1UMmxIbEg0b2phZVVTcnBTMdIBqgFBVV95cUxPc3FCbmpBNHlOeE1DZ294cnk1S2l6LUFjTnh2ajVsdkpGTFVjUXF4d1ZlYWRHZFVvN2tMT080VlpkOHJlYUFDUFlmbDU3dVRYYVB3LWZ2T2k5X1VKaklnSXlJQUwta3ZEZmhOQnFha3F4WEJHMng4WEZPOXZaVzFpVHBQQ2ZIN3I4R2tiV2s0RHp4NGxGRUp6NWliUVZGb1p2aXRzWUNWYmh5UQ?oc=5",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX250cHJBTlY5RkVYRzg5TW9EN0g5R3FZV2dkUHlMdlZfTWdlbFlicDlWdEZNQWZ4QV9ERVl2NnVBa0NxYjJxNHJSRElmTTZYWmVYcVJFRU5wempjTVFGMENMT2NnQVRYRXFSQTVjZU5JbUV2Zjd5MXFraDB4MDVmXzFrY014SktTUEdkSjZB?oc=5",
    "type": null,
-   "time": "2026-12-25T14:37:27Z",
+   "time": "2026-12-26T16:49:00Z",
    "countries": [
-    "Pakistan",
-    "Iran"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
-   "id": "king-charles-warns-of-technology-s-potential-for",
-   "country": "United Kingdom",
-   "label": "英国",
-   "lat": 52.5,
-   "lon": -1.5,
-   "flag": "🇬🇧",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "查尔斯国王在圣诞致辞中警告科技的潜在危害",
-   "summary": "英国国王查理三世在年度圣诞致辞中反思了科技可能造成的潜在危害",
+   "id": "kata-ib-hezbollah-threatens-us-embassy-zaidi-s-b",
+   "country": "Lebanon",
+   "label": "黎巴嫩",
+   "lat": 33.9,
+   "lon": 35.8,
+   "flag": "🇱🇧",
+   "severity": "high",
+   "category": "Business",
+   "headline": "卡塔伊布真主党威胁美国大使馆、扎伊迪的商业利益和阿联酋",
+   "summary": "卡塔伊布真主党威胁美国大使馆、扎伊迪的商业利益和阿联酋",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "查尔斯国王在圣诞致辞中警告科技的潜在危害。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "好吧，还有什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "英国国王查理三世在年度圣诞致辞中反思了科技可能造成的潜在危害"
+     "text": "卡塔伊布真主党威胁美国大使馆、扎伊迪的商业利益和阿联酋。"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+   "source": "Rudaw",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX3pxREI4RFYxeEZza3g3Mk5uMm53a0cwNThwc3d0V2dNLUQxd016b1lKZEFaZ1VoM1dVbTlsblp0RkRvREwzclJoMXJQOFd6OV9BTlh1ZEVZSGk4OUIyODhTX1FlQU5Uc1gxeVkyUTRoRUx5RjFic2RQZi10a0E3YmV2M0pxZFVIcGpWXzE4c3JCRlp0TXd1Z3VPclBTNklSTkJmSmhObmJhekJCY3BuaEpsQlNIUzFXM0ZQR3NjYkdBb2tDT1E?oc=5",
    "type": null,
-   "time": "2026-12-26T00:19:26Z",
+   "time": "2026-12-26T12:00:16Z",
    "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "how-is-iran-exporting-oil-despite-the-us-naval-b",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "尽管美国海上封锁，伊朗如何出口石油？",
-   "summary": "美国声称海上封锁阻止了伊朗的原油出口，而德黑兰则探索非官方路线并使出口多样化。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "尽管美国海上封锁，伊朗如何出口石油？"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "这对价格意味着什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "美国声称海上封锁阻止了伊朗的原油出口，而德黑兰则探索非官方路线并使出口多样化。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-25T18:18:20Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "uae-investors-give-up-49-stake-in-trump-s-propos",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "在国会调查之前，阿联酋投资者放弃了特朗普提议的加密货币银行 49% 的股份",
-   "summary": "在国会调查之前，阿联酋投资者放弃了特朗普提议的加密货币银行 49% 的股份",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "在国会调查之前，阿联酋投资者放弃了特朗普提议的加密货币银行 49% 的股份。"
-    }
-   ],
-   "source": "Crypto News",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nZVZ5TTlTRi1ZM29xRFpiVms3Zy1wTk9mR0FoYTNZVDVySkd5a1doOHpNU3F2TG90YXpBcG8wWWtwX3hkOWdZbHMydVE1cHZMTUNFS1BnWm81UndFRzRhWDJFVW1qaU9a?oc=5",
-   "type": null,
-   "time": "2026-12-25T20:31:28Z",
-   "countries": [
+    "Lebanon",
     "United States of America",
     "United Arab Emirates"
    ]
