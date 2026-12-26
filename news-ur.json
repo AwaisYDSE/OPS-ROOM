@@ -1,8 +1,68 @@
 {
- "updated": "2026-12-25T09:08:27.297518Z",
+ "updated": "2026-12-26T01:50:21.841030Z",
  "generator": "rss",
  "lang": "ur",
  "stories": [
+  {
+   "id": "pakistan-shuts-al-jazeera-bureau-in-islamabad",
+   "country": "Pakistan",
+   "label": "پاکستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "پاکستان نے اسلام آباد میں الجزیرہ کا بیورو بند کر دیا۔",
+   "summary": "سی سی ٹی وی نے الجزیرہ کے اسلام آباد بیورو کی بندش میں حصہ لینے والے سیکیورٹی اہلکاروں کو پکڑ لیا۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "پاکستان نے اسلام آباد میں الجزیرہ کا بیورو بند کر دیا۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ٹھیک ہے، اور کیا؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "سی سی ٹی وی نے الجزیرہ کے اسلام آباد بیورو کی بندش میں حصہ لینے والے سیکیورٹی اہلکاروں کو قید کر لیا۔"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-25T19:45:43Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "iran-backed-militia-claims-attack-on-us-base-in-",
+   "country": "United States of America",
+   "label": "ریاستہائے متحدہ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "ایران کی حمایت یافتہ ملیشیا نے کویت میں امریکی اڈے پر حملے کا دعویٰ کیا، جس کی علاقائی مذمت ہوئی۔",
+   "summary": "ایران کی حمایت یافتہ ملیشیا نے کویت میں امریکی اڈے پر حملے کا دعویٰ کیا، جس کی علاقائی مذمت ہوئی۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ایران کی حمایت یافتہ ملیشیا نے کویت میں امریکی اڈے پر حملے کا دعویٰ کیا، جس کی علاقائی مذمت ہوئی۔"
+    }
+   ],
+   "source": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
+   "type": "LIVE",
+   "time": "2026-12-26T00:55:34Z",
+   "countries": [
+    "United States of America",
+    "Iran",
+    "Kuwait"
+   ]
+  },
   {
    "id": "at-least-19-people-killed-in-suicide-bombing-at-",
    "country": "Pakistan",
@@ -21,7 +81,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "کوئی جانی نقصان؟"
+     "text": "کیا یہ تصدیق شدہ ہے؟"
     },
     {
      "role": "ANALYST",
@@ -37,473 +97,54 @@
    ]
   },
   {
-   "id": "jake-paul-suffers-knockout-loss-to-cedric-doumbe",
-   "country": "United Arab Emirates",
-   "label": "متحدہ عرب امارات",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "جیک پال کو دبئی میں کرسمس کے موقع پر سیڈرک ڈومبے سے ناک آؤٹ شکست کا سامنا کرنا پڑا",
-   "summary": "یوٹیوبر سے باکسر بنے پال کو ایک سال بعد رنگ میں واپسی پر ایک اور وحشیانہ شکست میں ڈومبے نے ناک آؤٹ کر دیا۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "جیک پال کو دبئی میں کرسمس کے موقع پر سیڈرک ڈومبے سے ناک آؤٹ شکست کا سامنا کرنا پڑا۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "سمجھ گیا چلو۔"
-    },
-    {
-     "role": "ANALYST",
-     "text": "یوٹیوبر سے باکسر بنے پال کو ایک سال بعد رنگ میں واپسی پر ایک اور وحشیانہ شکست میں ڈومبے نے ناک آؤٹ کر دیا۔"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-25T05:55:39Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "afghanistan-says-it-struck-pakistan-after-deadly",
-   "country": "Afghanistan",
-   "label": "افغانستان",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
-   "severity": "critical",
-   "category": "World",
-   "headline": "افغانستان کا کہنا ہے کہ پکتیکا میں پاکستانی فضائی حملے کے بعد اس نے پاکستان پر حملہ کیا۔",
-   "summary": "افغانستان کا کہنا ہے کہ پکتیکا میں پاکستانی فضائی حملے کے بعد اس نے پاکستان پر حملہ کیا۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "افغانستان کا کہنا ہے کہ پکتیکا میں پاکستانی فضائی حملے کے بعد اس نے پاکستان پر حملہ کیا۔"
-    }
-   ],
-   "source": "The SOFX Report",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXRwRXpiWkVsRWh3RkZwM0s3Vm53WHpKbmhkZEFBOVZYQWpyeUpzT3BSVXpoNG00akpNSFY0LXVPSWprUGRuVUUwMEFUTm52SXhoWV9QTDlqd3k2enVJNWU5aW0tS25NX19rM2Z0R0NYbzFkS3B3bll1LWozTUdnZERDUVo5YW1tZjJsVjAyelE1UmtEeFJ5ZDZ4azFsU1oxQkxqcQ?oc=5",
-   "type": null,
-   "time": "2026-12-25T05:07:43Z",
-   "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "ukraine-and-russia-trade-blame-over-violations-a",
-   "country": "Ukraine",
-   "label": "یوکرین",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "کرسمس جنگ بندی شروع ہوتے ہی یوکرین اور روس تجارت کی خلاف ورزیوں کا الزام لگا رہے ہیں۔",
-   "summary": "پوپ کے تبصرے ایسے وقت میں سامنے آئے ہیں جب روس اور یوکرین کے درمیان کرسمس کی 48 گھنٹے کی جنگ بندی بڑی حد تک برقرار ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "کرسمس جنگ بندی شروع ہوتے ہی یوکرین اور روس تجارت کی خلاف ورزیوں کا الزام لگا رہے ہیں۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "اقدام کیوں؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "پوپ کے تبصرے ایسے وقت میں سامنے آئے ہیں جب روس اور یوکرین کے درمیان کرسمس کی 48 گھنٹے کی جنگ بندی بڑی حد تک برقرار ہے۔"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-   "type": null,
-   "time": "2026-12-25T08:39:43Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "attacks-hit-gaza-and-saudi-arabia-beirut-s-chris",
-   "country": "Palestine",
-   "label": "فلسطین",
-   "lat": 31.6,
-   "lon": 34.6,
-   "flag": "🇵🇸",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "غزہ اور سعودی عرب پر حملے، بیروت کا کرسمس ٹری تبدیل کر دیا گیا، اور مشرق وسطیٰ کی دیگر خبریں",
-   "summary": "غزہ اور سعودی عرب پر حملے، بیروت کا کرسمس ٹری تبدیل کر دیا گیا، اور مشرق وسطیٰ کی دیگر خبریں",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "غزہ اور سعودی عرب پر حملے، بیروت کا کرسمس ٹری تبدیل کر دیا گیا، اور مشرق وسطیٰ کی دیگر خبریں۔"
-    }
-   ],
-   "source": "Idaho State Journal",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQWVJycmdwN2tTX2VaOVRmUGVXaENCdnNBRnFiTGVpV0dkcms2VTNlVEFGUy12akVlSjBYcFFKa2F4SVF2Y2p6TVVobUVEMTB5djk5VGxaZDVNQUpGWXprWTNzenR1UzFXaXJtd0hzSHZNbkpmR1Q5clZpd3h0OXgzZkswVlNrUE50cll1VXUtM2ZWM2tITTlQLWN5Y25vMWd3VlpjdVh5c09ZOW1GaGhJTXhWUmN0WEpPc2I0Wk5YUThMN2ltQTgzRVNKOUZGdW9oQkhDMnBQVVJTSzd4di1sRWFqeVBzT3paajZTRmpBMUUxNjZTUmpJSVNKcVM5VHNyb2dCZ2FyMHVEV3ZfUXFfZWNTeHlNZ3Uw?oc=5",
-   "type": null,
-   "time": "2026-12-25T00:14:01Z",
-   "countries": [
-    "Palestine",
-    "Saudi Arabia",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "iran-says-2-oil-tankers-exploded-after-hitting-n",
-   "country": "Iran",
-   "label": "آبنائے ہرمز",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "ایران کا کہنا ہے کہ 2 آئل ٹینکرز ہرمز کے قریب بحریہ کی بارودی سرنگوں سے ٹکرانے کے بعد پھٹ گئے۔",
-   "summary": "ایران کا کہنا ہے کہ 2 آئل ٹینکرز ہرمز کے قریب بحریہ کی بارودی سرنگوں سے ٹکرانے کے بعد پھٹ گئے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ایران کا کہنا ہے کہ 2 آئل ٹینکرز ہرمز کے قریب بحریہ کی بارودی سرنگوں سے ٹکرانے کے بعد پھٹ گئے۔"
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWhQMXdMV2pZTC16SWFhODAyY3dGeXQ3bEVIM0tlR1JGSF8zNmt5NU5vYUxmZ2ZNS0J2SV9CWmJUaVcyeEZEVHVucFpFZVV1TTRsQzM1eWljVUljT084YlpJU1hBaDJsUXNyNF9yRmsydWZSY2d1bDFfcXpwdGVsT3JTak9RZzRpWGdLdnpWdDVlcW9zQmlsR2JHTWNrY01FR2lCdURhQjVPdU1qV1JuMA?oc=5",
-   "type": null,
-   "time": "2026-12-25T08:43:11Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "t-rkiye-condemns-deadly-suicide-attack-at-funera",
-   "country": "Pakistan",
-   "label": "پاکستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "ترکی نے پاکستان میں جنازے پر خودکش حملے کی مذمت کی ہے۔",
-   "summary": "ترکی نے پاکستان میں جنازے پر خودکش حملے کی مذمت کی ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ترکی نے پاکستان میں جنازے پر خودکش حملے کی مذمت کی ہے۔"
-    }
-   ],
-   "source": "Türkiye Today",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSkRVOVpFc3NPaVhqNXAyQjhYWGFLeWRVODhGVjZEUzJFSHhaLUttVXZKdmg0ZEswVS0xYUl4NUoxald0WFRTU3pfU3VtSHRwVGxfTmVuUTFOTGdybTRXWUg0RmJJR1dTQmU4QzFLSDlOTlR6OUo4RUZWWTBxcHRQZXhEbXc3eU5OYnhYSU1OV3VGd0tHV0RrWE1pbWFCaDNmZnlpV1VINA?oc=5",
-   "type": null,
-   "time": "2026-12-25T06:31:21Z",
-   "countries": [
-    "Pakistan",
-    "Turkey"
-   ]
-  },
-  {
-   "id": "trump-to-sign-bill-restricting-china-s-access-to",
-   "country": "United States of America",
-   "label": "ریاستہائے متحدہ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "ٹرمپ AI چپس تک چین کی رسائی کو محدود کرنے کے بل پر دستخط کریں گے۔ بیجنگ نے جوابی کارروائی کی دھمکی دے دی۔",
-   "summary": "امریکی صدر ڈونلڈ ٹرمپ نے جمعرات کو کہا کہ وہ اعلیٰ امریکی AI چپس تک چین کی رسائی پر پابندیاں سخت کرنے والی قانون سازی پر دستخط کریں گے، جس سے بیجنگ کو جوابی اقدامات سے خبردار کیا جائے گا اور دنیا کے درمیان تجارتی کشیدگی میں نئے اضافے کے امکانات بڑھ جائیں گے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ٹرمپ AI چپس تک چین کی رسائی کو محدود کرنے کے بل پر دستخط کریں گے۔ بیجنگ نے جوابی کارروائی کی دھمکی دے دی۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "اقدام کیوں؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "امریکی صدر ڈونلڈ ٹرمپ نے جمعرات کو کہا کہ وہ اعلیٰ امریکی AI چپس تک چین کی رسائی پر پابندیاں سخت کرنے والی قانون سازی پر دستخط کریں گے، جس سے بیجنگ کو جوابی اقدامات سے خبردار کیا جائے گا اور دنیا کے درمیان تجارتی کشیدگی میں نئے اضافے کے امکانات بڑھ جائیں گے۔"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "type": null,
-   "time": "2026-12-25T04:54:35Z",
-   "countries": [
-    "United States of America",
-    "China"
-   ]
-  },
-  {
-   "id": "-they-won-t-be-around-very-long-trump-warns-iran",
-   "country": "United States of America",
-   "label": "ریاستہائے متحدہ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "info",
-   "category": "World",
-   "headline": "'وہ زیادہ دیر تک نہیں رہیں گے': ٹرمپ نے کرسمس کے موقع پر ایران کو 'رویے' سے خبردار کیا",
-   "summary": "'وہ زیادہ دیر تک نہیں رہیں گے': ٹرمپ نے کرسمس کے موقع پر ایران کو 'رویے' سے خبردار کیا",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "'وہ زیادہ دیر تک نہیں رہیں گے': ٹرمپ نے کرسمس کے موقع پر ایران کو 'رویہ' کرنے کی تنبیہ کی۔"
-    }
-   ],
-   "source": "i24NEWS",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVlBYSHR6b1V2NDk1ZTNKVlRmZjdfb3NHd3R3UlhkMEpmTGhtYU9LbV9aaUhuUTVrU3JjdUNobzhBOHZtR2kzUjYwX2dvNGxCd1NlN0dZZF9OM01hSldndjlyVnQtcHNNRHJLTjB4b3BFSGx2aVBPcjRVS0o0aUxBRDV4bDQwU2JzR0l3VWgzdzJlelRjSFNHUWdvSnpRRElVOXBrZm5rVnVkMmRheElMeFZsTHVkcE81NmJ3ZXpxN1hmXzhYSlVENEJzY1kwU0E?oc=5",
-   "type": "LIVE",
-   "time": "2026-12-25T04:31:00Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "us-and-china-agree-to-extend-trade-truce-by-six-",
-   "country": "United States of America",
-   "label": "ریاستہائے متحدہ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "امریکہ اور چین تجارتی جنگ بندی میں چھ ماہ کی توسیع پر متفق ہیں۔",
-   "summary": "یہ اقدام اس وقت سامنے آیا ہے جب ٹرمپ امریکی چپ پر سخت پابندیوں پر غور کر رہے ہیں، اس اقدام پر بیجنگ نے تنقید کی ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "امریکا اور چین تجارتی جنگ بندی میں چھ ماہ کی توسیع پر متفق ہیں۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "قیمتوں کا کیا مطلب ہے؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "یہ اقدام اس وقت سامنے آیا ہے جب ٹرمپ امریکی چپ پر سخت پابندیوں پر غور کر رہے ہیں، اس اقدام پر بیجنگ نے تنقید کی ہے۔"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-24T14:25:11Z",
-   "countries": [
-    "United States of America",
-    "China"
-   ]
-  },
-  {
-   "id": "c-dric-doumb-knocks-out-jake-paul-in-sixth-round",
-   "country": "United Arab Emirates",
-   "label": "متحدہ عرب امارات",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Cédric Doumbe نے دبئی میں چھٹے راؤنڈ میں جیک پال کو ناک آؤٹ کیا۔",
-   "summary": "Cédric Doumbe نے دبئی میں چھٹے راؤنڈ میں جیک پال کو ناک آؤٹ کیا۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Cédric Doumbé نے دبئی میں چھٹے راؤنڈ میں جیک پال کو ناک آؤٹ کیا۔"
-    }
-   ],
-   "source": "The Sporting Tribune",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSUlLTWR3dG9iaVdZREdwMUNCdG9jMVBYcVM2cWx3R05RX21VNHcwYndkTEM2UWk2RjZxbWd4TElHdGpyVG1Fc2h3eGhkUW90NU9tOGVoOWxEYUVHZmc4eTh3TVE1SUtab3h6R2lkMzJBUlpNT1JabDlPSFR4RW1FTHZQOWpMeWtySVB5cGR5c01FdkRSRi1nQnpR?oc=5",
-   "type": null,
-   "time": "2026-12-25T01:22:32Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "oil-steady-as-iran-fears-ease-crude-set-for-40-a",
+   "id": "iran-threatens-us-ai-infrastructure-if-war-resum",
    "country": "Iran",
    "label": "ایران",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "تیل مستحکم ہے کیونکہ ایران میں آسانی کا خدشہ ہے۔ خام تیل 40٪ سالانہ فائدہ کے لئے مقرر",
-   "summary": "تیل مستحکم ہے کیونکہ ایران میں آسانی کا خدشہ ہے۔ خام تیل 40٪ سالانہ فائدہ کے لئے مقرر",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "جنگ دوبارہ شروع ہونے پر ایران نے امریکی AI انفراسٹرکچر کو دھمکی دی ہے۔ داؤ پر کیا ہے؟",
+   "summary": "ایران کے ترجمان نے خلیج میں امریکہ سے منسلک AI انفراسٹرکچر کو دھمکی دی ہے کیونکہ اس نے نئی فوجی کارروائی کے خلاف خبردار کیا ہے۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "تیل مستحکم ہے کیونکہ ایران میں آسانی کا خدشہ ہے۔ خام تیل 40٪ سالانہ فائدہ کے لئے مقرر."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "type": null,
-   "time": "2026-12-24T20:01:53Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "iraq-s-prime-minister-says-army-to-be-deployed-a",
-   "country": "Iraq",
-   "label": "عراق",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "high",
-   "category": "Middle East",
-   "headline": "عراقی وزیراعظم کا کہنا ہے کہ ملک بھر میں فوج تعینات کی جائے گی۔",
-   "summary": "الزیدی حکومت قانون کی حکمرانی کو برقرار رکھنے کی کوششوں کے درمیان چھ ماہ کے اندر تمام ہتھیاروں کو ریاست کے کنٹرول میں لانے کے لیے کام کر رہی ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "عراقی وزیراعظم کا کہنا ہے کہ ملک بھر میں فوج تعینات کی جائے گی۔"
+     "text": "جنگ دوبارہ شروع ہونے پر ایران نے امریکی AI انفراسٹرکچر کو دھمکی دی ہے۔ داؤ پر لگا کیا ہے؟"
     },
     {
      "role": "COMMANDER",
-     "text": "مجھے تفصیلات دیں۔"
+     "text": "اس کے پیچھے کون ہے؟"
     },
     {
      "role": "ANALYST",
-     "text": "الزیدی حکومت قانون کی حکمرانی کو برقرار رکھنے کی کوششوں کے درمیان چھ ماہ کے اندر تمام ہتھیاروں کو ریاست کے کنٹرول میں لانے کے لیے کام کر رہی ہے۔"
+     "text": "ایران کے ترجمان نے خلیج میں امریکہ سے منسلک AI انفراسٹرکچر کو دھمکی دی ہے کیونکہ اس نے نئے سرے سے فوجی کارروائی کے خلاف خبردار کیا ہے۔"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
    "type": null,
-   "time": "2026-12-25T06:40:04Z",
+   "time": "2026-12-25T22:13:39Z",
    "countries": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "iran-urges-un-to-condemn-us-drone-strike-in-iraq",
-   "country": "Iraq",
-   "label": "عراق",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "ایران نے اقوام متحدہ سے عراق میں امریکی ڈرون حملے کی مذمت کرنے کا مطالبہ کیا ہے۔",
-   "summary": "ایران نے اقوام متحدہ سے عراق میں امریکی ڈرون حملے کی مذمت کرنے کا مطالبہ کیا ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ایران نے اقوام متحدہ پر زور دیا ہے کہ وہ عراق میں امریکی ڈرون حملے کی مذمت کرے۔"
-    }
-   ],
-   "source": "Tasnim",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTnNIY29RaGJJNmV4S20xcUd6bzRsdXlraFJ0WWVyZUxMNzREMTQybUtsMWNkY2gzR01Lb2xFakR2ZG5wczRYSjgyZmlLMEFOc2xWSGNzaTJIaHNJTUd6dzd2R3RRWVZlMllLT0pPV2Ffa21WY1BuMFdwLUxhSERsOVhZWFEwWndfZTRra2hRTFNYR0VfTXFtSEdtME9XUHhoRV9V0gGoAUFVX3lxTFBkc0JIOThQczV0SjlrbGp2LXRNNUJmbGNRTkZ0Z2JnN2puWFpXR2ZyQ0M0NmszV0FJendoRVdDejF5OEN3VzF2YlpnQTFBOUpSc3RySldQMVMtRmhmeHAweVo0NERGR08tcGlCSnZiVGNsWGlUS0xsanJ5U19wYi1ZMjZRcFI3RUJXX2ltOFlpT3ZfV21rWlJILUVPXzJlUWVlN1F3dnFSMg?oc=5",
-   "type": null,
-   "time": "2026-12-25T04:59:58Z",
-   "countries": [
-    "Iraq",
     "Iran",
     "United States of America"
    ]
   },
   {
-   "id": "uae-strongly-condemns-bombing-in-damascus",
-   "country": "Syria",
-   "label": "شام",
+   "id": "china-warns-of-chaos-if-trump-signs-chip-exports",
+   "country": "China",
+   "label": "چین",
    "lat": 35.0,
-   "lon": 38.5,
-   "flag": "🇸🇾",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "متحدہ عرب امارات نے دمشق میں بم دھماکے کی شدید مذمت کی ہے۔",
-   "summary": "متحدہ عرب امارات نے دمشق میں بم دھماکے کی شدید مذمت کی ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "متحدہ عرب امارات نے دمشق میں بم دھماکے کی شدید مذمت کی ہے۔"
-    }
-   ],
-   "source": "Dubai Eye 103.8",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcGladVlOQ1hVdWt2Rzd4RElsYmF5Ui1GSkswSGFIMXV6R1dIcGZyNFdqeC1nbXNBdTFPMkRyUzA0M3NqalR5ZktFZ0JlYUVjY09nN0VXRnZqUEk2WHhVMm5JMTJKbFdTcVprbTBHci1oWnc4OG42LXNpc0VPWnp0dGV0c0NpLVFJN3c?oc=5",
-   "type": null,
-   "time": "2026-12-25T07:18:17Z",
-   "countries": [
-    "Syria",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "saudi-arabia-condemns-deadly-explosion-in-damasc",
-   "country": "Syria",
-   "label": "شام",
-   "lat": 35.0,
-   "lon": 38.5,
-   "flag": "🇸🇾",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "سعودی عرب نے دمشق میں ہلاکت خیز دھماکے کی مذمت کی ہے۔",
-   "summary": "سعودی عرب نے دمشق میں ہلاکت خیز دھماکے کی مذمت کی ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "سعودی عرب نے دمشق میں ہلاکت خیز دھماکے کی مذمت کی ہے۔"
-    }
-   ],
-   "source": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWVjQnRYQVJmQktYSUZFdWFMeG1XczNZSWZxamRXRjlZU1hEb2Z4N3Y1dFhTMUsyYVZzeXBINDdQNHRFbklHTGVkLWVPM0pWVFZyWDBqT2tvekppUTFiMlRJRi0wa0Y2SkpnSzAtNHZ6bkdWQlI4MF9Kdml6T05ObmFZYjlRd2lPSWVwTzhQOE00TnM5UXh1LUVMWS1TajJQNmE4MlRPSQ?oc=5",
-   "type": null,
-   "time": "2026-12-24T19:10:00Z",
-   "countries": [
-    "Syria",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "saudi-arabia-leads-global-condemnation-of-pakist",
-   "country": "Saudi Arabia",
-   "label": "سعودی عرب",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "سعودی عرب پاکستان خودکش دھماکے کی عالمی مذمت میں سرفہرست ہے۔",
-   "summary": "سعودی عرب پاکستان خودکش دھماکے کی عالمی مذمت میں سرفہرست ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "سعودی عرب پاکستان خودکش دھماکے کی عالمی مذمت میں سرفہرست ہے۔"
-    }
-   ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTy00T3pVc2tGb2QyZVk5LWlHTkpFVXU0Tk9HZm1XOFR6Y3B4V1JXZElvZ3lqTFI4TTd2VEphbVFGZHZaTUJnenBVaU9iOGVlWTdKMWlQYlV1aW1Pby1YUTRYcVZuUUFIZGRpdC1XSURmVDNRZERtRGMySENMdnBmVlNIdFdRZHFoNkY1RW9fY1N4clY2a09wN0stUG1kck0wSGFoZ2d6RGU?oc=5",
-   "type": null,
-   "time": "2026-12-25T05:21:30Z",
-   "countries": [
-    "Saudi Arabia",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "several-people-injured-in-strikes-on-ukraine-s-z",
-   "country": "Ukraine",
-   "label": "یوکرین",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "lon": 104.0,
+   "flag": "🇨🇳",
    "severity": "critical",
    "category": "Tech",
-   "headline": "حکام کا کہنا ہے کہ یوکرین کے زاپوریزہیا میں ہونے والے حملوں میں متعدد افراد زخمی ہوئے۔",
-   "summary": "گزشتہ 24 گھنٹوں کے دوران یوکرین کے جنوب میں ڈرون، توپ خانے اور میزائل حملے میں متعدد افراد زخمی ہوئے، علاقائی حکام نے جمعہ کو بتایا کہ روس اور یوکرین کے درمیان موسم سرما کی تعطیلات کے لیے پہلی جنگ بندی کے آخری دن پر اتفاق ہوا۔",
+   "headline": "چین نے خبردار کیا ہے کہ اگر ٹرمپ نے چپ ایکسپورٹ بل پر دستخط کیے تو \"افراتفری\" ہو جائے گی۔",
+   "summary": "ٹرمپ نے تسلیم کیا ہے کہ قانون سازی \"ممکنہ طور پر ایک بڑے پیمانے پر تجارتی جنگ کا سبب بنے گی، اور بدتر\"۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "حکام کا کہنا ہے کہ یوکرین کے زاپوریزہیا میں ہونے والے حملوں میں متعدد افراد زخمی ہوئے۔"
+     "text": "چین نے خبردار کیا ہے کہ اگر ٹرمپ نے چپ ایکسپورٹ بل پر دستخط کیے تو \"افراتفری\" ہو جائے گی۔"
     },
     {
      "role": "COMMANDER",
@@ -511,16 +152,401 @@
     },
     {
      "role": "ANALYST",
-     "text": "گزشتہ 24 گھنٹوں کے دوران یوکرین کے جنوب میں ڈرون، توپ خانے اور میزائل حملے میں متعدد افراد زخمی ہوئے، علاقائی حکام نے جمعہ کو بتایا کہ روس اور یوکرین کے درمیان موسم سرما کی تعطیلات کے لیے پہلی جنگ بندی کے آخری دن پر اتفاق ہوا۔"
+     "text": "ٹرمپ نے تسلیم کیا ہے کہ قانون سازی \"ممکنہ طور پر ایک بڑے پیمانے پر تجارتی جنگ کا سبب بنے گی، اور بدتر\"۔"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2053708/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5",
    "type": null,
-   "time": "2026-12-25T08:59:34Z",
+   "time": "2026-12-25T21:25:32Z",
+   "countries": [
+    "China",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "russia-launches-missile-attack-on-kyiv-after-chr",
+   "country": "Ukraine",
+   "label": "یوکرین",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "info",
+   "category": "World",
+   "headline": "کرسمس کی جنگ بندی ختم ہونے کے بعد روس نے کیف پر میزائل حملہ کیا۔",
+   "summary": "کیف کے میئر وٹالی کلِٹسکو نے شہر میں دھماکوں کی اطلاع دی، رہائشیوں سے پناہ لینے کی اپیل کی۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "کرسمس کی جنگ بندی ختم ہونے کے بعد روس نے کیف پر میزائل حملہ کیا۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "سمجھ گیا چلو۔"
+    },
+    {
+     "role": "ANALYST",
+     "text": "کیف کے میئر وٹالی کلِٹسکو نے شہر میں دھماکوں کی اطلاع دی، رہائشیوں سے پناہ لینے کی اپیل کی۔"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-26T01:15:47Z",
    "countries": [
     "Ukraine",
     "Russia"
+   ]
+  },
+  {
+   "id": "saudi-arabia-egypt-jordan-uae-condemn-drone-atta",
+   "country": "Kuwait",
+   "label": "کویت",
+   "lat": 29.3,
+   "lon": 47.7,
+   "flag": "🇰🇼",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "سعودی عرب، مصر، اردن، متحدہ عرب امارات نے کویت پر ڈرون حملوں کی مذمت کی ہے۔",
+   "summary": "سعودی عرب، مصر، اردن، متحدہ عرب امارات نے کویت پر ڈرون حملوں کی مذمت کی ہے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "سعودی عرب، مصر، اردن، متحدہ عرب امارات نے کویت پر ڈرون حملوں کی مذمت کی ہے۔"
+    }
+   ],
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2l2RnBNMEpod240dWFRMk9qdnlNUFJDWWhNem5UQUtscHlsYmltU1I3a0ZHR3FPdi1EQWlTMG1NclpYU1NJOEY3M1BwaERpUVA1eGtUcnVNbi1xMG5PU0hTQ2NpdEJFRmFyZG9jTV95LWZqbjlpQ2czOTdERnVxZ0tDdUdmNkJSWUxoblRqdVl0cXBtNTBYTC1jWm5FWXBfcWtwa2twU2NteVVhRTR0QnhDai1MQQ?oc=5",
+   "type": null,
+   "time": "2026-12-25T23:21:00Z",
+   "countries": [
+    "Kuwait",
+    "Saudi Arabia",
+    "Egypt",
+    "Jordan",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "jake-paul-knocked-out-by-cedric-doumbe-in-dubai",
+   "country": "United Arab Emirates",
+   "label": "متحدہ عرب امارات",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "جیک پال کو دبئی میں سیڈرک ڈومبے نے ناک آؤٹ کیا۔",
+   "summary": "جیک پال کو دبئی میں سیڈرک ڈومبے نے ناک آؤٹ کیا۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "جیک پال کو دبئی میں سیڈرک ڈومبے نے ناک آؤٹ کیا۔"
+    }
+   ],
+   "source": "iHeart",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUJnQ0JHQ0VlY28wQUR6NUxqYXB1eGZTWDFReUp5akZ5TENIMkdXWFJYUVVCclBrX3piV0ZjT1lnSmxiZUp2OXJaZlg1SFNRVUt3R3FGS2Jfekk1ZFN4cGg2VTlscDdRY3RFNEozQ3gxSnVtV09mSlVlV2xCbU1QNkxvNVRzcGZTczB1c01XU3A2V0dv0gGcAUFVX3lxTE5DNVVVdHM2aGRWRE4ySTF0d2huQkF1X0lqaEUyR041OGhsNVZ0emlMNnNScTVlSVB1U09Sc2xvRUJ2dFlCWnFheVJlNTBMa3dTeUdfeXFmZkVFcnpwN1N3dzZaTmFGT08wM2VLbEFSME5scVdxVUVGTWR0VzZnTl9Xd2R1WlA4cmF2RmE5cG50a3VhR21nZlRKMThiTA?oc=5",
+   "type": null,
+   "time": "2026-12-25T12:47:07Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iran-war-live-air-strike-hits-vessel-at-yemen-s-",
+   "country": "Yemen",
+   "label": "یمن",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "ایران کی جنگ براہ راست: یمن کی حوثیوں کے زیر انتظام راس عیسیٰ بندرگاہ پر جہاز پر فضائی حملہ",
+   "summary": "ایک فضائی حملہ یمن میں حوثیوں کے زیر انتظام ایندھن کی بندرگاہ پر ہوا جب ایران کی بحریہ کا کہنا ہے کہ بارودی سرنگوں نے ہرمز کے قریب دو ٹینکروں کو آگ لگا دی۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ایران جنگ لائیو: یمن کی حوثی کے زیر انتظام راس عیسیٰ بندرگاہ پر فضائی حملہ۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "کوئی جانی نقصان؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ایک فضائی حملہ یمن میں حوثیوں کے زیر انتظام ایندھن کی بندرگاہ پر ہوا جب ایران کی بحریہ کا کہنا ہے کہ بارودی سرنگوں نے ہرمز کے قریب دو ٹینکروں کو آگ لگا دی۔"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-26T00:00:00Z",
+   "countries": [
+    "Yemen",
+    "Iran"
+   ]
+  },
+  {
+   "id": "pope-leo-xiv-laments-suffering-of-children-in-uk",
+   "country": "Ukraine",
+   "label": "یوکرین",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "info",
+   "category": "World",
+   "headline": "پوپ لیو XIV نے کرسمس کے پیغام میں یوکرین، غزہ اور سوڈان میں بچوں کے مصائب پر افسوس کا اظہار کیا۔",
+   "summary": "پوپ نے جاری تنازعات کی تاریکی کے ساتھ ساتھ تنہائی اور بے گھر لوگوں کی طرف سے تجربہ کرنے والے اندھیرے کے بارے میں بات کی۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "پوپ لیو XIV نے کرسمس کے پیغام میں یوکرین، غزہ اور سوڈان میں بچوں کے مصائب پر افسوس کا اظہار کیا۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "سمجھ گیا چلو۔"
+    },
+    {
+     "role": "ANALYST",
+     "text": "پوپ نے جاری تنازعات کی تاریکی کے ساتھ ساتھ تنہائی اور بے گھر لوگوں کی طرف سے تجربہ کرنے والے اندھیرے کے بارے میں بات کی۔"
+    }
+   ],
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kanhoU3ZRZ2Ftc1dEZHI0R3JaT0RmYnJNYUgxRXYzUGI1TWlJQjFablVid01FSGJnYm84R1JtNFpkSnVyZFlaVzNwT3VCMDJoMlhYeDBUMWliT1lHN2l5b0pVUFRycjBudGVubE4tRmVFZC0xWUdtMQ?oc=5",
+   "type": null,
+   "time": "2026-12-25T12:21:37Z",
+   "countries": [
+    "Ukraine",
+    "Palestine",
+    "Sudan"
+   ]
+  },
+  {
+   "id": "finland-says-object-it-shot-down-was-highly-like",
+   "country": "Russia",
+   "label": "روس",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "فن لینڈ کا کہنا ہے کہ جس چیز کو اس نے مار گرایا ہے وہ 'بہت زیادہ امکان' روسی کروز میزائل تھا، نئی فضائی حدود کی خلاف ورزی کی اطلاع ہے",
+   "summary": "فن لینڈ کا کہنا ہے کہ جس چیز کو اس نے مار گرایا ہے وہ 'بہت زیادہ امکان' روسی کروز میزائل تھا، نئی فضائی حدود کی خلاف ورزی کی اطلاع ہے",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "فن لینڈ کا کہنا ہے کہ اس نے جس چیز کو مار گرایا ہے وہ 'بہت زیادہ امکان' روسی کروز میزائل تھا، نئی فضائی حدود کی خلاف ورزی کی اطلاع ہے۔"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "type": null,
+   "time": "2026-12-25T21:40:21Z",
+   "countries": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "two-tankers-hit-mines-east-of-hormuz-iranian-nav",
+   "country": "Iran",
+   "label": "آبنائے ہرمز",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "ایرانی بحریہ کا کہنا ہے کہ دو ٹینکر ہرمز کے مشرق میں بارودی سرنگوں سے ٹکرا گئے۔",
+   "summary": "ایرانی بحریہ کا کہنا ہے کہ دو ٹینکر ہرمز کے مشرق میں بارودی سرنگوں سے ٹکرا گئے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ایرانی بحریہ کا کہنا ہے کہ دو ٹینکر ہرمز کے مشرق میں بارودی سرنگوں سے ٹکرا گئے۔"
+    }
+   ],
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMzlycjJtOU5jWVJDTWdNVmUzV1N6ajE4bkprRkJ2LVVudlBMcFZFa1BNOVFaQld4dTdSNVB0WmdQYVBJenhXVmxSRk9TMmZGQVY4MzJKV1h1VFpPRlFLYzdKRWxldXlaRndncDl6QWJZMmFkUVVkV2Y3QWtvZ0p5WVc4XzItTkFsMUdYOGFfNUlUNTZSR21pRUJMbV94aUw4cmJBSmNXWVVfSTlP?oc=5",
+   "type": null,
+   "time": "2026-12-25T22:26:00Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "russian-attack-kills-2-as-moscow-and-kyiv-trade-",
+   "country": "Russia",
+   "label": "روس",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "روس کے حملے میں 2 افراد مارے گئے کیونکہ ماسکو اور کیف تجارتی معاہدے کی خلاف ورزی کے الزامات لگا رہے ہیں۔",
+   "summary": "48 گھنٹے کی جنگ بندی ختم ہونے کے بعد میئر وٹالی کلیٹسکو کا کہنا ہے کہ بیلسٹک میزائل حملے نے بنیادی ڈھانچے کو نشانہ بنایا۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "روس کے حملے میں 2 افراد مارے گئے کیونکہ ماسکو اور کیف کے درمیان کرسمس کی جنگ بندی کی خلاف ورزی کا الزام ہے۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ہم اب تک کیا جانتے ہیں؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "48 گھنٹے کی جنگ بندی ختم ہونے کے بعد میئر وٹالی کلیٹسکو کا کہنا ہے کہ بیلسٹک میزائل حملے نے بنیادی ڈھانچے کو نشانہ بنایا۔"
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
+   "type": null,
+   "time": "2026-12-25T17:05:00Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "unidentified-projectile-sets-tanker-ablaze-off-s",
+   "country": "Saudi Arabia",
+   "label": "سعودی عرب",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "سعودی عرب کے جوبیل ساحل پر نامعلوم پراجیکٹائل نے ٹینکر کو آگ لگا دی۔",
+   "summary": "سعودی عرب کے جوبیل ساحل پر نامعلوم پراجیکٹائل نے ٹینکر کو آگ لگا دی۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "سعودی عرب کے جوبیل ساحل پر نامعلوم پراجیکٹائل نے ٹینکر کو آگ لگا دی۔"
+    }
+   ],
+   "source": "Türkiye Today",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUFZkWVBPOXZ6Wm1vT1lPZEZZYUU1Zlo2czdBVzFhZy1NTGM2ZTR0RUN0MHhCLXhsVnIyWHVKdVFDVGY1akxEcExQa0tDNHBOaU55MnR3TVNjR3lLNm5TaC1zbnNjSHotcG9NazBrOG1DOURHdU1IcElhNV9UQXVlVEVwN2N0UEM4clBlWDhQa0trc2ROdDBRajAxdzZTRzladGV5enZlbUt2eVlaYWx5VC1YSGs0NmlR?oc=5",
+   "type": null,
+   "time": "2026-12-25T15:59:25Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "iran-condemns-deadly-terrorist-attack-in-pakista",
+   "country": "Pakistan",
+   "label": "پاکستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "ایران نے پاکستان میں مہلک دہشت گردانہ حملے کی مذمت کی ہے۔",
+   "summary": "ایران نے پاکستان میں مہلک دہشت گردانہ حملے کی مذمت کی ہے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ایران نے پاکستان میں مہلک دہشت گردانہ حملے کی مذمت کی ہے۔"
+    }
+   ],
+   "source": "Tasnim",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTBQQlh1WHc2OFBuZ3ZBZ1M1MFBrZmVfT2Q1ZEtBdzk4RVRhYUdxQWxqWUx6emZialJDV3ZPbkdVUkNsYjVMWWU3NllicFFpajRpd0hhX1BfLUxTNGF2bm1OVl9Nd0RWcnQ3UUlnOTBLeV92bEdhdGdSM0FVZDUzaFBEUGktZk5JQ3pNVm4yYjE2Tm1UMmxIbEg0b2phZVVTcnBTMdIBqgFBVV95cUxPc3FCbmpBNHlOeE1DZ294cnk1S2l6LUFjTnh2ajVsdkpGTFVjUXF4d1ZlYWRHZFVvN2tMT080VlpkOHJlYUFDUFlmbDU3dVRYYVB3LWZ2T2k5X1VKaklnSXlJQUwta3ZEZmhOQnFha3F4WEJHMng4WEZPOXZaVzFpVHBQQ2ZIN3I4R2tiV2s0RHp4NGxGRUp6NWliUVZGb1p2aXRzWUNWYmh5UQ?oc=5",
+   "type": null,
+   "time": "2026-12-25T14:37:27Z",
+   "countries": [
+    "Pakistan",
+    "Iran"
+   ]
+  },
+  {
+   "id": "king-charles-warns-of-technology-s-potential-for",
+   "country": "United Kingdom",
+   "label": "یونائیٹڈ کنگڈم",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "کنگ چارلس نے کرسمس کے پیغام میں ٹیکنالوجی کے نقصان کے امکانات سے خبردار کیا۔",
+   "summary": "برطانیہ کے بادشاہ چارلس III نے اپنے سالانہ کرسمس خطاب کا استعمال ٹیک کی وجہ سے ہونے والے ممکنہ نقصان پر غور کرنے کے لیے کیا۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "کنگ چارلس نے کرسمس کے پیغام میں ٹیکنالوجی کے نقصان کے امکانات سے خبردار کیا۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ٹھیک ہے، اور کیا؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "برطانیہ کے بادشاہ چارلس III نے اپنے سالانہ کرسمس خطاب کا استعمال ٹیک کی وجہ سے ہونے والے ممکنہ نقصان پر غور کرنے کے لیے کیا۔"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-26T00:19:26Z",
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "how-is-iran-exporting-oil-despite-the-us-naval-b",
+   "country": "Iran",
+   "label": "ایران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "امریکی بحری ناکہ بندی کے باوجود ایران تیل کیسے برآمد کر رہا ہے؟",
+   "summary": "امریکہ کا دعویٰ ہے کہ بحری ناکہ بندی ایران کی خام برآمدات کو روکتی ہے، جبکہ تہران غیر سرکاری راستوں کی تلاش اور برآمدات کو متنوع بناتا ہے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "امریکی بحری ناکہ بندی کے باوجود ایران تیل کیسے برآمد کر رہا ہے؟"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "قیمتوں کا کیا مطلب ہے؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "امریکہ کا دعویٰ ہے کہ بحری ناکہ بندی ایران کی خام برآمدات کو روکتی ہے، جبکہ تہران غیر سرکاری راستوں کی تلاش اور برآمدات کو متنوع بناتا ہے۔"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-25T18:18:20Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "uae-investors-give-up-49-stake-in-trump-s-propos",
+   "country": "United States of America",
+   "label": "ریاستہائے متحدہ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "متحدہ عرب امارات کے سرمایہ کاروں نے کانگریس کی تحقیقات سے قبل ٹرمپ کے مجوزہ کرپٹو بینک میں 49 فیصد حصہ چھوڑ دیا",
+   "summary": "متحدہ عرب امارات کے سرمایہ کاروں نے کانگریس کی تحقیقات سے قبل ٹرمپ کے مجوزہ کرپٹو بینک میں 49 فیصد حصہ چھوڑ دیا",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "متحدہ عرب امارات کے سرمایہ کاروں نے کانگریس کی تحقیقات سے پہلے ٹرمپ کے مجوزہ کرپٹو بینک میں 49% حصص چھوڑ دیے۔"
+    }
+   ],
+   "source": "Crypto News",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nZVZ5TTlTRi1ZM29xRFpiVms3Zy1wTk9mR0FoYTNZVDVySkd5a1doOHpNU3F2TG90YXpBcG8wWWtwX3hkOWdZbHMydVE1cHZMTUNFS1BnWm81UndFRzRhWDJFVW1qaU9a?oc=5",
+   "type": null,
+   "time": "2026-12-25T20:31:28Z",
+   "countries": [
+    "United States of America",
+    "United Arab Emirates"
    ]
   }
  ]
