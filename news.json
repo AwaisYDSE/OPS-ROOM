@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-27T16:40:21.817148Z",
+ "updated": "2026-12-27T21:06:56.429063Z",
  "generator": "rss",
  "stories": [
+  {
+   "id": "secret-air-force-study-found-iran-war-exposed-us",
+   "country": "China",
+   "label": "CHINA",
+   "lat": 35.0,
+   "lon": 104.0,
+   "flag": "🇨🇳",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+   "summary": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report."
+    }
+   ],
+   "source": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzNlZE8xM3JHMkE0Z1I3SWZjZWtJQldzdGt4Q2hYVHBRalpYY1otZjAyMTYwQmpEeFBmc1d2enExS29ZdkY4ZkxGZXpCem15ZU85bGRMN0FPRnprOHpjaUc2eVotQVBkYTVVaG9zbncwQ0XSAZgBQVVfeXFMUHFsYXdTYkhuWDNBRUxBRy1KOERSX0NCT3BycWRNQ0syUmpnSGNrZzFjb0RKSWt4bFowbEFDTUtncURCZWpjaHBpRDlsOFVpY2V1NGxsd3BiSWh5eERaTWNOZXJSWUlfSndRem5GbVNSU0E1RE52WGRVNGJCdnJLYURDbkd3N3RnSEdfT2xDX003RHJ3N05Ed1c?oc=5",
+   "type": null,
+   "time": "2026-12-27T20:04:00Z",
+   "countries": [
+    "China",
+    "Iran",
+    "United States of America"
+   ]
+  },
   {
    "id": "two-women-killed-by-intercepted-houthi-missile-d",
    "country": "Saudi Arabia",
@@ -20,7 +47,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "Is it confirmed?"
     },
     {
      "role": "ANALYST",
@@ -38,6 +65,32 @@
    ]
   },
   {
+   "id": "ukraine-hits-target-in-russia-using-only-its-own",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Ukraine hits target in Russia using only its own missile and ballistic capabilities for first time – Zelenskyy",
+   "summary": "Ukraine hits target in Russia using only its own missile and ballistic capabilities for first time – Zelenskyy",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Ukraine hits target in Russia using only its own missile and ballistic capabilities for first time – Zelenskyy."
+    }
+   ],
+   "source": "Українська правда",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bTBTNmNRS3ZSLUp2ZVdkUjd1UDZhYWZvQ0N2LUtFMXJHTzZaVk8yRzM2TVhiTjBhSkVqd1RhcDBPaVpwdkFuSE1KLU5GY29NVUpmeDhCLVZnTkppc3VTcklnVE_SAXBBVV95cUxPbDBQZFdKbEtuU1RKY0ZmQjYtZGVIU2ZsSVVLMlM4akN4YWszdlZNVzlXQnR1bXBVdEpKZGx2WE9TdEZsYUE4cFU1ZnQzcmRvME9XQ2R3NnBObkF2Y3UwX1c1am56WkVKdkNQN2lPR1V6?oc=5",
+   "type": null,
+   "time": "2026-12-27T12:49:00Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
    "id": "russian-strikes-kill-10-in-ukraine-as-poland-mol",
    "country": "Ukraine",
    "label": "UKRAINE",
@@ -47,11 +100,19 @@
    "severity": "critical",
    "category": "World",
    "headline": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-   "summary": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+   "summary": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
    "lines": [
     {
      "role": "OPERATOR",
      "text": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory."
     }
    ],
    "source": "The Hill",
@@ -62,6 +123,66 @@
     "Ukraine",
     "Russia",
     "Poland"
+   ]
+  },
+  {
+   "id": "dubai-becomes-the-world-capital-of-sports",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Dubai becomes the world capital of sports",
+   "summary": "Dubai becomes the world capital of sports",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Dubai becomes the world capital of sports."
+    }
+   ],
+   "source": "Diario AS",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSUd4NVlDeTZMTDNSd1lybUROQVU0VVF3UnljT3pfR2VsYlNMdEFSYnpCMzZjN2lzVXB1UHlhZDVITFpQeDR6MWl5MXBSaWt5bjhaSlFERENHZDQ2R1NnRjJldHJKbFdHOVRlWWNnWTJ1Yl9rRUF1MlNuNUE0aWxSOGFab9IBlwFBVV95cUxPZTV3UWxYQWZfTldvcWl3bnR6ZHJUYms0R0Rvem1QZ1YtUGtRTW84UmtLaTNPY0h2RGdkaUlaQV9mVGdaZ2NEX2Z6YU9WQ1lpWmVMTjBHSFVTYzVjTnVMQ1l1OE9Sa05wOXZXWFQ0M24xZ2VreFNrelA0a3o1ek9EeE9UMnNXRThkengxdmx3T1lCQ3NEVXM0?oc=5",
+   "type": null,
+   "time": "2026-12-27T18:31:58Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "-pakistan-facilitated-us-taliban-talks-over-miss",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "‘Pakistan facilitated US-Taliban talks over missing American’",
+   "summary": "WASHINGTON: Paki­stan acted as a secret intermediary between the White House and the Taliban to establish the fate of missing Afghan-American Mahmood Shah Habibi, diplomatic sources confirmed to Dawn.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "‘Pakistan facilitated US-Taliban talks over missing American’."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "WASHINGTON: Paki­stan acted as a secret intermediary between the White House and the Taliban to establish the fate of missing Afghan-American Mahmood Shah Habibi, diplomatic sources confirmed to Dawn."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054085/pakistan-facilitated-us-taliban-talks-over-missing-american",
+   "type": null,
+   "time": "2026-12-27T02:36:53Z",
+   "countries": [
+    "Pakistan",
+    "United States of America",
+    "Afghanistan"
    ]
   },
   {
@@ -90,63 +211,28 @@
    ]
   },
   {
-   "id": "houthi-attack-targeted-power-transformer-in-jedd",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
+   "id": "scoop-vance-and-bessent-told-iran-direct-talks-n",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "watch",
    "category": "Middle East",
-   "headline": "Houthi attack targeted power transformer in Jeddah, says Saudi-led coalition",
-   "summary": "Houthi attack targeted power transformer in Jeddah, says Saudi-led coalition",
+   "headline": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+   "summary": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Houthi attack targeted power transformer in Jeddah, says Saudi-led coalition."
+     "text": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"."
     }
    ],
-   "source": "thenationalnews.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmZOQ3hBSnZrcTMxNkFPRFlSMjl0M3FGcUhWMFhYR095REJrTzhmb0JGSENOeWZFMTZ1bGxUZjhRUDA2Ry1LVDBvM0QzcEJQVUcxZmpnRmZEbHBqUkdVc21OODhYdDBIbVk3aGRWSjhtQURFVXQ4ZzduTExvT2kyU1VDYVBvMVFYZEhpMlQzQkNwcHRNQzkxQlJzYw?oc=5",
-   "type": "LIVE",
-   "time": "2026-12-27T16:39:20Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "israel-s-new-leader-faces-turmoil-at-home-and-es",
-   "country": "Lebanon",
-   "label": "LEBANON",
-   "lat": 33.9,
-   "lon": 35.8,
-   "flag": "🇱🇧",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Israel’s new leader faces turmoil at home and escalates abroad, killing Hezbollah’s commander in Lebanon",
-   "summary": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Israel’s new leader faces turmoil at home and escalates abroad, killing Hezbollah’s commander in Lebanon."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next."
-    }
-   ],
-   "source": "NBC News",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXZPTGJ2TTNxSi12d05pQjNxUDlnWHhjbGlGejhnaFBzNEJpUmVYcGhQSnlGZGlyZGhRNXdsaXVlLTFoTm9PU0ZvTkdzSmhHS29mRGI3VGF3Unc1ME1wc1h6QnlIX0IwbmJGMmp4Vnl0VmZUeXhZY0dSUFQ3dTJJU21nTmdOSncxOXllQ1lsMUxwVHY2Tk5sQnpvVzVxYnlzS3QtN2F4SlF2MzVJbzFlanh1VUk4NlU?oc=5",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wRDFZaXFaUVhmODB3NHFGZ0RjS0FsY3padTBtTUpkQ1pfRE9TM3Z1dzlOejBXSDl1RW4xNXFqLUVpX2hma055cGM2c2VEMktyajdSaXFfaEUyV0FWZ3R3RDE4WEdzZkxNTFdpUkZ4b0ZMQQ?oc=5",
    "type": null,
-   "time": "2026-12-27T14:46:28Z",
+   "time": "2026-12-27T19:37:12Z",
    "countries": [
-    "Lebanon",
-    "Israel"
+    "Iran"
    ]
   },
   {
@@ -167,7 +253,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "What do we know so far?"
     },
     {
      "role": "ANALYST",
@@ -183,28 +269,54 @@
    ]
   },
   {
-   "id": "iran-says-4-oil-tankers-hit-naval-mines-near-str",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
+   "id": "houthis-hit-power-station-in-jeddah-saudi-arabia",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
    "category": "Middle East",
-   "headline": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
-   "summary": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
+   "headline": "Houthis hit power station in Jeddah, Saudi Arabia",
+   "summary": "Houthis hit power station in Jeddah, Saudi Arabia",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz."
+     "text": "Houthis hit power station in Jeddah, Saudi Arabia."
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZnQwMFhlYk12UjZWTzNRcFBORXpDd3MwUGxHa3NMemV4VjFKc1J3b2ZOa3NJRGZLX1RYcGpXdTcxTW15Zmp3VGNnSTdxalJnc3BZd1BrcnI0dUdmQjBHSEV5aGZ3aU5PSGdzTTVWM2VkWFJBSlFqaTVwV0tvU0lubVFCdlo3cDdpT2ZraTRVSTJZcURFQWtnOFdjTzRFdU5HaVYtRURPNUlGUQ?oc=5",
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHpGclR5YlBhcjd3RWNPNDhaY2s2UHFuUnhJODFzZkZDVk56enN5RTFqbTJkSDdzeTdfSW1DSXZHSUczXzRoUzc1R2ljTU9ucVF0TUlpTTdoNFFCS2hYbGN3dVVVdGFPOUczVTRIaWdiZVVDWXpLdmotdnNIQzhaM0d3aGg1RV83Tk9PdHdDMWdIWnUyM0lDMDE0ZVFLUDBER1c5bg?oc=5",
    "type": null,
-   "time": "2026-12-27T12:26:21Z",
+   "time": "2026-12-27T15:12:00Z",
    "countries": [
-    "Iran"
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "uae-expresses-condolences-to-cameroon-after-dead",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "UAE expresses condolences to Cameroon after deadly stampede",
+   "summary": "UAE expresses condolences to Cameroon after deadly stampede",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE expresses condolences to Cameroon after deadly stampede."
+    }
+   ],
+   "source": "Sharjah24",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81YlJxTDBMSWJIVWtIMjBEcUNlc1RoRGtPSTQ4TzNudHhpdU9lcFpjYVlCZnJQTFZIa2phdDhkYWpFN3EtWTJobl9ucVVBUjhvSWxFUUNSOERPYlk?oc=5",
+   "type": null,
+   "time": "2026-12-27T18:04:14Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -227,103 +339,9 @@
    "source": "Yemen Online",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIbzViMy00em9sb2lkTk5lbnBrWWNHN1Vad0g2Vy13aWVQZ1lMbncwbGQxbFBaWlVVQmFCLWZrVzdSUUpVdllvOGJoUW1aSWpaVmc?oc=5",
    "type": null,
-   "time": "2026-12-27T11:41:26Z",
+   "time": "2026-12-27T17:28:20Z",
    "countries": [
     "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "-pakistan-facilitated-us-taliban-talks-over-miss",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "‘Pakistan facilitated US-Taliban talks over missing American’",
-   "summary": "WASHINGTON: Paki­stan acted as a secret intermediary between the White House and the Taliban to establish the fate of missing Afghan-American Mahmood Shah Habibi, diplomatic sources confirmed to Dawn.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "‘Pakistan facilitated US-Taliban talks over missing American’."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "WASHINGTON: Paki­stan acted as a secret intermediary between the White House and the Taliban to establish the fate of missing Afghan-American Mahmood Shah Habibi, diplomatic sources confirmed to Dawn."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054085/pakistan-facilitated-us-taliban-talks-over-missing-american",
-   "type": null,
-   "time": "2026-12-27T02:36:53Z",
-   "countries": [
-    "Pakistan",
-    "United States of America",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "dubai-hosts-second-world-sports-summit",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "watch",
-   "category": "UAE",
-   "headline": "Dubai hosts second World Sports Summit",
-   "summary": "Dubai hosts second World Sports Summit",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Dubai hosts second World Sports Summit."
-    }
-   ],
-   "source": "Türkiye Today",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnBBUGthNENDVUlGWnlMYVI4WU5ibHFOcDVuSDY2TEo0SFNnTlJ3RlVSaWV2UkxSMXpGeE1HU1U1alBvNjE1bXNMYW5fdWZ1ZjgyRkl4VWFjVkdwUTlmamNTOW9jckJwZVVhcjV6eXhySzhLdjlDWVFFTEFIUUNSZUt5UUxzN2NRelE?oc=5",
-   "type": null,
-   "time": "2026-12-27T07:01:33Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "funeral-taking-place-for-hezbollah-commander-kil",
-   "country": "Israel",
-   "label": "ISRAEL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Funeral taking place for Hezbollah commander killed in Israeli strike."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-27T16:28:24Z",
-   "countries": [
-    "Israel",
-    "Lebanon"
    ]
   },
   {
@@ -344,7 +362,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "What do we know so far?"
+     "text": "Is it confirmed?"
     },
     {
      "role": "ANALYST",
@@ -354,52 +372,26 @@
    "source": "dawn.com",
    "url": "https://www.dawn.com/news/2054154/karachi-jugular-vein-of-sindh-president-zardari-breaks-silence-on-ongoing-provinces-debate",
    "type": null,
-   "time": "2026-12-27T16:37:15Z",
+   "time": "2026-12-27T20:34:12Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "uae-expresses-solidarity-with-nigeria-after-dead",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "UAE expresses solidarity with Nigeria after deadly stampedes",
-   "summary": "UAE expresses solidarity with Nigeria after deadly stampedes",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE expresses solidarity with Nigeria after deadly stampedes."
-    }
-   ],
-   "source": "Sharjah24",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oMmJVck55bG9TRjNPVk94cEUwUFFNbFRNc2VtUlpNQjRWQ1d2ZEwtMXNlaFhkUUlqVjJESDRnTEZZaWNFb1VrbUZaMi11ZFlhQWxyd05aZHlhbEE?oc=5",
-   "type": null,
-   "time": "2026-12-27T16:33:05Z",
-   "countries": [
-    "United Arab Emirates",
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "at-least-21-killed-in-cameroon-stadium-crush-ahe",
+   "id": "at-least-21-killed-in-stampede-ahead-of-french-r",
    "country": "France",
    "label": "FRANCE",
    "lat": 46.6,
    "lon": 2.2,
    "flag": "🇫🇷",
    "severity": "critical",
-   "category": "World",
-   "headline": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper",
-   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "category": "Business",
+   "headline": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say",
+   "summary": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper."
+     "text": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say."
     },
     {
      "role": "COMMANDER",
@@ -407,105 +399,71 @@
     },
     {
      "role": "ANALYST",
-     "text": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
+     "text": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast."
     }
    ],
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5",
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFdzMDFWdDdnMlFXYTFhMlN2QjZNQk9xZUhDbnFaOGR1NEEzQ2luQllGWFFERlpEWmRkOGU3ODlLWVZoZWxjVldWbVNpQVdMTVpMNlZLZ25mV1dUV3d5Y0pvWFF1OU1IbXp5TmpCT010X0dvcEtHVXhMWlkyMVA0dFFiR3pHVjRmdHZ0cldiSHlxc0hZUFNHeWI0dUczWG52ZXotbw?oc=5",
    "type": null,
-   "time": "2026-12-27T12:21:24Z",
+   "time": "2026-12-27T15:53:12Z",
    "countries": [
     "France"
    ]
   },
   {
-   "id": "pakistan-shuts-down-al-jazeera-s-islamabad-burea",
+   "id": "at-least-549-people-killed-in-1-740-terrorism-re",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "info",
+   "severity": "critical",
    "category": "Pakistan",
-   "headline": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-   "summary": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "headline": "At least 549 people killed in 1,740 terrorism-related incidents in Pakistan's Khyber Pakhtunkhwa in 2026",
+   "summary": "At least 549 people killed in 1,740 terrorism-related incidents in Pakistan's Khyber Pakhtunkhwa in 2026",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau."
+     "text": "At least 549 people killed in 1,740 terrorism-related incidents in Pakistan's Khyber Pakhtunkhwa in 2026."
     }
    ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDUtc2kwZXF0Tzh6dlFXOEhNTFJaZ3NrdmVpYjhPWFVMbVFYZHVfT2RLSUJJSUFXY1hObFVuOGxmS0x0TDlnR1ozbVhJTFlBd3NlaEFJaHlublJNWFdGcWsxSXp0bm5ocTB2SlZlcXdfay14MGp1dFpmcmp4MVNrRC1LSHRMUHdnTW9TdUoxcENqRTF2U01NblVR?oc=5",
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPblJtNFItWjV2Z251NkZwZDlVX196Q0N3WE9kSUFOXzhYRWlvY3B5bmEtaVlqWGp1RHIxcU14dmsyQk9vU0tHVkZNVmJQcGdWbms4TjRPV1NtNEhDUTN6RHJXcDhFY3lReTNlcnRhQ2hCWWFlR3Y5bzVjU2dlZmtWMEdjdk9kRUNLU3pncGc5MWRFaWRBTVhRS2JRanNRNTN2S0ZySXcyM3FCOXZRLVRwdXdIallfcHUyb2tpaUJCa2xhSFBHUFd3eGhlazBuRGxlVHJPWER2SGhzeEJEcTFOLWFvdWlDR3JhOExtOUY2a0RjRU5HUWpKbWR30gGAAkFVX3lxTE5nbFltM2w4eDVyOTBfVFN0M3hQdVBidjdHLUxLNUptaF9MU2VhT2p5LWIxWnk1LTNoZDJQd0l1WHFRR1VLVGhPejMxeUZ6dGxkWlJ3Vl93X1lfdHFIZWRnSnRxNEQwaGgzQmM1SGFKUHEtQ3ZjLUxkeXlMclkxRXRsNXdrQU1JRFZ2a3ZIZVE2Rmh6MzlPTi1PWDNMLWhXdmlIenNIbVJaVk1ESEQzSEdnNHprT2JXWTB4T1ZkMnl5aFFjbW9HcVJZa1gxRTg5WVBxMjBtUmtzaE0xeDhRSjN3S2lqZ2tVajkwMktjMVdDWnl3dHppaWVDVHl2blg3dnU?oc=5",
    "type": null,
-   "time": "2026-12-26T22:27:05Z",
+   "time": "2026-12-27T17:06:25Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "saudi-arabia-intercepts-2-houthi-drones-after-de",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "exclusive-white-house-warns-chip-bill-makes-chin",
+   "country": "Taiwan",
+   "label": "TAIWAN",
+   "lat": 23.7,
+   "lon": 121.0,
+   "flag": "🇹🇼",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "Saudi Arabia intercepts 2 Houthi drones after deadly missile attack in Riyadh",
-   "summary": "Saudi Arabia intercepts 2 Houthi drones after deadly missile attack in Riyadh",
+   "category": "Tech",
+   "headline": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
+   "summary": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Saudi Arabia intercepts 2 Houthi drones after deadly missile attack in Riyadh."
+     "text": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"."
     }
    ],
-   "source": "Türkiye Today",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXd2Y3J2aHl3NUZ4NkVQU2piVHBrTVRrS3lfaGJEcG9VU3R6Q1VNc2hyR21zQlVsTHcwYWdrMFRWemwyaEZuV3VGUVNoUzB2WWdVUW5hUzBMU2NNREczVDE3SWlkUk9LZC15THlpSEN0bmlTWW1XSWtRSngwNmtVVjFQcWtuU2ZnWnFMUzRGS3hqN2V0Q0NBbGhaN0x4eG5qbGMwYTMxaUNiQjY3bFd3LUtaZU5INzZSd2ZoamVR?oc=5",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
    "type": null,
-   "time": "2026-12-27T10:06:36Z",
+   "time": "2026-12-27T18:31:59Z",
    "countries": [
-    "Saudi Arabia",
-    "Yemen"
+    "Taiwan",
+    "United States of America",
+    "China"
    ]
   },
   {
-   "id": "afghan-foreign-minister-says-pakistan-s-demands-",
-   "country": "Afghanistan",
-   "label": "AFGHANISTAN",
-   "lat": 33.9,
-   "lon": 67.7,
-   "flag": "🇦🇫",
-   "severity": "info",
-   "category": "World",
-   "headline": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
-   "summary": "Foreign Minister Amir Khan Muttaqi welcomes mediation in Afghanistan-Pakistan conflict, seeks better US ties.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Understood. Go on."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Foreign Minister Amir Khan Muttaqi welcomes mediation in Afghanistan-Pakistan conflict, seeks better US ties."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-27T12:35:57Z",
-   "countries": [
-    "Afghanistan",
-    "Pakistan",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "why-have-us-lawmakers-warned-trump-over-attackin",
+   "id": "us-sent-secret-letter-to-iran-proposing-direct-t",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
@@ -513,28 +471,54 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "Why have US lawmakers warned Trump over attacking Cuba?",
-   "summary": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+   "headline": "US sent secret letter to Iran proposing direct talks within days to avert war – report",
+   "summary": "US sent secret letter to Iran proposing direct talks within days to avert war – report",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Why have US lawmakers warned Trump over attacking Cuba?."
+     "text": "US sent secret letter to Iran proposing direct talks within days to avert war – report."
+    }
+   ],
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVI5NEV3ZWRXX0lSRkY2VWh6RjdLX3dUOU1nN0ZrUVVZSTA0VXJjRFpFQUdmT1JyajRaQ1NDYTZVN3pPUmdEejJGVVd6NmpEaTBEOHZQejlLeFBYS3BZemRHQnpfbElfUEpWSHpRTll4ZkUyNDlkbkNLLUVPUWp2ZlNjM0VKVzNnUUFZYU1xWnl4bndoZWJaZXBoSjBpYlBkcENYNDI5X1lSZkhQM1FzVVBrUEdKLTY5cVRxTldWMjM5YzJ4MkU3LUxn?oc=5",
+   "type": null,
+   "time": "2026-12-27T18:30:03Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "helicopter-crash-in-nepal-kills-all-four-on-boar",
+   "country": "Nepal",
+   "label": "NEPAL",
+   "lat": 28.4,
+   "lon": 84.1,
+   "flag": "🇳🇵",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Helicopter crash in Nepal kills all four on board",
+   "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Helicopter crash in Nepal kills all four on board."
     },
     {
      "role": "COMMANDER",
-     "text": "What do we know so far?"
+     "text": "Who is behind it?"
     },
     {
      "role": "ANALYST",
-     "text": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval."
+     "text": "The aircraft was carrying workers and construction supplies to a hydroelectric power project."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJhMG1zLXhrNGh5bzBQV0pJaXhPakVyenZuam9JY3dNRmdkQU9SanZBaTFjaTZSSmppTzd5SzhwcTFuMGx6RlpPUENlUVRaaGpleUE5S2dadnJYQzNILWowNkJMQ05oZUhQV0Z1NU9YakVuM1dZR182eXZWX1BYc2FxYTE1VFNzUWc4Q3BDd2FaRm5nOFJKb0JUR27SAaIBQVVfeXFMUG9PWl9RakRMMmhXNTUxNkNKaFl4R0tOcXBNczlSNUR1cW1iQlhmbC1PdkJueVFuM1Z3S2l4N25BMHhBZDByMlNJN0dUZVQxY19NTUxSMGhZRlRCcE1oWk9jNGlQQ1VxRUQ2VW85X3hPc204NjQzVkRZaHN4azVaOTlYdDVLY2RpSnVSZTJ5czRydHE2cVBQLWotS3NBX1pKTnp3?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
    "type": null,
-   "time": "2026-12-27T12:18:19Z",
+   "time": "2026-12-27T17:59:10Z",
    "countries": [
-    "United States of America"
+    "Nepal"
    ]
   }
  ]
