@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-28T01:17:49.589948Z",
+ "updated": "2026-12-28T08:52:47.331798Z",
  "generator": "rss",
  "stories": [
+  {
+   "id": "iran-condemns-us-attack-on-cuba",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran condemns US attack on Cuba",
+   "summary": "Iran condemns US attack on Cuba",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran condemns US attack on Cuba."
+    }
+   ],
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUS03VWlkajZjVWg0UXBCMGQtbkk5aXVTbDlZQXVPUFFBczNUS1RDM1ZKMHFsaFNCU21JaGFDT2xlYUxEdDl0aVJiSjdSTHB4TlhsNFoybW9sbnZ4T3pPY2UxVmw2XzNrcTdDTXlnUHR2RllaZElkTVo3ZVBNOHZpU3VxUQ?oc=5",
+   "type": null,
+   "time": "2026-12-28T07:50:04Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
   {
    "id": "secret-air-force-study-found-iran-war-exposed-us",
    "country": "China",
@@ -30,7 +56,7 @@
    ]
   },
   {
-   "id": "trump-won-t-sign-china-ai-chip-bill-but-will-let",
+   "id": "trump-says-he-will-not-sign-bill-that-puts-tight",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
@@ -38,21 +64,63 @@
    "flag": "🇺🇸",
    "severity": "info",
    "category": "Tech",
-   "headline": "Trump won't sign China AI chip bill but will let it become law",
-   "summary": "Trump won't sign China AI chip bill but will let it become law",
+   "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Trump won't sign China AI chip bill but will let it become law."
+     "text": "Trump says he will not sign bill that puts tight limits on AI chip exports."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Okay, what else?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-28T00:43:58Z",
+   "time": "2026-12-28T08:29:23Z",
    "countries": [
     "United States of America",
     "China"
+   ]
+  },
+  {
+   "id": "kabul-hasn-t-pulled-out-of-pakistan-peace-talks-",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "Kabul hasn’t pulled out of Pakistan peace talks, says Muttaqi",
+   "summary": "KARACHI: Afgha­ni­stan has not withdrawn from negotiations to end hostilities with Pakistan, but Islamabad’s demands are unacceptable and uni­mplementable, Taliban For­­eign Minister Amir Khan Muttaqi has told Al Jazeera.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Kabul hasn’t pulled out of Pakistan peace talks, says Muttaqi."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "KARACHI: Afgha­ni­stan has not withdrawn from negotiations to end hostilities with Pakistan, but Islamabad’s demands are unacceptable and uni­mplementable, Taliban For­­eign Minister Amir Khan Muttaqi has told Al Jazeera."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054299/kabul-hasnt-pulled-out-of-pakistan-peace-talks-says-muttaqi",
+   "type": null,
+   "time": "2026-12-28T02:36:32Z",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
    ]
   },
   {
@@ -64,22 +132,141 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "Tech",
-   "headline": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
-   "summary": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+   "headline": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+   "summary": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill."
+     "text": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill."
     }
    ],
    "source": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
    "type": null,
-   "time": "2026-12-28T00:10:00Z",
+   "time": "2026-12-28T03:21:13Z",
    "countries": [
     "United States of America",
     "China",
     "Taiwan"
+   ]
+  },
+  {
+   "id": "oil-prices-hold-steady-as-us-pushes-for-direct-t",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+   "summary": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran."
+    }
+   ],
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSXd1aEU5QzN3d3pOTWtJbHRwejlXdVNzak9iMC14SHNkVnhoV3NDWjJfV2RnT1V1TkdLYmxHSG9oRlVqOVZHcXg4ejdSTC04OUhQRU5FelZfX3dmUjVJOXZuTVhDUlBPdC14UXg0Z0RWM18xcXVHVmpHRVlXaHZPcW0xOU1DRFNxMlVVV0laQkxELXd4cGpnUElYZUtCUmpPUnN0cWhGd2JyOVk5WjBsT1JEM0hmcFZLZnfSAb8BQVVfeXFMUG9XVkItU1FId3FwZDhDZVRPZWV0NnZWNGFOR0RGa096TVZMVXVVQnp3b3BmenZKQjVaWUJ2cnJXZEdhY2czaGNRVy1IeURrUDhESmhMWmJIbjE3VTdHZ3hjR3ZGRTdzdjNKUUdFdmpmSEFmUnVWV0U2eU4wangzWHVsTlNxTVN6VmNocG9WYWNOWlB5bTFBQTNUMGsyMzhvandjZmtaV0ZpX01xRDFBRk9pUldHY3luNGFjNjMyalE?oc=5",
+   "type": null,
+   "time": "2026-12-28T05:55:00Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "russian-attacks-kill-at-least-13-across-ukraine",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Russian attacks kill at least 13 across Ukraine",
+   "summary": "Russian attacks kill at least 13 across Ukraine",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russian attacks kill at least 13 across Ukraine."
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekF1NlFTeGNuaGJnWi1wU0VoOWRMMWRUZEhQakJXVThZa2VMU1lHTEpTRFBQczczNDdxUHNYMjR5cVdIWHRTWWc3bmNRRUpjLThzbGtsWUM4TnRGZDBabVVvblhZYWloZkN5RXA1dVVIbWxTZldwZ2ZJcmdPLTBUSHotYkhEZ2JoTXhlOVpqRUtKMTTSAZgBQVVfeXFMUFlRdGFhd2xlbGgzemZVMzZqVkM3TWNGMDBvenFDd1d0Zk9XbVJpZm5nb1drbHN5ZFg2UmFVeGoxNjdfVV9nS3FqMjJ6NDVBakxEeXRUemZjX1BWQjNjWXdwUjFGUlhEbFB5Y1ZNMnc1OW1DU1BXaW02YzdkYWNTTDBWYWhfeDlZeWVJVmpxeExUTFBmVUhzZmw?oc=5",
+   "type": null,
+   "time": "2026-12-27T20:03:40Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "zelensky-hails-strike-on-russia-using-only-ukrai",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-27T23:05:52Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "-we-are-not-your-slaves-mqm-p-rebukes-president-",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "‘We are not your slaves’: MQM-P rebukes President Zardari over ‘threats’ as new provinces row intensifies",
+   "summary": "Muttahida Qaumi Movement-Pakistan (MQM-P) Chairman Dr Khalid Maqbool Siddiqui on Monday slammed President Asif Ali Zardari for his remarks opposing the creation of provinces in the country.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "‘We are not your slaves’: MQM-P rebukes President Zardari over ‘threats’ as new provinces row intensifies."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Muttahida Qaumi Movement-Pakistan (MQM-P) Chairman Dr Khalid Maqbool Siddiqui on Monday slammed President Asif Ali Zardari for his remarks opposing the creation of provinces in the country."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054344/we-are-not-your-slaves-mqm-p-rebukes-president-zardari-over-threats-as-new-provinces-row-intensifies",
+   "type": null,
+   "time": "2026-12-28T08:26:45Z",
+   "countries": [
+    "Pakistan"
    ]
   },
   {
@@ -118,310 +305,53 @@
    ]
   },
   {
-   "id": "uae-expresses-condolences-to-cameroon-after-dead",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "UAE expresses condolences to Cameroon after deadly stampede",
-   "summary": "UAE expresses condolences to Cameroon after deadly stampede",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE expresses condolences to Cameroon after deadly stampede."
-    }
-   ],
-   "source": "Sharjah24",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81YlJxTDBMSWJIVWtIMjBEcUNlc1RoRGtPSTQ4TzNudHhpdU9lcFpjYVlCZnJQTFZIa2phdDhkYWpFN3EtWTJobl9ucVVBUjhvSWxFUUNSOERPYlk?oc=5",
-   "type": null,
-   "time": "2026-12-27T22:24:50Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "russian-attacks-kill-12-in-ukraine-as-european-n",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-   "summary": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-   "type": null,
-   "time": "2026-12-27T16:13:00Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "saudi-led-coalition-says-it-intercepted-three-ho",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
-   "summary": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia."
-    }
-   ],
-   "source": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHIwME96Wi1pb1JJTmRYT0VtSWtyNDVlMmxMQm5ndDJPcDUtZzhtektESHpaV05wMXJnWC1EN3ZmSUlRR24xQkxfb1VDN3UyWUptbzV4UXkzV0t1Rkl6MnV2U3dXc0FwRTA3QjZmTmFVUmRlNVhIRGhsd2JwZ0xPT1gtUXAtZmlwb25Cb0t5dnNhT192T0VZcGNqV3JjZVdVR2h5aGpuZldZYUx5UGY3VzY1TUd1bmktcmNna2otY0REU0E?oc=5",
-   "type": null,
-   "time": "2026-12-27T23:12:00Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "scoop-vance-and-bessent-told-iran-direct-talks-n",
+   "id": "strait-of-hormuz-iran-claims-three-more-tankers-",
    "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
+   "label": "STRAIT OF HORMUZ",
+   "lat": 26.6,
+   "lon": 56.4,
    "flag": "🇮🇷",
-   "severity": "watch",
+   "severity": "critical",
    "category": "Middle East",
-   "headline": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-   "summary": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+   "headline": "Strait of Hormuz: Iran Claims Three More Tankers Caught Fire After Hitting Naval Mines",
+   "summary": "Strait of Hormuz: Iran Claims Three More Tankers Caught Fire After Hitting Naval Mines",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"."
+     "text": "Strait of Hormuz: Iran Claims Three More Tankers Caught Fire After Hitting Naval Mines."
     }
    ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wRDFZaXFaUVhmODB3NHFGZ0RjS0FsY3padTBtTUpkQ1pfRE9TM3Z1dzlOejBXSDl1RW4xNXFqLUVpX2hma055cGM2c2VEMktyajdSaXFfaEUyV0FWZ3R3RDE4WEdzZkxNTFdpUkZ4b0ZMQQ?oc=5",
+   "source": "Open Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRzRmRWRUSnFMQWltNHFzd21PamVpWkJEOFlQX0c3OGs4V1k5b084OUk1bHRDT0FBaGVYZWdrTV8yZ09XY0NsdXp3a2pUY2lsOHVOZXFqN21Tc3dmQnJsNk51TVdVWXVCcTRQSmJCTU4ydVlURk44dUpYVzM2RklfSVZLdjBpOWI4TXUtdXFCd2tWSHY3aWZEYlBsb29NVXVOMXNraTdJNUZFajMwdVhOX2J2dzFLQzZCdEI0?oc=5",
    "type": null,
-   "time": "2026-12-27T19:14:37Z",
+   "time": "2026-12-28T07:10:41Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "israel-kills-hezbollah-commander-as-mideast-tens",
-   "country": "Israel",
-   "label": "ISRAEL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
-   "summary": "The Israeli military killed Hezbollah’s military commander south of Beirut, the group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Israel Kills Hezbollah Commander as Mideast Tensions Flare."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The Israeli military killed Hezbollah’s military commander south of Beirut, the group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership."
-    }
-   ],
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXpXLVpOQjhnQlBjdlFRdHNSQ0xfeGV0RkRwVER5c1NSS3hzYWZ1RHFtYmV6Q1ZpTkhxUU4zRTg4aVcwSXd6X1NVTnpUanJBYUFFWUZLaXlpY3ZMZ2NFX1FWMDNMWHJCZzk5VldNYjhENjF0cnNBYXpEeVAxNEJldGw5Wi1Ya1FnMEpLN09CYjRNZDVCUHN1MEtPelNiVS03ckhhZHM3OUJwVFp2ZURFaEVvXzk?oc=5",
-   "type": null,
-   "time": "2026-12-27T18:49:38Z",
-   "countries": [
-    "Israel",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "eleven-killed-in-saudi-strike-in-yemen-houthi-ru",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Al-Monitor",
-   "summary": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Al-Monitor",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Al-Monitor."
-    }
-   ],
-   "source": "Al-Monitor",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUNqMldodUZZLXN1aWlWSVdtbTFfXzZMUzRoeThpb1ZlQ1RoMEppbmx4dzJ2cmxIYzVheW1VYjRtaUluMDZsVnpwc1JWNmJSRDhGT0UxRFRzRllUQjZLbnkycm9KbEMzN2FRNnhHbzRNN1BEQVpnTExjRXppdlExU19PZlh0eWpMX3BJOGdPYWFkc3MxaHJzMzl5azBpNGlW?oc=5",
-   "type": null,
-   "time": "2026-12-27T16:32:57Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "-pakistan-facilitated-us-taliban-talks-over-miss",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "‘Pakistan facilitated US-Taliban talks over missing American’",
-   "summary": "WASHINGTON: Paki­stan acted as a secret intermediary between the White House and the Taliban to establish the fate of missing Afghan-American Mahmood Shah Habibi, diplomatic sources confirmed to Dawn.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "‘Pakistan facilitated US-Taliban talks over missing American’."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "WASHINGTON: Paki­stan acted as a secret intermediary between the White House and the Taliban to establish the fate of missing Afghan-American Mahmood Shah Habibi, diplomatic sources confirmed to Dawn."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054085/pakistan-facilitated-us-taliban-talks-over-missing-american",
-   "type": null,
-   "time": "2026-12-27T02:36:53Z",
-   "countries": [
-    "Pakistan",
-    "United States of America",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "dubai-becomes-the-world-capital-of-sports",
+   "id": "uae-leads-middle-east-push-to-develop-ai-in-afri",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
    "lon": 55.3,
    "flag": "🇦🇪",
    "severity": "info",
-   "category": "UAE",
-   "headline": "Dubai becomes the world capital of sports",
-   "summary": "Dubai becomes the world capital of sports",
+   "category": "Tech",
+   "headline": "UAE Leads Middle East Push to Develop AI in Africa",
+   "summary": "UAE Leads Middle East Push to Develop AI in Africa",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Dubai becomes the world capital of sports."
+     "text": "UAE Leads Middle East Push to Develop AI in Africa."
     }
    ],
-   "source": "Diario AS",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSUd4NVlDeTZMTDNSd1lybUROQVU0VVF3UnljT3pfR2VsYlNMdEFSYnpCMzZjN2lzVXB1UHlhZDVITFpQeDR6MWl5MXBSaWt5bjhaSlFERENHZDQ2R1NnRjJldHJKbFdHOVRlWWNnWTJ1Yl9rRUF1MlNuNUE0aWxSOGFab9IBlwFBVV95cUxPZTV3UWxYQWZfTldvcWl3bnR6ZHJUYms0R0Rvem1QZ1YtUGtRTW84UmtLaTNPY0h2RGdkaUlaQV9mVGdaZ2NEX2Z6YU9WQ1lpWmVMTjBHSFVTYzVjTnVMQ1l1OE9Sa05wOXZXWFQ0M24xZ2VreFNrelA0a3o1ek9EeE9UMnNXRThkengxdmx3T1lCQ3NEVXM0?oc=5",
+   "source": "Global Finance Magazine",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iMnliVFFIb2tEYmF4Q3ZHTmRXeDFUcDBhaXpfX3FPYlpLQUowbDVIdjQtQTJoalFFZUF1ZUNrUTRvc1dwS2RudXA2MlZFSEJJQ0hNOG8zSWpidTZBVHc5cU44c0hIREh6d2cwajNpNUJhZ1BnQkdpZGt1U0ZuZw?oc=5",
    "type": null,
-   "time": "2026-12-27T18:31:58Z",
+   "time": "2026-12-28T06:00:00Z",
    "countries": [
     "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "trump-responds-as-iran-claims-nuclear-program-st",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "high",
-   "category": "World",
-   "headline": "Trump Responds as Iran Claims Nuclear Program ‘Stronger Than Before’",
-   "summary": "Trump Responds as Iran Claims Nuclear Program ‘Stronger Than Before’",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Trump Responds as Iran Claims Nuclear Program ‘Stronger Than Before’."
-    }
-   ],
-   "source": "Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVJJMGc2d25HRDFPZ3YyN0lmcl91cnc5ZEpMV0FNcTNDU2x4ZTFrM0d1TDgwVVBTcGdsWkpia0xIbHQwcl9ocHdGQjR4ZklUZzBiVGowSmtadHV0eEUwU3MxTDJidDRuVXFSN0JQUEFpamxVVmtyNEVrTktSUDVxcFF0ZHNjMElubmV3ek9ZWHlFcndKUzdVTG9UbDI0dC1SU2c?oc=5",
-   "type": null,
-   "time": "2026-12-27T21:45:00Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "uae-delivers-4-3b-in-humanitarian-aid-to-gaza-gu",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "UAE delivers $4.3b in humanitarian aid to Gaza | Gulf Today - newspaper",
-   "summary": "UAE delivers $4.3b in humanitarian aid to Gaza | Gulf Today - newspaper",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE delivers $4.3b in humanitarian aid to Gaza | Gulf Today - newspaper."
-    }
-   ],
-   "source": "Magzter",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREVRV1pSNlBISV9PMFZwRnl2U0FQWkZEZXc4dGpIMDFDSy1PMUNXXzJ4MGE1OUl3c1A5eG83OFpwRE0wYW5yUWtjNXlNUXBrdEFqYVVGeHJrcVF3N1QyaE9mTF9sZDc0RGY1V2hvQVliSFAtUmo3bHFnXzhrMWJuNFE4dmVXYWU3c28xXzRYQU5pMURPbk1uQ1liSzVDUQ?oc=5",
-   "type": null,
-   "time": "2026-12-28T00:34:50Z",
-   "countries": [
-    "United Arab Emirates",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "serbia-s-student-movement-says-its-candidate-rad",
-   "country": "Serbia",
-   "label": "SERBIA",
-   "lat": 44.0,
-   "lon": 20.9,
-   "flag": "🇷🇸",
-   "severity": "watch",
-   "category": "World",
-   "headline": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
-   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay. Details?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
-   "type": null,
-   "time": "2026-12-28T00:53:00Z",
-   "countries": [
-    "Serbia"
    ]
   },
   {
@@ -442,7 +372,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "Who is behind it?"
     },
     {
      "role": "ANALYST",
@@ -458,7 +388,7 @@
    ]
   },
   {
-   "id": "at-least-549-people-killed-in-1-740-terrorism-re",
+   "id": "pm-shehbaz-assures-ajk-of-centre-s-support-amid-",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -466,24 +396,92 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "At least 549 people killed in 1,740 terrorism-related incidents in Pakistan's Khyber Pakhtunkhwa in 2026",
-   "summary": "At least 549 people killed in 1,740 terrorism-related incidents in Pakistan's Khyber Pakhtunkhwa in 2026",
+   "headline": "PM Shehbaz assures AJK of Centre's support amid heavy snowfall, landslides",
+   "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif on Monday assured the Azad Jammu and Kashmir (AJK) government of the federal government’s assistance amid recent heavy snowfall in the region.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "At least 549 people killed in 1,740 terrorism-related incidents in Pakistan's Khyber Pakhtunkhwa in 2026."
+     "text": "PM Shehbaz assures AJK of Centre's support amid heavy snowfall, landslides."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Who is behind it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ISLAMABAD: Prime Minister Shehbaz Sharif on Monday assured the Azad Jammu and Kashmir (AJK) government of the federal government’s assistance amid recent heavy snowfall in the region."
     }
    ],
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPblJtNFItWjV2Z251NkZwZDlVX196Q0N3WE9kSUFOXzhYRWlvY3B5bmEtaVlqWGp1RHIxcU14dmsyQk9vU0tHVkZNVmJQcGdWbms4TjRPV1NtNEhDUTN6RHJXcDhFY3lReTNlcnRhQ2hCWWFlR3Y5bzVjU2dlZmtWMEdjdk9kRUNLU3pncGc5MWRFaWRBTVhRS2JRanNRNTN2S0ZySXcyM3FCOXZRLVRwdXdIallfcHUyb2tpaUJCa2xhSFBHUFd3eGhlazBuRGxlVHJPWER2SGhzeEJEcTFOLWFvdWlDR3JhOExtOUY2a0RjRU5HUWpKbWR30gGAAkFVX3lxTE5nbFltM2w4eDVyOTBfVFN0M3hQdVBidjdHLUxLNUptaF9MU2VhT2p5LWIxWnk1LTNoZDJQd0l1WHFRR1VLVGhPejMxeUZ6dGxkWlJ3Vl93X1lfdHFIZWRnSnRxNEQwaGgzQmM1SGFKUHEtQ3ZjLUxkeXlMclkxRXRsNXdrQU1JRFZ2a3ZIZVE2Rmh6MzlPTi1PWDNMLWhXdmlIenNIbVJaVk1ESEQzSEdnNHprT2JXWTB4T1ZkMnl5aFFjbW9HcVJZa1gxRTg5WVBxMjBtUmtzaE0xeDhRSjN3S2lqZ2tVajkwMktjMVdDWnl3dHppaWVDVHl2blg3dnU?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054347/pm-shehbaz-assures-ajk-of-centres-support-amid-heavy-snowfall-landslides",
    "type": null,
-   "time": "2026-12-27T17:06:25Z",
+   "time": "2026-12-28T07:52:03Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "ukraine-calls-strike-using-homegrown-ballistic-m",
+   "id": "three-explosions-in-beirut-s-southern-suburbs",
+   "country": "Lebanon",
+   "label": "LEBANON",
+   "lat": 33.9,
+   "lon": 35.8,
+   "flag": "🇱🇧",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Three explosions in Beirut’s southern suburbs",
+   "summary": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Three explosions in Beirut’s southern suburbs."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-28T02:16:37Z",
+   "countries": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "most-gulf-markets-fall-as-tanker-attacks-saudi-h",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+   "summary": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
+   "type": null,
+   "time": "2026-12-27T13:11:22Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen",
+    "Iran"
+   ]
+  },
+  {
+   "id": "ukraine-strikes-russia-with-domestic-ballistic-m",
    "country": "Ukraine",
    "label": "UKRAINE",
    "lat": 49.0,
@@ -491,20 +489,47 @@
    "flag": "🇺🇦",
    "severity": "critical",
    "category": "World",
-   "headline": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
-   "summary": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+   "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+   "summary": "Ukraine strikes Russia with domestic ballistic missiles for first time",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone."
+     "text": "Ukraine strikes Russia with domestic ballistic missiles for first time."
     }
    ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDFPN1g1QnpmNHhKUlNaRE8xZ0NDUXpjZ2F3T1dkWlBXVllFZ1BkNlBsUmNwdFJ4Z29tSU5keU1XemNCV1J0VXdlRUpjTHBmT0JHVGQ2V1dSQkdOdVVYdHBPcDUwbGQyVXZ5Q0V0TWtMOEJPTVQ2WDIwTFl0RFJVTWM5dkd0dw?oc=5",
+   "source": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5",
    "type": null,
-   "time": "2026-12-27T18:07:14Z",
+   "time": "2026-12-28T00:11:29Z",
    "countries": [
-    "Ukraine"
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "uae-expresses-solidarity-with-nigeria-after-dead",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "UAE expresses solidarity with Nigeria after deadly stampedes",
+   "summary": "UAE expresses solidarity with Nigeria after deadly stampedes",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE expresses solidarity with Nigeria after deadly stampedes."
+    }
+   ],
+   "source": "Sharjah24",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oMmJVck55bG9TRjNPVk94cEUwUFFNbFRNc2VtUlpNQjRWQ1d2ZEwtMXNlaFhkUUlqVjJESDRnTEZZaWNFb1VrbUZaMi11ZFlhQWxyd05aZHlhbEE?oc=5",
+   "type": null,
+   "time": "2026-12-28T04:07:18Z",
+   "countries": [
+    "United Arab Emirates",
+    "Nigeria"
    ]
   }
  ]
