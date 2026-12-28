@@ -1,75 +1,82 @@
 {
- "updated": "2026-12-27T09:30:13.004870Z",
+ "updated": "2026-12-28T20:07:46.107227Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
   {
-   "id": "uae-strongly-condemns-houthi-attack-on-riyadh-th",
-   "country": "Saudi Arabia",
-   "label": "ARABIE SAOUDITE",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Les Émirats arabes unis condamnent fermement l'attaque des Houthis contre Riyad qui a tué deux civils",
-   "summary": "Les Émirats arabes unis condamnent fermement l'attaque des Houthis contre Riyad qui a tué deux civils",
+   "id": "trump-will-not-sign-china-ai-chip-bill-but-will-",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "Trump ne signera pas le projet de loi sur les puces IA en Chine mais le laissera devenir une loi",
+   "summary": "Donald Trump a déclaré que le projet de loi nuirait aux relations entre les États-Unis et la Chine, mais qu’il permettrait quand même qu’il avance sans sa signature.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Les Émirats arabes unis condamnent fermement l'attaque des Houthis contre Riyad, qui a tué deux civils."
+     "text": "Trump ne signera pas le projet de loi sur les puces IA en Chine, mais le laissera devenir loi."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "D'accord, quoi d'autre ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Donald Trump a déclaré que le projet de loi nuirait aux relations entre les États-Unis et la Chine, mais qu’il permettrait quand même qu’il avance sans sa signature."
     }
    ],
-   "source": "Emirates 24|7",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRjZYc0xwNndPNGxqUW0xY1dkUC1kRmlJT09GeHhVS0VZY1pJeW42RFhPOGEtU2ZEb1VGTGs3cmloVmxxd2diV253RHRldlN1NkdlaXdsUUdteXowQ2Y1Q2Z1NWpGNUhMU1JQdHR2WlhGenFxSGZrd0pyMUpFVHZSZkxaZkVNbk12TW1MbDdwQVExcDNmVnVQOXk1ZER3YkQyclotZzhSQkdhUmE00gHHAUFVX3lxTE5zLTlCWElGQ19mX1F3QUszTGl4aHpwSVZzZEJ0R2h1dGVCMWlkelpwb0xOdTJTZHJaNW4tWGhxVXhJOTl5Rnl1UzY1elgyQnRoMENXMHlTX3ZyTGN4VFdoWXJQa2YyY3NzeEZyTUZWX0VZM2dSNjhrNHEwZUM0U0hWMWFsY3pYSWdnWUpaVHpIYkowMFRpcmlqMnhuRDMxMGJwZFJQRkYxeXF5SHU1T2ZoS1JVMi1sSUV4LUFWandZd2hLV3hzOG8?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
    "type": null,
-   "time": "2026-12-27T06:29:06Z",
+   "time": "2026-12-28T10:05:22Z",
    "countries": [
-    "Saudi Arabia",
-    "United Arab Emirates",
-    "Yemen"
+    "United States of America",
+    "China"
    ]
   },
   {
-   "id": "iraq-puts-security-forces-on-highest-alert-after",
-   "country": "Iraq",
-   "label": "IRAK",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "high",
-   "category": "Middle East",
-   "headline": "L'Irak met les forces de sécurité en état d'alerte maximale après la menace des milices",
-   "summary": "L'Irak met les forces de sécurité en état d'alerte maximale après la menace des milices",
+   "id": "uae-economy-forecast-to-grow-9-4-in-2027",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "L'économie des Émirats arabes unis devrait croître de 9,4 % en 2027",
+   "summary": "L'économie des Émirats arabes unis devrait croître de 9,4 % en 2027",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L'Irak place les forces de sécurité en état d'alerte maximale après la menace des milices."
+     "text": "L'économie des Émirats arabes unis devrait croître de 9,4 % en 2027."
     }
    ],
-   "source": "Dubai Eye 103.8",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYWdaYlpoNUIyUnhydkdnbUVKUkdoU2RtLWk4bHlhd0VGcFpPMno3VGZJMjl4aFZtZEc1amdnV3NHN29tSm1ZbHdBLW9MUngwVS1YRjlTcWlTX1dpTGFuaXFYSGREWDQ3TWJtU3haaHZXS1hnblpJeFdqcHZCYzRMWklnSWhPbWhSci1YdVdkTDJSelAzb0cxZ2ZBZmpwTmdHZC1uVFA0NG9oNTZWM2Q4N0pn?oc=5",
+   "source": "Qazinform",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBETFdvQjJzX25GeUZ6aGcxTHZTRjlVRkJkbk9nbFRGYnVRVHQweWNsQ0ZrVTRlMTBjanF3S0FlZkhjSzdhTkltNE8weUduSHF6cnlkMkQtckxBX3J2b0E0X1JIbFRDeXI1aWctUFZzRWFTUzNteVRfbFh0WEpHZ9IBfkFVX3lxTE41TzdkdVFxaDZDNE1yYi1kZ09BV2RNZ21LNVpFTWEtYkZndjZTODZxZ0lwcUh6dEk5ZlhvcUFzbzZsZks1T09id3lkZDBNa25lNzJTUTFmMzJ0UzFxUnVseDdZcU0tdjRQblhqZ3djU282TkFsZmZXSzVNczJzUQ?oc=5",
    "type": null,
-   "time": "2026-12-27T07:49:50Z",
+   "time": "2026-12-28T18:20:51Z",
    "countries": [
-    "Iraq"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "debris-from-intercepted-missile-kills-2-women-in",
-   "country": "Saudi Arabia",
-   "label": "ARABIE SAOUDITE",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "will-gas-prices-rise-after-us-strikes-cuba-what-",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Business",
-   "headline": "Les débris d'un missile intercepté tuent 2 femmes dans la capitale saoudienne, accusant les Houthis",
-   "summary": "Deux femmes ont été tuées et 24 personnes ont été blessées samedi par la chute des débris d'un missile de croisière Houthi intercepté au-dessus de la région saoudienne de Riyad, ont indiqué les autorités.",
+   "category": "World",
+   "headline": "Les prix du gaz vont-ils augmenter après l’attaque américaine à Cuba ? Que savoir",
+   "summary": "Les responsables cubains dénoncent la frappe américaine comme étant injustifiée, affirment qu'ils sont prêts à repousser l'agression et à défendre leur souveraineté.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Les débris d'un missile intercepté tuent 2 femmes dans la capitale saoudienne, accusant les Houthis."
+     "text": "Les prix du gaz vont-ils augmenter après l’attaque américaine à Cuba ? Que savoir."
     },
     {
      "role": "COMMANDER",
@@ -77,46 +84,52 @@
     },
     {
      "role": "ANALYST",
-     "text": "Deux femmes ont été tuées et 24 personnes ont été blessées samedi par la chute des débris d'un missile de croisière Houthi intercepté au-dessus de la région saoudienne de Riyad, ont indiqué les autorités."
+     "text": "Les responsables cubains dénoncent la frappe américaine comme étant injustifiée, affirment qu'ils sont prêts à repousser l'agression et à défendre leur souveraineté."
     }
    ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+   "source": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1MwTWJucEp6cWRyYXR1ekFrcVJOQ1N0V0NXX0EyWXBuNFgwSE9sNFhfbWJHNWw0NDhCVDI1cEswaWlJcGt2N29ROXIwdVNrYndsVmRSRFIwaUw0Z2NSUDBJX3BadF9KT3JwLU5RVlBwU00ycFBjaHo5SjdmeFBoQWpyeGprNmdodWRKMmVDM3lZQQ?oc=5",
    "type": null,
-   "time": "2026-12-26T16:18:00Z",
+   "time": "2026-12-28T17:56:00Z",
    "countries": [
-    "Saudi Arabia",
-    "Yemen"
+    "United States of America"
    ]
   },
   {
-   "id": "two-women-killed-from-intercepted-houthi-missile",
-   "country": "Saudi Arabia",
-   "label": "ARABIE SAOUDITE",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "us-congress-reacts-to-trump-s-military-attack-on",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "Deux femmes tuées par un missile Houthi intercepté au-dessus de la région de Riyad, selon l'Arabie saoudite",
-   "summary": "Deux femmes tuées par un missile Houthi intercepté au-dessus de la région de Riyad, selon l'Arabie saoudite",
+   "category": "World",
+   "headline": "Le Congrès américain réagit à l’attaque militaire de Trump contre Cuba",
+   "summary": "Les législateurs démocrates accusent le président de contourner le Congrès, d’intensifier les tensions et d’entraîner les États-Unis dans un autre conflit.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Deux femmes tuées par un missile Houthi intercepté au-dessus de la région de Riyad, selon l'Arabie saoudite."
+     "text": "Le Congrès américain réagit à l’attaque militaire de Trump contre Cuba."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qui est derrière tout ça ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Les législateurs démocrates accusent le président de contourner le Congrès, d’intensifier les tensions et d’entraîner les États-Unis dans un autre conflit."
     }
    ],
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
    "type": null,
-   "time": "2026-12-26T16:45:53Z",
+   "time": "2026-12-28T16:39:37Z",
    "countries": [
-    "Saudi Arabia",
-    "Yemen"
+    "United States of America"
    ]
   },
   {
-   "id": "al-jazeera-network-banned-from-operating-in-paki",
+   "id": "committee-to-protect-journalists-urges-pakistan-",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -124,12 +137,12 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "Le réseau Al Jazeera interdit d'opérer au Pakistan",
-   "summary": "La chaîne affirme que cette décision, prise en partie parce qu'elle couvre une attaque militante, porte atteinte à la liberté de la presse.",
+   "headline": "Le Comité pour la protection des journalistes exhorte le Pakistan à autoriser la réouverture du bureau d'Al Jazeera à Islamabad",
+   "summary": "Le Comité pour la protection des journalistes (CPJ) a appelé lundi les autorités pakistanaises à revenir sur leur décision de fermer le bureau d'Islamabad d'Al Jazeera et de rétablir l'accès à sa chaîne de télévision et à son site Internet.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le réseau Al Jazeera interdit d'opérer au Pakistan."
+     "text": "Le Comité pour la protection des journalistes exhorte le Pakistan à autoriser la réouverture du bureau d'Al Jazeera à Islamabad."
     },
     {
      "role": "COMMANDER",
@@ -137,78 +150,45 @@
     },
     {
      "role": "ANALYST",
-     "text": "La chaîne affirme que cette décision, prise en partie parce qu'elle couvre une attaque militante, porte atteinte à la liberté de la presse."
+     "text": "Le Comité pour la protection des journalistes (CPJ) a appelé lundi les autorités pakistanaises à revenir sur leur décision de fermer le bureau d'Islamabad d'Al Jazeera et de rétablir l'accès à sa chaîne de télévision et à son site Internet."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054389/committee-to-protect-journalists-urges-pakistan-to-allow-reopening-of-al-jazeeras-islamabad-bureau",
    "type": null,
-   "time": "2026-12-26T07:05:51Z",
+   "time": "2026-12-28T20:02:51Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "pakistan-shuts-down-al-jazeera-s-islamabad-burea",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "Le Pakistan ferme le bureau d’Al Jazeera à Islamabad",
-   "summary": "Le Pakistan ferme le bureau d’Al Jazeera à Islamabad",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Le Pakistan ferme le bureau d’Al Jazeera à Islamabad."
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDUtc2kwZXF0Tzh6dlFXOEhNTFJaZ3NrdmVpYjhPWFVMbVFYZHVfT2RLSUJJSUFXY1hObFVuOGxmS0x0TDlnR1ozbVhJTFlBd3NlaEFJaHlublJNWFdGcWsxSXp0bm5ocTB2SlZlcXdfay14MGp1dFpmcmp4MVNrRC1LSHRMUHdnTW9TdUoxcENqRTF2U01NblVR?oc=5",
-   "type": null,
-   "time": "2026-12-26T22:27:05Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "israeli-military-kills-hezbollah-commander-group",
-   "country": "Israel",
-   "label": "ISRAËL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
+   "id": "russian-strikes-on-ukraine-kill-4-and-bring-new-",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "L'armée israélienne tue un commandant du Hezbollah, selon un groupe",
-   "summary": "Il s’agit de l’attaque israélienne la plus importante contre le Hezbollah depuis que Gadi Eisenkot est devenu Premier ministre au début du mois.",
+   "category": "World",
+   "headline": "Les frappes russes sur l'Ukraine font 4 morts et provoquent de nouvelles coupures de courant avant le cessez-le-feu prévu",
+   "summary": "Les frappes russes sur l'Ukraine font 4 morts et provoquent de nouvelles coupures de courant avant le cessez-le-feu prévu",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L'armée israélienne tue un commandant du Hezbollah, selon le groupe."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Il s’agit de l’attaque israélienne la plus importante contre le Hezbollah depuis que Gadi Eisenkot est devenu Premier ministre au début du mois."
+     "text": "Les frappes russes sur l'Ukraine font 4 morts et provoquent de nouvelles pannes d'électricité avant le cessez-le-feu prévu."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
    "type": null,
-   "time": "2026-12-27T06:09:21Z",
+   "time": "2026-12-28T13:45:00Z",
    "countries": [
-    "Israel",
-    "Lebanon"
+    "Ukraine",
+    "Russia"
    ]
   },
   {
-   "id": "iran-says-2-oil-tankers-catch-fire-after-strikin",
+   "id": "iran-steps-up-attacks-on-ships-in-the-middle-eas",
    "country": "Iran",
    "label": "L'IRAN",
    "lat": 32.4,
@@ -216,37 +196,266 @@
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "L'Iran affirme que deux pétroliers ont pris feu après avoir heurté une mine marine près du détroit d'Ormuz",
-   "summary": "L'Iran affirme que deux pétroliers ont pris feu après avoir heurté une mine marine près du détroit d'Ormuz",
+   "headline": "L’Iran intensifie ses attaques contre les navires au Moyen-Orient",
+   "summary": "L’Iran intensifie ses attaques contre les navires au Moyen-Orient",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L'Iran affirme que deux pétroliers ont pris feu après avoir heurté une mine marine près du détroit d'Ormuz."
+     "text": "L'Iran intensifie ses attaques contre les navires au Moyen-Orient."
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnJoVVM5Smd2RnJKWnM0QXM1SzhFRXF1bjF5R0dEZXU2dUN0c2txRjZxUjQ4bE1OSjdNOEgwNjdFRmRlMks2dmFBMEt4UEdxM0NLYTdTTXptSHpLZFY0RG1QbkN3RTNhWUNOQjZrVWJmZlVRclcyMFFDWTVCNWRoTVhQN2RlNlJGSVNWMzBFZE5EbTRYZ01jSUZVekxIcHo5LWNrZlZNTUlUNXlIV09zYmhoWi1oUjRoNmo1LWdn?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd2x6YmpDLWFyMGJNMGo2WkppYXctQlNtNGNkS1pGMi04emZtb2t1S1ducmN3c0xmWEZWWkZXUDE4Sm8zSmZxTUoxdWtqYnVSLWZZb3c3Mi1vNmdFNTc4dWk2THFTekVvelZkUzRiOW1obzZWVTVwblo5d2tRY0R2TkpjRUVHdUIxNk16RWhZQTR0U2RFaXkzTjRsNk5sUdIBowFBVV95cUxQYWl2cko0V09adGNJdDFpQ1FmY0hWMExVMUdkX2NTVVhNdWZUeUVKbFpyRjFjems2Q0xTaU1MNlBCZGc1OEx1LVQycFQxWlRzUy04aVlqVXAxMTI1MFVaa2FNUW16YXpaU2ZxY0Y3T2N3QWk4Z3NscTM3Z2VqakNUWGZJSE9NN1gtbWQzWkVYWkg1ZmstU0UtckR0cGZ3QVpuMG9r?oc=5",
    "type": null,
-   "time": "2026-12-27T07:30:28Z",
+   "time": "2026-12-28T10:25:00Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "tehran-quad-afghanistan",
+   "id": "obermeyer-s-solar-powered-dewa-headquarters-in-d",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Le siège social DEWA à énergie solaire d'Obermeyer à Dubaï à travers le point de vue d'Ahmad Alnaji",
+   "summary": "Le siège social DEWA à énergie solaire d'Obermeyer à Dubaï à travers le point de vue d'Ahmad Alnaji",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le siège social DEWA à énergie solaire d'Obermeyer à Dubaï à travers le prisme d'Ahmad Alnaji."
+    }
+   ],
+   "source": "ArchDaily",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1dMRGx5bEp3Q2xxbG5DQ0trdWtPbFIxaF8xWjN2R0Yxa2hjUFRZZFFKS2E2VjJHWDBuVlgweGd1cFV1YVMtdlNFNjRYcUFWZWs3eDJnQW1CVzNHX3FDZDZYUnd1NjR6ZktPMXNRNkhvWlZQWTFUSWtCYjF1Um9hNzlPZ01VM0lHQTZpS0F2akk4VWdZT2FXS1locmdLZFVSNjJZcjhKUnE0bmhZWGk0cE1EZFVEV1hiV2c?oc=5",
+   "type": null,
+   "time": "2026-12-28T10:30:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iran-condemns-us-military-aggression-against-cub",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "high",
+   "category": "Middle East",
+   "headline": "L’Iran condamne l’agression militaire américaine contre Cuba",
+   "summary": "L’Iran condamne l’agression militaire américaine contre Cuba",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Iran condamne l'agression militaire américaine contre Cuba."
+    }
+   ],
+   "source": "Tasnim",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzFaUGxPc1ZsSmp5aVpIeTZpLVh3UmRmQmlaVTlPdmo2eHBOR3ZydDhlQVlPZDZZM3VRVlNGZlBJczNjR0FsVTVkYmItYTJyWWhzOGVwdDFxSEZ5LTRxSkQ2WEdwc0xBNU5yQmtXd3h0ZTBJenJFamxEUURBWHdFeUJvR25qSFJqZU1sOVFhNlIzc0REYlM2MHRBRHhEdnpDQzM4QdIBqgFBVV95cUxOUTdOWnI5T1VQdGpqVjNYYlR4VU44STc5clpDdW15YUxNODM3ZUpLSlBzWVhRbkxYZTh3S2l3QlhHV0ZCdmJNektxX3lmOG9BZW9fT1hjeFczMVA3WHZqNW1OakNnZGVPLWNobGdrV0NRYUZSR0RTUnFpejlwOG52N2ZhejZOdHNBczh2eVBJX1pXXzUtbFdseUNqVVdTYjItZEdoTVg4ZjZqUQ?oc=5",
+   "type": null,
+   "time": "2026-12-28T07:54:53Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "iran-war-a-3-trillion-saudi-uae-rift-and-a-trump",
    "country": "Iran",
    "label": "L'IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
    "severity": "critical",
-   "category": "Tech",
-   "headline": "Quad de Téhéran et Afghanistan",
-   "summary": "Le 14 décembre, Téhéran a accueilli une réunion Quad à laquelle ont participé des représentants spéciaux de la Chine, de la Russie, du Pakistan et de l'Iran. La précédente réunion quadrilatérale sur l'Afghanistan s'est tenue en septembre 2025 à Douchanbé.",
+   "category": "Middle East",
+   "headline": "La guerre en Iran, un fossé de 3 000 milliards de dollars entre l’Arabie saoudite et les Émirats arabes unis et un pari de Trump en danger",
+   "summary": "La guerre en Iran, un fossé de 3 000 milliards de dollars entre l’Arabie saoudite et les Émirats arabes unis et un pari de Trump en danger",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Quad de Téhéran et Afghanistan."
+     "text": "La guerre en Iran, une fracture de 3 000 milliards de dollars entre l’Arabie saoudite et les Émirats arabes unis et un pari Trump à risque."
+    }
+   ],
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUJWWHFkZGhqeGJUODUyZnMzdHdjTVF0OS1qSnVjTjdudENiRUo2SXgyeEtlNE5YR3ZSZnk2bnp2SGlENGhxXzRkN1VRbGo5Smp3XzRqaElBYXFzdEs2RXdReE5MWUZ3LUpXTFg3RW02eUVXNERQdUZacExpRnQ0NEVONjZsR0daNGhSeXVldDdZRGhrREpxbHhCMkxYUnJFd2tidHJyU3hlYkdna0ZRcFZNS1E?oc=5",
+   "type": null,
+   "time": "2026-12-28T11:10:14Z",
+   "countries": [
+    "Iran",
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "bryson-dechambeau-confirms-first-start-of-2027-j",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "Bryson DeChambeau confirme son premier départ en 2027, rejoignant un peloton de stars à Dubaï",
+   "summary": "Bryson DeChambeau confirme son premier départ en 2027, rejoignant un peloton de stars à Dubaï",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Bryson DeChambeau confirme son premier départ en 2027, rejoignant le peloton de stars à Dubaï."
+    }
+   ],
+   "source": "Golfweek",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRDJZV2JKYUZ3SW90Q3lkeERiOEowaGtSYkpMamZ6VHZheGFRbzhuWE9oVFlZNDJISkxsMTFWRm43bjItM3d5LWxhTWZ4VGVIaURlb0Vta1pfRjQwcXI3ZW1GNWVSTHhnc2tyb0hTUGRsb0FzWlltdG9FdmFoMTQzZFhCTGkyVEcwbHJFcWxsLTZ6VzVsOWZhNUV3SjNkUXRiZHJudjktNDFyQXhvcDU2QlJlRDZSUWRKLWJuRXVNU0lFMmxVakxCN1BDcnMzdw?oc=5",
+   "type": null,
+   "time": "2026-12-28T15:05:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "yemeni-government-forces-advance-in-taiz-lahij-w",
+   "country": "Yemen",
+   "label": "YÉMEN",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Les forces gouvernementales yéménites avancent à Taiz et Lahij : quelles sont les dernières nouvelles ?",
+   "summary": "Le gouvernement yéménite affirme avoir bombardé les positions des Houthis à Taiz, Lahij et Marib au milieu d'intenses combats.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les forces gouvernementales yéménites avancent à Taiz et Lahij : quelles sont les dernières nouvelles ?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Des victimes ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le gouvernement yéménite affirme avoir bombardé les positions des Houthis à Taiz, Lahij et Marib au milieu d'intenses combats."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-28T14:40:10Z",
+   "countries": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "iraq-transfers-oil-shipping-risks-to-buyers-amid",
+   "country": "Iraq",
+   "label": "IRAK",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "L'Irak transfère les risques liés au transport de pétrole aux acheteurs dans un contexte de perturbations à Ormuz",
+   "summary": "L'Irak transfère les risques liés au transport de pétrole aux acheteurs dans un contexte de perturbations à Ormuz",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Irak transfère les risques liés au transport de pétrole aux acheteurs dans un contexte de perturbations à Ormuz."
+    }
+   ],
+   "source": "Oil & Gas 360",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbzNUTDJIVUExZGZpZDFZaExBUTg4U3psLUxoU0dKRENIVGFTaE9jMU5Helh4NUZHaThfNDdQeEIwVjZONjBmRDQxZG93NmtFdkNNRWtMZXdKeE5IampOMUJZZ3ZFWUc5LVdVeEd6M3l6NUVRNWRTdEpTQk96VEZyOWNQNF9OQlNTNkFCZHBENUR6TGlXd3g2RDFJdGNfUQ?oc=5",
+   "type": null,
+   "time": "2026-12-28T19:38:38Z",
+   "countries": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "russian-strikes-kill-8-in-ukraine-as-putin-confi",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Les frappes russes font 8 morts en Ukraine alors que Poutine confirme l'entrée d'un missile en Finlande",
+   "summary": "Le président russe a déclaré à son homologue finlandais qu'un missile de croisière avait pénétré en Finlande la semaine dernière lors d'un incident « involontaire ».",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les frappes russes font 8 morts en Ukraine alors que Poutine confirme que le missile est entré en Finlande."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qui est derrière tout ça ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le président russe a déclaré à son homologue finlandais qu'un missile de croisière avait pénétré en Finlande la semaine dernière lors d'un incident « involontaire »."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-28T18:15:48Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "can-sudan-s-war-finally-end-in-2027-",
+   "country": "Sudan",
+   "label": "SOUDAN",
+   "lat": 15.5,
+   "lon": 30.2,
+   "flag": "🇸🇩",
+   "severity": "critical",
+   "category": "World",
+   "headline": "La guerre au Soudan peut-elle enfin prendre fin en 2027 ?",
+   "summary": "Les calculs militaires, l’implication étrangère et la lutte pour le pouvoir d’après-guerre façonneront la quête de paix du Soudan.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La guerre au Soudan peut-elle enfin se terminer en 2027 ?."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Des victimes ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Les calculs militaires, l’implication étrangère et la lutte pour le pouvoir d’après-guerre façonneront la quête de paix du Soudan."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-28T14:37:38Z",
+   "countries": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "-no-joy-russia-steps-up-attacks-on-ukrainians-ec",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "« Pas de joie » : la Russie intensifie ses attaques contre les Ukrainiens et l’économie",
+   "summary": "En 2026, les civils dans toute l’Ukraine ont été les plus touchés par l’intensification des attaques dans un contexte de difficultés économiques croissantes.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "« Pas de joie » : la Russie intensifie ses attaques contre les Ukrainiens et contre l’économie."
     },
     {
      "role": "COMMANDER",
@@ -254,58 +463,53 @@
     },
     {
      "role": "ANALYST",
-     "text": "Le 14 décembre, Téhéran a accueilli une réunion Quad à laquelle ont participé des représentants spéciaux de la Chine, de la Russie, du Pakistan et de l'Iran. La précédente réunion quadrilatérale sur l'Afghanistan s'est tenue en septembre 2025 à Douchanbé."
+     "text": "En 2026, les civils dans toute l’Ukraine ont été les plus touchés par l’intensification des attaques dans un contexte de difficultés économiques croissantes."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054079/tehran-quad-amp-afghanistan",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
    "type": null,
-   "time": "2026-12-27T03:34:45Z",
+   "time": "2026-12-28T14:25:55Z",
    "countries": [
-    "Iran",
-    "Afghanistan",
-    "China",
-    "Russia",
-    "Pakistan",
-    "Tajikistan"
+    "Ukraine",
+    "Russia"
    ]
   },
   {
-   "id": "houthi-strike-kills-seven-at-yemen-school-shelte",
-   "country": "Yemen",
-   "label": "YÉMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
+   "id": "counter-terrorism-assurances-must-translate-into",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
    "severity": "critical",
    "category": "Business",
-   "headline": "Une frappe des Houthis fait sept morts dans un abri scolaire au Yémen",
-   "summary": "TAIZ/RIYADH : Une frappe de drone Houthi a tué samedi sept civils et blessé 60 autres dans une école abritant des personnes déplacées dans la ville yéménite centrale de Taiz, a déclaré sur X le porte-parole militaire du gouvernement internationalement reconnu du Yémen.",
+   "headline": "Les assurances antiterroristes doivent se traduire par des mesures concrètes, déclare FO à propos des remarques du ministre afghan",
+   "summary": "Répondant aux remarques du ministre des Affaires étrangères par intérim des talibans afghans, le ministère des Affaires étrangères (FO) a souligné lundi que les assurances de Kaboul concernant les efforts antiterroristes doivent se traduire par des actions concrètes.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Une frappe des Houthis fait sept morts dans un abri scolaire au Yémen."
+     "text": "Les assurances antiterroristes doivent se traduire par des mesures concrètes, déclare FO à propos des remarques du ministre afghan."
     },
     {
      "role": "COMMANDER",
-     "text": "Est-ce confirmé ?"
+     "text": "Qui est derrière tout ça ?"
     },
     {
      "role": "ANALYST",
-     "text": "TAIZ/RIYADH : Une frappe de drone Houthi a tué samedi sept civils et blessé 60 autres dans une école abritant des personnes déplacées dans la ville yéménite centrale de Taiz, a déclaré sur X le porte-parole militaire du gouvernement internationalement reconnu du Yémen."
+     "text": "Répondant aux remarques du ministre des Affaires étrangères par intérim des talibans afghans, le ministère des Affaires étrangères (FO) a souligné lundi que les assurances de Kaboul concernant les efforts antiterroristes doivent se traduire par des actions concrètes."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054061/houthi-strike-kills-seven-at-yemen-school-shelter",
+   "url": "https://www.dawn.com/news/2054373/counter-terrorism-assurances-must-translate-into-concrete-steps-fo-says-on-afghan-ministers-remarks",
    "type": null,
-   "time": "2026-12-27T03:04:50Z",
+   "time": "2026-12-28T15:15:26Z",
    "countries": [
-    "Yemen",
-    "Saudi Arabia"
+    "Afghanistan"
    ]
   },
   {
-   "id": "-pakistan-facilitated-us-taliban-talks-over-miss",
+   "id": "ppp-calls-for-respecting-its-views-on-new-provin",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
@@ -313,251 +517,28 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "« Le Pakistan a facilité les négociations américano-talibans sur la disparition d’un Américain »",
-   "summary": "WASHINGTON : Le Pakistan a agi comme intermédiaire secret entre la Maison Blanche et les talibans pour établir le sort de l'Afghan-Américain Mahmood Shah Habibi disparu, ont confirmé des sources diplomatiques à Dawn.",
+   "headline": "Le PPP appelle à « respecter » son point de vue sur les nouvelles provinces et condamne la « déformation délibérée des faits »",
+   "summary": "La vice-présidente du PPP, la sénatrice Sherry Rehman, a déclaré lundi que les opinions de son parti sur la création de nouvelles provinces devraient être « respectées », rejetant les accusations des ministres fédéraux selon lesquelles le PPP serait anti-État, les qualifiant de « déformation délibérée des faits ».",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "\"Le Pakistan a facilité les négociations entre les États-Unis et les talibans sur la disparition d'Américains\"."
+     "text": "Le PPP appelle à « respecter » son point de vue sur les nouvelles provinces et condamne « la déformation délibérée des faits »."
     },
     {
      "role": "COMMANDER",
-     "text": "Qui est derrière tout ça ?"
+     "text": "Des victimes ?"
     },
     {
      "role": "ANALYST",
-     "text": "WASHINGTON : Le Pakistan a agi comme intermédiaire secret entre la Maison Blanche et les talibans pour établir le sort de l'Afghan-Américain Mahmood Shah Habibi disparu, ont confirmé des sources diplomatiques à Dawn."
+     "text": "La vice-présidente du PPP, la sénatrice Sherry Rehman, a déclaré lundi que les opinions de son parti sur la création de nouvelles provinces devraient être « respectées », rejetant les accusations des ministres fédéraux selon lesquelles le PPP serait anti-État, les qualifiant de « déformation délibérée des faits »."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054085/pakistan-facilitated-us-taliban-talks-over-missing-american",
+   "url": "https://www.dawn.com/news/2054362/ppp-calls-for-respecting-its-views-on-new-provinces-condemns-deliberate-twisting-of-facts",
    "type": null,
-   "time": "2026-12-27T02:36:53Z",
+   "time": "2026-12-28T14:13:29Z",
    "countries": [
-    "Pakistan",
-    "United States of America",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "russia-resumes-ukraine-attacks-after-two-day-chr",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "La Russie reprend ses attaques en Ukraine après deux jours de trêve de Noël",
-   "summary": "• Un tué, 13 blessés lorsque des missiles et des drones ont frappé la capitale ukrainienne ; centrales électriques et sous-stations endommagées • Moscou affirme que des bases de troupes ukrainiennes ont été ciblées LONDRES : la Russie a attaqué la capitale ukrainienne, Kiev, avec des missiles et des drones peu après un cessez-le-feu de Noël de 48 heures",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La Russie reprend ses attaques contre l'Ukraine après deux jours de trêve de Noël."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "• Un tué, 13 blessés lorsque des missiles et des drones ont frappé la capitale ukrainienne ; centrales électriques et sous-stations endommagées • Moscou affirme que des bases de troupes ukrainiennes ont été ciblées LONDRES : la Russie a attaqué la capitale ukrainienne, Kiev, avec des missiles et des drones peu après un cessez-le-feu de Noël de 48 heures"
-    }
-   ],
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVldKaXhQV2Q2QjRxbFd1T3l5RU5wRlAtSTZJSFVrSmJKRzFXbEFrbzNZYVUzVnJCN1Nhb3luMktyRFROMWgtV1dyRDVIamFVTklqWFAtQlJFVHRRb0lZZmFpRktQU0RuSmNGRm52LTFMRjAzTDVBU2dsY1NCc0lnWEVYZTh3cHJZYURqRU8wOW1naXc1YUpiWE1YeDBPR2trNm9rb3lwcGlnR09SRWlGNUpVS3o?oc=5",
-   "type": null,
-   "time": "2026-12-26T21:45:51Z",
-   "countries": [
-    "Russia",
-    "Ukraine",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "ukraine-war-briefing-zelenskyy-warns-russia-plan",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Briefing de guerre en Ukraine : Zelensky prévient la Russie de planifier des attaques « massives » avant le prochain cessez-le-feu",
-   "summary": "Briefing de guerre en Ukraine : Zelensky prévient la Russie de planifier des attaques « massives » avant le prochain cessez-le-feu",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Briefing de guerre en Ukraine : Zelensky prévient la Russie de planifier des attaques « massives » avant le prochain cessez-le-feu."
-    }
-   ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
-   "type": null,
-   "time": "2026-12-27T07:59:00Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "iraq-deploys-forces-kataib-hezbollah-issues-us-e",
-   "country": "Iraq",
-   "label": "IRAK",
-   "lat": 33.2,
-   "lon": 43.7,
-   "flag": "🇮🇶",
-   "severity": "info",
-   "category": "Business",
-   "headline": "L'Irak déploie des forces, le Kataib Hezbollah lance une alerte à l'ambassade américaine : ce que nous savons",
-   "summary": "L'Irak déploie des forces de sécurité alors que le Kataib Hezbollah avertit les habitants d'éviter l'ambassade américaine et les banques liées au Premier ministre.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "L’Irak déploie des forces, le Kataib Hezbollah lance une alerte à l’ambassade américaine : ce que nous savons."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Compris. Continue."
-    },
-    {
-     "role": "ANALYST",
-     "text": "L'Irak déploie des forces de sécurité alors que le Kataib Hezbollah avertit les habitants d'éviter l'ambassade américaine et les banques liées au Premier ministre."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-26T23:53:03Z",
-   "countries": [
-    "Iraq",
-    "Lebanon",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "uae-condemns-terrorist-attack-on-military-patrol",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Les Émirats arabes unis condamnent l'attaque terroriste contre une patrouille militaire au Tchad",
-   "summary": "Les Émirats arabes unis condamnent l'attaque terroriste contre une patrouille militaire au Tchad",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les Émirats arabes unis condamnent l'attaque terroriste contre une patrouille militaire au Tchad."
-    }
-   ],
-   "source": "Yemen Online",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIbzViMy00em9sb2lkTk5lbnBrWWNHN1Vad0g2Vy13aWVQZ1lMbncwbGQxbFBaWlVVQmFCLWZrVzdSUUpVdllvOGJoUW1aSWpaVmc?oc=5",
-   "type": null,
-   "time": "2026-12-27T05:43:56Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "pro-netanyahu-protesters-clash-with-israeli-poli",
-   "country": "Israel",
-   "label": "ISRAËL",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
-   "severity": "high",
-   "category": "Middle East",
-   "headline": "Des manifestants pro-Netanyahu affrontent la police israélienne et mettent le feu",
-   "summary": "La police anti-émeute utilise des grenades assourdissantes alors que des centaines de manifestants franchissent les barricades sur l'autoroute principale de Tel Aviv.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Des manifestants pro-Netanyahu affrontent la police israélienne et mettent le feu."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Donnez-moi les détails."
-    },
-    {
-     "role": "ANALYST",
-     "text": "La police anti-émeute utilise des grenades assourdissantes alors que des centaines de manifestants franchissent les barricades sur l'autoroute principale de Tel Aviv."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-   "type": null,
-   "time": "2026-12-27T07:34:30Z",
-   "countries": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "serbia-votes-in-presidential-election-in-the-wak",
-   "country": "Serbia",
-   "label": "SERBIE",
-   "lat": 44.0,
-   "lon": 20.9,
-   "flag": "🇷🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "La Serbie vote à l'élection présidentielle après les explosions meurtrières d'usines",
-   "summary": "Le candidat soutenu par les étudiants est considéré comme le favori de la course à la présidentielle après que des explosions meurtrières dans une usine ont perturbé la campagne.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La Serbie vote à l'élection présidentielle à la suite d'explosions meurtrières dans des usines."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qui est derrière tout ça ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le candidat soutenu par les étudiants est considéré comme le favori de la course à la présidentielle après que des explosions meurtrières dans une usine ont perturbé la campagne."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
-   "type": null,
-   "time": "2026-12-27T06:03:00Z",
-   "countries": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "zelensky-warns-of-potential-massive-russian-stri",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Zelensky met en garde contre d'éventuelles frappes russes \"massives\" avant le prochain cessez-le-feu",
-   "summary": "Son avertissement intervient après qu'une personne a été tuée et 13 autres blessées lors d'une frappe à Kiev, des attaques ayant également été signalées à Zaporizhzhia et Odessa.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Zelensky met en garde contre d'éventuelles frappes russes « massives » avant le prochain cessez-le-feu."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Son avertissement intervient après qu'une personne a été tuée et 13 autres blessées lors d'une frappe à Kiev, des attaques ayant également été signalées à Zaporizhzhia et Odessa."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-26T13:05:14Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
+    "Pakistan"
    ]
   }
  ]
