@@ -1,140 +1,81 @@
 {
- "updated": "2026-12-29T03:02:03.040598Z",
+ "updated": "2026-12-29T18:56:25.079131Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
   {
-   "id": "why-did-trump-strike-cuba-now-",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "特朗普为什么现在袭击古巴？",
-   "summary": "特朗普政府的最新举措是在美国持续针对哈瓦那的行动基础上采取的。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "特朗普为什么现在袭击古巴？"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "特朗普政府的最新举措是在美国持续针对哈瓦那的行动基础上采取的。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-28T22:34:25Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "oil-prices-settle-lower-shaking-off-us-strike-on",
+   "id": "google-says-hacker-stole-code-of-two-gemini-ai-m",
    "country": "United States of America",
    "label": "美国",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
    "severity": "markets",
-   "category": "Markets",
-   "headline": "油价走低，摆脱美国对古巴的打击",
-   "summary": "油价走低，摆脱美国对古巴的打击",
+   "category": "Tech",
+   "headline": "谷歌称黑客在数据泄露中窃取了两个 Gemini AI 模型的代码",
+   "summary": "Alphabet 旗下的公司周二表示，一名黑客从谷歌两款广泛使用的人工智能模型 Gemini 4 Hydrogen 和 Gemini 4 Carbon 中窃取了软件代码，专家称这是首次披露的硅谷主要人工智能公司盗窃人工智能技术的事件。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "油价走低，摆脱了美国对古巴的打击。"
+     "text": "谷歌表示，黑客在数据泄露中窃取了两个 Gemini AI 模型的代码。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "这对价格意味着什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Alphabet 旗下的公司周二表示，一名黑客从谷歌两款广泛使用的人工智能模型 Gemini 4 Hydrogen 和 Gemini 4 Carbon 中窃取了软件代码，专家称这是首次披露的硅谷主要人工智能公司盗窃人工智能技术的事件。"
     }
    ],
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
    "type": null,
-   "time": "2026-12-28T20:40:17Z",
+   "time": "2026-12-29T17:09:15Z",
    "countries": [
     "United States of America"
    ]
   },
   {
-   "id": "british-couple-imprisoned-in-iran-plead-for-inte",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "被监禁在伊朗的英国夫妇请求国际社会的帮助",
-   "summary": "克雷格·福尔曼和林赛·福尔曼在埃文监狱进行绝食抗议，敦促各国政府和全球机构帮助释放他们。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "被监禁在伊朗的英国夫妇请求国际社会的帮助。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "克雷格·福尔曼和林赛·福尔曼在埃文监狱进行绝食抗议，敦促各国政府和全球机构帮助释放他们。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-28T23:34:13Z",
-   "countries": [
-    "Iran",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "oil-edges-up-as-hormuz-attacks-stoke-supply-conc",
+   "id": "oil-prices-steady-though-hormuz-tanker-attacks-r",
    "country": "Iran",
    "label": "霍尔木兹海峡",
    "lat": 26.6,
    "lon": 56.4,
    "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "霍尔木兹袭击引发供应担忧，油价小幅上涨",
-   "summary": "霍尔木兹袭击引发供应担忧，油价小幅上涨",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "霍尔木兹油轮袭击重燃供应担忧，油价稳定",
+   "summary": "霍尔木兹油轮袭击重燃供应担忧，油价稳定",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "霍尔木兹袭击引发供应担忧，油价小幅上涨。"
+     "text": "尽管霍尔木兹油轮袭击重燃供应担忧，但油价稳定。"
     }
    ],
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
    "type": null,
-   "time": "2026-12-29T01:44:51Z",
+   "time": "2026-12-29T13:54:37Z",
    "countries": [
     "Iran"
    ]
   },
   {
-   "id": "trump-to-let-china-chip-curbs-become-law-testing",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "pakistan-records-deadliest-year-since-2015-6th-c",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "critical",
-   "category": "Tech",
-   "headline": "特朗普将让中国芯片限制成为法律，测试贸易休战",
-   "summary": "美国总统唐纳德·特朗普周日表示，他将允许一项旨在限制中国获取先进人工智能芯片的法案在未经他签署的情况下成为法律，一改三天前他将签署该法案的立场，并警告称这将损害两国关系",
+   "category": "Pakistan",
+   "headline": "巴基斯坦创下自2015年以来死亡人数最多的一年，暴力事件连续第六年上升：报告",
+   "summary": "伊斯兰堡：根据研究与安全研究中心 (CRSS) 的一份报告，巴基斯坦将在 2026 年经历十多年来最暴力的一年，并连续第六年暴力升级。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "特朗普将让中国芯片限制成为法律，测试贸易休战。"
+     "text": "巴基斯坦创下自 2015 年以来死亡人数最多的一年，暴力事件连续第六年上升：报告。"
     },
     {
      "role": "COMMANDER",
@@ -142,368 +83,44 @@
     },
     {
      "role": "ANALYST",
-     "text": "美国总统唐纳德·特朗普周日表示，他将允许一项旨在限制中国获取先进人工智能芯片的法案在未经他签署的情况下成为法律，一改三天前他将签署该法案的立场，并警告称这将损害两国关系"
-    }
-   ],
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-   "type": null,
-   "time": "2026-12-28T21:19:43Z",
-   "countries": [
-    "United States of America",
-    "China"
-   ]
-  },
-  {
-   "id": "cuba-strikes-put-russia-china-and-iran-on-notice",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "特朗普重提门罗主义，古巴袭击引起俄罗斯、中国和伊朗关注",
-   "summary": "特朗普重提门罗主义，古巴袭击引起俄罗斯、中国和伊朗关注",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "随着特朗普恢复门罗主义，古巴的袭击引起了俄罗斯、中国和伊朗的注意。"
-    }
-   ],
-   "source": "Fox News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXVscjNoZmcwWFZ6OUNPcDBrOFA3RU16eFI5WGtObTlDaFlSY3FTX3NLWlFidFl3UG9XaUpmYktrTm45b0RJTGZlVHJiMDNha3BELVdtYlZuR1ZmQkM5endWZUR0Tkg2dnJJbW5YeDlDdkx2cWp4LTBoNzhFLXc4MkN3MVJudjVnYlVCUVE1ck41cVlwbTFCM3VYcTJKY3oyZ2Rv0gGoAUFVX3lxTE5WaUdsdVZMZUVDdjFPN3NPdHNBR1ZVdVVJMndwRDExeTNUZmNhNmJhRWxPX29vaEtoR3drVUZHM1Yyc1pPZHdnTk0xalQxSWFMNVhLbEVsZ2NUeW5YUlVseWtEcE1UX2xDaE1qUkg1aXNibnNjMTg4bU01eGk3QURPSXg1enhtSElIODFaQ3N5aEw3RXUyYWJDdVZTNXU0andOX1FKTklLdg?oc=5",
-   "type": null,
-   "time": "2026-12-28T20:52:52Z",
-   "countries": [
-    "Russia",
-    "China",
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "russian-strikes-kill-8-in-ukraine-as-putin-confi",
-   "country": "Ukraine",
-   "label": "乌克兰",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "普京确认导弹进入芬兰 俄罗斯空袭乌克兰 8 人死亡",
-   "summary": "俄罗斯总统告诉芬兰总统，一枚巡航导弹上周在“无意”事件中进入芬兰。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "普京确认导弹进入芬兰后，俄罗斯空袭在乌克兰造成 8 人死亡。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "俄罗斯总统告诉芬兰总统，一枚巡航导弹上周在“无意”事件中进入芬兰。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-28T18:15:48Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "minister-calls-for-stronger-trade-institutional-",
-   "country": "Bangladesh",
-   "label": "孟加拉国",
-   "lat": 23.7,
-   "lon": 90.4,
-   "flag": "🇧🇩",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "部长呼吁加强与达卡的贸易和机构联系",
-   "summary": "• 阿赫桑称两国为“发展双胞胎” • 赞扬已故卡莉达·齐亚对地区繁荣的愿景 达卡：联邦规划、发展和特别倡议部长阿赫桑·伊克巴尔周一呼吁转变两国之间的长期友谊",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "部长呼吁加强与达卡的贸易和机构联系。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "为什么要搬家？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "• 阿赫桑称两国为“发展双胞胎” • 赞扬已故卡莉达·齐亚对地区繁荣的愿景 达卡：联邦规划、发展和特别倡议部长阿赫桑·伊克巴尔周一呼吁转变两国之间的长期友谊"
+     "text": "伊斯兰堡：根据研究与安全研究中心 (CRSS) 的一份报告，巴基斯坦将在 2026 年经历十多年来最暴力的一年，并连续第六年暴力升级。"
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054504/minister-calls-for-stronger-trade-institutional-ties-with-dhaka",
+   "url": "https://www.dawn.com/news/2054548/pakistan-records-deadliest-year-since-2015-6th-consecutive-year-of-rising-violence-report",
    "type": null,
-   "time": "2026-12-29T01:31:02Z",
-   "countries": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "houthi-attack-kills-two-in-saudi-capital",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "沙特首都胡塞武装袭击造成两人死亡",
-   "summary": "沙特首都胡塞武装袭击造成两人死亡",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "胡塞武装袭击沙特首都造成两人死亡。"
-    }
-   ],
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX250cHJBTlY5RkVYRzg5TW9EN0g5R3FZV2dkUHlMdlZfTWdlbFlicDlWdEZNQWZ4QV9ERVl2NnVBa0NxYjJxNHJSRElmTTZYWmVYcVJFRU5wempjTVFGMENMT2NnQVRYRXFSQTVjZU5JbUV2Zjd5MXFraDB4MDVmXzFrY014SktTUEdkSjZB?oc=5",
-   "type": null,
-   "time": "2026-12-29T00:21:01Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "committee-to-protect-journalists-urges-pakistan-",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "保护记者委员会敦促巴基斯坦允许半岛电视台伊斯兰堡分社重新开放",
-   "summary": "保护记者委员会（CPJ）周一呼吁巴基斯坦当局撤销关闭半岛电视台伊斯兰堡分社的决定，并恢复对其电视直播和网站的访问。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "保护记者委员会敦促巴基斯坦允许半岛电视台伊斯兰堡分社重新开放。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "保护记者委员会（CPJ）周一呼吁巴基斯坦当局撤销关闭半岛电视台伊斯兰堡分社的决定，并恢复对其电视直播和网站的访问。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054389/committee-to-protect-journalists-urges-pakistan-to-allow-reopening-of-al-jazeeras-islamabad-bureau",
-   "type": null,
-   "time": "2026-12-28T20:02:51Z",
+   "time": "2026-12-29T08:56:22Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "russian-strikes-on-ukraine-kill-4-and-bring-new-",
-   "country": "Ukraine",
-   "label": "乌克兰",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "俄罗斯对乌克兰的空袭造成 4 人死亡，并在计划停火之前造成新的停电",
-   "summary": "俄罗斯对乌克兰的空袭造成 4 人死亡，并在计划停火之前造成新的停电",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "俄罗斯对乌克兰的空袭造成 4 人死亡，并在计划停火之前造成新的停电。"
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-   "type": null,
-   "time": "2026-12-28T18:28:00Z",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "saudi-arabia-in-2027-the-stability-dilemma-in-a-",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "2027 年的沙特阿拉伯：动荡地区的稳定困境 - ASHARQ AL-AWSAT 中文",
-   "summary": "2027 年的沙特阿拉伯：动荡地区的稳定困境 - ASHARQ AL-AWSAT 中文",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "2027 年的沙特阿拉伯：动荡地区的稳定困境 - ASHARQ AL-AWSAT 英语。"
-    }
-   ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRGgtNlp6Zzl5aDdYdjlEb04tXzFHQ081bWtfdVVnQVpJcFc0MFB2a3ZBd2VuWFVQNXVHeXV4UjdDME9yWXFpbGxzNkhhMjJxVW5sOGpNY1ZtLWp5Y1BtLTZkU1B5YVF3WFVHSVAxY3ktX2l4V2I3SGRZdGt5SFpoT1d0Wll2U25qNjZmMHd2dWpLcHctVU4xTC1nYw?oc=5",
-   "type": null,
-   "time": "2026-12-29T02:15:45Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "the-stories-of-2026-anguish-of-families-of-sailo",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "2026 年的故事：霍尔木兹海峡伊朗袭击事件中遇难水手家属的痛苦",
-   "summary": "2026 年的故事：霍尔木兹海峡伊朗袭击事件中遇难水手家属的痛苦",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "2026 年的故事：在伊朗霍尔木兹海峡袭击中丧生的水手家属的痛苦。"
-    }
-   ],
-   "source": "www.thenationalnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZEJidFRtZVBpMlZ5MW5mXzR5VEJET1Zsb3pVQVFQUTZpYWFaeUoxeVdNNlltbFJQT3ZCUUxYU1pEZWdZN0xWOXJ2a2gxNm11Ny1oc1B5c0otQkUwN3BqVEEwVGt3SDRkNGxlbVRfYW9lUFdqVm10WERJc1g5WG1mbF85RG9mcC1HZloxZy1SV0p3b3o3ZzRUcTFoOVlRdmw5VkNFMTFfeU9mSGNBTVl0ekE1dVlmUXZ0blV3QmpvZmRJS1VzX25uUFk3ZEF2Z0UzUWVOanB2UG1DNkIwZ1dJ?oc=5",
-   "type": null,
-   "time": "2026-12-29T02:05:30Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "yemeni-army-commander-leading-troops-against-hou",
-   "country": "Yemen",
-   "label": "也门",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "也门军队指挥官率领部队打击胡塞武装在塔伊兹阵亡",
-   "summary": "也门总统称哈姆迪·舒克里少将“领导了打破塔伊兹围困的战斗”。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "也门军队司令率领部队对抗胡塞武装在塔伊兹阵亡。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "确认了吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "也门总统称哈姆迪·舒克里少将“领导了打破塔伊兹围困的战斗”。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-28T20:23:58Z",
-   "countries": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "pakistan-wants-taliban-action-against-terrorists",
+   "id": "militant-attacks-surged-in-pakistan-in-2026-as-d",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "info",
+   "severity": "critical",
    "category": "Pakistan",
-   "headline": "巴基斯坦希望塔利班对恐怖分子采取行动",
-   "summary": "巴基斯坦希望塔利班对恐怖分子采取行动",
+   "headline": "报告称，随着无人机使用量大幅增加，2026 年巴基斯坦武装分子袭击激增",
+   "summary": "报告称，随着无人机使用量大幅增加，2026 年巴基斯坦武装分子袭击激增",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "巴基斯坦希望塔利班对恐怖分子采取行动。"
+     "text": "报告称，随着无人机使用量急剧增加，2026 年巴基斯坦境内的武装袭击激增。"
     }
    ],
-   "source": "The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaktkQWt1SjlJWkNpVzRmYTY5QkN2ZGp3YjEwVERmRkNDejE5X3g0N29oNENFS29ObkV1bHdQWnRhVGFBRXRmZVZXUlA3d3NaemFmdVRBNWdrbmQxMmc2RHJnaVpPcVhwNnhmLUc2MnhjQ0wtcms3LXV3TElOdzRvdnFOaDNQM1dCWTZhX3RB0gGWAUFVX3lxTE1vOFMzTnBJU2R2NG1ocld6RE50UVczMjBNcGJzMjRhckMtV1BsQ250UTJvMVBSQzFsWWdKQW5XQjR6dXNUbEo4LTR5UU1ZYTFIcDZaWnN4TEZRZEJ0NXBpekVYZWpYalB5aFRNb1RHYXI2WE91S3dvMDZMMGNUYzVkdFdkd1FUeVk4R21ad014R01HcVgwdw?oc=5",
+   "source": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOblF4b2JFTDBjc0dTamZ3eHNkNzJ0QlJpQlZtNmNFNjlhYTNVSmtycVpnZUd6bEJIczNuc196QWwtRnBJUl9IQjJwY3c4VC1PR2xZU3hnNHVYWnUxVFBfMVBwbEZIZ2lnTldTQjlaMGlJVjRXUlk0a3hvcDhOeGZUZWwyTlJmNVAxZTBpa0xLZnphdF9xZk91d3Nta0NDb192RVJGZWxyR2ZnVm54MC12aGhfZnFrYVNoWHdkR1BlejE3WXN0UGhNTEZtT3JBZllV?oc=5",
    "type": null,
-   "time": "2026-12-28T23:02:10Z",
+   "time": "2026-12-29T16:16:13Z",
    "countries": [
-    "Pakistan",
-    "Afghanistan"
+    "Pakistan"
    ]
   },
   {
-   "id": "pakistan-made-mg-vehicles-head-to-bangladesh",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "巴基斯坦制造的名爵汽车前往孟加拉国",
-   "summary": "卡拉奇：MG JW汽车巴基斯坦（私人）有限公司已向孟加拉国发出第一批货物，正式开始向邻国市场出口巴基斯坦制造的汽车。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "巴基斯坦制造的名爵汽车前往孟加拉国。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "为什么要搬家？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "卡拉奇：MG JW汽车巴基斯坦（私人）有限公司已向孟加拉国发出第一批货物，正式开始向邻国市场出口巴基斯坦制造的汽车。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054462/pakistan-made-mg-vehicles-head-to-bangladesh",
-   "type": null,
-   "time": "2026-12-29T02:53:34Z",
-   "countries": [
-    "Pakistan",
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "indian-shares-likely-to-see-muted-start-as-hormu",
-   "country": "India",
-   "label": "印度",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "由于霍尔木兹袭击提振油价，印度股市开盘可能会表现平淡",
-   "summary": "由于霍尔木兹袭击提振油价，印度股市开盘可能会表现平淡",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "随着霍尔木兹海峡袭击提振油价，印度股市可能会开盘低迷。"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
-   "type": null,
-   "time": "2026-12-29T02:24:28Z",
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "uae-economy-forecast-to-grow-9-4-in-2027",
+   "id": "uae-s-economy-to-surge-9-4-in-2027-as-oil-output",
    "country": "United Arab Emirates",
    "label": "阿拉伯联合酋长国",
    "lat": 25.2,
@@ -511,20 +128,404 @@
    "flag": "🇦🇪",
    "severity": "markets",
    "category": "Markets",
-   "headline": "阿联酋经济预计2027年增长9.4%",
-   "summary": "阿联酋经济预计2027年增长9.4%",
+   "headline": "随着石油产量的猛增，阿联酋经济将在 2027 年飙升 9.4%",
+   "summary": "随着石油产量的猛增，阿联酋经济将在 2027 年飙升 9.4%",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "预计 2027 年阿联酋经济将增长 9.4%。"
+     "text": "随着石油产量的猛增，阿联酋经济将在 2027 年飙升 9.4%。"
     }
    ],
-   "source": "Qazinform",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBETFdvQjJzX25GeUZ6aGcxTHZTRjlVRkJkbk9nbFRGYnVRVHQweWNsQ0ZrVTRlMTBjanF3S0FlZkhjSzdhTkltNE8weUduSHF6cnlkMkQtckxBX3J2b0E0X1JIbFRDeXI1aWctUFZzRWFTUzNteVRfbFh0WEpHZ9IBfkFVX3lxTE41TzdkdVFxaDZDNE1yYi1kZ09BV2RNZ21LNVpFTWEtYkZndjZTODZxZ0lwcUh6dEk5ZlhvcUFzbzZsZks1T09id3lkZDBNa25lNzJTUTFmMzJ0UzFxUnVseDdZcU0tdjRQblhqZ3djU282TkFsZmZXSzVNczJzUQ?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTHYxQUx3dkw5VWlFRWc3bkxCc2w2M3dVU25VVFEtb3R2LUZQT3Z5SWE4VlVGcXEyU3dCVGRoNU9zM21rVEJ2ZXFNUE9Rd3lpTDV4R1Y2Y203T0V2MnNzOE44NlZUTUxDdGVPYWNHUllLVUdiZmE4R3JVdXI1cjNNSEt5cVBXUzQ5TDlDMzl4S2stcmZLZ3ZBRnhVbnFKM1JETGU0SFhDZVRrTkky0gGyAUFVX3lxTE1Eamhyd2ZtT2p4YWlOdnVfX0lqdktiN2ljYWJYNzM4dHp0YzVaX3REVmotSTdrRFByLTM2S01NZDExWjNWR3l5M25ocjRBRTdNZGRkeGZCT3JxempQZENfN1lGRkhFcERkS3h2Y3JTQlhzSjFHeFRHNUdIY203TGRDbWhzcFR0WlFQeXk1ZlRSRFFNVUoxMWJaSFZKam1pc1RiNlVsMXNzMXk0UmtGV0xfTFE?oc=5",
    "type": null,
-   "time": "2026-12-28T18:20:51Z",
+   "time": "2026-12-29T15:30:00Z",
    "countries": [
     "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "in-russia-u-s-strikes-on-cuba-quickly-become-tal",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "在俄罗斯，美国对古巴的打击迅速成为乌克兰战争的焦点",
+   "summary": "在俄罗斯，美国对古巴的打击迅速成为乌克兰战争的焦点",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "在俄罗斯，美国对古巴的打击很快成为乌克兰战争的焦点。"
+    }
+   ],
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUstRGpNOXEyMGtyVi1kSFR3cGRiZUpBeDB6NW1TRW11RGRUZHhtVG5xTkNvZnlfWUZmbWFCZDl2azk4YWtoRS1KRkpUSXgwUzJRQjBZMXN4TjllUTdPelVJcURETW9hd056dXZBUUtGQS04dlBOcEpYWWZ0VXdyelJBdlZpY3A4ajhhZE9TSVQtSFM5dm1ULWFPREk1V0pGZ3lNazZ3UF9oSU1SanREZ0JR?oc=5",
+   "type": null,
+   "time": "2026-12-29T16:03:19Z",
+   "countries": [
+    "Russia",
+    "United States of America",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "what-ties-does-cuba-have-to-russia-and-china-and",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "古巴与俄罗斯和中国有什么关系？他们能采取行动吗？",
+   "summary": "莫斯科和北京已请求召开联合国安理会紧急会议，讨论美国对其长期盟友的袭击。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "古巴与俄罗斯和中国有什么关系，他们可以采取行动吗？"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "背后是谁？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "莫斯科和北京已请求召开联合国安理会紧急会议，讨论美国对其长期盟友的袭击。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-29T12:46:45Z",
+   "countries": [
+    "Russia",
+    "China",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "dubai-consulate-pledges-support-after-indian-sai",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "印度水手在阿联酋附近的一艘船只上遭受无人机袭击身亡后，迪拜领事馆承诺提供支持",
+   "summary": "印度水手在阿联酋附近的一艘船只上遭受无人机袭击身亡后，迪拜领事馆承诺提供支持",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "印度水手在阿联酋附近的一艘船上遭受无人机袭击身亡后，迪拜领事馆承诺提供支持。"
+    }
+   ],
+   "source": "The National",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNFlfVkpuam9idThYUmd4WWtDSkFLbFdoai1tR0Q3S3ItdDdJWW1CaVd0b1VfVzJ4RC1SOHVQQmFzZm53NWthQkJ0MXVyejlxU1FNSDdjZ240ZndCV0tlbGdGN1hiNlc1YTlxYW16WXhGNnduN2JZU0dlRDNCYUJHZ1JSUE52RkVGZVFyTXJrREkweEtNQUJKNXc0NDRWNVhqcjAxUFpsMkxzNEs0Zy0yeWFXN0JtZDRqMEpWVWtwR1RHREczR2w1ckxzZjk3c1U0NV9TaTRSTEdZZmFW?oc=5",
+   "type": null,
+   "time": "2026-12-29T15:00:34Z",
+   "countries": [
+    "United Arab Emirates",
+    "India"
+   ]
+  },
+  {
+   "id": "russian-attack-on-ukraine-kills-three-people",
+   "country": "Ukraine",
+   "label": "乌克兰",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "俄罗斯对乌克兰的袭击造成三人死亡",
+   "summary": "周二上午，俄罗斯对乌克兰扎波罗热发动袭击，造成至少三人死亡、四人受伤。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "俄罗斯对乌克兰的袭击造成三人死亡。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "确认了吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "周二上午，俄罗斯对乌克兰扎波罗热发动袭击，造成至少三人死亡、四人受伤。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-29T16:44:59Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "-non-compliant-tanker-catches-fire-after-hitting",
+   "country": "Iran",
+   "label": "霍尔木兹海峡",
+   "lat": 26.6,
+   "lon": 56.4,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "“不合规”油轮在霍尔木兹海峡触雷后起火：伊朗",
+   "summary": "“不合规”油轮在霍尔木兹海峡触雷后起火：伊朗",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "“不合规”油轮在霍尔木兹海峡触雷后起火：伊朗。"
+    }
+   ],
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNczY2T0NSaGVrVG1VWXFIaklRUzdoREZHcXhnSmsxRmN5UlAyQnlMSGdUU0NremlkRm45S0ktMFJoSnE3VzF0WWllSHR3WVE2dV9ob09DX0dyeXB6SnlWeTF1OVMxNzE4SVQyUUdoUHNZZGQtcWhqeU9mdzIwVWY3Q2lUckpzck5ubHVRd2x3RHR0SzJVVHliSFJjdHppZVJlR2RaLW1lVzVINFNGOW04QmRtcDhRYjBVWTZwN1gwOTFZM2ktN096bg?oc=5",
+   "type": null,
+   "time": "2026-12-29T18:03:58Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "pakistan-calls-for-utmost-restraint-as-unsc-meet",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "联合国安理会就美国袭击古巴问题召开会议，巴基斯坦呼吁“最大限度克制”",
+   "summary": "周二，在联合国安理会就美国袭击古巴问题召开紧急会议时，巴基斯坦呼吁“最大限度克制”。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "在联合国安理会就美国袭击古巴问题举行会议时，巴基斯坦呼吁“最大限度克制”。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "好吧，还有什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "周二，在联合国安理会就美国袭击古巴问题召开紧急会议时，巴基斯坦呼吁“最大限度克制”。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
+   "type": null,
+   "time": "2026-12-29T17:56:29Z",
+   "countries": [
+    "Pakistan",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "yemen-s-houthis-say-saudi-airstrike-kills-28-in-",
+   "country": "Yemen",
+   "label": "也门",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "也门胡塞武装称沙特空袭造成摩卡28人死亡",
+   "summary": "也门胡塞武装称沙特空袭造成摩卡28人死亡",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "也门胡塞武装称沙特空袭造成摩卡 28 人死亡。"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
+   "type": null,
+   "time": "2026-12-29T13:53:54Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "the-iran-war-tested-crypto-here-s-how-dubai-and-",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "伊朗战争考验了加密货币。迪拜和比特币的表现如下",
+   "summary": "伊朗战争考验了加密货币。迪拜和比特币的表现如下",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "伊朗战争考验了加密货币。以下是迪拜和比特币的表现。"
+    }
+   ],
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TNE9FTWRUMUJIcDB5dkxaTWFkTVg2WEhXTmVUOC1FSUdoRlJOUGNmYUlwSXEzRGk1dWtzbGJzVGN4MGx4bHpGbHlCUHhnV1hWUzlmUEtyVXZmVUxyLTZKcmIwbjMtYU9MSlBkNHQ1YThmcEl40gF6QVVfeXFMUEtWRXRTNjBGRGZHNEdKSS1qN3FZUzdiNjVxMFBEMkhfU3dSZ3htY1U5T2ZOVnJ6VHdKOVZaX01oSlRhRUpDY0dacmVnQ0FtWnBnd1c2aXFjbDZzQ1FZNmxHekc1WjU1OVROd2dyU095VFN5UHZYMkZQN3c?oc=5",
+   "type": null,
+   "time": "2026-12-29T00:21:00Z",
+   "countries": [
+    "Iran",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "10-year-old-palestinian-girl-killed-by-israeli-g",
+   "country": "Palestine",
+   "label": "巴勒斯坦",
+   "lat": 31.6,
+   "lon": 34.6,
+   "flag": "🇵🇸",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "10岁巴勒斯坦女孩在加沙被以色列枪杀",
+   "summary": "一名 10 岁巴勒斯坦女孩拉万·马尔纳赫 (Rawan al-Marnakh) 在加沙北部被以色列炮火打死。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "10岁巴勒斯坦女孩在加沙被以色列炮火打死。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "一名 10 岁巴勒斯坦女孩拉万·马尔纳赫 (Rawan al-Marnakh) 在加沙北部被以色列炮火打死。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-29T16:39:01Z",
+   "countries": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "finland-boosts-air-defences-after-shooting-down-",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "击落俄罗斯导弹后芬兰加强防空",
+   "summary": "北约成员国芬兰在拦截俄罗斯导弹后购买了 8500 万美元的先进无人机探测雷达。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "芬兰在击落俄罗斯导弹后加强了防空能力。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "确认了吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "北约成员国芬兰在拦截俄罗斯导弹后购买了 8500 万美元的先进无人机探测雷达。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-29T15:53:32Z",
+   "countries": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "uae-petrol-prices-for-january-2027-could-fuel-co",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "2027 年 1 月阿联酋汽油价格：燃油成本会再次下降吗？",
+   "summary": "2027 年 1 月阿联酋汽油价格：燃油成本会再次下降吗？",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "2027 年 1 月阿联酋汽油价格：燃油成本会再次下降吗？"
+    }
+   ],
+   "source": "Gulf Business",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTFlKZmQ5OE1CdllxbWxPUG9DTGhMRFBvSkR6TjFZM1I0T01aWkdOU3RHS2RQcWozMHRwc0haMDBqcEcxV0lHTWdPYVV6UFplbEZuZ0hFUVUydy0zZ0xwUjc4QWxMOElmc0NxdDRJZG9OamxRdVJYYzN0RENiYlhDQzBEZ2pkZw?oc=5",
+   "type": null,
+   "time": "2026-12-29T15:12:12Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "iraq-trucks-crude-to-syria-as-hormuz-attacks-mou",
+   "country": "Iraq",
+   "label": "伊拉克",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "霍尔木兹袭击加剧，伊拉克卡车向叙利亚运送原油",
+   "summary": "霍尔木兹袭击加剧，伊拉克卡车向叙利亚运送原油",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "随着霍尔木兹海峡袭击的加剧，伊拉克卡车将原油运往叙利亚。"
+    }
+   ],
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaV9EbW1neml4Q29fLU45T3BvRFZkMWZ3WTJkcllEZDg4X1VaQWNqOEtCRXRSeGhPTEZqZm5VN0lIRTJXV2pkVGo3YXpLQzNuektHT0Y4bDBnTUI1WjlkMEFFVE9Uc3pSLVhjMFhUX3NKUVV6NHhaRHZCNW9zUDhDSTQ0LUdkbXFxQlNLbFZJMVRGNk1sZk1Gbm5jOUR1aEFvMXg3dkpOZUU3UdIBrwFBVV95cUxQaEd3VFVrOFVOSzNTSEVKUFBzYXZEelJIaGpOSThJRXdqanJVT053SzRJYWxKN0g5NklGSVZrZ0ZFMEhNVFYzUWp3WDhuNU5ENGRZN1ZDeFhoYmI5bUVGOHhLTzNmT1h6dGpNdTBCUjBNVnBOSUNDZDlZdUNIV3l6Zi03eHRpcF9aNUFONUtCd0c0RFZvRWkzbFQ5Q2xUckllbC1uYkhRQTJhUlVoQXBN?oc=5",
+   "type": null,
+   "time": "2026-12-29T12:30:00Z",
+   "countries": [
+    "Iraq",
+    "Syria"
+   ]
+  },
+  {
+   "id": "in-miami-us-strikes-on-cuba-draw-mixed-emotions",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "在迈阿密，美国对古巴的袭击引发了复杂的情绪",
+   "summary": "对哈瓦那港口的空袭在佛罗里达州的古巴裔美国人社区中激起了不同的反应。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "在迈阿密，美国对古巴的袭击引发了复杂的情绪。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "确认了吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "对哈瓦那港口的空袭在佛罗里达州的古巴裔美国人社区中激起了不同的反应。"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-29T11:36:38Z",
+   "countries": [
+    "United States of America"
    ]
   }
  ]
