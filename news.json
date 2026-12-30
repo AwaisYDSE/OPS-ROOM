@@ -1,38 +1,39 @@
 {
- "updated": "2026-12-30T00:47:47.257487Z",
+ "updated": "2026-12-30T07:59:27.161997Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "google-system-breached-by-hacker-who-stole-gemin",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Tech",
-   "headline": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
-   "summary": "A hacker stole software code from two of Google’s widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley fir",
+   "id": "yemen-s-houthis-claim-attacks-on-saudi-energy-si",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Google System Breached by Hacker Who Stole Gemini AI Model Code."
+     "text": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports."
     },
     {
      "role": "COMMANDER",
-     "text": "Why the move?"
+     "text": "Is it confirmed?"
     },
     {
      "role": "ANALYST",
-     "text": "A hacker stole software code from two of Google’s widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley fir"
+     "text": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen."
     }
    ],
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
    "type": null,
-   "time": "2026-12-29T22:53:09Z",
+   "time": "2026-12-30T02:30:36Z",
    "countries": [
-    "United States of America"
+    "Saudi Arabia",
+    "Yemen"
    ]
   },
   {
@@ -61,217 +62,61 @@
    ]
   },
   {
-   "id": "pakistan-records-deadliest-year-since-2015-6th-c",
+   "id": "pakistan-gcc-free-trade-agreement-timeline-expla",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Pakistan records deadliest year since 2015, 6th consecutive year of rising violence: report",
-   "summary": "ISLAMABAD: Pakistan saw its most violent year in over a decade and its sixth consecutive year of escalating violence in 2026, according to a report by the Centre for Research and Security Studies (CRSS).",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Pakistan-GCC Free Trade Agreement: Timeline Explained – The Pakistan Daily",
+   "summary": "Pakistan-GCC Free Trade Agreement: Timeline Explained – The Pakistan Daily",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan records deadliest year since 2015, 6th consecutive year of rising violence: report."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ISLAMABAD: Pakistan saw its most violent year in over a decade and its sixth consecutive year of escalating violence in 2026, according to a report by the Centre for Research and Security Studies (CRSS)."
+     "text": "Pakistan-GCC Free Trade Agreement: Timeline Explained – The Pakistan Daily."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054548/pakistan-records-deadliest-year-since-2015-6th-consecutive-year-of-rising-violence-report",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TbUhxODZHR2lpMXNqbHl2bFc2cGxrcVEtcUNlUTRHZ2VsU3ZFMFNKVnZTc3F2RkdWY3BR?oc=5",
    "type": null,
-   "time": "2026-12-29T08:56:22Z",
+   "time": "2026-12-30T05:45:58Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "us-defends-attack-on-cuba-after-fierce-criticism",
-   "country": "China",
-   "label": "CHINA",
-   "lat": 35.0,
-   "lon": 104.0,
-   "flag": "🇨🇳",
+   "id": "trump-says-us-talking-to-cuba-on-daily-basis-aft",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "headline": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "summary": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting."
+     "text": "Trump says US talking to Cuba 'on daily basis' after strikes."
     },
     {
      "role": "COMMANDER",
-     "text": "What do we know so far?"
+     "text": "Is it confirmed?"
     },
     {
      "role": "ANALYST",
-     "text": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+     "text": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited."
     }
    ],
    "source": "bbc.co.uk",
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-29T20:40:58Z",
+   "time": "2026-12-30T07:34:28Z",
    "countries": [
-    "China",
-    "United States of America",
-    "Russia"
-   ]
-  },
-  {
-   "id": "iran-warns-seoul-over-expanding-naval-operations",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-   "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran warns Seoul over expanding naval operations near Strait of Hormuz."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-29T23:42:03Z",
-   "countries": [
-    "Iran",
-    "South Korea",
-    "Oman"
-   ]
-  },
-  {
-   "id": "yemen-s-houthis-say-saudi-airstrike-kills-37-in-",
-   "country": "Yemen",
-   "label": "YEMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha",
-   "summary": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
-   "type": null,
-   "time": "2026-12-29T19:10:08Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "tanker-hit-by-projectile-in-strait-of-hormuz-ukm",
-   "country": "Iran",
-   "label": "STRAIT OF HORMUZ",
-   "lat": 26.6,
-   "lon": 56.4,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "Tanker hit by projectile in Strait of Hormuz, UKMTO says",
-   "summary": "Tanker hit by projectile in Strait of Hormuz, UKMTO says",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Tanker hit by projectile in Strait of Hormuz, UKMTO says."
-    }
-   ],
-   "source": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTFNoUExNUDFvM0ZSRTc3eXYtcDItR045S0l3S3ZJeldxOHpXQUNuMU82WXdfV0F5QnhCdW84c3N6Y1BPX2NrN0NjVmpRQWU5ZDlTbWtXMXJTeTF1cWRtejZKTW8yOGhNS3V3bWRHOXZqRmQzSnlwcGpRYlFWbUxyY2Z3LTRWYWtjd01PdDBaX2lkcmpYRzBBeHBVZzRMSHlhbWRVQkF3?oc=5",
-   "type": null,
-   "time": "2026-12-29T22:47:00Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-war-live-trump-says-tehran-desperate-for-de",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-   "summary": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-30T00:00:00Z",
-   "countries": [
-    "Iran",
-    "United States of America",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "uae-s-economy-to-surge-9-4-in-2027-as-oil-output",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps",
-   "summary": "UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps."
-    }
-   ],
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTHYxQUx3dkw5VWlFRWc3bkxCc2w2M3dVU25VVFEtb3R2LUZQT3Z5SWE4VlVGcXEyU3dCVGRoNU9zM21rVEJ2ZXFNUE9Rd3lpTDV4R1Y2Y203T0V2MnNzOE44NlZUTUxDdGVPYWNHUllLVUdiZmE4R3JVdXI1cjNNSEt5cVBXUzQ5TDlDMzl4S2stcmZLZ3ZBRnhVbnFKM1JETGU0SFhDZVRrTkky0gGyAUFVX3lxTE1Eamhyd2ZtT2p4YWlOdnVfX0lqdktiN2ljYWJYNzM4dHp0YzVaX3REVmotSTdrRFByLTM2S01NZDExWjNWR3l5M25ocjRBRTdNZGRkeGZCT3JxempQZENfN1lGRkhFcERkS3h2Y3JTQlhzSjFHeFRHNUdIY203TGRDbWhzcFR0WlFQeXk1ZlRSRFFNVUoxMWJaSFZKam1pc1RiNlVsMXNzMXk0UmtGV0xfTFE?oc=5",
-   "type": null,
-   "time": "2026-12-29T15:30:00Z",
-   "countries": [
-    "United Arab Emirates"
+    "United States of America"
    ]
   },
   {
@@ -292,7 +137,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "How serious is it?"
+     "text": "Give me the details."
     },
     {
      "role": "ANALYST",
@@ -308,133 +153,60 @@
    ]
   },
   {
-   "id": "real-madrid-dubai-basketball-round-20-highlights",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Real Madrid-Dubai Basketball | Round 20 Highlights | 2026-27 EuroLeague",
-   "summary": "Real Madrid-Dubai Basketball | Round 20 Highlights | 2026-27 EuroLeague",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Real Madrid-Dubai Basketball | Round 20 Highlights | 2026-27 EuroLeague."
-    }
-   ],
-   "source": "EuroLeague Basketball",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTWRtZnJZRUFOVmRHTTlyRVZGdUxpZnFYZ0lpRVZSeFZqX09ZLTZHYjZBN19oMmRJc09sc3pMOHRfWFczSVJUTl82UlV0cUFKdFN2QVFGeUp6YlZ2OGtObVBGYXdSYWpwRG1fNHhDdFpmUng5RjNsU0pSMUlDeU1EbnFmMHRPU0dmUWE4LXJFU0w1dE1qTm1pLW1HT2w3eE1iN3RSbS1CNll0UkdlbjNVOEZ1bw?oc=5",
-   "type": null,
-   "time": "2026-12-29T22:47:46Z",
-   "countries": [
-    "United Arab Emirates",
-    "Spain"
-   ]
-  },
-  {
-   "id": "state-minister-assures-bank-deposits-secure-amid",
+   "id": "china-s-support-for-pakistan-after-pahalgam-atta",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
    "severity": "critical",
-   "category": "Tech",
-   "headline": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions",
-   "summary": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure.",
+   "category": "Pakistan",
+   "headline": "China's Support for Pakistan After Pahalgam Attack Undermined Ties With India: Pentagon Report",
+   "summary": "China's Support for Pakistan After Pahalgam Attack Undermined Ties With India: Pentagon Report",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure."
+     "text": "China's Support for Pakistan After Pahalgam Attack Undermined Ties With India: Pentagon Report."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
+   "source": "Open Magazine",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZUdHTXlsOFlYQjVfbmN6aXZOYTRrQ1Ezcjh2bnJxZmg3Y0gxMXgxT0FSS2R1UlA1M0JGME9yUnBZYnkyQXdIa0cxamhLVHM1R0tmb1ZxQWxQeWtoa2pFV2NiNUo2Q1lEUWRWNnp5TmVPQVFRZVlNajdad1N4WHZTdFFsd0Vfd2RKYlNPSkctNzJYMDRyUzFyalM1Y2ppMU9Kd2JJaGN0emJqVGdLWmh6S0ZqR0ZPUl9acVMtUk90Qk9SUHNH?oc=5",
    "type": null,
-   "time": "2026-12-29T20:58:15Z",
+   "time": "2026-12-30T05:29:49Z",
    "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "four-dead-after-storms-in-us-northeast-as-west-c",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Four dead after storms in US northeast as West Coast braces for more severe weather."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-29T23:46:29Z",
-   "countries": [
+    "Pakistan",
+    "China",
+    "India",
     "United States of America"
    ]
   },
   {
-   "id": "india-says-bangladesh-s-ousted-pm-hasina-wants-t",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "high",
-   "category": "World",
-   "headline": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-   "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+   "id": "cbuae-forecasts-uae-economy-to-grow-9-4-in-2027",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "CBUAE forecasts UAE economy to grow 9.4% in 2027",
+   "summary": "CBUAE forecasts UAE economy to grow 9.4% in 2027",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Give me the details."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence."
+     "text": "CBUAE forecasts UAE economy to grow 9.4% in 2027."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+   "source": "China Daily Global Edition",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLWtvdXlFMk11QkRVa09vY1JvcDRHLWk1MElVSHQ4NWFRWHpJXzM1SkVoQ21GcUxNaThhLXVTNW5oeGRjOWhJUERRUkVqVFdubEFGdmx0UnNJYmNmZG1rNjcyc1l0YVV1UG90T3ZUc0E3Zk5iblJMWTlrdWpaSktYRXln?oc=5",
    "type": null,
-   "time": "2026-12-29T18:51:11Z",
+   "time": "2026-12-30T06:02:01Z",
    "countries": [
-    "India",
-    "Bangladesh"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "indian-sailor-dies-after-drone-attack-on-vessel-",
+   "id": "us-iran-war-what-uae-residents-need-to-know-toda",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
@@ -442,25 +214,26 @@
    "flag": "🇦🇪",
    "severity": "critical",
    "category": "UAE",
-   "headline": "Indian sailor dies after drone attack on vessel near UAE",
-   "summary": "Indian sailor dies after drone attack on vessel near UAE",
+   "headline": "US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread",
+   "summary": "US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Indian sailor dies after drone attack on vessel near UAE."
+     "text": "US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread."
     }
    ],
-   "source": "AzerNews",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xMkdhWGVlSXZIb0NkRjdTMFUtTDI4dmtOMWtBQWd6OEFWSHVrVXdKLWN1aEwweVVueEdWTVdwRUZnMEstZ1hhUWczbEJXY09GWjV2eg?oc=5",
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2JrcW10XzlKQ2gzaDBBZHF1TVdjdDczMGFudElwRzRGQWsyZjJ6cW1wS1daOHdONUw1TUt3Qm1zUXM2MGROT0hnVGRTMXZ3TmFqemMwVjMtRjZLX3dZaHNyVTB4QXM4S3lEWFFpcnllUUNNaUc5SGNYamxqVHYyTmxhZXRYbVZxMWFwSk9Ga1FnS2QtZ0FQdXFkczY5bEhIUUtHVzFBVDVRWUF2WW55djFraHFDeVdfYndzcGdOdDZOMXFrY2ctelpR0gHcAUFVX3lxTE92Y042eXVfSzkyZW82N0lCcjVqcEt0Q3RwMXZHX3gtOU1Dd29xX09Hak5iYmVxQVBDTlNtN3BISm1VNnZqbTBXbU9sR1JxblNHcFpWVFowR2JEbGNsNE5rUkNyMXUtUHBKcjQxU0JGX2JzckhlelNlNFZSSE9sNXhabmxmRHdCTmxZVmVPelpYMzdJMG9aRWdCRDlhMm5uVTJELUEtdmttSERMblUtRW4xdF9IYVBvN1ZGSUhWUDZTdEg3X1E4VFNNTDUwUzU3QURqUXBzSWRXSEZ4TEE?oc=5",
    "type": null,
-   "time": "2026-12-29T12:25:00Z",
+   "time": "2026-12-30T06:40:44Z",
    "countries": [
     "United Arab Emirates",
-    "India"
+    "United States of America",
+    "Iran"
    ]
   },
   {
-   "id": "yemen-s-houthis-claim-attacks-on-energy-faciliti",
+   "id": "shafaq-news-tanker-hit-in-saudi-arabia-iran-repo",
    "country": "Saudi Arabia",
    "label": "SAUDI ARABIA",
    "lat": 24.7,
@@ -468,80 +241,285 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Yemen's Houthis claim attacks on energy facilities, airport in Saudi Arabia",
-   "summary": "Yemen's Houthis claim attacks on energy facilities, airport in Saudi Arabia",
+   "headline": "Shafaq News..Tanker hit in Saudi Arabia, Iran reports Hormuz blasts",
+   "summary": "Shafaq News..Tanker hit in Saudi Arabia, Iran reports Hormuz blasts",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Yemen's Houthis claim attacks on energy facilities, airport in Saudi Arabia."
+     "text": "Shafaq News..Tanker hit in Saudi Arabia, Iran reports Hormuz blasts."
     }
    ],
-   "source": "Xinhua",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80MTVJUFRRQURwOFF3NEhFSTg1OWJpOFVXaE5uR2RuQ0dsbUlGWFhiMUE1emEydXZtR01qTmFrdlRERk1HRE9kVU94S3IzUkQyT1plUW5WNzdfa0wycHRuaUIwYy1zRlNxVnBZVVBmMWozNHJNYkcwOVByby0?oc=5",
+   "source": "شفق نيوز",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPclZHVEZveDY3REowM0FHbzB2S2ZHTUZxbjB6bWdvSUE1U2JrTFpOZU9OWVY2eVZUQTJseUlzeERLTlU3SkZZYUE4STNFM2hVVUM3WHBZazNkOURrMGVVSURWV0NXd2llVTZRM0dWZlFBNUM2Q0JaM095bFpZUHhPLUU0U3U1a09S?oc=5",
    "type": null,
-   "time": "2026-12-29T21:33:15Z",
+   "time": "2026-12-30T07:26:08Z",
    "countries": [
     "Saudi Arabia",
-    "Yemen"
+    "Iran"
    ]
   },
   {
-   "id": "russia-and-ukraine-set-to-swap-700-pows-as-kyiv-",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike - ABC News",
-   "summary": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike - ABC News",
+   "id": "uae-targets-jan-1-start-for-crypto-tax-data-coll",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection",
+   "summary": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike - ABC News."
+     "text": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection."
     }
    ],
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTNOYmo5YnY3NXlDMVgyanJTMFFOTkxpMkM2TmpDWEo3bWNVR1Vtc1RsRzB2SEZGcWJ1VmNaT1I4cVNUZWFLZ0d0Si1DSE1uMVVoRkIyMGdaM2hqN0NRa2lScTFVOUlLcXk5SUV0eXdGeERId09ZdFpBUkM2S1F0VUNfcTc3dW03VHlISzd6WUQxTmVndlUwS1RLV045UUXSAaQBQVVfeXFMUGRwRzl0YzM0X1BCZnJNQVNxTURnYWtzMGFhOFlZODlmV3UxeEpyeDRheS1KZlpHbnpWdEpHLVRyaFM0dUxuZnFhakhPeUdra0tocjBoNktDX3Noa3lLNEh3U0JzQ0xkUS1ZNTFsc00tYThZc19WbmZ3VUxhWGlDYWxmT1JhQVhwLU1iaWl3RU1TTTJ5WnNKREdnMnQ2cDVzaURJM3k?oc=5",
+   "source": "The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTk1cFZpRzVZWVRGb1B1bnoxYU1rNHNSMXRkcjlYMmItQTU4cXFFV0VGejVCdUpHVVFUWkpGLXpQcGtEYmpjb0k3S3dmaVE5a3ctdVFZX2U2UHdCbjRta3VKdHZJTGF3YjhZUHd5R3ZMSWV5VWdnbWxlaHlJd3d0dDlISVFGSDlfbXFwTnNFYThfZ0VXUXpn?oc=5",
    "type": null,
-   "time": "2026-12-29T13:04:20Z",
+   "time": "2026-12-29T21:55:25Z",
    "countries": [
-    "Russia",
-    "Ukraine"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "msf-suspends-south-sudan-clinics-after-staff-att",
-   "country": "Sudan",
-   "label": "SUDAN",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
+   "id": "north-korea-stole-record-7bn-in-crypto-in-2026-s",
+   "country": "North Korea",
+   "label": "NORTH KOREA",
+   "lat": 40.0,
+   "lon": 127.0,
+   "flag": "🇰🇵",
    "severity": "critical",
-   "category": "World",
-   "headline": "MSF suspends South Sudan clinics after staff attacks",
-   "summary": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
+   "category": "Tech",
+   "headline": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+   "summary": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "MSF suspends South Sudan clinics after staff attacks."
+     "text": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says."
     },
     {
      "role": "COMMANDER",
-     "text": "Who is behind it?"
+     "text": "Any casualties?"
     },
     {
      "role": "ANALYST",
-     "text": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment."
+     "text": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
    "type": null,
-   "time": "2026-12-29T20:01:23Z",
+   "time": "2026-12-30T04:59:25Z",
    "countries": [
-    "Sudan"
+    "North Korea",
+    "South Korea"
+   ]
+  },
+  {
+   "id": "oil-falls-more-than-1-as-us-stockpiles-rise",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Oil falls more than 1% as US stockpiles rise",
+   "summary": "Oil falls more than 1% as US stockpiles rise",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Oil falls more than 1% as US stockpiles rise."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5",
+   "type": null,
+   "time": "2026-12-30T04:41:48Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "cuba-iran-and-venezuela-3-us-attacks-and-what-th",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Cuba, Iran and Venezuela: 3 US attacks and what they mean for China",
+   "summary": "Cuba, Iran and Venezuela: 3 US attacks and what they mean for China",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Cuba, Iran and Venezuela: 3 US attacks and what they mean for China."
+    }
+   ],
+   "source": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQamxQaV9wUVhwT0FtYXctVVJEdTA3TG1sQjcwV2FpRmMyOTRPR3NwS25kbW1aNG55NGtBUHRnRTZnQjd4U1JiTm5RNmtzblJhaGwwaFNNUnY3ZndneTJxVTFXOEc3dmhaWmFNeXNCZmplM1A5Q3ctTmM5X1lWTU4zSDhoeEEtRVI2S09lcV9hR2JLS0ZQc1l5YlFVeEgtaTV3c3hyUkpvcS12TmFmNkVtQ2xpNVhHZ3ZPMGfSAboBQVVfeXFMTUtGYXlGNlhpLUNodHJKX1ZrNGpjczJfSG1uSmdKbmwxVUxEWHBlYXVWSWw3a2lCdkpGd0JUVGZXOXdZX3BIbVRhSFFEOHBuYW5WTTdmc3p6M1d1UjZ1WUpNTWdMSjFLdUx5ZzRRckhEaXFhLWVTbk1LSXJyaTBIRVU4Z3BBSHdqWmk5SGJHbWpDVGJWU0hsOWRyZlRuU0gza3RiTFIzaVUtVmhYTmJlZTZfaTFQd3dWVXVn?oc=5",
+   "type": null,
+   "time": "2026-12-30T06:00:00Z",
+   "countries": [
+    "Iran",
+    "Venezuela",
+    "United States of America",
+    "China"
+   ]
+  },
+  {
+   "id": "death-toll-from-bangladesh-unrest-over-hasina-ri",
+   "country": "Bangladesh",
+   "label": "BANGLADESH",
+   "lat": 23.7,
+   "lon": 90.4,
+   "flag": "🇧🇩",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "Death toll from Bangladesh unrest over Hasina rises to 17",
+   "summary": "DHAKA: The death toll from violence around ousted Bangladeshi Prime Minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with one of the nation’s most feted cricketers among scores arrested.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Death toll from Bangladesh unrest over Hasina rises to 17."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "DHAKA: The death toll from violence around ousted Bangladeshi Prime Minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with one of the nation’s most feted cricketers among scores arrested."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054694/death-toll-from-bangladesh-unrest-over-hasina-rises-to-17",
+   "type": null,
+   "time": "2026-12-30T04:28:55Z",
+   "countries": [
+    "Bangladesh",
+    "India"
+   ]
+  },
+  {
+   "id": "projectile-hits-oil-tanker-at-saudi-arabia-s-jiz",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Projectile hits oil tanker at Saudi Arabia's Jizan refinery, UK maritime agency says",
+   "summary": "Projectile hits oil tanker at Saudi Arabia's Jizan refinery, UK maritime agency says",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Projectile hits oil tanker at Saudi Arabia's Jizan refinery, UK maritime agency says."
+    }
+   ],
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTzhlRFl2WGFtdC03M0JiMS1XazIxUUwwRC12cnZVUHI3dE5xMFVSMVVXVEluSTk4T0k4TzJUWUU1bnB5QXl0cDFTUGxQVF9DRXBCSG1waHRnNlpMbWNubUJZeTZnRVV1VEhLTVVRcThHbmVQWS1wQmVsOTRndzhlS1QyZXVLSW1jSVQxSFlGRUhZS3liNjRreHA3OUQycjJsMzJrSGNSamZPSVYtOUdwTl9xOHp5bkk3U25qd0xQUi0teURoVTFzaW5LcklXWVZ2ZU5nZmlxckRyYW8?oc=5",
+   "type": "LIVE",
+   "time": "2026-12-30T04:20:00Z",
+   "countries": [
+    "Saudi Arabia",
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "iran-war-live-tehran-says-2-tankers-ablaze-slams",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+   "summary": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+   "type": null,
+   "time": "2026-12-30T00:00:00Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "irgc-reports-explosion-of-two-tankers-smuggling-",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait",
+   "summary": "IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait."
+    }
+   ],
+   "source": "Tasnim",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlotMzlOYmRkZzVCejVTcVJMTGF0Z29hSE5Nb0R4QTdMNmF3d3k4MnNBa3FOMjd0SGV2aC1UbVZ3OVJtbUVwSlNMRUFCU0tEWjRqYVNqSHR4UUk2eUl2YkpSeEF1X0pfeHJ2UWo3LUJkN1Rpa1lldUxzRnRGUnNTVE51RFRnS25kTFhPb1RLRExkNkpiWmNRMjBySWw0N0FEY2ZGN1p3T1U0QXRRZS1fcmxDUzFpYTFXY2NIMVo2RTFTdGIw0gHKAUFVX3lxTE52WW50THo3bGRZZmkxaFZGX0UzRnp1cVNYblNVcF82Y3hBYzlYWTBzYzE0T29sd0ZuV2Fyd2JVaGVaOFg2ZGM0UjNoVGFvTDdvMEtQbGJMLXE0SnpSenRtbC1pZnZHSzR1RGhESElCUXpCMDR3WGt6UXdaWVZ6dXJHYVI1djQ5a3VOLWIxbHJQaEtMWkstaDd4OUM5WHBhbTVuSGRMMl9UWU52LW5ES2JmNHBrcmlXX0dFRWQ3Y1Vyd3VHcndPckYtS3c?oc=5",
+   "type": null,
+   "time": "2026-12-30T06:08:15Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "india-asks-banks-to-simulate-cyberattacks-as-ai-",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+   "summary": "India’s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced AI tools, three people directly familiar with the matter s",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "India’s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced AI tools, three people directly familiar with the matter s"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054751/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
+   "type": null,
+   "time": "2026-12-30T07:25:07Z",
+   "countries": [
+    "India"
    ]
   }
  ]
