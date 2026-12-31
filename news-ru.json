@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:13:51.631343Z",
+ "updated": "2026-12-31T02:50:01.461336Z",
  "generator": "rss",
  "lang": "ru",
  "stories": [
@@ -13,7 +13,7 @@
    "severity": "markets",
    "category": "Markets",
    "headline": "Премьер-министр поблагодарил МБС после того, как кабинет министров Саудовской Аравии санкционировал подписание соглашения о свободной торговле между Пакистаном и странами Персидского залива",
-   "summary": "Премьер-министр Шехбаз Шариф в среду выразил благодарность наследному принцу Саудовской Аравии Мухаммеду бен Салману и кабинету министров королевства за санкционирование подписания предлагаемого соглашения о свободной торговле (FTA) между Пакистаном и Советом сотрудничества стран Персидского залива (ССАГПЗ).",
+   "summary": "Премьер-министр Шехбаз Шариф в среду выразил благодарность наследному принцу Саудовской Аравии Мохаммеду бен Салману и кабинету министров королевства за санкционирование подписания предлагаемого соглашения о свободной торговле (FTA) между Пакистаном и Советом сотрудничества стран Персидского залива (ССАГПЗ).",
    "lines": [
     {
      "role": "OPERATOR",
@@ -25,7 +25,7 @@
     },
     {
      "role": "ANALYST",
-     "text": "Премьер-министр Шехбаз Шариф в среду выразил благодарность наследному принцу Саудовской Аравии Мухаммеду бен Салману и кабинету министров королевства за санкционирование подписания предлагаемого соглашения о свободной торговле (FTA) между Пакистаном и Советом сотрудничества стран Персидского залива (ССАГПЗ)."
+     "text": "Премьер-министр Шехбаз Шариф в среду выразил благодарность наследному принцу Саудовской Аравии Мохаммеду бен Салману и кабинету министров королевства за санкционирование подписания предлагаемого соглашения о свободной торговле (FTA) между Пакистаном и Советом сотрудничества стран Персидского залива (ССАГПЗ)."
     }
    ],
    "source": "dawn.com",
@@ -73,6 +73,32 @@
    ]
   },
   {
+   "id": "airstrikes-reported-across-yemen-and-saudi-arabi",
+   "country": "Yemen",
+   "label": "ЙЕМЕН",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Сообщения об авиаударах по Йемену и Саудовской Аравии и другие новости Ближнего Востока",
+   "summary": "Сообщения об авиаударах по Йемену и Саудовской Аравии и другие новости Ближнего Востока",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Сообщалось об авиаударах по Йемену и Саудовской Аравии, а также в других новостях Ближнего Востока."
+    }
+   ],
+   "source": "Idaho State Journal",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTnZ1ZDhkd0t0WWx1NDZtOVRCb2lyR3BkR0pHOXJfZldjZUs1dVR1N1pBRV96LUVOc0Fud2tJWTZKNkUycGxrbjhVVU9VVXNreFlFRVZTMzVyazVPa01TdDhMVzZNdi02dEVSTlNIQVBJQ2UyQ0paWU11cElhdmdLaGFzYVZ0WGUyU3JiY05mNk9oQzg3elBwcXpEOFlaR21HeGdab0ZiQ2VYNmppek5nMTJicFB5SHE4X2ZZOHZpQ3pZbkphOFNHSEs4X25XWkRTN0lfVGg1dXg5UF81RUd2SGFnNm5VZHVSM25KZ1FhaTFzODMxRi1VdmNoSGtPcGc?oc=5",
+   "type": null,
+   "time": "2026-12-30T18:33:33Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
    "id": "new-ukraine-peace-talks-possible-in-january-krem",
    "country": "Ukraine",
    "label": "УКРАИНА",
@@ -90,7 +116,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Каков эффект?"
+     "text": "Хорошо. Подробности?"
     },
     {
      "role": "ANALYST",
@@ -105,6 +131,118 @@
     "Ukraine",
     "Russia",
     "United States of America"
+   ]
+  },
+  {
+   "id": "second-48-hour-ceasefire-between-ukraine-and-rus",
+   "country": "Ukraine",
+   "label": "УКРАИНА",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Вступает в силу второе 48-часовое перемирие между Украиной и Россией",
+   "summary": "Новогоднее перемирие, которое должно продлиться до вечера 1 января, последовало за смертельными ударами с обеих сторон.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Вступает в силу второе 48-часовое перемирие между Украиной и Россией."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Есть жертвы?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Новогоднее перемирие, которое должно продлиться до вечера 1 января, последовало за смертельными ударами с обеих сторон."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-30T21:03:27Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "yemen-s-houthis-claim-attacks-on-saudi-ports-air",
+   "country": "Saudi Arabia",
+   "label": "САУДОВСКАЯ АРАВИЯ",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Йеменские хуситы заявили об атаках на саудовские порты, аэропорт и электростанцию",
+   "summary": "Йеменские хуситы заявили об атаках на саудовские порты, аэропорт и электростанцию",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Йеменские хуситы заявляют о нападениях на саудовские порты, аэропорт и электростанцию."
+    }
+   ],
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
+   "type": null,
+   "time": "2026-12-31T01:36:00Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "russia-ukraine-ceasefire-begins-after-deadly-att",
+   "country": "Russia",
+   "label": "РОССИЯ",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Перемирие между Россией и Украиной начинается после смертоносных нападений и обмена пленными",
+   "summary": "Перемирие между Россией и Украиной начинается после смертоносных нападений и обмена пленными",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Перемирие между Россией и Украиной начинается после смертоносных нападений и обмена пленными."
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
+   "type": null,
+   "time": "2026-12-31T00:22:10Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "trump-convenes-iran-meeting-as-he-considers-fres",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Трамп созывает встречу с Ираном, обдумывая новые удары",
+   "summary": "Трамп созывает встречу с Ираном, обдумывая новые удары",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Трамп созывает встречу с Ираном, обдумывая новые удары."
+    }
+   ],
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
+   "type": null,
+   "time": "2026-12-30T21:41:00Z",
+   "countries": [
+    "United States of America",
+    "Iran"
    ]
   },
   {
@@ -124,12 +262,38 @@
      "text": "Судно горит после удара снаряда у побережья ОАЭ и других новостей Ближнего Востока."
     }
    ],
-   "source": "KSL",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWdiVW5LRHNLMlZndUhBcDgyc0xXTW9BVFR3RzAtS2J5Zlpnbl9TblA3aS1PVWVhMk9vYVJVZTVNN3pZdzBmdHVKdkVkcEU2NzJHSG83ekMtOWpaNUhhWC1Da1hvVk50WU5aLUtRdWtTMWVyZGs3YWR2WDVYeS1rOXNlWDV1SFdEdnN0RzVnREZGTXJyM2pTb0hVVWNSdzRFLTFGdU9UaFNpNWczTzdGQ0FYY2xPb1JmTGZGYmdDTQ?oc=5",
+   "source": "Baltimore Sun",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUtVOVBTUl9fMy1QNkJFZ2FxWHVEbWZ5MnpEcUNwYWtXcF9SU3E2MEpZSjF4MzdoMW13dXFPUThiaFAxc2d2UVpVY0FyQzREa1RCd2NubktXN0luRkFtbGtQVjh3TW9YV1l2QXhGSGoxbVlFQ29JOFpNZGhSQ2RrSTU0Y19aNUp6SGo5Qk1FbDVCWFZRRUdJWnV6U2p0NTJOT1pvU1RHU2xSUktyMTVFVG9MWVBYSUlpMmRKR1huS3gwNmZO?oc=5",
    "type": null,
-   "time": "2026-12-30T14:44:42Z",
+   "time": "2026-12-31T01:23:50Z",
    "countries": [
     "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "trump-weighing-new-round-of-major-strikes-agains",
+   "country": "Iran",
+   "label": "ИРАН",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Трамп обдумывает новый раунд крупных ударов по Ирану",
+   "summary": "Трамп обдумывает новый раунд крупных ударов по Ирану",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Трамп обдумывает новый раунд крупных ударов по Ирану."
+    }
+   ],
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
+   "type": null,
+   "time": "2026-12-31T00:28:42Z",
+   "countries": [
+    "Iran",
+    "United States of America"
    ]
   },
   {
@@ -152,35 +316,43 @@
    "source": "Nasdaq",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdE9QTm9leGUtVVhSQ04tR0VST0ZEVXdhbk5hRTVFc2JZcEFyRHpKdncxNUhMU24xNlJiVDlwM2xzWnBISy16S0wzQUhPQmY5RzBpeXN4QWExOFpjRmVSV0ZMU2ZnVVZRSlV0eTgwWXp2ZVRKVkwwRFdvQmw2VEplT3BJLTZodFg4QTZFRTNpWm8?oc=5",
    "type": null,
-   "time": "2026-12-30T21:11:00Z",
+   "time": "2026-12-30T21:18:00Z",
    "countries": [
     "Brazil"
    ]
   },
   {
-   "id": "houthis-claim-attacks-on-saudi-energy-facilities",
-   "country": "Saudi Arabia",
-   "label": "САУДОВСКАЯ АРАВИЯ",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "iran-war-live-more-tankers-catch-fire-after-hitt",
+   "country": "Iran",
+   "label": "ИРАН",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Хуситы заявили об атаках на энергетические объекты Саудовской Аравии из-за подбитого танкера",
-   "summary": "Хуситы заявили об атаках на энергетические объекты Саудовской Аравии из-за подбитого танкера",
+   "headline": "Война в Иране в прямом эфире: еще больше танкеров загорелись после попадания на мины в Ормузском проливе",
+   "summary": "Еще больше танкеров загорелись после того, как подорвались на минах в Ормузском проливе, когда Трамп готовится встретиться со своей командой по боевым действиям в Иране.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Хуситы заявляют об атаках на энергетические объекты Саудовской Аравии из-за подбитого танкера."
+     "text": "Война в Иране в прямом эфире: еще больше танкеров загорелись после попадания на мины в Ормузском проливе."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Что мы знаем на данный момент?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Еще больше танкеров загорелись после того, как подорвались на минах в Ормузском проливе, когда Трамп готовится встретиться со своей командой по боевым действиям в Иране."
     }
    ],
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0t5Vm93S3ktcEt3ek52dkxRSU9taENZSTN3S05RWHVHVXBwSTJtTHA0UE95YUQzOHVuX2RDanVOWFVma1puX0pTOW91bDg5VG5pbVlaYlhRbnNVLTZqSnVTUzhMOXBhVWxvR2tnYWxFcFh5SE9wVzNJZUx4Z0NLQ0NHYVZZYWM5MlYta1I2R0xwLXg2b2Y0UXh1RlVXTzlRdjkzRVFfczRtaHlSUXZod2MtX3FwV3RIQ0F4Q0hR0gHDAUFVX3lxTE1MNUFlWlZtMXJHTDhOQ1c3cXJWbEY2NXVvVnIxVUJ4OU9ka1FJWFo3bHRpN2hYVFY4c1J0NXF2MjZJbHdrVVZ6ejM2UzJyaG9yRkphNk9kY0lROEh0aXlHQ2Z5SHRONWRCY08zcjBmamh5ME9sM2JmdjdzOUZ1dmJNckpmUzdUeFNCUGlIY0lxd01pdmVlNjlxVTVFeDF1ODVoWmZuRHRDRG9ITXN2WGxkZHFmYk5uakUxODF1MjhBV1VTbw?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
    "type": null,
-   "time": "2026-12-30T10:45:00Z",
+   "time": "2026-12-31T00:00:00Z",
    "countries": [
-    "Saudi Arabia",
-    "Yemen"
+    "Iran",
+    "United States of America"
    ]
   },
   {
@@ -210,80 +382,20 @@
    ]
   },
   {
-   "id": "yemen-s-houthis-claim-to-have-attacked-four-site",
-   "country": "Saudi Arabia",
-   "label": "САУДОВСКАЯ АРАВИЯ",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "press-freedom",
+   "country": "Pakistan",
+   "label": "ПАКИСТАН",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "Йеменские хуситы утверждают, что атаковали четыре объекта по всей Саудовской Аравии",
-   "summary": "Йеменские хуситы утверждают, что атаковали четыре объекта по всей Саудовской Аравии",
+   "category": "Pakistan",
+   "headline": "Свобода прессы",
+   "summary": "Комитет по защите журналистов назвал закрытие исламабадского бюро «Аль-Джазиры» «актом цензуры» и попросил власти «отменить свое решение».",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Йеменские хуситы утверждают, что атаковали четыре объекта по всей Саудовской Аравии."
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1JUSTc2b25HU1dBVzNHcmZmaTd5UVE0dXk5dm52bzhNZUJCV3MzeHdGcHVsMDlqNmtzMGtjOHdOel9sTTU4cVpWUDhqMzR5SmdxdktPX3liODRybVk5NGFEcHJfVzF0NVoyYlprNnA5WENkY2EyLTIzRlI1Y2szN21tTWphWWJFbnYxYi1STC1NNEp1aGwtb3F3ejZUTVlvb2NVRUpUb2prVFU0cFhpNHo5OXY?oc=5",
-   "type": null,
-   "time": "2026-12-30T16:01:21Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "russia-strikes-kyiv-damaging-kindergarten-ahead-",
-   "country": "Russia",
-   "label": "РОССИЯ",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Россия нанесла удар по Киеву, повредив детский сад накануне новогоднего перемирия",
-   "summary": "Российские удары повредили как минимум три многоэтажки и детский сад в Киеве.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Россия нанесла удар по Киеву, повредив детский сад накануне новогоднего прекращения огня."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Есть жертвы?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Российские удары повредили как минимум три многоэтажки и детский сад в Киеве."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-30T15:31:35Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "second-48-hour-ceasefire-between-ukraine-and-rus",
-   "country": "Ukraine",
-   "label": "УКРАИНА",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Вступает в силу второе 48-часовое перемирие между Украиной и Россией",
-   "summary": "Новогоднее перемирие, которое должно продлиться до вечера 1 января, последовало за смертельными ударами с обеих сторон.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Вступает в силу второе 48-часовое перемирие между Украиной и Россией."
+     "text": "Свобода прессы."
     },
     {
      "role": "COMMANDER",
@@ -291,20 +403,19 @@
     },
     {
      "role": "ANALYST",
-     "text": "Новогоднее перемирие, которое должно продлиться до вечера 1 января, последовало за смертельными ударами с обеих сторон."
+     "text": "Комитет по защите журналистов назвал закрытие исламабадского бюро «Аль-Джазиры» «актом цензуры» и попросил власти «отменить свое решение»."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054706/press-freedom",
    "type": null,
-   "time": "2026-12-30T21:03:27Z",
+   "time": "2026-12-30T18:59:49Z",
    "countries": [
-    "Ukraine",
-    "Russia"
+    "Pakistan"
    ]
   },
   {
-   "id": "info-ministry-recaps-2026-ct-efforts-vows-pakist",
+   "id": "record-number-of-terrorists-killed-in-security-o",
    "country": "Pakistan",
    "label": "ПАКИСТАН",
    "lat": 30.4,
@@ -312,60 +423,51 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Tech",
-   "headline": "Министерство информации подводит итоги усилий по борьбе с терроризмом в 2026 году и обещает, что Пакистан продолжит наносить удары по «доверенным лицам индийского терроризма»",
-   "summary": "Министерство информации и радиовещания (MOIB) в среду рассказало о контртеррористических усилиях Пакистана в 2026 году, пообещав продолжать атаковать «марионеток индийского терроризма» до их устранения.",
+   "headline": "Рекордное количество террористов, убитых в ходе спецопераций в 2026 году: ISPR",
+   "summary": "• Более 4800 террористов и пособников ликвидированы • 1408 человек погибли в результате терроризма • Силы безопасности провели более 77 000 контртеррористических операций по всей стране • Террористические инциденты в Хайбер-Пахтунхве сократились на 11%, а в Белуджистане выросли на 52%",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Министерство информации подводит итоги усилий по борьбе с терроризмом в 2026 году и обещает, что Пакистан будет продолжать наносить удары по «доверенным лицам индийского терроризма»."
+     "text": "Рекордное количество террористов, убитых в ходе операций по обеспечению безопасности в 2026 году: ISPR."
     },
     {
      "role": "COMMANDER",
-     "text": "Кто стоит за этим?"
+     "text": "Это подтверждено?"
     },
     {
      "role": "ANALYST",
-     "text": "Министерство информации и радиовещания (MOIB) в среду рассказало о контртеррористических усилиях Пакистана в 2026 году, пообещав продолжать атаковать «марионеток индийского терроризма» до их устранения."
+     "text": "• Более 4800 террористов и пособников ликвидированы • 1408 человек погибли в результате терроризма • Силы безопасности провели более 77 000 контртеррористических операций по всей стране • Террористические инциденты в Хайбер-Пахтунхве сократились на 11%, а в Белуджистане выросли на 52%"
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054801/info-ministry-recaps-2026-ct-efforts-vows-pakistan-will-keep-hitting-proxies-of-indian-terrorism",
+   "url": "https://www.dawn.com/news/2054926/record-number-of-terrorists-killed-in-security-ops-in-2026-ispr",
    "type": null,
-   "time": "2026-12-30T17:54:35Z",
+   "time": "2026-12-31T02:25:22Z",
    "countries": [
-    "Pakistan",
-    "India"
+    "Pakistan"
    ]
   },
   {
-   "id": "us-cuba-strikes-latest-trump-waging-psychologica",
+   "id": "oil-falls-3-with-brent-near-87-as-us-crude-stock",
    "country": "United States of America",
    "label": "СОЕДИНЕННЫЕ ШТАТЫ",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Последний удар США и Кубы: Трамп ведет «психологическую войну» против островной страны, заявил чиновник",
-   "summary": "Корреспондент BBC Уилл Грант приземлился на острове всего через несколько дней после того, как США атаковали склад в порту Гаваны, заявив, что это был объект «штурмовых дронов».",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Нефть падает на 3%, Brent около 87 долларов, а запасы сырой нефти в США подскочили на 5 миллионов баррелей",
+   "summary": "Нефть падает на 3%, Brent около 87 долларов, а запасы сырой нефти в США подскочили на 5 миллионов баррелей",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Последний удар США и Кубы: Трамп ведет «психологическую войну» против островной страны, говорит чиновник."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Корреспондент BBC Уилл Грант приземлился на острове всего через несколько дней после того, как США атаковали склад в порту Гаваны, заявив, что это был объект «штурмовых дронов»."
+     "text": "Нефть падает на 3%, Brent около 87 долларов, а запасы сырой нефти в США подскочили на 5 миллионов баррелей."
     }
    ],
-   "source": "The Independent",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWctem10WEdpNHN4MlpRRm4xVFR5UzdZTW12UmNubG1wcm5zd1g2ZTR2blhqXzhpMk9SUEc1OFUxLWhEclRlSzM2VnRBTE9fR0tpRVctSWgzOEY0TmdnbGRacl8tT19iZHVfLVVwQ19SVnhaZ1Ata2tJUGhWWkNGNGhIZ3MwS0YzeWI2MGRoejh2QTlBclJkR05TSl90SldFNnJBb2wtdWlycVJFRGV6Tk9n?oc=5",
+   "source": "investingLive",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeExmdU1oOFFHRHpTMFlqNG9nUUNQdUd5c0lBcEpuSV9VeWR0ZjFtc0VmZks2anU4Xy1BRHhYQjlpTmJacEF1STdBcjBQSHVJZVZQMnhBYXhnNnVjdGw0NWk1UVkzS0lRREx2Zk13UnhkZE9haVAxU05leXlySkpxcUJyc01jNmpTeVh5ZmVsemJMUU1uZkl0bXA4U1FPOV83NXJ0N3NjdnFRVVQ1TnJ0REE3Rmc?oc=5",
    "type": null,
-   "time": "2026-12-30T19:46:00Z",
+   "time": "2026-12-30T21:14:08Z",
    "countries": [
     "United States of America"
    ]
@@ -396,58 +498,7 @@
    ]
   },
   {
-   "id": "five-police-killed-in-clash-in-northwest-pakista",
-   "country": "Pakistan",
-   "label": "ПАКИСТАН",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Пятеро полицейских погибли в результате столкновений на северо-западе Пакистана",
-   "summary": "Пятеро полицейских погибли в результате столкновений на северо-западе Пакистана",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Пятеро полицейских погибли в результате столкновения на северо-западе Пакистана."
-    }
-   ],
-   "source": "Amu TV",
-   "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1PbnFSSkxENlVaT3JSVDRlSlVscE1FcGxUNmUtbThyZG1zS0ZvVVhhYU5ySzhBSGs2aVE?oc=5",
-   "type": null,
-   "time": "2026-12-30T13:37:53Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "trump-convenes-iran-meeting-as-he-considers-fres",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Трамп созывает встречу с Ираном, обдумывая новые удары",
-   "summary": "Трамп созывает встречу с Ираном, обдумывая новые удары",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Трамп созывает встречу с Ираном, обдумывая новые удары."
-    }
-   ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-   "type": null,
-   "time": "2026-12-30T21:13:10Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "lapid-recalls-scandal-plagued-uae-ambassador-yos",
+   "id": "team-sepka-sedlak-volleyball-players-men-s-bws-d",
    "country": "United Arab Emirates",
    "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
    "lat": 25.2,
@@ -455,71 +506,20 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "Лапид вспоминает скандально известного посла ОАЭ Йосси Шелли",
-   "summary": "Лапид вспоминает скандально известного посла ОАЭ Йосси Шелли",
+   "headline": "Команда Сепка/Седлак Волейболисты - Мужчины BWS Дубай 2027/28",
+   "summary": "Команда Сепка/Седлак Волейболисты - Мужчины BWS Дубай 2027/28",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Лапид вспоминает скандально известного посла ОАЭ Йосси Шелли."
+     "text": "Команда Сепка/Седлак Волейболисты – Мужская BWS Дубай 2027/28."
     }
    ],
-   "source": "Jewish Insider",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGVxSERLZzJ6eWZXdDNWeTNabEJPdi1ycXZ1a0FQOWVZVFJYdHc2NzM3UUo4UmNKTFZuMjl3dnRvSXFxRXhoYS1TXzFtU2J3eTlQRWxZTl9HMGdfUFRsVHoxMTByeENOd1QtNFExbTBBMEVINlV6V05waHM1U2dqZUxWaThGUGlBYnQzcGFkYUlxeHc2VTNSQw?oc=5",
+   "source": "Volleyball World",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWVsbVhRV19mMDJHV19xQXkwTUZZMGc5MmVFV19XYlptdE02SUNIWEhoT0J4ajl1UG5LcjRHQkxqMUdyb3NRNEdBb2hDdkRxdXhUYVJ3eEh0QWxNZTdYZDRYTWV5ZTNDLUZGRjgzVWF4cE1Ud09HdG1VdC1OOHZwSFNWdUE5dzVLNUlEb0doY0k4YXdtb0NRbHZaZzVUVGs0c0NMRkhUWGhib0dN?oc=5",
    "type": null,
-   "time": "2026-12-30T16:26:48Z",
+   "time": "2026-12-30T18:31:02Z",
    "countries": [
     "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "uae-fuel-prices-out-today-can-you-expect-a-third",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Цены на топливо в ОАЭ сегодня: можно ли ожидать третьего падения подряд в январе 2027 года?",
-   "summary": "Цены на топливо в ОАЭ сегодня: можно ли ожидать третьего падения подряд в январе 2027 года?",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Цены на топливо в ОАЭ сегодня: можно ли ожидать третьего падения подряд в январе 2027 года?"
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMjEyMEg4c2FJTGVIWTZTU3NFeG5mRnYxaTE3dDJ0VTY1aUQ4NGEtSXE1M29DZlFMOTdyZ2pSd0pMT1pkMjRScHpPa1AxOXNuVmF0aGlTU21QM0VXMDdzbHVaazZsc3RBV09aWnZLVlhHRnljdnF5d2wwWHBTVGRfeDdHaFgzYTBhVmhyeXVLd0NzblZHa18ybm1iUnRkeE5WNmlxVzN1U3h5dGFqQlotbWdsWVBXVDRwWmFBSWZUckx4d1dkMlUw0gHaAUFVX3lxTFA4ekZ2UWtHenB2VE1OYVJwUUhZRWpzY25lNmF5Nk42aktqazdGb3RYX1ZiSFBMQTIyZzdmdWQyOGg2WVFCaURMdllYX0dwdFZSVEx4aUVGY1psX0d2WGRpOEh0RWpVZ0VhVnhkQ1VBUXVMZmQ1bXFfVmJyMFpLN3Z1WC16TTNxTFJtTGR4UXppWWFqOTFVT2hVRUpob3pJd3Iza0UwTTZRbXBzMnJLZXljUDBJTVhWZC1jcXd3X1Nmd2U1SElFQVBZejdVb0xnSkxkbWJHbUgtVHh3?oc=5",
-   "type": null,
-   "time": "2026-12-30T20:12:47Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "russia-and-ukraine-begin-prisoner-swap-escalate-",
-   "country": "Russia",
-   "label": "РОССИЯ",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Россия и Украина начинают обмен пленными и усиливают нападения до прекращения огня",
-   "summary": "Россия и Украина начинают обмен пленными и усиливают нападения до прекращения огня",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Россия и Украина начинают обмен пленными и усиливают нападения еще до прекращения огня."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
-   "type": null,
-   "time": "2026-12-30T15:42:56Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
    ]
   }
  ]
