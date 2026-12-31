@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-31T02:50:01.461336Z",
+ "updated": "2026-12-31T11:12:39.845257Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
   {
-   "id": "pm-thanks-mbs-after-saudi-cabinet-authorises-sig",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "oil-prices-spike-after-reports-trump-considering",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "沙特内阁授权签署巴基斯坦-海合会自由贸易协定后，总理感谢MBS",
-   "summary": "周三，谢赫巴兹·谢里夫总理对沙特王储穆罕默德·本·萨勒曼和沙特内阁授权签署巴基斯坦与海湾合作委员会（GCC）之间拟议的自由贸易协定（FTA）表示感谢。",
+   "headline": "有报道称特朗普考虑对伊朗实施新的打击，油价飙升",
+   "summary": "有报道称特朗普政府可能恢复重大作战行动后，布伦特原油价格上涨逾 4%。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "在沙特内阁授权签署巴基斯坦-海合会自由贸易协定后，总理感谢MBS。"
+     "text": "有报道称特朗普考虑对伊朗实施新的打击后，油价飙升。"
     },
     {
      "role": "COMMANDER",
@@ -25,33 +25,33 @@
     },
     {
      "role": "ANALYST",
-     "text": "周三，谢赫巴兹·谢里夫总理对沙特王储穆罕默德·本·萨勒曼和沙特内阁授权签署巴基斯坦与海湾合作委员会（GCC）之间拟议的自由贸易协定（FTA）表示感谢。"
+     "text": "有报道称特朗普政府可能恢复重大作战行动后，布伦特原油价格上涨逾 4%。"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054763/pm-thanks-mbs-after-saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
    "type": null,
-   "time": "2026-12-30T09:31:24Z",
+   "time": "2026-12-31T08:39:21Z",
    "countries": [
-    "Saudi Arabia",
-    "Pakistan"
+    "Iran",
+    "United States of America"
    ]
   },
   {
-   "id": "uae-orders-trial-of-flydubai-co-pilot-over-suici",
-   "country": "Israel",
-   "label": "以色列",
-   "lat": 31.4,
-   "lon": 35.0,
-   "flag": "🇮🇱",
+   "id": "new-year-ceasefire-between-russia-and-ukraine-ap",
+   "country": "Russia",
+   "label": "俄罗斯",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "阿联酋下令对迪拜航空副驾驶在以色列自杀坠机计划进行审判",
-   "summary": "阿拉伯联合酋长国总检察长办公室周三表示，阿拉伯联合酋长国已下令审判一名阿曼迪拜航空副驾驶，该飞行员被指控在 9 月份对以色列主要机场发动自杀式袭击未遂。",
+   "category": "World",
+   "headline": "俄罗斯和乌克兰之间的新年停火似乎正在持续",
+   "summary": "在双方发动致命袭击后，停火协议将持续到 1 月 1 日晚上。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "阿联酋下令对迪拜航空副驾驶在以色列自杀坠机计划进行审判。"
+     "text": "俄罗斯和乌克兰之间的新年停火似乎正在持续。"
     },
     {
      "role": "COMMANDER",
@@ -59,17 +59,42 @@
     },
     {
      "role": "ANALYST",
-     "text": "阿拉伯联合酋长国总检察长办公室周三表示，阿拉伯联合酋长国已下令审判一名阿曼迪拜航空副驾驶，该飞行员被指控在 9 月份对以色列主要机场发动自杀式袭击未遂。"
+     "text": "在双方发动致命袭击后，停火协议将持续到 1 月 1 日晚上。"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054783/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-30T13:24:24Z",
+   "time": "2026-12-31T06:49:42Z",
    "countries": [
-    "Israel",
-    "United Arab Emirates",
-    "Oman"
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "pakistan-today-adb-funds-major-water-projects-as",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "今日巴基斯坦 |随着沙特阿拉伯批准巴基斯坦-海合会自由贸易协定，亚行为主要水务项目提供资金",
+   "summary": "今日巴基斯坦 |随着沙特阿拉伯批准巴基斯坦-海合会自由贸易协定，亚行为主要水务项目提供资金",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "今日巴基斯坦 |随着沙特阿拉伯批准巴基斯坦-海合会自由贸易协定，亚行为主要水务项目提供资金。"
+    }
+   ],
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tQUppWWo5VGZVTU5ra29odXBzTmFTcUU2TV9udG00MUlxNkFuMXBPR3oxNzJxV2g1c2pB?oc=5",
+   "type": null,
+   "time": "2026-12-31T07:41:18Z",
+   "countries": [
+    "Pakistan",
+    "Saudi Arabia"
    ]
   },
   {
@@ -89,65 +114,106 @@
      "text": "报道了也门和沙特阿拉伯的空袭以及其他中东新闻。"
     }
    ],
-   "source": "Idaho State Journal",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTnZ1ZDhkd0t0WWx1NDZtOVRCb2lyR3BkR0pHOXJfZldjZUs1dVR1N1pBRV96LUVOc0Fud2tJWTZKNkUycGxrbjhVVU9VVXNreFlFRVZTMzVyazVPa01TdDhMVzZNdi02dEVSTlNIQVBJQ2UyQ0paWU11cElhdmdLaGFzYVZ0WGUyU3JiY05mNk9oQzg3elBwcXpEOFlaR21HeGdab0ZiQ2VYNmppek5nMTJicFB5SHE4X2ZZOHZpQ3pZbkphOFNHSEs4X25XWkRTN0lfVGg1dXg5UF81RUd2SGFnNm5VZHVSM25KZ1FhaTFzODMxRi1VdmNoSGtPcGc?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5",
    "type": null,
-   "time": "2026-12-30T18:33:33Z",
+   "time": "2026-12-30T22:00:00Z",
    "countries": [
     "Yemen",
     "Saudi Arabia"
    ]
   },
   {
-   "id": "new-ukraine-peace-talks-possible-in-january-krem",
-   "country": "Ukraine",
-   "label": "乌克兰",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "watch",
-   "category": "World",
-   "headline": "克里姆林宫表示，新的乌克兰和平谈判可能在一月份举行",
-   "summary": "弗拉基米尔·普京总统致电特朗普总统，告诉他他希望达成“全面”解决方案，而不仅仅是暂停。",
+   "id": "trump-weighs-new-round-of-major-strikes-against-",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "特朗普考虑对伊朗进行新一轮重大打击",
+   "summary": "特朗普考虑对伊朗进行新一轮重大打击",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "克里姆林宫表示，新的乌克兰和平谈判可能在一月份举行。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "好的。细节？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "弗拉基米尔·普京总统致电特朗普总统，告诉他他希望达成“全面”解决方案，而不仅仅是暂停。"
+     "text": "特朗普考虑对伊朗进行新一轮重大打击。"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
    "type": null,
-   "time": "2026-12-30T20:26:15Z",
+   "time": "2026-12-31T00:13:19Z",
    "countries": [
-    "Ukraine",
-    "Russia",
+    "Iran",
     "United States of America"
    ]
   },
   {
-   "id": "second-48-hour-ceasefire-between-ukraine-and-rus",
-   "country": "Ukraine",
-   "label": "乌克兰",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
+   "id": "georgia-s-ocmulgee-mounds-is-the-country-s-newes",
+   "country": "Georgia",
+   "label": "格鲁吉亚",
+   "lat": 42.3,
+   "lon": 43.4,
+   "flag": "🇬🇪",
+   "severity": "info",
    "category": "World",
-   "headline": "乌克兰与俄罗斯第二次48小时停火生效",
-   "summary": "双方发动致命袭击后，新年休战协议将持续到 1 月 1 日晚上。",
+   "headline": "佐治亚州的奥克马尔吉土墩是该国最新的国家公园",
+   "summary": "佐治亚州的奥克马尔吉土墩是该国最新的国家公园",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "乌克兰和俄罗斯之间第二次48小时停火生效。"
+     "text": "佐治亚州的奥克马尔吉土墩是该国最新的国家公园。"
+    }
+   ],
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWxyNnJsOGJIOTVwTGtFTXdYQWYtd0swX0Y5ZkFQLWZBanZNXzRjOGlORG44d0duZVo5Q2ZIeUNjVUhUbkJTaGRTMzZLamhZVkwxeEJCQ3dRVExnMGJqRFNSVHJ4RW4tZ1VxbEdlYXh6b2QzcnZOSWFrRzd4aTBobzNWRXJkdzVHWGJDOWhSNkVwSnpzMVdRSkdIZmlESkFVYko1YlVyckVLdw?oc=5",
+   "type": null,
+   "time": "2026-12-31T09:47:26Z",
+   "countries": [
+    "Georgia"
+   ]
+  },
+  {
+   "id": "pakistan-says-4-813-terrorists-killed-in-record-",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "巴基斯坦称2026年创纪录的77,610次反恐行动中有4,813名恐怖分子被杀",
+   "summary": "巴基斯坦称2026年创纪录的77,610次反恐行动中有4,813名恐怖分子被杀",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "巴基斯坦称，2026 年，在创纪录的 77,610 次反恐行动中，有 4,813 名恐怖分子被打死。"
+    }
+   ],
+   "source": "Connected to India",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPanZzUXNKYVM2M0pnX3JuZ2VLcHVwemI3aV9GM3BHN1h0dHI2Z0kyVk9rNjNTT3VzMlJuT1lKTVlFekNoWFFQVUY2VXl5VnFWc09ZWW0tMldnTUFfVXZhRGxwTWZrcF9QTUpJV1RxNkdQUGZsNGdtLTBoUTlfNUs2VkRLQzRHUlpXSDVXZTFIM25UVHJ3NTk0dUREeGlkUzBHYWFyeGJsWTBUTEJna3JYWjNLTTdPVjJGNEZqbGxReGw?oc=5",
+   "type": null,
+   "time": "2026-12-31T08:21:12Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "on-the-ground-in-cuba-after-us-strikes",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "美国袭击后古巴地面",
+   "summary": "英国广播公司的威尔·格兰特在美国袭击哈瓦那港的一个仓库几天后登陆该岛，声称这是一个“攻击无人机”设施。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "美国空袭后的古巴地面。"
     },
     {
      "role": "COMMANDER",
@@ -155,42 +221,40 @@
     },
     {
      "role": "ANALYST",
-     "text": "双方发动致命袭击后，新年休战协议将持续到 1 月 1 日晚上。"
+     "text": "英国广播公司的威尔·格兰特在美国袭击哈瓦那港的一个仓库几天后登陆该岛，声称这是一个“攻击无人机”设施。"
     }
    ],
    "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-30T21:03:27Z",
+   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+   "type": "VIDEO",
+   "time": "2026-12-30T19:59:03Z",
    "countries": [
-    "Ukraine",
-    "Russia"
+    "United States of America"
    ]
   },
   {
-   "id": "yemen-s-houthis-claim-attacks-on-saudi-ports-air",
-   "country": "Saudi Arabia",
-   "label": "沙特阿拉伯",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
+   "id": "iran-ready-for-war-has-capabilities-that-will-su",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "也门胡塞武装声称袭击了沙特港口、机场和发电站",
-   "summary": "也门胡塞武装声称袭击了沙特港口、机场和发电站",
+   "headline": "外交部长警告称，伊朗“已做好战争准备”，拥有令对手措手不及的能力",
+   "summary": "外交部长警告称，伊朗“已做好战争准备”，拥有令对手措手不及的能力",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "也门胡塞武装声称对沙特港口、机场和发电站发动袭击。"
+     "text": "外交部长警告称，伊朗“已做好战争准备”，其能力将令对手大吃一惊。"
     }
    ],
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM0hOR1ItNWlMWmsxLWNSZG83WkxrZlE4dWd5a0Qxb3QtYS1hS01XRy1hOUZBRy1kbGpqa29sMUFqcWM4dkppS29UYVhFZ2t1YVE0RTZqM2pSeVo2U3cyYU5pcm1Oem1LRDY4TE5DbGRaekdlNjJaR21scmhnWnNndGZUVnplaDlHTkUzMjVWZHo5Y0lfOE1YelhkSUJHajNETzFjNzJDYzBnTlZla09tNE9sYTQ3MUZEc2l1aEVrc0NPdWZmMVpjR0dRZW1VblMzM1BV?oc=5",
    "type": null,
-   "time": "2026-12-31T01:36:00Z",
+   "time": "2026-12-31T09:05:54Z",
    "countries": [
-    "Saudi Arabia",
-    "Yemen"
+    "Iran"
    ]
   },
   {
@@ -220,285 +284,32 @@
    ]
   },
   {
-   "id": "trump-convenes-iran-meeting-as-he-considers-fres",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "特朗普召开伊朗会议，考虑实施新的打击",
-   "summary": "特朗普召开伊朗会议，考虑实施新的打击",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "特朗普召开伊朗会议，考虑发动新的袭击。"
-    }
-   ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-   "type": null,
-   "time": "2026-12-30T21:41:00Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "a-vessel-is-ablaze-after-a-projectile-strike-off",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "一艘船只在阿联酋海岸遭到炮弹袭击后起火以及其他中东新闻",
-   "summary": "一艘船只在阿联酋海岸遭到炮弹袭击后起火以及其他中东新闻",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "一艘船只在阿联酋海岸遭到炮弹袭击和其他中东新闻后起火。"
-    }
-   ],
-   "source": "Baltimore Sun",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUtVOVBTUl9fMy1QNkJFZ2FxWHVEbWZ5MnpEcUNwYWtXcF9SU3E2MEpZSjF4MzdoMW13dXFPUThiaFAxc2d2UVpVY0FyQzREa1RCd2NubktXN0luRkFtbGtQVjh3TW9YV1l2QXhGSGoxbVlFQ29JOFpNZGhSQ2RrSTU0Y19aNUp6SGo5Qk1FbDVCWFZRRUdJWnV6U2p0NTJOT1pvU1RHU2xSUktyMTVFVG9MWVBYSUlpMmRKR1huS3gwNmZO?oc=5",
-   "type": null,
-   "time": "2026-12-31T01:23:50Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "trump-weighing-new-round-of-major-strikes-agains",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "特朗普考虑对伊朗实施新一轮重大打击",
-   "summary": "特朗普考虑对伊朗实施新一轮重大打击",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "特朗普正在考虑对伊朗实施新一轮重大打击。"
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
-   "type": null,
-   "time": "2026-12-31T00:28:42Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "sugar-prices-fall-on-weakness-in-the-brazilian-r",
-   "country": "Brazil",
-   "label": "巴西",
-   "lat": -14.2,
-   "lon": -51.9,
-   "flag": "🇧🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "巴西雷亚尔和原油疲软导致食糖价格下跌",
-   "summary": "巴西雷亚尔和原油疲软导致食糖价格下跌",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "由于巴西雷亚尔和原油疲软，糖价下跌。"
-    }
-   ],
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdE9QTm9leGUtVVhSQ04tR0VST0ZEVXdhbk5hRTVFc2JZcEFyRHpKdncxNUhMU24xNlJiVDlwM2xzWnBISy16S0wzQUhPQmY5RzBpeXN4QWExOFpjRmVSV0ZMU2ZnVVZRSlV0eTgwWXp2ZVRKVkwwRFdvQmw2VEplT3BJLTZodFg4QTZFRTNpWm8?oc=5",
-   "type": null,
-   "time": "2026-12-30T21:18:00Z",
-   "countries": [
-    "Brazil"
-   ]
-  },
-  {
-   "id": "iran-war-live-more-tankers-catch-fire-after-hitt",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "伊朗战争直播：更多油轮在撞上霍尔木兹海峡的地雷后起火",
-   "summary": "随着特朗普准备在伊朗战斗中与他的团队会面，更多油轮在霍尔木兹海峡触雷后起火。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "伊朗战争直播：更多油轮在撞上霍尔木兹海峡的地雷后起火。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "随着特朗普准备在伊朗战斗中与他的团队会面，更多油轮在霍尔木兹海峡触雷后起火。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-31T00:00:00Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "inside-trump-s-deceptive-war-on-iran",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "特朗普对伊朗的欺骗性战争的内幕",
-   "summary": "特朗普对伊朗的欺骗性战争的内幕",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "特朗普对伊朗的欺骗性战争的内幕。"
-    }
-   ],
-   "source": "The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-   "type": null,
-   "time": "2026-12-30T18:00:00Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "press-freedom",
+   "id": "pakistan-says-five-soldiers-22-militants-killed-",
    "country": "Pakistan",
-   "label": "PAKISTAN",
+   "label": "巴基斯坦",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "新闻自由",
-   "summary": "保护记者委员会将半岛电视台伊斯兰堡分社的关闭描述为“审查行为”，并要求当局“改变决定”。",
+   "headline": "巴基斯坦称 5 名士兵、22 名武装分子在冲突中丧生 - ASHARQ AL-AWSAT",
+   "summary": "巴基斯坦称 5 名士兵、22 名武装分子在冲突中丧生 - ASHARQ AL-AWSAT",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Press freedom."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "到目前为止我们知道什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "保护记者委员会将半岛电视台伊斯兰堡分社的关闭描述为“审查行为”，并要求当局“改变决定”。"
+     "text": "巴基斯坦称 5 名士兵、22 名武装分子在冲突中丧生 - ASHARQ AL-AWSAT English。"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054706/press-freedom",
+   "source": "ASHARQ AL-AWSAT English",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1R5eWU4dE1xLUctS0tId1AyTm5ScTJ5SGlMV2lQTEdqSFU1dHNhVS1Ea2dFMGlJbU54VUhCak5fLWdXaTk0eHoxaS1KclE4NlBYckVST0d6a01Sa0twclV3VndNQ0dDV2p4OExSZ1RzOGZXMDAyVnpyQmxaZGRldzliYnk0bWZuenpvaFl0WFVFaEc5cmpfcEFFUkE?oc=5",
    "type": null,
-   "time": "2026-12-30T18:59:49Z",
+   "time": "2026-12-31T10:07:30Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "record-number-of-terrorists-killed-in-security-o",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Tech",
-   "headline": "ISPR：2026 年在安全行动中被杀的恐怖分子人数创历史新高",
-   "summary": "• 消灭了 4,800 多名恐怖分子和协助者 • 1,408 人死于恐怖主义 • 安全部队在全国开展了 77,000 多次反恐行动 • 开伯尔-普赫图赫瓦省的恐怖事件下降了 11%，俾路支省的恐怖事件上升了 52%",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ISPR：2026 年在安全行动中被杀的恐怖分子人数创历史新高。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "确认了吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "• 消灭了 4,800 多名恐怖分子和协助者 • 1,408 人死于恐怖主义 • 安全部队在全国开展了 77,000 多次反恐行动 • 开伯尔-普赫图赫瓦省的恐怖事件下降了 11%，俾路支省的恐怖事件上升了 52%"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054926/record-number-of-terrorists-killed-in-security-ops-in-2026-ispr",
-   "type": null,
-   "time": "2026-12-31T02:25:22Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "oil-falls-3-with-brent-near-87-as-us-crude-stock",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "美国原油库存增加 500 万桶，油价下跌 3%，布伦特原油价格接近 87 美元",
-   "summary": "美国原油库存增加 500 万桶，油价下跌 3%，布伦特原油价格接近 87 美元",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "由于美国原油库存增加 500 万桶，油价下跌 3%，布伦特原油价格接近 87 美元。"
-    }
-   ],
-   "source": "investingLive",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeExmdU1oOFFHRHpTMFlqNG9nUUNQdUd5c0lBcEpuSV9VeWR0ZjFtc0VmZks2anU4Xy1BRHhYQjlpTmJacEF1STdBcjBQSHVJZVZQMnhBYXhnNnVjdGw0NWk1UVkzS0lRREx2Zk13UnhkZE9haVAxU05leXlySkpxcUJyc01jNmpTeVh5ZmVsemJMUU1uZkl0bXA4U1FPOV83NXJ0N3NjdnFRVVQ1TnJ0REE3Rmc?oc=5",
-   "type": null,
-   "time": "2026-12-30T21:14:08Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "pakistan-s-december-inflation-seen-easing-toward",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "随着油价下跌，巴基斯坦 12 月通胀率降至 9.5%",
-   "summary": "随着油价下跌，巴基斯坦 12 月通胀率降至 9.5%",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "随着油价下跌，巴基斯坦 12 月通胀率降至 9.5%。"
-    }
-   ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMTVoOVFVa2R6SnIybEVCaS0yai1GbXhDTFpGbFYzSzdSZGJ1c1pIdjlTbm9ib0Q2NE95MTVZR2c2V0NsdDF2VllJXzgxTjkxRjhjNEFCSnFkc1A5ZXAwMDFnSXVYcWItMUF1VzdISkk0WXRpdVhWYUk5TTJRUFI3LXZnbnpzVXVIeTZBdkZ5VTRDVktjMXl2Qk43VHV4NGxTbGdIdFFuYlozRURkcUdULWNfRGNVNmFIYmc?oc=5",
-   "type": null,
-   "time": "2026-12-30T18:43:39Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "team-sepka-sedlak-volleyball-players-men-s-bws-d",
+   "id": "uae-refers-flydubai-hijacking-suspect-to-trial-",
    "country": "United Arab Emirates",
    "label": "阿拉伯联合酋长国",
    "lat": 25.2,
@@ -506,20 +317,183 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "Sepka/Sedlak 排球队员 - 男子 BWS 迪拜 2027/28",
-   "summary": "Sepka/Sedlak 排球队员 - 男子 BWS 迪拜 2027/28",
+   "headline": "阿联酋将迪拜航空劫机嫌疑人移交审判...",
+   "summary": "阿联酋将迪拜航空劫机嫌疑人移交审判...",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Sepka/Sedlak 队排球运动员 - 2027/28 年迪拜 BWS 男子排球比赛。"
+     "text": "阿联酋将迪拜航空劫持嫌疑人移交审判......"
     }
    ],
-   "source": "Volleyball World",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWVsbVhRV19mMDJHV19xQXkwTUZZMGc5MmVFV19XYlptdE02SUNIWEhoT0J4ajl1UG5LcjRHQkxqMUdyb3NRNEdBb2hDdkRxdXhUYVJ3eEh0QWxNZTdYZDRYTWV5ZTNDLUZGRjgzVWF4cE1Ud09HdG1VdC1OOHZwSFNWdUE5dzVLNUlEb0doY0k4YXdtb0NRbHZaZzVUVGs0c0NMRkhUWGhib0dN?oc=5",
+   "source": "Jordan News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTVVZVc2TG1UaTlRQ2Q4Wl9YTU15WlFjR2QwOGhNY1ZldDBjOVNBYjZ1Y0UyUnhtejFTR3hEa2VWSWZ6dW80bk5nRzhVLWVrT09GRlhodDJreTJ1dFhkWmxTamswWDcwSVRlc0p0LVhDZXhIRUtCTlpwY0V4X2g2bTBhdDQ1QkRIQmNabEJiZlFSOGlqS2VIaVhybEZxRXNuQjFJ?oc=5",
    "type": null,
-   "time": "2026-12-30T18:31:02Z",
+   "time": "2026-12-31T09:16:45Z",
    "countries": [
     "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "new-year-s-eve-fireworks-in-dubai-abu-dhabi-and-",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "迪拜、阿布扎比和哈伊马角的除夕烟花——完整列表",
+   "summary": "迪拜、阿布扎比和哈伊马角的除夕烟花——完整列表",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "迪拜、阿布扎比和哈伊马角的除夕烟花——完整列表。"
+    }
+   ],
+   "source": "Condé Nast Traveller Middle East",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZWVJS2Nhbl9lNkZxNnVtTmlGZGRXZlNMVXJoQUd0YWJmdXZ0UjBpMk1tQkh1b3Y5Q1hUOXlMSWNXSWxjX3VvQjZmamN6X3hkYUVES0VIYkpxeXo3SzJfbzEtM2VuMFZZM1BCbE9YZHF5OWpxX1RxVEVJOU5UVktXdTQydmY5blBEeFAtVVhacy03UlhaR0h5TmNGV1h4SjYzdklIVHY5LTlxU2xoX0E5aA?oc=5",
+   "type": null,
+   "time": "2026-12-31T08:56:11Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "trump-signs-legislation-to-ban-chinese-cars-from",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "特朗普签署立法禁止中国汽车进入美国市场",
+   "summary": "这项措施是华盛顿几十年来最大的汽车行业行动之一，是出于对国家安全和就业的担忧而采取的。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "特朗普签署立法禁止中国汽车进入美国市场。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "这对价格意味着什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "这项措施是华盛顿几十年来最大的汽车行业行动之一，是出于对国家安全和就业的担忧而采取的。"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-31T07:20:23Z",
+   "countries": [
+    "United States of America",
+    "China"
+   ]
+  },
+  {
+   "id": "saudi-led-coalition-says-it-intercepted-houthi-m",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "沙特领导的联军称拦截了胡塞武装向利雅得发射的导弹",
+   "summary": "沙特领导的联军称拦截了胡塞武装向利雅得发射的导弹",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "沙特领导的联军称拦截了胡塞武装向利雅得发射的导弹。"
+    }
+   ],
+   "source": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DVm5rdDJXcUF1VElxUWpiVW5kSGJqQ1dfUGtobVN3UUlQLUNiODkzeXUxWTV4Vi1uMEFIZmd2YnZmME9NVGJOc0NJa2YwTnZWVU5MQkEzMGVFSkc1WFlWMGFrT3pKU09vM290X0hWajBCOEdk?oc=5",
+   "type": null,
+   "time": "2026-12-31T10:05:33Z",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "major-gulf-bourses-retreat-on-report-saying-trum",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "有报道称特朗普正在考虑新的伊朗袭击事件，海湾主要股市回落",
+   "summary": "有报道称特朗普正在考虑新的伊朗袭击事件，海湾主要股市回落",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "有报道称特朗普正在考虑新的伊朗袭击事件，海湾主要股市纷纷回落。"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdmtVME1Lbno3a0ROY0VoSzg3RFI2OHo2bGZCQ2E4clV3a2JlVWJmOEFRdmhob0swdl9rS0VabGVDNW1zMnVXTzZUaF9CblRITk5Hck9vSVdXd1AyS2tjejZEYXJkRm9EUWdEN3poN0N1YlViNmtpaDJlZGktZmdKRHloSHZEa3lGdUZwYlhkM1A1dG1BMFF5R2Z2d1J6V0xqeWlMWnNTRUdTN1EtMjJvUnY1VkczOTR0UTF2ampVWE1yZzJncEJjV1BOYw?oc=5",
+   "type": null,
+   "time": "2026-12-31T08:51:18Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "oil-price-forecast-houthi-attacks-lift-prices-de",
+   "country": "Yemen",
+   "label": "也门",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "石油价格预测：尽管美国原油产量增加，但胡塞武装袭击仍导致价格上涨",
+   "summary": "石油价格预测：尽管美国原油产量增加，但胡塞武装袭击仍导致价格上涨",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "石油价格预测：尽管美国原油产量增加，胡塞武装袭击仍提振价格。"
+    }
+   ],
+   "source": "FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjRYQlZWWDdkWTVwcklvVHZhc0ItQjlRdzdFLVNBZDBXbEdaSXphc2d4X1lxR3RJTGV0aUJxeW4wUU1MWWlmMVlDYk41Nk9Sbk9oWmQzbVR6LUhEUHpndmNXdW9GdDhMOTB3TEZzRkF3NE9IRElpT3hSZnJCamdFZVBxRXJlWURKclViM1Z4Yl9FNTM2QVpTOVFLdlVETGM2Yk1ycExrcFU2dXVveU9XendBYnV1SFlHdlRJ?oc=5",
+   "type": null,
+   "time": "2026-12-31T06:54:17Z",
+   "countries": [
+    "Yemen",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "dubai-and-middle-east-flight-disruption-saudi-ar",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "迪拜和中东航班中断：沙特阿拉伯拦截空中火力，DXB 为繁忙的新年做好准备",
+   "summary": "迪拜和中东航班中断：沙特阿拉伯拦截空中火力，DXB 为繁忙的新年做好准备",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "迪拜和中东航班中断：随着 DXB 为繁忙的新年期间做准备，沙特阿拉伯拦截了空中火力。"
+    }
+   ],
+   "source": "Condé Nast Traveller Middle East",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa21jLVBhSjFfM0F4SEIwRGQtaE9wM3R5RlEzUDFWdnp3a0t0UWNZalktVDEwejdkZnZJUFNzVmxTWUkyOTNlXzVlcUJXcVVrWmE3clpoSUNvaHY3cEVVbkphQ0laNEptTVA4WG5qWklJMENKSUNPNEswNk9jUGhDLVVrUnJuVVV4S3BlQXIwVDlONWdRS09iT1VTQVRzOGJ3bklfX3ByZ1ZudFRXa3FOeDUwdGU0dUUzN3Atc21uRjNpUzlUV2NUMk8xMlEzdlZ3bzR3bzhwaDVNMlR4MFluVWJyblBsdjg?oc=5",
+   "type": null,
+   "time": "2026-12-31T08:37:12Z",
+   "countries": [
+    "United Arab Emirates",
+    "Saudi Arabia"
    ]
   }
  ]
