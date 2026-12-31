@@ -1,181 +1,10 @@
 {
- "updated": "2026-12-31T11:12:39.845257Z",
+ "updated": "2026-12-31T18:52:29.631159Z",
  "generator": "rss",
  "lang": "ar",
  "stories": [
   {
-   "id": "oil-prices-spike-after-reports-trump-considering",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "ارتفعت أسعار النفط بعد تقارير عن أن ترامب يفكر في شن ضربات جديدة على إيران",
-   "summary": "خام برنت يرتفع أكثر من 4 بالمئة بعد تقارير عن احتمال استئناف إدارة ترامب العمليات القتالية الكبرى.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ارتفعت أسعار النفط بعد تقارير عن أن ترامب يفكر في شن ضربات جديدة على إيران."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ماذا يعني بالنسبة للأسعار؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "خام برنت يرتفع أكثر من 4 بالمئة بعد تقارير عن احتمال استئناف إدارة ترامب العمليات القتالية الكبرى."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-31T08:39:21Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "new-year-ceasefire-between-russia-and-ukraine-ap",
-   "country": "Russia",
-   "label": "روسيا",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "يبدو أن وقف إطلاق النار بين روسيا وأوكرانيا للعام الجديد صامد",
-   "summary": "وتأتي الهدنة، التي من المقرر أن تظل سارية حتى مساء الأول من يناير/كانون الثاني، في أعقاب هجمات مميتة من الجانبين.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "يبدو أن وقف إطلاق النار بين روسيا وأوكرانيا للعام الجديد صامد."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ماذا نعرف حتى الآن؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "وتأتي الهدنة، التي من المقرر أن تظل سارية حتى مساء الأول من يناير/كانون الثاني، في أعقاب هجمات مميتة من الجانبين."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-31T06:49:42Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "pakistan-today-adb-funds-major-water-projects-as",
-   "country": "Pakistan",
-   "label": "باكستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "باكستان اليوم | بنك التنمية الآسيوي يمول مشاريع مياه كبرى مع موافقة المملكة العربية السعودية على اتفاقية التجارة الحرة بين باكستان ودول مجلس التعاون الخليجي",
-   "summary": "باكستان اليوم | بنك التنمية الآسيوي يمول مشاريع مياه كبرى مع موافقة المملكة العربية السعودية على اتفاقية التجارة الحرة بين باكستان ودول مجلس التعاون الخليجي",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "باكستان اليوم | بنك التنمية الآسيوي يمول مشاريع مياه كبرى مع موافقة المملكة العربية السعودية على اتفاقية التجارة الحرة بين باكستان ودول مجلس التعاون الخليجي."
-    }
-   ],
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tQUppWWo5VGZVTU5ra29odXBzTmFTcUU2TV9udG00MUlxNkFuMXBPR3oxNzJxV2g1c2pB?oc=5",
-   "type": null,
-   "time": "2026-12-31T07:41:18Z",
-   "countries": [
-    "Pakistan",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "airstrikes-reported-across-yemen-and-saudi-arabi",
-   "country": "Yemen",
-   "label": "اليمن",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "تم الإبلاغ عن غارات جوية في جميع أنحاء اليمن والمملكة العربية السعودية، وأخبار أخرى في الشرق الأوسط",
-   "summary": "تم الإبلاغ عن غارات جوية في جميع أنحاء اليمن والمملكة العربية السعودية، وأخبار أخرى في الشرق الأوسط",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "تم الإبلاغ عن غارات جوية في جميع أنحاء اليمن والمملكة العربية السعودية، وأخبار أخرى في الشرق الأوسط."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5",
-   "type": null,
-   "time": "2026-12-30T22:00:00Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "trump-weighs-new-round-of-major-strikes-against-",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "ترامب يدرس جولة جديدة من الضربات الكبرى ضد إيران",
-   "summary": "ترامب يدرس جولة جديدة من الضربات الكبرى ضد إيران",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ترامب يدرس جولة جديدة من الضربات الكبرى ضد إيران"
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
-   "type": null,
-   "time": "2026-12-31T00:13:19Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "georgia-s-ocmulgee-mounds-is-the-country-s-newes",
-   "country": "Georgia",
-   "label": "جورجيا",
-   "lat": 42.3,
-   "lon": 43.4,
-   "flag": "🇬🇪",
-   "severity": "info",
-   "category": "World",
-   "headline": "تعد تلال أوكمولجي في جورجيا أحدث حديقة وطنية في البلاد",
-   "summary": "تعد تلال أوكمولجي في جورجيا أحدث حديقة وطنية في البلاد",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "تعد تلال أوكمولجي في جورجيا أحدث حديقة وطنية في البلاد."
-    }
-   ],
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWxyNnJsOGJIOTVwTGtFTXdYQWYtd0swX0Y5ZkFQLWZBanZNXzRjOGlORG44d0duZVo5Q2ZIeUNjVUhUbkJTaGRTMzZLamhZVkwxeEJCQ3dRVExnMGJqRFNSVHJ4RW4tZ1VxbEdlYXh6b2QzcnZOSWFrRzd4aTBobzNWRXJkdzVHWGJDOWhSNkVwSnpzMVdRSkdIZmlESkFVYko1YlVyckVLdw?oc=5",
-   "type": null,
-   "time": "2026-12-31T09:47:26Z",
-   "countries": [
-    "Georgia"
-   ]
-  },
-  {
-   "id": "pakistan-says-4-813-terrorists-killed-in-record-",
+   "id": "pakistan-says-45-militants-23-soldiers-killed-in",
    "country": "Pakistan",
    "label": "باكستان",
    "lat": 30.4,
@@ -183,20 +12,190 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "باكستان تعلن مقتل 4813 إرهابيا في 77610 عملية لمكافحة الإرهاب في 2026",
-   "summary": "باكستان تعلن مقتل 4813 إرهابيا في 77610 عملية لمكافحة الإرهاب في 2026",
+   "headline": "وتقول باكستان إن 45 مسلحا و23 جنديا قتلوا في اشتباكين منفصلين",
+   "summary": "وتقول باكستان إن 45 مسلحا و23 جنديا قتلوا في اشتباكين منفصلين",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "وتقول باكستان إن 4813 إرهابيا قتلوا في 77610 عملية لمكافحة الإرهاب في عام 2026."
+     "text": "وتقول باكستان إن 45 مسلحا و23 جنديا قتلوا في اشتباكين منفصلين."
     }
    ],
-   "source": "Connected to India",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPanZzUXNKYVM2M0pnX3JuZ2VLcHVwemI3aV9GM3BHN1h0dHI2Z0kyVk9rNjNTT3VzMlJuT1lKTVlFekNoWFFQVUY2VXl5VnFWc09ZWW0tMldnTUFfVXZhRGxwTWZrcF9QTUpJV1RxNkdQUGZsNGdtLTBoUTlfNUs2VkRLQzRHUlpXSDVXZTFIM25UVHJ3NTk0dUREeGlkUzBHYWFyeGJsWTBUTEJna3JYWjNLTTdPVjJGNEZqbGxReGw?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
    "type": null,
-   "time": "2026-12-31T08:21:12Z",
+   "time": "2026-12-31T16:31:59Z",
    "countries": [
     "Pakistan"
+   ]
+  },
+  {
+   "id": "iran-warns-it-is-locked-and-loaded-as-trump-repo",
+   "country": "Iran",
+   "label": "إيران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "تحذر إيران من أنها \"جاهزة وجاهزة\"، حيث يقال إن ترامب يدرس توجيه ضربات أمريكية كبرى",
+   "summary": "أسعار النفط تقفز أكثر من 6% بفعل تقارير أفادت بأن الرئيس الأمريكي ناقش استئناف العمليات القتالية الكبرى في اجتماع يوم الأربعاء.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "تحذر إيران من أنها \"جاهزة وجاهزة\"، حيث يقال إن ترامب يدرس توجيه ضربات أمريكية كبرى."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "لماذا هذه الخطوة؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "أسعار النفط تقفز أكثر من 6% بفعل تقارير أفادت بأن الرئيس الأمريكي ناقش استئناف العمليات القتالية الكبرى في اجتماع يوم الأربعاء."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-31T12:33:17Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "america-s-newest-national-park-is-in-georgia",
+   "country": "United States of America",
+   "label": "الولايات المتحدة",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "أحدث حديقة وطنية في أمريكا تقع في جورجيا",
+   "summary": "أحدث حديقة وطنية في أمريكا تقع في جورجيا",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "أحدث حديقة وطنية في أمريكا تقع في جورجيا."
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamN5ZlZlQW1BcE55Q1p1T0pFVXFscTA0YTRCU3ExRHRhZHlEZ2dVVDNxUGwtTlVwcmdsX1pWQ3NFU2U0NE5LbFpBeEcyX2QtN2VUTHpTQ3JiZ0VELUZNTndUbFlidk0yLVVTbHRVR3h6SWdRWEdmaUU1STdVWlFMRw?oc=5",
+   "type": null,
+   "time": "2026-12-31T15:38:44Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "russia-and-ukraine-swap-hundreds-more-prisoners-",
+   "country": "Russia",
+   "label": "روسيا",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "روسيا وأوكرانيا تتبادلان مئات السجناء الآخرين مع بدء وقف إطلاق النار في العام الجديد",
+   "summary": "قال رئيس بلدية مدينة خاركيف الأوكرانية إن مراهقا قتل بطائرة بدون طيار روسية في اليوم الأول من الهدنة التي استمرت 48 ساعة.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "روسيا وأوكرانيا تتبادلان مئات السجناء الآخرين مع بدء وقف إطلاق النار في العام الجديد."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "من يقف وراء ذلك؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "قال رئيس بلدية مدينة خاركيف الأوكرانية إن مراهقا قتل بطائرة بدون طيار روسية في اليوم الأول من الهدنة التي استمرت 48 ساعة."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-31T14:55:56Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "iran-ready-for-war-foreign-minister-says-as-u-s-",
+   "country": "Iran",
+   "label": "إيران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "وزير الخارجية الإيراني يقول إن إيران مستعدة للحرب بينما تدرس الولايات المتحدة توجيه ضربات",
+   "summary": "وزير الخارجية الإيراني يقول إن إيران مستعدة للحرب بينما تدرس الولايات المتحدة توجيه ضربات",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "وزير الخارجية الإيراني يقول إن إيران مستعدة للحرب بينما تدرس الولايات المتحدة توجيه ضربات."
+    }
+   ],
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHVTTFUyY3FmV2VqNDlmME9JeXNhUnFHYm4wZXpMNWxmM19sbjM2R0VIdnpUZVo5Q1JXaHVMSzRFVHl6MnBSd19qZkxBZHQzOFBqdUV4QWJNcUJmVVhwQXZGeXpobG5WRkVGV1VtcUFtemxtWVcycUtpT1JiVzVpdmVyVG8wUlgtMW92TVRTSkhoLWlDMVE?oc=5",
+   "type": null,
+   "time": "2026-12-31T15:08:32Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "oil-prices-rise-more-than-6-as-trump-weighs-iran",
+   "country": "United States of America",
+   "label": "الولايات المتحدة",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "أسعار النفط ترتفع بأكثر من 6% مع تفكير ترامب في توجيه ضربة لإيران",
+   "summary": "أسعار النفط ترتفع بأكثر من 6% مع تفكير ترامب في توجيه ضربة لإيران",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "أسعار النفط ترتفع بأكثر من 6% مع تفكير ترامب في توجيه ضربة لإيران."
+    }
+   ],
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
+   "type": null,
+   "time": "2026-12-31T11:34:00Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "dubai-fireworks-2027-live-uae-rings-in-the-new-y",
+   "country": "United Arab Emirates",
+   "label": "الإمارات العربية المتحدة",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "الألعاب النارية في دبي 2027 بث مباشر: الإمارات تستقبل العام الجديد",
+   "summary": "الألعاب النارية في دبي 2027 بث مباشر: الإمارات تستقبل العام الجديد",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "الألعاب النارية في دبي 2027 بث مباشر: الإمارات تستقبل العام الجديد."
+    }
+   ],
+   "source": "Daily Gate City",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUGFKSVBGZWQyREdSMy1mVGJEcHpNWXBrWm85eXhyTHhwVGl0NzNVa3dXN01BNEROTEY2VWdXYW9IN1kwcURqR0FDdFRxZDliWmdabGZxZ3JUWklWczV6ZWRoMUpOMmtWalVDd2Vva19YNXhTNTktbTJXX3hUaUQxNzZHRVN2cjM3bWQ3Q012a2p1NXdKT0FGQkVrY2x1RHdTUDVSUVRjVWFJT1RzOFR2X1FWY0RuWkhYUEpOeWF2VEJRQlJVVTY0T0FZRFZJeEhKMTVtT1otVUY5d1U?oc=5",
+   "type": null,
+   "time": "2026-12-31T08:07:06Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -233,32 +232,7 @@
    ]
   },
   {
-   "id": "iran-ready-for-war-has-capabilities-that-will-su",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "وزير الخارجية يحذر من أن إيران \"مستعدة للحرب\" ولديها قدرات ستفاجئ خصومها",
-   "summary": "وزير الخارجية يحذر من أن إيران \"مستعدة للحرب\" ولديها قدرات ستفاجئ خصومها",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "وزير الخارجية يحذر من أن إيران \"مستعدة للحرب\" ولديها قدرات ستفاجئ خصومها"
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM0hOR1ItNWlMWmsxLWNSZG83WkxrZlE4dWd5a0Qxb3QtYS1hS01XRy1hOUZBRy1kbGpqa29sMUFqcWM4dkppS29UYVhFZ2t1YVE0RTZqM2pSeVo2U3cyYU5pcm1Oem1LRDY4TE5DbGRaekdlNjJaR21scmhnWnNndGZUVnplaDlHTkUzMjVWZHo5Y0lfOE1YelhkSUJHajNETzFjNzJDYzBnTlZla09tNE9sYTQ3MUZEc2l1aEVrc0NPdWZmMVpjR0dRZW1VblMzM1BV?oc=5",
-   "type": null,
-   "time": "2026-12-31T09:05:54Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "russia-ukraine-ceasefire-begins-after-deadly-att",
+   "id": "russia-ukraine-accuse-each-other-of-truce-breach",
    "country": "Russia",
    "label": "روسيا",
    "lat": 55.75,
@@ -266,25 +240,33 @@
    "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "بدء وقف إطلاق النار بين روسيا وأوكرانيا بعد هجمات دامية وتبادل الأسرى",
-   "summary": "بدء وقف إطلاق النار بين روسيا وأوكرانيا بعد هجمات دامية وتبادل الأسرى",
+   "headline": "روسيا وأوكرانيا تتبادلان الاتهامات بانتهاك الهدنة وتتبادلان 700 سجين",
+   "summary": "أعلنت روسيا عن انخفاض القتال على طول خط المواجهة، لكن الجهود المبذولة لإنهاء الحرب لا تزال متوقفة.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "بدء وقف إطلاق النار بين روسيا وأوكرانيا بعد هجمات دامية وتبادل الأسرى."
+     "text": "روسيا وأوكرانيا تتبادلان الاتهامات بانتهاك الهدنة وتتبادلان 700 سجين."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ماذا نعرف حتى الآن؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "أعلنت روسيا عن انخفاض القتال على طول خط المواجهة، لكن الجهود المبذولة لإنهاء الحرب لا تزال متوقفة."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
    "type": null,
-   "time": "2026-12-31T00:22:10Z",
+   "time": "2026-12-31T16:05:31Z",
    "countries": [
     "Russia",
     "Ukraine"
    ]
   },
   {
-   "id": "pakistan-says-five-soldiers-22-militants-killed-",
+   "id": "pakistan-says-over-4-800-militants-killed-in-pas",
    "country": "Pakistan",
    "label": "باكستان",
    "lat": 30.4,
@@ -292,108 +274,83 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "باكستان تعلن مقتل خمسة جنود و22 مسلحا في اشتباكات",
-   "summary": "باكستان تعلن مقتل خمسة جنود و22 مسلحا في اشتباكات",
+   "headline": "وتقول باكستان إن أكثر من 4800 مسلح قتلوا في العام الماضي، من بينهم 22 في القتال الأخير",
+   "summary": "وتقول باكستان إن أكثر من 4800 مسلح قتلوا في العام الماضي، من بينهم 22 في القتال الأخير",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "باكستان تعلن مقتل خمسة جنود و22 مسلحا في اشتباكات - الشرق الأوسط"
+     "text": "وتقول باكستان إن أكثر من 4800 مسلح قتلوا في العام الماضي، من بينهم 22 في القتال الأخير."
     }
    ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1R5eWU4dE1xLUctS0tId1AyTm5ScTJ5SGlMV2lQTEdqSFU1dHNhVS1Ea2dFMGlJbU54VUhCak5fLWdXaTk0eHoxaS1KclE4NlBYckVST0d6a01Sa0twclV3VndNQ0dDV2p4OExSZ1RzOGZXMDAyVnpyQmxaZGRldzliYnk0bWZuenpvaFl0WFVFaEc5cmpfcEFFUkE?oc=5",
+   "source": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTRnVkNnRlR2dkxFUE9oS2lQU3RQLVNxY1RpY2I0UjU5TnVtWnpXZWl1dlJycTUtemdqRDZKNk83UkJTWkRLZ1VISWhCTTRnSmNYdk0zbm9uUFhPUDdMeXJMYy1HSUZqYzFGYXZvamN0UU5sTUhWV0psbUx4b0d3VzFVc3dEZW5aRDgydVVmRW9JdVZmMkQyc3dkdC1pMTd4akRSZ01TWFZsSGhOZy05OHlmN09HSHhkckgxd3p4UGhpUVBYSy1TenJiX2MxTVU3NlVJc1BIbFlBX3pyVXc?oc=5",
    "type": null,
-   "time": "2026-12-31T10:07:30Z",
+   "time": "2026-12-31T17:23:18Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "uae-refers-flydubai-hijacking-suspect-to-trial-",
-   "country": "United Arab Emirates",
-   "label": "الإمارات العربية المتحدة",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "الإمارات تحيل المشتبه به في اختطاف طائرة فلاي دبي إلى المحاكمة",
-   "summary": "الإمارات تحيل المشتبه به في اختطاف طائرة فلاي دبي إلى المحاكمة",
+   "id": "18-soldiers-martyred-in-noshki-attack-5-in-kp-op",
+   "country": "Pakistan",
+   "label": "باكستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "استشهد 18 جنديًا في هجوم نوشكي، و5 في عمليات خيبر بختونخوا؛ مقتل 45 إرهابيًا: ISPR",
+   "summary": "وقال جناح الشؤون الإعلامية بالجيش، اليوم الخميس، إن 18 جنديًا استشهدوا بعد أن هاجم إرهابيون موقعًا أمنيًا بالقرب من منطقة نوشكي في بلوشستان، بينما تم تحييد إجمالي 23 إرهابيًا في المنطقة.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "الإمارات تحيل المشتبه به في اختطاف طائرة فلاي دبي إلى المحاكمة"
-    }
-   ],
-   "source": "Jordan News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTVVZVc2TG1UaTlRQ2Q4Wl9YTU15WlFjR2QwOGhNY1ZldDBjOVNBYjZ1Y0UyUnhtejFTR3hEa2VWSWZ6dW80bk5nRzhVLWVrT09GRlhodDJreTJ1dFhkWmxTamswWDcwSVRlc0p0LVhDZXhIRUtCTlpwY0V4X2g2bTBhdDQ1QkRIQmNabEJiZlFSOGlqS2VIaVhybEZxRXNuQjFJ?oc=5",
-   "type": null,
-   "time": "2026-12-31T09:16:45Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "new-year-s-eve-fireworks-in-dubai-abu-dhabi-and-",
-   "country": "United Arab Emirates",
-   "label": "الإمارات العربية المتحدة",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "الألعاب النارية ليلة رأس السنة في دبي وأبو ظبي ورأس الخيمة – القائمة الكاملة",
-   "summary": "الألعاب النارية ليلة رأس السنة في دبي وأبو ظبي ورأس الخيمة – القائمة الكاملة",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "الألعاب النارية ليلة رأس السنة في دبي وأبو ظبي ورأس الخيمة – القائمة الكاملة."
-    }
-   ],
-   "source": "Condé Nast Traveller Middle East",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZWVJS2Nhbl9lNkZxNnVtTmlGZGRXZlNMVXJoQUd0YWJmdXZ0UjBpMk1tQkh1b3Y5Q1hUOXlMSWNXSWxjX3VvQjZmamN6X3hkYUVES0VIYkpxeXo3SzJfbzEtM2VuMFZZM1BCbE9YZHF5OWpxX1RxVEVJOU5UVktXdTQydmY5blBEeFAtVVhacy03UlhaR0h5TmNGV1h4SjYzdklIVHY5LTlxU2xoX0E5aA?oc=5",
-   "type": null,
-   "time": "2026-12-31T08:56:11Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "trump-signs-legislation-to-ban-chinese-cars-from",
-   "country": "United States of America",
-   "label": "الولايات المتحدة",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "ترامب يوقع تشريعًا يحظر دخول السيارات الصينية إلى السوق الأمريكية",
-   "summary": "ويأتي هذا الإجراء، وهو أحد أكبر الإجراءات التي تتخذها واشنطن في مجال صناعة السيارات منذ عقود، في أعقاب مخاوف بشأن الأمن القومي والوظائف.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ترامب يوقع تشريعًا يحظر دخول السيارات الصينية إلى السوق الأمريكية."
+     "text": "استشهد 18 جنديًا في هجوم نوشكي، و5 في عمليات خيبر بختونخوا؛ مقتل 45 إرهابيًا: ISPR."
     },
     {
      "role": "COMMANDER",
-     "text": "ماذا يعني بالنسبة للأسعار؟"
+     "text": "من يقف وراء ذلك؟"
     },
     {
      "role": "ANALYST",
-     "text": "ويأتي هذا الإجراء، وهو أحد أكبر الإجراءات التي تتخذها واشنطن في مجال صناعة السيارات منذ عقود، في أعقاب مخاوف بشأن الأمن القومي والوظائف."
+     "text": "وقال جناح الشؤون الإعلامية بالجيش، اليوم الخميس، إن 18 جنديًا استشهدوا بعد أن هاجم إرهابيون موقعًا أمنيًا بالقرب من منطقة نوشكي في بلوشستان، بينما تم تحييد إجمالي 23 إرهابيًا في المنطقة."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
    "type": null,
-   "time": "2026-12-31T07:20:23Z",
+   "time": "2026-12-31T17:08:37Z",
    "countries": [
-    "United States of America",
-    "China"
+    "Pakistan"
    ]
   },
   {
-   "id": "saudi-led-coalition-says-it-intercepted-houthi-m",
+   "id": "houthis-deploy-mines-at-oil-chokepoint-in-southe",
+   "country": "Yemen",
+   "label": "اليمن",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "يقول الجيش السعودي إن الحوثيين يزرعون ألغاماً في نقطة النفط في جنوب البحر الأحمر",
+   "summary": "يقول الجيش السعودي إن الحوثيين يزرعون ألغاماً في نقطة النفط في جنوب البحر الأحمر",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "يقول الجيش السعودي إن الحوثيين يزرعون ألغاماً في نقطة النفط في جنوب البحر الأحمر."
+    }
+   ],
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
+   "type": null,
+   "time": "2026-12-31T16:18:46Z",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "pakistani-minister-condemns-attacks-on-saudi-ara",
    "country": "Saudi Arabia",
    "label": "المملكة العربية السعودية",
    "lat": 24.7,
@@ -401,99 +358,181 @@
    "flag": "🇸🇦",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "التحالف بقيادة السعودية يقول إنه اعترض صاروخا أطلقه الحوثيون على الرياض",
-   "summary": "التحالف بقيادة السعودية يقول إنه اعترض صاروخا أطلقه الحوثيون على الرياض",
+   "headline": "وزير باكستاني يدين الهجمات على السعودية ويدعو إلى وقف التصعيد الإقليمي",
+   "summary": "وزير باكستاني يدين الهجمات على السعودية ويدعو إلى وقف التصعيد الإقليمي",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "التحالف بقيادة السعودية يقول إنه اعترض صاروخا أطلقه الحوثيون على الرياض."
+     "text": "وزير باكستاني يدين الهجمات على السعودية ويدعو إلى وقف التصعيد الإقليمي."
     }
    ],
-   "source": "The Defense Post",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DVm5rdDJXcUF1VElxUWpiVW5kSGJqQ1dfUGtobVN3UUlQLUNiODkzeXUxWTV4Vi1uMEFIZmd2YnZmME9NVGJOc0NJa2YwTnZWVU5MQkEzMGVFSkc1WFlWMGFrT3pKU09vM290X0hWajBCOEdk?oc=5",
+   "source": "Arab News PK",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1pYQnpvam04SmJpU21jcTVkQl9fd2EzQlZ4eVZLU3dwT2FlZFQ1M0JheVhtYVpJT2pQX0NzTWFMeVBoZi02bzhjVVVwUUZ2Z1Raclh3bW9DVXp0ajVRVENsMTBmN3VxRU1KSHQ5SDdodEM5cG5vYzJDajFFcG5PVTZheVl1Ukw1TXp0WGdZUnBxVGI4S1Z4d25XenY4aTNIQmptb1pqYjdQRk1qYTFRVlI1aHdTaFplSDU5bEgxTjBZdms?oc=5",
    "type": null,
-   "time": "2026-12-31T10:05:33Z",
+   "time": "2026-12-31T18:27:12Z",
    "countries": [
     "Saudi Arabia",
-    "Yemen"
+    "Pakistan"
    ]
   },
   {
-   "id": "major-gulf-bourses-retreat-on-report-saying-trum",
-   "country": "United States of America",
-   "label": "الولايات المتحدة",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "fo-slams-india-s-recurring-practice-of-implicati",
+   "country": "India",
+   "label": "الهند",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
    "severity": "critical",
-   "category": "World",
-   "headline": "تراجعت البورصات الخليجية الكبرى بعد تقرير يفيد بأن ترامب يدرس شن هجمات جديدة على إيران",
-   "summary": "تراجعت البورصات الخليجية الكبرى بعد تقرير يفيد بأن ترامب يدرس شن هجمات جديدة على إيران",
+   "category": "Business",
+   "headline": "وزارة الخارجية تنتقد \"ممارسة الهند المتكررة المتمثلة في توريط باكستان في كل حادث\"",
+   "summary": "رفضت وزارة الخارجية (FO) يوم الخميس \"الادعاءات التي لا أساس لها\" التي قدمتها وكالة التحقيقات الوطنية الهندية (NIA) في تقريرها لنهاية العام، وانتقدت \"ممارستها المتكررة المتمثلة في توريط باكستان في كل حادث\".",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "تراجعت البورصات الخليجية الكبرى بعد تقرير يفيد بأن ترامب يدرس شن هجمات جديدة على إيران."
+     "text": "تنتقد وزارة الخارجية \"ممارسة الهند المتكررة المتمثلة في توريط باكستان في كل حادث\"."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "هل تم تأكيد ذلك؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "رفضت وزارة الخارجية (FO) يوم الخميس \"الادعاءات التي لا أساس لها\" التي قدمتها وكالة التحقيقات الوطنية الهندية (NIA) في تقريرها لنهاية العام، وانتقدت \"ممارستها المتكررة المتمثلة في توريط باكستان في كل حادث\"."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdmtVME1Lbno3a0ROY0VoSzg3RFI2OHo2bGZCQ2E4clV3a2JlVWJmOEFRdmhob0swdl9rS0VabGVDNW1zMnVXTzZUaF9CblRITk5Hck9vSVdXd1AyS2tjejZEYXJkRm9EUWdEN3poN0N1YlViNmtpaDJlZGktZmdKRHloSHZEa3lGdUZwYlhkM1A1dG1BMFF5R2Z2d1J6V0xqeWlMWnNTRUdTN1EtMjJvUnY1VkczOTR0UTF2ampVWE1yZzJncEJjV1BOYw?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
    "type": null,
-   "time": "2026-12-31T08:51:18Z",
+   "time": "2026-12-31T18:31:06Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "India",
+    "Pakistan"
    ]
   },
   {
-   "id": "oil-price-forecast-houthi-attacks-lift-prices-de",
+   "id": "trump-mulling-new-attacks-on-iran-us-media-repor",
+   "country": "Iran",
+   "label": "إيران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "وسائل إعلام أمريكية: ترامب يفكر في شن هجمات جديدة على إيران",
+   "summary": "يدرس الرئيس الأميركي دونالد ترامب توجيه ضربات عسكرية جديدة ضد إيران، بحسب ما أفادت وسيلتان إعلاميتان أميركيتان الأربعاء، بعد أيام فقط من إصداره أمراً بقصف منشأة عسكرية في كوبا.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "وسائل إعلام أمريكية: ترامب يفكر في شن هجمات جديدة على إيران."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "مفهوم. استمر."
+    },
+    {
+     "role": "ANALYST",
+     "text": "يدرس الرئيس الأميركي دونالد ترامب توجيه ضربات عسكرية جديدة ضد إيران، بحسب ما أفادت وسيلتان إعلاميتان أميركيتان الأربعاء، بعد أيام فقط من إصداره أمراً بقصف منشأة عسكرية في كوبا."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054961/trump-mulling-new-attacks-on-iran-us-media-reports",
+   "type": null,
+   "time": "2026-12-31T05:20:43Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "al-jazeera-cameraman-killed-in-drone-strike-on-h",
+   "country": "Sudan",
+   "label": "السودان",
+   "lat": 15.5,
+   "lon": 30.2,
+   "flag": "🇸🇩",
+   "severity": "critical",
+   "category": "World",
+   "headline": "مقتل مصور قناة الجزيرة في غارة لطائرة بدون طيار على فندق في السودان",
+   "summary": "وتقول الجزيرة إن الطيب حسن توفي في هجوم على أحد الفنادق، وسط أنباء عن عدة انفجارات في مدينة القضارف.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "مقتل مصور قناة الجزيرة في غارة لطائرة بدون طيار على فندق في السودان."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "هل هناك ضحايا؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "وتقول الجزيرة إن الطيب حسن توفي في هجوم على أحد الفنادق، وسط أنباء عن عدة انفجارات في مدينة القضارف."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-31T10:52:37Z",
+   "countries": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "airstrikes-reported-across-yemen-and-saudi-arabi",
    "country": "Yemen",
    "label": "اليمن",
    "lat": 15.5,
    "lon": 48.0,
    "flag": "🇾🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "توقعات أسعار النفط: هجمات الحوثيين ترفع الأسعار رغم زيادة الخام الأمريكي",
-   "summary": "توقعات أسعار النفط: هجمات الحوثيين ترفع الأسعار رغم زيادة الخام الأمريكي",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "تم الإبلاغ عن غارات جوية في جميع أنحاء اليمن والمملكة العربية السعودية، وأخبار أخرى في الشرق الأوسط",
+   "summary": "تم الإبلاغ عن غارات جوية في جميع أنحاء اليمن والمملكة العربية السعودية، وأخبار أخرى في الشرق الأوسط",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "توقعات أسعار النفط: هجمات الحوثيين ترفع الأسعار رغم زيادة الخام الأمريكي."
+     "text": "تم الإبلاغ عن غارات جوية في جميع أنحاء اليمن والمملكة العربية السعودية، وأخبار أخرى في الشرق الأوسط."
     }
    ],
-   "source": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjRYQlZWWDdkWTVwcklvVHZhc0ItQjlRdzdFLVNBZDBXbEdaSXphc2d4X1lxR3RJTGV0aUJxeW4wUU1MWWlmMVlDYk41Nk9Sbk9oWmQzbVR6LUhEUHpndmNXdW9GdDhMOTB3TEZzRkF3NE9IRElpT3hSZnJCamdFZVBxRXJlWURKclViM1Z4Yl9FNTM2QVpTOVFLdlVETGM2Yk1ycExrcFU2dXVveU9XendBYnV1SFlHdlRJ?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5",
    "type": null,
-   "time": "2026-12-31T06:54:17Z",
+   "time": "2026-12-30T22:00:00Z",
    "countries": [
     "Yemen",
-    "United States of America"
+    "Saudi Arabia"
    ]
   },
   {
-   "id": "dubai-and-middle-east-flight-disruption-saudi-ar",
-   "country": "United Arab Emirates",
-   "label": "الإمارات العربية المتحدة",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
+   "id": "yemeni-parties-demand-un-action-after-houthi-att",
+   "country": "Yemen",
+   "label": "اليمن",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
    "severity": "critical",
-   "category": "UAE",
-   "headline": "تعطيل الرحلات الجوية في دبي والشرق الأوسط: اعترضت المملكة العربية السعودية نيرانًا جوية بينما يستعد مطار دبي الدولي لفترة رأس السنة المزدحمة",
-   "summary": "تعطيل الرحلات الجوية في دبي والشرق الأوسط: اعترضت المملكة العربية السعودية نيرانًا جوية بينما يستعد مطار دبي الدولي لفترة رأس السنة المزدحمة",
+   "category": "Middle East",
+   "headline": "أحزاب يمنية تطالب بتحرك أممي بعد هجوم الحوثيين الذي أسفر عن مقتل شخصين في تعز",
+   "summary": "الكتلة السياسية تقول إن هجوم الحوثيين ضرب مناطق سكنية في تعز المحاصرة، مما أسفر عن مقتل شخصين وإصابة ما لا يقل عن 47.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "تعطيل الرحلات الجوية في دبي والشرق الأوسط: اعترضت المملكة العربية السعودية نيرانًا جوية بينما يستعد مطار دبي الدولي لفترة رأس السنة المزدحمة."
+     "text": "أحزاب يمنية تطالب بتحرك أممي بعد هجوم الحوثيين الذي أسفر عن مقتل شخصين في تعز."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "من يقف وراء ذلك؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "الكتلة السياسية تقول إن هجوم الحوثيين ضرب مناطق سكنية في تعز المحاصرة، مما أسفر عن مقتل شخصين وإصابة ما لا يقل عن 47."
     }
    ],
-   "source": "Condé Nast Traveller Middle East",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa21jLVBhSjFfM0F4SEIwRGQtaE9wM3R5RlEzUDFWdnp3a0t0UWNZalktVDEwejdkZnZJUFNzVmxTWUkyOTNlXzVlcUJXcVVrWmE3clpoSUNvaHY3cEVVbkphQ0laNEptTVA4WG5qWklJMENKSUNPNEswNk9jUGhDLVVrUnJuVVV4S3BlQXIwVDlONWdRS09iT1VTQVRzOGJ3bklfX3ByZ1ZudFRXa3FOeDUwdGU0dUUzN3Atc21uRjNpUzlUV2NUMk8xMlEzdlZ3bzR3bzhwaDVNMlR4MFluVWJyblBsdjg?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
    "type": null,
-   "time": "2026-12-31T08:37:12Z",
+   "time": "2026-12-31T12:59:41Z",
    "countries": [
-    "United Arab Emirates",
-    "Saudi Arabia"
+    "Yemen"
    ]
   }
  ]

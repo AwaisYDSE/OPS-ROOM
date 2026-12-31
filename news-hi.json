@@ -1,10 +1,35 @@
 {
- "updated": "2026-12-31T11:12:39.845257Z",
+ "updated": "2026-12-31T18:52:29.631159Z",
  "generator": "rss",
  "lang": "hi",
  "stories": [
   {
-   "id": "oil-prices-spike-after-reports-trump-considering",
+   "id": "pakistan-says-45-militants-23-soldiers-killed-in",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "पाकिस्तान का कहना है कि दो अलग-अलग झड़पों में 45 आतंकवादी और 23 सैनिक मारे गए",
+   "summary": "पाकिस्तान का कहना है कि दो अलग-अलग झड़पों में 45 आतंकवादी और 23 सैनिक मारे गए",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पाकिस्तान का कहना है कि दो अलग-अलग झड़पों में 45 आतंकवादी और 23 सैनिक मारे गए।"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
+   "type": null,
+   "time": "2026-12-31T16:31:59Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "iran-warns-it-is-locked-and-loaded-as-trump-repo",
    "country": "Iran",
    "label": "ईरान",
    "lat": 32.4,
@@ -12,33 +37,58 @@
    "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "ट्रम्प द्वारा ईरान पर नए हमले पर विचार करने की रिपोर्ट के बाद तेल की कीमतें बढ़ गईं",
-   "summary": "ट्रम्प प्रशासन द्वारा बड़े युद्ध अभियानों को फिर से शुरू करने की रिपोर्ट के बाद ब्रेंट क्रूड में 4 प्रतिशत से अधिक की वृद्धि हुई है।",
+   "headline": "ईरान ने चेतावनी दी है कि वह 'बंद और भरा हुआ' है, क्योंकि ट्रम्प कथित तौर पर बड़े अमेरिकी हमलों का अनुमान लगा रहे हैं",
+   "summary": "अमेरिकी राष्ट्रपति द्वारा बुधवार को एक बैठक में प्रमुख युद्ध अभियानों को फिर से शुरू करने पर चर्चा की रिपोर्टों पर तेल की कीमतों में 6% से अधिक की वृद्धि हुई है।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ट्रम्प द्वारा ईरान पर नए हमले पर विचार करने की रिपोर्ट के बाद तेल की कीमतें बढ़ गईं।"
+     "text": "ईरान ने चेतावनी दी है कि वह 'बंद और भरा हुआ' है, क्योंकि ट्रम्प कथित तौर पर बड़े अमेरिकी हमलों का अनुमान लगा रहे हैं।"
     },
     {
      "role": "COMMANDER",
-     "text": "कीमतों के लिए इसका क्या मतलब है?"
+     "text": "यह कदम क्यों?"
     },
     {
      "role": "ANALYST",
-     "text": "ट्रम्प प्रशासन द्वारा बड़े युद्ध अभियानों को फिर से शुरू करने की रिपोर्ट के बाद ब्रेंट क्रूड में 4 प्रतिशत से अधिक की वृद्धि हुई है।"
+     "text": "अमेरिकी राष्ट्रपति द्वारा बुधवार को एक बैठक में प्रमुख युद्ध अभियानों को फिर से शुरू करने पर चर्चा की रिपोर्टों पर तेल की कीमतों में 6% से अधिक की वृद्धि हुई है।"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-31T08:39:21Z",
+   "time": "2026-12-31T12:33:17Z",
    "countries": [
     "Iran",
     "United States of America"
    ]
   },
   {
-   "id": "new-year-ceasefire-between-russia-and-ukraine-ap",
+   "id": "america-s-newest-national-park-is-in-georgia",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "अमेरिका का सबसे नया राष्ट्रीय उद्यान जॉर्जिया में है",
+   "summary": "अमेरिका का सबसे नया राष्ट्रीय उद्यान जॉर्जिया में है",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "अमेरिका का सबसे नया राष्ट्रीय उद्यान जॉर्जिया में है।"
+    }
+   ],
+   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamN5ZlZlQW1BcE55Q1p1T0pFVXFscTA0YTRCU3ExRHRhZHlEZ2dVVDNxUGwtTlVwcmdsX1pWQ3NFU2U0NE5LbFpBeEcyX2QtN2VUTHpTQ3JiZ0VELUZNTndUbFlidk0yLVVTbHRVR3h6SWdRWEdmaUU1STdVWlFMRw?oc=5",
+   "type": null,
+   "time": "2026-12-31T15:38:44Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "russia-and-ukraine-swap-hundreds-more-prisoners-",
    "country": "Russia",
    "label": "रूस",
    "lat": 55.75,
@@ -46,12 +96,156 @@
    "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "रूस और यूक्रेन के बीच नए साल पर युद्धविराम कायम होता दिख रहा है",
-   "summary": "दोनों ओर से घातक हमलों के बाद संघर्ष विराम, जो 1 जनवरी की शाम तक जारी रहेगा।",
+   "headline": "रूस और यूक्रेन ने नए साल के युद्धविराम के तहत सैकड़ों और कैदियों की अदला-बदली की",
+   "summary": "मेयर ने कहा कि 48 घंटे के संघर्ष विराम के पहले दिन यूक्रेन के शहर खार्किव में एक रूसी ड्रोन द्वारा एक किशोर की मौत हो गई।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "रूस और यूक्रेन के बीच नए साल पर युद्धविराम कायम होता दिख रहा है।"
+     "text": "रूस और यूक्रेन ने नए साल के युद्धविराम के तहत सैकड़ों और कैदियों की अदला-बदली की।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "इसके पीछे कौन है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "मेयर ने कहा कि 48 घंटे के संघर्ष विराम के पहले दिन यूक्रेन के शहर खार्किव में एक रूसी ड्रोन द्वारा एक किशोर की मौत हो गई।"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-31T14:55:56Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "iran-ready-for-war-foreign-minister-says-as-u-s-",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "ईरान 'युद्ध के लिए तैयार', विदेश मंत्री ने कहा, अमेरिका हमले पर विचार कर रहा है",
+   "summary": "ईरान 'युद्ध के लिए तैयार', विदेश मंत्री ने कहा, अमेरिका हमले पर विचार कर रहा है",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ईरान 'युद्ध के लिए तैयार', विदेश मंत्री ने कहा, अमेरिका हमले पर विचार कर रहा है।"
+    }
+   ],
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHVTTFUyY3FmV2VqNDlmME9JeXNhUnFHYm4wZXpMNWxmM19sbjM2R0VIdnpUZVo5Q1JXaHVMSzRFVHl6MnBSd19qZkxBZHQzOFBqdUV4QWJNcUJmVVhwQXZGeXpobG5WRkVGV1VtcUFtemxtWVcycUtpT1JiVzVpdmVyVG8wUlgtMW92TVRTSkhoLWlDMVE?oc=5",
+   "type": null,
+   "time": "2026-12-31T15:08:32Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "oil-prices-rise-more-than-6-as-trump-weighs-iran",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "ट्रम्प द्वारा ईरान पर हमले पर विचार करने से तेल की कीमतें 6% से अधिक बढ़ीं",
+   "summary": "ट्रम्प द्वारा ईरान पर हमले पर विचार करने से तेल की कीमतें 6% से अधिक बढ़ीं",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ट्रम्प द्वारा ईरान पर हमले पर विचार करने से तेल की कीमतें 6% से अधिक बढ़ीं।"
+    }
+   ],
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
+   "type": null,
+   "time": "2026-12-31T11:34:00Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "dubai-fireworks-2027-live-uae-rings-in-the-new-y",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "दुबई आतिशबाजी 2027 लाइव: यूएई में नए साल का स्वागत",
+   "summary": "दुबई आतिशबाजी 2027 लाइव: यूएई में नए साल का स्वागत",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "दुबई आतिशबाजी 2027 लाइव: यूएई में नए साल का स्वागत।"
+    }
+   ],
+   "source": "Daily Gate City",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUGFKSVBGZWQyREdSMy1mVGJEcHpNWXBrWm85eXhyTHhwVGl0NzNVa3dXN01BNEROTEY2VWdXYW9IN1kwcURqR0FDdFRxZDliWmdabGZxZ3JUWklWczV6ZWRoMUpOMmtWalVDd2Vva19YNXhTNTktbTJXX3hUaUQxNzZHRVN2cjM3bWQ3Q012a2p1NXdKT0FGQkVrY2x1RHdTUDVSUVRjVWFJT1RzOFR2X1FWY0RuWkhYUEpOeWF2VEJRQlJVVTY0T0FZRFZJeEhKMTVtT1otVUY5d1U?oc=5",
+   "type": null,
+   "time": "2026-12-31T08:07:06Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "on-the-ground-in-cuba-after-us-strikes",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "अमेरिकी हमले के बाद क्यूबा में ज़मीन पर",
+   "summary": "अमेरिका द्वारा हवाना के बंदरगाह में एक गोदाम पर हमला करने के कुछ ही दिनों बाद बीबीसी के विल ग्रांट द्वीप पर उतरे हैं, उन्होंने दावा किया कि यह एक \"हमला ड्रोन\" सुविधा थी।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "अमेरिकी हमले के बाद क्यूबा में ज़मीन पर।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "कोई हताहत?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "अमेरिका द्वारा हवाना के बंदरगाह में एक गोदाम पर हमला करने के कुछ ही दिनों बाद बीबीसी के विल ग्रांट द्वीप पर उतरे हैं, उन्होंने दावा किया कि यह एक \"हमला ड्रोन\" सुविधा थी।"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+   "type": "VIDEO",
+   "time": "2026-12-30T19:59:03Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "russia-ukraine-accuse-each-other-of-truce-breach",
+   "country": "Russia",
+   "label": "रूस",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "रूस, यूक्रेन ने एक-दूसरे पर युद्धविराम उल्लंघन का आरोप लगाया, 700 कैदियों की अदला-बदली की",
+   "summary": "रूस ने अग्रिम पंक्ति पर लड़ाई में कमी की रिपोर्ट दी है, लेकिन युद्ध समाप्त करने के प्रयास रुके हुए हैं।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "रूस, यूक्रेन ने एक-दूसरे पर युद्धविराम उल्लंघन का आरोप लगाया, 700 कैदियों की अदला-बदली की।"
     },
     {
      "role": "COMMANDER",
@@ -59,42 +253,227 @@
     },
     {
      "role": "ANALYST",
-     "text": "दोनों ओर से घातक हमलों के बाद संघर्ष विराम, जो 1 जनवरी की शाम तक जारी रहेगा।"
+     "text": "रूस ने अग्रिम पंक्ति पर लड़ाई में कमी की रिपोर्ट दी है, लेकिन युद्ध समाप्त करने के प्रयास रुके हुए हैं।"
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
    "type": null,
-   "time": "2026-12-31T06:49:42Z",
+   "time": "2026-12-31T16:05:31Z",
    "countries": [
     "Russia",
     "Ukraine"
    ]
   },
   {
-   "id": "pakistan-today-adb-funds-major-water-projects-as",
+   "id": "pakistan-says-over-4-800-militants-killed-in-pas",
    "country": "Pakistan",
    "label": "पाकिस्तान",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "पाकिस्तान टुडे | सऊदी अरब द्वारा पाकिस्तान-जीसीसी मुक्त व्यापार समझौते को मंजूरी दिए जाने पर एडीबी प्रमुख जल परियोजनाओं को वित्त पोषित करता है",
-   "summary": "पाकिस्तान टुडे | सऊदी अरब द्वारा पाकिस्तान-जीसीसी मुक्त व्यापार समझौते को मंजूरी दिए जाने पर एडीबी प्रमुख जल परियोजनाओं को वित्त पोषित करता है",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "पाकिस्तान का कहना है कि पिछले साल 4,800 से अधिक आतंकवादी मारे गए, जिनमें हालिया लड़ाई में 22 शामिल हैं",
+   "summary": "पाकिस्तान का कहना है कि पिछले साल 4,800 से अधिक आतंकवादी मारे गए, जिनमें हालिया लड़ाई में 22 शामिल हैं",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "पाकिस्तान टुडे | सऊदी अरब द्वारा पाकिस्तान-जीसीसी मुक्त व्यापार समझौते को मंजूरी दिए जाने पर एडीबी प्रमुख जल परियोजनाओं को वित्त पोषित करता है।"
+     "text": "पाकिस्तान का कहना है कि पिछले साल 4,800 से अधिक आतंकवादी मारे गए, जिनमें हालिया लड़ाई में 22 शामिल हैं।"
     }
    ],
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tQUppWWo5VGZVTU5ra29odXBzTmFTcUU2TV9udG00MUlxNkFuMXBPR3oxNzJxV2g1c2pB?oc=5",
+   "source": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTRnVkNnRlR2dkxFUE9oS2lQU3RQLVNxY1RpY2I0UjU5TnVtWnpXZWl1dlJycTUtemdqRDZKNk83UkJTWkRLZ1VISWhCTTRnSmNYdk0zbm9uUFhPUDdMeXJMYy1HSUZqYzFGYXZvamN0UU5sTUhWV0psbUx4b0d3VzFVc3dEZW5aRDgydVVmRW9JdVZmMkQyc3dkdC1pMTd4akRSZ01TWFZsSGhOZy05OHlmN09HSHhkckgxd3p4UGhpUVBYSy1TenJiX2MxTVU3NlVJc1BIbFlBX3pyVXc?oc=5",
    "type": null,
-   "time": "2026-12-31T07:41:18Z",
+   "time": "2026-12-31T17:23:18Z",
    "countries": [
-    "Pakistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "18-soldiers-martyred-in-noshki-attack-5-in-kp-op",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Tech",
+   "headline": "नोशकी हमले में 18 जवान शहीद, केपी ऑपरेशन में 5 जवान शहीद; 45 आतंकवादी मारे गए: आईएसपीआर",
+   "summary": "सेना की मीडिया मामलों की शाखा ने गुरुवार को कहा कि बलूचिस्तान के नोशकी जिले के पास एक सुरक्षा चौकी पर आतंकवादियों के हमले में 18 सैनिक शहीद हो गए, जबकि क्षेत्र में कुल 23 आतंकवादी मारे गए।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "नोशकी हमले में 18 जवान शहीद, केपी ऑपरेशन में 5 जवान शहीद; 45 आतंकवादी मारे गए: आईएसपीआर।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "इसके पीछे कौन है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "सेना की मीडिया मामलों की शाखा ने गुरुवार को कहा कि बलूचिस्तान के नोशकी जिले के पास एक सुरक्षा चौकी पर आतंकवादियों के हमले में 18 सैनिक शहीद हो गए, जबकि क्षेत्र में कुल 23 आतंकवादी मारे गए।"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+   "type": null,
+   "time": "2026-12-31T17:08:37Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "houthis-deploy-mines-at-oil-chokepoint-in-southe",
+   "country": "Yemen",
+   "label": "यमन",
+   "lat": 15.5,
+   "lon": 48.0,
+   "flag": "🇾🇪",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "सऊदी सेना का कहना है कि हौथियों ने दक्षिणी लाल सागर में तेल चोकपॉइंट पर खदानें तैनात की हैं",
+   "summary": "सऊदी सेना का कहना है कि हौथियों ने दक्षिणी लाल सागर में तेल चोकपॉइंट पर खदानें तैनात की हैं",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "सऊदी सेना का कहना है कि हौथियों ने दक्षिणी लाल सागर में तेल चोकपॉइंट पर खदानें तैनात की हैं।"
+    }
+   ],
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
+   "type": null,
+   "time": "2026-12-31T16:18:46Z",
+   "countries": [
+    "Yemen",
     "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "pakistani-minister-condemns-attacks-on-saudi-ara",
+   "country": "Saudi Arabia",
+   "label": "सऊदी अरब",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "पाकिस्तानी मंत्री ने सऊदी अरब पर हमलों की निंदा की, क्षेत्रीय तनाव कम करने का आह्वान किया",
+   "summary": "पाकिस्तानी मंत्री ने सऊदी अरब पर हमलों की निंदा की, क्षेत्रीय तनाव कम करने का आह्वान किया",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पाकिस्तानी मंत्री ने सऊदी अरब पर हमलों की निंदा की, क्षेत्रीय तनाव कम करने का आह्वान किया।"
+    }
+   ],
+   "source": "Arab News PK",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1pYQnpvam04SmJpU21jcTVkQl9fd2EzQlZ4eVZLU3dwT2FlZFQ1M0JheVhtYVpJT2pQX0NzTWFMeVBoZi02bzhjVVVwUUZ2Z1Raclh3bW9DVXp0ajVRVENsMTBmN3VxRU1KSHQ5SDdodEM5cG5vYzJDajFFcG5PVTZheVl1Ukw1TXp0WGdZUnBxVGI4S1Z4d25XenY4aTNIQmptb1pqYjdQRk1qYTFRVlI1aHdTaFplSDU5bEgxTjBZdms?oc=5",
+   "type": null,
+   "time": "2026-12-31T18:27:12Z",
+   "countries": [
+    "Saudi Arabia",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "fo-slams-india-s-recurring-practice-of-implicati",
+   "country": "India",
+   "label": "भारत",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "एफओ ने भारत की 'हर घटना में पाकिस्तान को फंसाने की बार-बार होने वाली प्रथा' की आलोचना की",
+   "summary": "विदेश कार्यालय (एफओ) ने गुरुवार को अपनी साल के अंत की रिपोर्ट में भारत की राष्ट्रीय जांच एजेंसी (एनआईए) द्वारा लगाए गए \"निराधार आरोपों\" को खारिज कर दिया, और \"हर घटना में पाकिस्तान को फंसाने की आवर्ती प्रथा\" की आलोचना की।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "एफओ ने भारत की 'हर घटना में पाकिस्तान को फंसाने की बार-बार होने वाली प्रथा' की आलोचना की।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "क्या इसकी पुष्टि हो गई है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "विदेश कार्यालय (एफओ) ने गुरुवार को अपनी साल के अंत की रिपोर्ट में भारत की राष्ट्रीय जांच एजेंसी (एनआईए) द्वारा लगाए गए \"निराधार आरोपों\" को खारिज कर दिया, और \"हर घटना में पाकिस्तान को फंसाने की आवर्ती प्रथा\" की आलोचना की।"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
+   "type": null,
+   "time": "2026-12-31T18:31:06Z",
+   "countries": [
+    "India",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "trump-mulling-new-attacks-on-iran-us-media-repor",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "अमेरिकी मीडिया की रिपोर्ट के अनुसार ट्रम्प ईरान पर नए हमले करने पर विचार कर रहे हैं",
+   "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प ईरान के खिलाफ नए सैन्य हमलों पर विचार कर रहे हैं, दो अमेरिकी मीडिया आउटलेट्स ने बुधवार को रिपोर्ट दी, जिसके कुछ ही दिन बाद उन्होंने क्यूबा में एक सैन्य सुविधा पर बमबारी का आदेश दिया।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "अमेरिकी मीडिया की रिपोर्ट के अनुसार ट्रम्प ईरान पर नए हमले करने पर विचार कर रहे हैं।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "समझा। जारी रखें।"
+    },
+    {
+     "role": "ANALYST",
+     "text": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प ईरान के खिलाफ नए सैन्य हमलों पर विचार कर रहे हैं, दो अमेरिकी मीडिया आउटलेट्स ने बुधवार को रिपोर्ट दी, जिसके कुछ ही दिन बाद उन्होंने क्यूबा में एक सैन्य सुविधा पर बमबारी का आदेश दिया।"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2054961/trump-mulling-new-attacks-on-iran-us-media-reports",
+   "type": null,
+   "time": "2026-12-31T05:20:43Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "al-jazeera-cameraman-killed-in-drone-strike-on-h",
+   "country": "Sudan",
+   "label": "सूडान",
+   "lat": 15.5,
+   "lon": 30.2,
+   "flag": "🇸🇩",
+   "severity": "critical",
+   "category": "World",
+   "headline": "सूडान में होटल पर ड्रोन हमले में अल जजीरा के कैमरामैन की मौत",
+   "summary": "गेदारेफ शहर में कई विस्फोटों की खबरों के बीच, अल जज़ीरा का कहना है कि अल-तैयब हसन की एक होटल पर हमले में मौत हो गई।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "सूडान में होटल पर ड्रोन हमले में अल जजीरा के कैमरामैन की मौत।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "कोई हताहत?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "गेदारेफ शहर में कई विस्फोटों की खबरों के बीच, अल जज़ीरा का कहना है कि अल-तैयब हसन की एक होटल पर हमले में मौत हो गई।"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-31T10:52:37Z",
+   "countries": [
+    "Sudan"
    ]
   },
   {
@@ -124,376 +503,36 @@
    ]
   },
   {
-   "id": "trump-weighs-new-round-of-major-strikes-against-",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "ट्रम्प ने ईरान के ख़िलाफ़ बड़े हमलों का नया दौर शुरू किया",
-   "summary": "ट्रम्प ने ईरान के ख़िलाफ़ बड़े हमलों का नया दौर शुरू किया",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ट्रम्प ने ईरान के ख़िलाफ़ बड़े हमलों का नया दौर शुरू किया।"
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
-   "type": null,
-   "time": "2026-12-31T00:13:19Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "georgia-s-ocmulgee-mounds-is-the-country-s-newes",
-   "country": "Georgia",
-   "label": "जॉर्जिया",
-   "lat": 42.3,
-   "lon": 43.4,
-   "flag": "🇬🇪",
-   "severity": "info",
-   "category": "World",
-   "headline": "जॉर्जिया का ओकमुल्गी माउंड्स देश का सबसे नया राष्ट्रीय उद्यान है",
-   "summary": "जॉर्जिया का ओकमुल्गी माउंड्स देश का सबसे नया राष्ट्रीय उद्यान है",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "जॉर्जिया का ओकमुल्गी माउंड्स देश का सबसे नया राष्ट्रीय उद्यान है।"
-    }
-   ],
-   "source": "NPR",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWxyNnJsOGJIOTVwTGtFTXdYQWYtd0swX0Y5ZkFQLWZBanZNXzRjOGlORG44d0duZVo5Q2ZIeUNjVUhUbkJTaGRTMzZLamhZVkwxeEJCQ3dRVExnMGJqRFNSVHJ4RW4tZ1VxbEdlYXh6b2QzcnZOSWFrRzd4aTBobzNWRXJkdzVHWGJDOWhSNkVwSnpzMVdRSkdIZmlESkFVYko1YlVyckVLdw?oc=5",
-   "type": null,
-   "time": "2026-12-31T09:47:26Z",
-   "countries": [
-    "Georgia"
-   ]
-  },
-  {
-   "id": "pakistan-says-4-813-terrorists-killed-in-record-",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "पाकिस्तान का कहना है कि 2026 में रिकॉर्ड 77,610 आतंकवाद विरोधी अभियानों में 4,813 आतंकवादी मारे गए",
-   "summary": "पाकिस्तान का कहना है कि 2026 में रिकॉर्ड 77,610 आतंकवाद विरोधी अभियानों में 4,813 आतंकवादी मारे गए",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पाकिस्तान का कहना है कि 2026 में रिकॉर्ड 77,610 आतंकवाद विरोधी अभियानों में 4,813 आतंकवादी मारे गए।"
-    }
-   ],
-   "source": "Connected to India",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPanZzUXNKYVM2M0pnX3JuZ2VLcHVwemI3aV9GM3BHN1h0dHI2Z0kyVk9rNjNTT3VzMlJuT1lKTVlFekNoWFFQVUY2VXl5VnFWc09ZWW0tMldnTUFfVXZhRGxwTWZrcF9QTUpJV1RxNkdQUGZsNGdtLTBoUTlfNUs2VkRLQzRHUlpXSDVXZTFIM25UVHJ3NTk0dUREeGlkUzBHYWFyeGJsWTBUTEJna3JYWjNLTTdPVjJGNEZqbGxReGw?oc=5",
-   "type": null,
-   "time": "2026-12-31T08:21:12Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "on-the-ground-in-cuba-after-us-strikes",
-   "country": "United States of America",
-   "label": "संयुक्त राज्य अमेरिका",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "अमेरिकी हमले के बाद क्यूबा में ज़मीन पर",
-   "summary": "अमेरिका द्वारा हवाना के बंदरगाह में एक गोदाम पर हमला करने के कुछ ही दिनों बाद बीबीसी के विल ग्रांट द्वीप पर उतरे हैं, यह दावा करते हुए कि यह एक \"हमला ड्रोन\" सुविधा थी।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "अमेरिकी हमले के बाद क्यूबा में ज़मीन पर।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "कोई हताहत?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "अमेरिका द्वारा हवाना के बंदरगाह में एक गोदाम पर हमला करने के कुछ ही दिनों बाद बीबीसी के विल ग्रांट द्वीप पर उतरे हैं, यह दावा करते हुए कि यह एक \"हमला ड्रोन\" सुविधा थी।"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-   "type": "VIDEO",
-   "time": "2026-12-30T19:59:03Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "iran-ready-for-war-has-capabilities-that-will-su",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "विदेश मंत्री ने चेताया, ईरान 'युद्ध के लिए तैयार' है, इसमें ऐसी क्षमताएं हैं जो विरोधियों को आश्चर्यचकित कर देंगी",
-   "summary": "विदेश मंत्री ने चेताया, ईरान 'युद्ध के लिए तैयार' है, इसमें ऐसी क्षमताएं हैं जो विरोधियों को आश्चर्यचकित कर देंगी",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "विदेश मंत्री ने चेताया, ईरान 'युद्ध के लिए तैयार' है, इसमें ऐसी क्षमताएं हैं जो विरोधियों को आश्चर्यचकित कर देंगी।"
-    }
-   ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM0hOR1ItNWlMWmsxLWNSZG83WkxrZlE4dWd5a0Qxb3QtYS1hS01XRy1hOUZBRy1kbGpqa29sMUFqcWM4dkppS29UYVhFZ2t1YVE0RTZqM2pSeVo2U3cyYU5pcm1Oem1LRDY4TE5DbGRaekdlNjJaR21scmhnWnNndGZUVnplaDlHTkUzMjVWZHo5Y0lfOE1YelhkSUJHajNETzFjNzJDYzBnTlZla09tNE9sYTQ3MUZEc2l1aEVrc0NPdWZmMVpjR0dRZW1VblMzM1BV?oc=5",
-   "type": null,
-   "time": "2026-12-31T09:05:54Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "russia-ukraine-ceasefire-begins-after-deadly-att",
-   "country": "Russia",
-   "label": "रूस",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "घातक हमलों, कैदियों की अदला-बदली के बाद रूस-यूक्रेन युद्धविराम शुरू",
-   "summary": "घातक हमलों, कैदियों की अदला-बदली के बाद रूस-यूक्रेन युद्धविराम शुरू",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "घातक हमलों, कैदियों की अदला-बदली के बाद रूस-यूक्रेन युद्धविराम शुरू।"
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
-   "type": null,
-   "time": "2026-12-31T00:22:10Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "pakistan-says-five-soldiers-22-militants-killed-",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "पाकिस्तान का कहना है कि संघर्ष में पांच सैनिक और 22 आतंकवादी मारे गए - अशार्क अल-अवसत अंग्रेजी",
-   "summary": "पाकिस्तान का कहना है कि संघर्ष में पांच सैनिक और 22 आतंकवादी मारे गए - अशार्क अल-अवसत अंग्रेजी",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पाकिस्तान का कहना है कि संघर्ष में पांच सैनिक और 22 आतंकवादी मारे गए - अशरक अल-अवसत अंग्रेजी।"
-    }
-   ],
-   "source": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1R5eWU4dE1xLUctS0tId1AyTm5ScTJ5SGlMV2lQTEdqSFU1dHNhVS1Ea2dFMGlJbU54VUhCak5fLWdXaTk0eHoxaS1KclE4NlBYckVST0d6a01Sa0twclV3VndNQ0dDV2p4OExSZ1RzOGZXMDAyVnpyQmxaZGRldzliYnk0bWZuenpvaFl0WFVFaEc5cmpfcEFFUkE?oc=5",
-   "type": null,
-   "time": "2026-12-31T10:07:30Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "uae-refers-flydubai-hijacking-suspect-to-trial-",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "यूएई ने फ्लाईदुबई अपहरण के संदिग्ध को मुकदमे के लिए भेजा...",
-   "summary": "यूएई ने फ्लाईदुबई अपहरण के संदिग्ध को मुकदमे के लिए भेजा...",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "यूएई ने फ्लाईदुबई अपहरण के संदिग्ध को मुकदमे के लिए भेजा...."
-    }
-   ],
-   "source": "Jordan News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTVVZVc2TG1UaTlRQ2Q4Wl9YTU15WlFjR2QwOGhNY1ZldDBjOVNBYjZ1Y0UyUnhtejFTR3hEa2VWSWZ6dW80bk5nRzhVLWVrT09GRlhodDJreTJ1dFhkWmxTamswWDcwSVRlc0p0LVhDZXhIRUtCTlpwY0V4X2g2bTBhdDQ1QkRIQmNabEJiZlFSOGlqS2VIaVhybEZxRXNuQjFJ?oc=5",
-   "type": null,
-   "time": "2026-12-31T09:16:45Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "new-year-s-eve-fireworks-in-dubai-abu-dhabi-and-",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "दुबई, अबू धाबी और रास अल खैमा में नए साल की पूर्वसंध्या पर आतिशबाजी - पूरी सूची",
-   "summary": "दुबई, अबू धाबी और रास अल खैमा में नए साल की पूर्वसंध्या पर आतिशबाजी - पूरी सूची",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "दुबई, अबू धाबी और रास अल खैमा में नए साल की पूर्वसंध्या पर आतिशबाजी - पूरी सूची।"
-    }
-   ],
-   "source": "Condé Nast Traveller Middle East",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZWVJS2Nhbl9lNkZxNnVtTmlGZGRXZlNMVXJoQUd0YWJmdXZ0UjBpMk1tQkh1b3Y5Q1hUOXlMSWNXSWxjX3VvQjZmamN6X3hkYUVES0VIYkpxeXo3SzJfbzEtM2VuMFZZM1BCbE9YZHF5OWpxX1RxVEVJOU5UVktXdTQydmY5blBEeFAtVVhacy03UlhaR0h5TmNGV1h4SjYzdklIVHY5LTlxU2xoX0E5aA?oc=5",
-   "type": null,
-   "time": "2026-12-31T08:56:11Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "trump-signs-legislation-to-ban-chinese-cars-from",
-   "country": "United States of America",
-   "label": "संयुक्त राज्य अमेरिका",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "ट्रंप ने अमेरिकी बाजार में चीनी कारों पर प्रतिबंध लगाने वाले कानून पर हस्ताक्षर किए",
-   "summary": "यह उपाय, दशकों में वाशिंगटन द्वारा की गई सबसे बड़ी मोटर उद्योग कार्रवाइयों में से एक है, जो राष्ट्रीय सुरक्षा और नौकरियों के बारे में चिंताओं के बाद है।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ट्रंप ने अमेरिकी बाजार में चीनी कारों पर प्रतिबंध लगाने वाले कानून पर हस्ताक्षर किए।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "कीमतों के लिए इसका क्या मतलब है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "यह उपाय, दशकों में वाशिंगटन द्वारा की गई सबसे बड़ी मोटर उद्योग कार्रवाइयों में से एक है, जो राष्ट्रीय सुरक्षा और नौकरियों के बारे में चिंताओं के बाद है।"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-31T07:20:23Z",
-   "countries": [
-    "United States of America",
-    "China"
-   ]
-  },
-  {
-   "id": "saudi-led-coalition-says-it-intercepted-houthi-m",
-   "country": "Saudi Arabia",
-   "label": "सऊदी अरब",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "सऊदी नेतृत्व वाले गठबंधन का कहना है कि उसने रियाद पर दागी गई हौथी मिसाइल को रोक दिया",
-   "summary": "सऊदी नेतृत्व वाले गठबंधन का कहना है कि उसने रियाद पर दागी गई हौथी मिसाइल को रोक दिया",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "सऊदी नेतृत्व वाले गठबंधन का कहना है कि उसने रियाद पर दागी गई हौथी मिसाइल को रोक दिया।"
-    }
-   ],
-   "source": "The Defense Post",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DVm5rdDJXcUF1VElxUWpiVW5kSGJqQ1dfUGtobVN3UUlQLUNiODkzeXUxWTV4Vi1uMEFIZmd2YnZmME9NVGJOc0NJa2YwTnZWVU5MQkEzMGVFSkc1WFlWMGFrT3pKU09vM290X0hWajBCOEdk?oc=5",
-   "type": null,
-   "time": "2026-12-31T10:05:33Z",
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "major-gulf-bourses-retreat-on-report-saying-trum",
-   "country": "United States of America",
-   "label": "संयुक्त राज्य अमेरिका",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "प्रमुख खाड़ी शेयर बाजार उस रिपोर्ट से पीछे हट गए जिसमें कहा गया है कि ट्रम्प ईरान पर नए हमलों पर विचार कर रहे हैं",
-   "summary": "प्रमुख खाड़ी शेयर बाजार उस रिपोर्ट से पीछे हट गए जिसमें कहा गया है कि ट्रम्प ईरान पर नए हमलों पर विचार कर रहे हैं",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "प्रमुख खाड़ी शेयर बाजार उस रिपोर्ट से पीछे हट गए जिसमें कहा गया है कि ट्रम्प ईरान पर नए हमलों पर विचार कर रहे हैं।"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdmtVME1Lbno3a0ROY0VoSzg3RFI2OHo2bGZCQ2E4clV3a2JlVWJmOEFRdmhob0swdl9rS0VabGVDNW1zMnVXTzZUaF9CblRITk5Hck9vSVdXd1AyS2tjejZEYXJkRm9EUWdEN3poN0N1YlViNmtpaDJlZGktZmdKRHloSHZEa3lGdUZwYlhkM1A1dG1BMFF5R2Z2d1J6V0xqeWlMWnNTRUdTN1EtMjJvUnY1VkczOTR0UTF2ampVWE1yZzJncEJjV1BOYw?oc=5",
-   "type": null,
-   "time": "2026-12-31T08:51:18Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "oil-price-forecast-houthi-attacks-lift-prices-de",
+   "id": "yemeni-parties-demand-un-action-after-houthi-att",
    "country": "Yemen",
    "label": "यमन",
    "lat": 15.5,
    "lon": 48.0,
    "flag": "🇾🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "तेल की कीमत का पूर्वानुमान: हौथी हमलों के कारण अमेरिकी कच्चे तेल में वृद्धि के बावजूद कीमतें बढ़ीं",
-   "summary": "तेल की कीमत का पूर्वानुमान: हौथी हमलों के कारण अमेरिकी कच्चे तेल में वृद्धि के बावजूद कीमतें बढ़ीं",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "तेल की कीमत का पूर्वानुमान: हौथी हमलों के कारण अमेरिकी कच्चे तेल में वृद्धि के बावजूद कीमतें बढ़ीं।"
-    }
-   ],
-   "source": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjRYQlZWWDdkWTVwcklvVHZhc0ItQjlRdzdFLVNBZDBXbEdaSXphc2d4X1lxR3RJTGV0aUJxeW4wUU1MWWlmMVlDYk41Nk9Sbk9oWmQzbVR6LUhEUHpndmNXdW9GdDhMOTB3TEZzRkF3NE9IRElpT3hSZnJCamdFZVBxRXJlWURKclViM1Z4Yl9FNTM2QVpTOVFLdlVETGM2Yk1ycExrcFU2dXVveU9XendBYnV1SFlHdlRJ?oc=5",
-   "type": null,
-   "time": "2026-12-31T06:54:17Z",
-   "countries": [
-    "Yemen",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "dubai-and-middle-east-flight-disruption-saudi-ar",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "UAE",
-   "headline": "दुबई और मध्य पूर्व की उड़ान में व्यवधान: नए साल की व्यस्त अवधि के लिए डीएक्सबी की तैयारी के बीच सऊदी अरब ने हवाई गोलीबारी रोकी",
-   "summary": "दुबई और मध्य पूर्व की उड़ान में व्यवधान: नए साल की व्यस्त अवधि के लिए डीएक्सबी की तैयारी के बीच सऊदी अरब ने हवाई गोलीबारी रोकी",
+   "category": "Middle East",
+   "headline": "यमनी पार्टियों ने ताइज़ में हौथी हमले में दो लोगों की मौत के बाद संयुक्त राष्ट्र की कार्रवाई की मांग की",
+   "summary": "राजनीतिक गुट का कहना है कि हौथी हमले ने घिरे ताइज़ में आवासीय इलाकों को निशाना बनाया, जिसमें दो लोग मारे गए और कम से कम 47 घायल हो गए।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "दुबई और मध्य पूर्व की उड़ान में व्यवधान: नए साल की व्यस्त अवधि के लिए डीएक्सबी की तैयारी के बीच सऊदी अरब ने हवाई गोलीबारी रोकी।"
+     "text": "यमनी पार्टियों ने ताइज़ में हौथी हमले में दो लोगों की मौत के बाद संयुक्त राष्ट्र की कार्रवाई की मांग की।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "इसके पीछे कौन है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "राजनीतिक गुट का कहना है कि हौथी हमले ने घिरे ताइज़ में आवासीय इलाकों को निशाना बनाया, जिसमें दो लोग मारे गए और कम से कम 47 घायल हो गए।"
     }
    ],
-   "source": "Condé Nast Traveller Middle East",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa21jLVBhSjFfM0F4SEIwRGQtaE9wM3R5RlEzUDFWdnp3a0t0UWNZalktVDEwejdkZnZJUFNzVmxTWUkyOTNlXzVlcUJXcVVrWmE3clpoSUNvaHY3cEVVbkphQ0laNEptTVA4WG5qWklJMENKSUNPNEswNk9jUGhDLVVrUnJuVVV4S3BlQXIwVDlONWdRS09iT1VTQVRzOGJ3bklfX3ByZ1ZudFRXa3FOeDUwdGU0dUUzN3Atc21uRjNpUzlUV2NUMk8xMlEzdlZ3bzR3bzhwaDVNMlR4MFluVWJyblBsdjg?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
    "type": null,
-   "time": "2026-12-31T08:37:12Z",
+   "time": "2026-12-31T12:59:41Z",
    "countries": [
-    "United Arab Emirates",
-    "Saudi Arabia"
+    "Yemen"
    ]
   }
  ]
