@@ -1,40 +1,74 @@
 {
- "updated": "2027-01-01T07:42:58.243230Z",
+ "updated": "2027-01-01T16:07:56.923601Z",
  "generator": "rss",
  "lang": "ar",
  "stories": [
   {
-   "id": "trump-says-nothing-imminent-on-iran-strikes-as-t",
-   "country": "United States of America",
-   "label": "الولايات المتحدة",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "-nothing-imminent-planned-against-iran-trump-say",
+   "country": "Iran",
+   "label": "إيران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
-   "category": "World",
-   "headline": "ترامب يقول \"لا يوجد شيء وشيك\" بشأن الضربات الإيرانية بينما تسعى طهران إلى إجراء محادثات إقليمية",
-   "summary": "تتكثف الجهود الدبلوماسية الإقليمية وسط مخاوف من تجدد الأعمال العدائية بين الولايات المتحدة وإيران.",
+   "category": "Middle East",
+   "headline": "ترامب يقول: \"لا يوجد شيء وشيك\" مخطط ضد إيران بعد تقارير عن أنه يدرس توجيه ضربات",
+   "summary": "واتهم الرئيس ترامب إيران بـ\"سوء التصرف\" بعد أن قالت طهران إنها \"جاهزة ومتأهبة\" لمواجهة أي عدوان جديد.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ترامب يقول \"لا يوجد شيء وشيك\" بشأن الضربات الإيرانية بينما تسعى طهران إلى إجراء محادثات إقليمية."
+     "text": "ترامب يقول: \"لا يوجد شيء وشيك\" مخطط ضد إيران بعد تقارير عن أنه يدرس توجيه ضربات."
     },
     {
      "role": "COMMANDER",
-     "text": "هل هناك ضحايا؟"
+     "text": "ماذا نعرف حتى الآن؟"
     },
     {
      "role": "ANALYST",
-     "text": "تتكثف الجهود الدبلوماسية الإقليمية وسط مخاوف من تجدد الأعمال العدائية بين الولايات المتحدة وإيران."
+     "text": "واتهم الرئيس ترامب إيران بـ\"سوء التصرف\" بعد أن قالت طهران إنها \"جاهزة ومتأهبة\" لمواجهة أي عدوان جديد."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2027-01-01T02:59:49Z",
+   "time": "2027-01-01T06:13:43Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-india-exchange-lists-of-prisoners-nucle",
+   "country": "Pakistan",
+   "label": "باكستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "high",
+   "category": "Pakistan",
+   "headline": "باكستان والهند تتبادلان قوائم السجناء والمنشآت النووية: FO",
+   "summary": "تبادلت إسلام أباد ونيودلهي يوم الجمعة قوائم بمنشآتهما النووية وكذلك السجناء المحتجزين، في استمرار للممارسة السنوية بموجب الاتفاقيات الموقعة بين البلدين في عامي 1988 و2008 على التوالي.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "باكستان والهند تتبادلان قوائم السجناء والمنشآت النووية: FO."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ما مدى جدية الأمر؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "تبادلت إسلام أباد ونيودلهي يوم الجمعة قوائم بمنشآتهما النووية وكذلك السجناء المحتجزين، في استمرار للممارسة السنوية بموجب الاتفاقيات الموقعة بين البلدين في عامي 1988 و2008 على التوالي."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
+   "type": null,
+   "time": "2027-01-01T09:12:27Z",
+   "countries": [
+    "Pakistan",
+    "India"
    ]
   },
   {
@@ -46,12 +80,12 @@
    "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "تحذر إيران من أنها \"جاهزة وجاهزة\"، حيث يقال إن ترامب يدرس توجيه ضربات أمريكية كبرى",
+   "headline": "تحذر إيران من أنها \"جاهزة وجاهزة\"، حيث يقال إن ترامب يفكر في توجيه ضربات أمريكية كبرى",
    "summary": "أسعار النفط تقفز أكثر من 6% بفعل تقارير أفادت بأن الرئيس الأمريكي ناقش استئناف العمليات القتالية الكبرى في اجتماع يوم الأربعاء.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "تحذر إيران من أنها \"جاهزة وجاهزة\"، حيث يقال إن ترامب يفكر في توجيه ضربات أمريكية كبرى."
+     "text": "تحذر إيران من أنها \"جاهزة وجاهزة\"، حيث يقال إن ترامب يدرس توجيه ضربات أمريكية كبرى."
     },
     {
      "role": "COMMANDER",
@@ -69,56 +103,6 @@
    "countries": [
     "Iran",
     "United States of America"
-   ]
-  },
-  {
-   "id": "new-year-s-day-pakistan",
-   "country": "Pakistan",
-   "label": "باكستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "عيد رأس السنة في باكستان",
-   "summary": "عيد رأس السنة في باكستان",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "عيد رأس السنة في باكستان."
-    }
-   ],
-   "source": "chronicleonline.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUVQOEwySHRaWHhLZ2gwWTZhRklhZlNWa014VFNGSmYyTjlmWTVySEZCTjl4NE5qbWpER2JRSFdtQmU2djZfRmJ0emVPa0p5ZDE4SHpvY0xZUHB2MjN3VXVVbEtseUlDY1EtSTV2RXZxMUtteWFCV0JaaENSd0ZEV2RhRGk5U0FfU2xkMHhCTTJWSi1UU3NtT2ppaFpkaXhnd1ptc0EtYWZzYjRwV2FFeTRzQQ?oc=5",
-   "type": null,
-   "time": "2027-01-01T05:19:58Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "pakistan-says-23-soldiers-45-fighters-killed-in-",
-   "country": "Pakistan",
-   "label": "باكستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "وتقول باكستان إن 23 جنديا و45 مقاتلا قتلوا في إقليمين",
-   "summary": "وتقول باكستان إن 23 جنديا و45 مقاتلا قتلوا في إقليمين",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "وتقول باكستان إن 23 جنديا و45 مقاتلا قتلوا في إقليمين."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlpVMlU1LWh0NDF5MVRUQXU1Yy1UWWlJZVdFRWtlT0dSQmNHSnZ1WHV3Z3pOeC10aHV3YVE1MTB5dHp5d1RZZmItZjR6aXlhbUpqVmpWTEZrSE1JczJIVHZsQVNRWTBmUEJFN0tKQmJXRUpZb01kaFozUFhLR1BFb1B4QnFfNE9nTjRXWkhzZTVjQ2tkYUs0TXZ0V054Vlk0UjdZbjdR0gGrAUFVX3lxTE5XTktrejl5ZHo2LXlPUDFHZThzYTdBR2tkT3VicUkzMTdObWNnSHpkY3Y5U2l3VkVlQnBHdkNqYldMdkVORW0xRnctR2VnZDhsRkVyUzFxemExR1h2QnFsTGNXRmF3Q1JLNG1fWjltWGJUQ2NDOTR3eWFFaEtsTkthdDlZUGVmbDBuVXhfWk5DOFpqenhxLXk2TjNXajZ3clBNWWR4amQxMGVuWQ?oc=5",
-   "type": null,
-   "time": "2026-12-31T20:50:41Z",
-   "countries": [
-    "Pakistan"
    ]
   },
   {
@@ -156,40 +140,7 @@
    ]
   },
   {
-   "id": "intervene-we-must",
-   "country": "Pakistan",
-   "label": "باكستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "يجب علينا التدخل",
-   "summary": "\"أقوم بتدريب المعلمين بنفسي حيثما أستطيع، وأطلب من كبار المعلمين العمل كموجهين ومدربين حيثما أمكن ذلك، ولكن تظل الحقيقة أنني لا أملك الموارد اللازمة لأكون انتقائيًا للغاية عند تعيين المعلمين، أو إنفاق الكثير على تدريب المعلمين ودعمهم.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "يجب علينا التدخل."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "لماذا هذه الخطوة؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "\"أقوم بتدريب المعلمين بنفسي حيثما أستطيع، وأطلب من كبار المعلمين العمل كموجهين ومدربين حيثما أمكن ذلك، ولكن تظل الحقيقة أنني لا أملك الموارد اللازمة لأكون انتقائيًا للغاية عند تعيين المعلمين، أو إنفاق الكثير على تدريب المعلمين ودعمهم."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055128/intervene-we-must",
-   "type": null,
-   "time": "2027-01-01T03:36:24Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "trump-iran-strikes-no-decision-yet-oil-jumps-nea",
+   "id": "trump-to-axios-we-haven-t-made-a-decision-on-new",
    "country": "United States of America",
    "label": "الولايات المتحدة",
    "lat": 39.0,
@@ -197,26 +148,214 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "ضربة ترامب لإيران: لم يتم اتخاذ قرار بعد، النفط يقفز بنسبة 7% تقريبًا - صحيفة باكستان ديلي",
-   "summary": "ضربة ترامب لإيران: لم يتم اتخاذ قرار بعد، النفط يقفز بنسبة 7% تقريبًا - صحيفة باكستان ديلي",
+   "headline": "ترامب لأكسيوس: لم نتخذ قرارا بشأن الضربات الجديدة على إيران",
+   "summary": "ترامب لأكسيوس: لم نتخذ قرارا بشأن الضربات الجديدة على إيران",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ضربة ترامب لإيران: لم يتم اتخاذ قرار بعد، النفط يقفز بنسبة 7% تقريبًا - صحيفة باكستان ديلي."
+     "text": "ترامب لأكسيوس: لم نتخذ قرارا بشأن الضربات الجديدة على إيران"
     }
    ],
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55WDNNZnVpMnp3WHJnYmJOZFl0NXlDSkNqMTR2dXoxby1oeXM5STE1dC1JeWhoZjZlazNz?oc=5",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
    "type": null,
-   "time": "2027-01-01T05:42:24Z",
+   "time": "2027-01-01T08:08:00Z",
    "countries": [
     "United States of America",
-    "Iran",
-    "Pakistan"
+    "Iran"
    ]
   },
   {
-   "id": "dubai-s-iconic-new-year-show-the-burj-khalifa-il",
+   "id": "iran-to-host-meeting-with-five-regional-countrie",
+   "country": "Iran",
+   "label": "إيران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "إيران تستضيف اجتماعاً مع خمس دول إقليمية: لماذا يهم؟",
+   "summary": "وتحدث أمير قطر مع ترامب يوم الخميس في الوقت الذي أرسلت فيه واشنطن رسائل متضاربة بشأن تجدد الضربات على إيران.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "إيران تستضيف اجتماعاً مع خمس دول إقليمية: ما أهمية ذلك؟"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "هل تم تأكيد ذلك؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "وتحدث أمير قطر مع ترامب يوم الخميس في الوقت الذي أرسلت فيه واشنطن رسائل متضاربة بشأن تجدد الضربات على إيران."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T13:20:02Z",
+   "countries": [
+    "Iran",
+    "Qatar",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "london-gatwick-lgw-to-dubai-dxb-january-2028-fli",
+   "country": "United Kingdom",
+   "label": "المملكة المتحدة",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
+   "severity": "watch",
+   "category": "World",
+   "headline": "لندن/جاتويك (LGW) إلى دبي (DXB) يناير 2028 جدول الرحلات",
+   "summary": "لندن/جاتويك (LGW) إلى دبي (DXB) يناير 2028 جدول الرحلات",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "لندن/جاتويك (LGW) إلى دبي (DXB) يناير 2028 جدول الرحلات."
+    }
+   ],
+   "source": "FlyTeam",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xWG0wcjAybmZWcFYxVnFlVy05RHQxWHB1QTBEcEl4V1B1cHRNMEJpenlBNzJhMXQ4T0VLUHdHdVB6R3JHbWhZeHNWakl4WHFfZlNPM2czeG9ybUlnc19jRlN0Q01taWJMSy1jX2RkNEZvOHBBQlE?oc=5",
+   "type": null,
+   "time": "2027-01-01T12:53:07Z",
+   "countries": [
+    "United Kingdom",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "ukraine-reports-six-civilians-killed-during-new-",
+   "country": "Ukraine",
+   "label": "أوكرانيا",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "أوكرانيا تعلن مقتل ستة مدنيين خلال هدنة العام الجديد مع روسيا",
+   "summary": "واستمر القتال في أجزاء من خط المواجهة، لكن الهدنة ظلت قائمة إلى حد كبير بالنسبة للمدنيين في المدن الأوكرانية والروسية.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "أوكرانيا تعلن مقتل ستة مدنيين خلال هدنة العام الجديد مع روسيا."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ماذا نعرف حتى الآن؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "واستمر القتال في أجزاء من خط المواجهة، لكن الهدنة ظلت قائمة إلى حد كبير بالنسبة للمدنيين في المدن الأوكرانية والروسية."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T10:43:59Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "pakistan-india-seek-release-of-281-prisoners-who",
+   "country": "Pakistan",
+   "label": "باكستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "تسعى باكستان والهند إلى إطلاق سراح 281 سجينًا أتموا عقوباتهم",
+   "summary": "تسعى باكستان والهند إلى إطلاق سراح 281 سجينًا أتموا عقوباتهم",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "تسعى باكستان والهند إلى إطلاق سراح 281 سجينًا أتموا عقوباتهم."
+    }
+   ],
+   "source": "Arab News PK",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFExaFVrVmt0YUwyNFZfRlpUaHdQZk5feE9tSGJ4LTdXMlJtSERRVGtMMVlFZGVxNm9QbHNoeU83UUU1R3FJbl9lT2VCRmt5V1VmLTlnSTNuZzJWTnUtV01IS0NnWkFvTUJfRzAtcm53MWM5WkhvVmp6RzRWSVVSOUNlNlZQaGlUYm1TU1BINDBTUFRYTWtRbDNvaHViaFBiV01aUmxiTUE1czlUemFicHltY1M?oc=5",
+   "type": null,
+   "time": "2027-01-01T14:00:13Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "pakistan-rejects-indian-criticism-of-psl-s-spend",
+   "country": "Pakistan",
+   "label": "باكستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "باكستان ترفض الانتقادات الهندية لإسراف إنفاق شركة PSL ووصفتها بأنها \"في غير محلها وغير مبررة\"",
+   "summary": "رفضت وزارة الخارجية (FO) يوم الجمعة الانتقادات الهندية لقرار الدوري الباكستاني الممتاز (PSL) بتقديم عقود مربحة للاعبين الأجانب ووصفتها بأنها \"في غير محلها وغير مبررة\".",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ترفض باكستان الانتقادات الهندية لإسراف شركة PSL في الإنفاق ووصفتها بأنها \"في غير محلها وغير مبررة\"."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ماذا نعرف حتى الآن؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "رفضت وزارة الخارجية (FO) يوم الجمعة الانتقادات الهندية لقرار الدوري الباكستاني الممتاز (PSL) بتقديم عقود مربحة للاعبين الأجانب ووصفتها بأنها \"في غير محلها وغير مبررة\"."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "type": null,
+   "time": "2027-01-01T14:52:15Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "israeli-attacks-kill-17-palestinians-in-deadly-s",
+   "country": "Palestine",
+   "label": "فلسطين",
+   "lat": 31.6,
+   "lon": 34.6,
+   "flag": "🇵🇸",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "الهجمات الإسرائيلية تقتل 17 فلسطينيا في بداية دموية للعام الجديد في غزة",
+   "summary": "وتقع هجمات شبه يومية منذ أن تولى رئيس الوزراء الإسرائيلي غادي آيزنكوت منصبه متعهدا بإنهاء حكم حماس.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "الهجمات الإسرائيلية تقتل 17 فلسطينيا في بداية دموية للعام الجديد في غزة."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ماذا نعرف حتى الآن؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "وتقع هجمات شبه يومية منذ أن تولى رئيس الوزراء الإسرائيلي غادي آيزنكوت منصبه متعهدا بإنهاء حكم حماس."
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+   "type": null,
+   "time": "2027-01-01T14:36:07Z",
+   "countries": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "uae-national-guard-conducts-584-search-rescue-op",
    "country": "United Arab Emirates",
    "label": "الإمارات العربية المتحدة",
    "lat": 25.2,
@@ -224,111 +363,20 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "عرض دبي المميز للعام الجديد 🎇🎆🎊 برج خليفة يضيء بالألعاب النارية خلال احتفالات رأس السنة الجديدة في دبي، الإمارات العربية المتحدة، 1 يناير 2027. بإذن: كريستوفر بايك/رويترز، قم بزيارة www.gmanetwork.com/news لمزيد من التحديثات.",
-   "summary": "عرض دبي المميز للعام الجديد 🎇🎆🎊 برج خليفة يضيء بالألعاب النارية خلال احتفالات رأس السنة الجديدة في دبي، الإمارات العربية المتحدة، 1 يناير 2027. بإذن: كريستوفر بايك/رويترز، قم بزيارة www.gmanetwork.com/news لمزيد من التحديثات.",
+   "headline": "الحرس الوطني الإماراتي ينفذ 584 عملية بحث وإنقاذ في 2026",
+   "summary": "الحرس الوطني الإماراتي ينفذ 584 عملية بحث وإنقاذ في 2026",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "عرض دبي المميز للعام الجديد 🎇🎆🎊 برج خليفة يضيء بالألعاب النارية خلال احتفالات رأس السنة الجديدة في دبي، الإمارات العربية المتحدة، 1 يناير 2027. بإذن: كريستوفر بايك/رويترز قم بزيارة www.gmanetwork.com/news لمزيد من التحديثات.."
+     "text": "الحرس الوطني الإماراتي ينفذ 584 عملية بحث وإنقاذ في 2026"
     }
    ],
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTm9WeUNiQ1l2TzBBUVE2SFNDRk1ES0UwUFdtTGI1dGM2UmprUUFiLVg1T21EUFltVGFHdklUNTlSRjFRMjR4NUZqTm1HSl8zVDNIVEgxNTJYcVg0cjVMR0ctT2hEOUhwd3Y3Wm5zODdtQkRROW5Edmw4WENBbUcyeVlsODZxQUU0bXBUNVI2Wk9hLXR5NWZtai1CR3BxbHdaVlBLM29iZXhxM0MxNm9TRExtVlhwOGp1dFRGOFBnWDFTRFlENkRvVlB0M1gwUXRUYTY0?oc=5",
+   "source": "Gulf Today",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzBmTGQxRTdtR2kzVEVtcDI4OXhlRGVEeXBWbF92R3VveXVTMld1TzNqaWVodDY2Vk5SeWtPWkpkdzZnVGJBVGM4LVJWZGlkeG1Fa2d1ajNPRnV6MUYtakpWeDFUWGxXNDl5MHZKaGZOQUZmMUx2LWdPSFF2Y0Y2dDJqaTNxMEt0c1ZvS0pEN2pFaEtmUEFPeE9lWXBvTE5WUE5CcWFrRmE?oc=5",
    "type": null,
-   "time": "2027-01-01T03:58:54Z",
+   "time": "2027-01-01T14:33:18Z",
    "countries": [
     "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "nigerian-capital-welcomes-2027-with-first-new-ye",
-   "country": "Nigeria",
-   "label": "نيجيريا",
-   "lat": 9.1,
-   "lon": 8.7,
-   "flag": "🇳🇬",
-   "severity": "info",
-   "category": "World",
-   "headline": "العاصمة النيجيرية تستقبل عام 2027 بأول الألعاب النارية للعام الجديد",
-   "summary": "استقبلت العاصمة النيجيرية أبوجا عام 2027 بأول عرض رسمي للألعاب النارية للعام الجديد.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "العاصمة النيجيرية تستقبل عام 2027 بأول الألعاب النارية للعام الجديد."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "حسنًا، ماذا أيضًا؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "استقبلت العاصمة النيجيرية أبوجا عام 2027 بأول عرض رسمي للألعاب النارية للعام الجديد."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T07:08:24Z",
-   "countries": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "uae-fuel-prices-fall-again-how-much-you-will-sav",
-   "country": "United Arab Emirates",
-   "label": "الإمارات العربية المتحدة",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "أسعار الوقود في الإمارات العربية المتحدة تنخفض مرة أخرى: ما المبلغ الذي ستوفره في البنزين والديزل في يناير؟",
-   "summary": "أسعار الوقود في الإمارات العربية المتحدة تنخفض مرة أخرى: ما المبلغ الذي ستوفره في البنزين والديزل في يناير؟",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "أسعار الوقود في الإمارات العربية المتحدة تنخفض مرة أخرى: ما المبلغ الذي ستوفره في البنزين والديزل في يناير؟"
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXBwbkdidXUyRFlaZVh3dU1PTm1XVENhQmNGSUV5UnplMVlRamVGNHg0Tm1ld3N4amtvZzktX2dZQVk3ckp0QUhMbFNvMDRoLWFhZy0xWV9hdEptV1Q1b1UtY2U1N1ZUT29wVl8xbEExYXJ4RzR3UVF6Nlo1Nk1NNVBtYm9HOTJKMWpMTE5SQ2hDWHp4X2pyTnBkbUV0dGYwWnVxZXo0Z1JZRnFJcEZxd2xaNnUzZXdpNmY5b1ZxcEJxNWhUbHpzT21FNkhLNV80dXNYd1V30gHoAUFVX3lxTE1CT3pBY0o3aDVyek5UZEh5VXZIbGNiMmRpS3A2M0JjTVlyaXJjWV9xQVVoM2hCYXdBMmxtRVFoVXhGQzFkTC1rd0FWWmNYTnhPZG9NWjRWYUlPQ0VaM3hSMU1vZG1RWWdIQUFzbUU1d3JhSmJBS2dFcGFEX3k1V3RHRkNESGNtNHdVRENpNGxWWjlWS1hndVduVTNxOU9qZV9rYkprSGk5NWdicndMczZ6ZVA3T0taYUJKaGswNzRHejVrY3Q0MGtwWHZnYWpLU0FvazVXbDJuSW9ITnk1cHNqTHZzcUpPQi0?oc=5",
-   "type": null,
-   "time": "2027-01-01T03:55:56Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "defence-and-defiance",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "الدفاع والتحدي",
-   "summary": "تغيير التروس: ظهرت لافتة في طهران تصور الحالة المزاجية في الأيام الأولى للصراع. لقد فضلت إيران السلام والمحبة، ولكنها عندما استفزت لم تتردد في إظهار جانبها الصامد المتحدي. وكما يقول المثل: \"من ينعم عليه الله فله أعداء سفهاء\".",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "الدفاع والتحدي."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "حسنًا، ماذا أيضًا؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "تغيير التروس: ظهرت لافتة في طهران تصور الحالة المزاجية في الأيام الأولى للصراع. لقد فضلت إيران السلام والمحبة، ولكنها عندما استفزت لم تتردد في إظهار جانبها الصامد المتحدي. وكما يقول المثل: \"من ينعم عليه الله فله أعداء سفهاء\"."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055179/defence-and-defiance",
-   "type": null,
-   "time": "2027-01-01T04:01:47Z",
-   "countries": [
-    "Iran"
    ]
   },
   {
@@ -359,45 +407,107 @@
    ]
   },
   {
-   "id": "atlanta-atl-to-abu-dhabi-auh-january-2028-flight",
+   "id": "-we-reject-refute-and-condemn-india-slams-pakist",
+   "country": "Bangladesh",
+   "label": "بنجلاديش",
+   "lat": 23.7,
+   "lon": 90.4,
+   "flag": "🇧🇩",
+   "severity": "info",
+   "category": "World",
+   "headline": "\"نحن نرفض وندحض وندين\": الهند تنتقد باكستان بسبب مزاعم التدخل في بنجلاديش، مما يؤجج",
+   "summary": "\"نحن نرفض وندحض وندين\": الهند تنتقد باكستان بسبب مزاعم التدخل في بنجلاديش، مما يؤجج",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "\"نحن نرفض وندحض وندين\": الهند تنتقد باكستان بسبب مزاعم التدخل في بنجلاديش، مما يؤججها."
+    }
+   ],
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPb1BoemQtdXdoWjBwb2c0LURRNElrd0F2TEx3TEFBU1FlTWVmSWE1U0pxSkJ5anFyR3JMVU05LWh3aUVQemJWcE5xeXN5RUluOW9YelUtV1IzbW5IOVdhVE9kTW5VUC05V3dPU2NPV0ZtMXYyMEJvMV9jUGdqMXlnNWxDaVp0UE94WGRzMGpBbUNyZW9qcWdtQk5na29veWdiM2RwN3hOaDhOT2NuX2ZGZGlQVlh1RXc4ajZkOFg0bVVrRlBQcjY0Mmt1TUQxakFuZ3RRNWVjem1UY0ZwX0o3ejdnemp2NTRCQ3ZCcDVTRWJ6NF9jcUxTWDJKMVF1Rjk3eV9TV2R2ZjhJd9IBjwJBVV95cUxOOW45VXlpakhNMU9oQ1JGOFBJclE2bVFIV1JUNzNxdFpFWXRvZ0k4amFMOWhrQmJUdEpvSV9MSEl1Ri1CbHdYMDdudEU5Q1A1MDFucVRpcVpJWklmNjBMUC1sQzFrd253NjJCQ05nbTlqN2RHaFBuQTE4THJTSzJkQ3NvaldsU0stSW9NaUpsZUl6c3hRNklPV2hlc0ZOYVZrMEhqeEY2Y3Z2bmQwRnJIdjRCSGJMZHgwZFh1WnJObENXUUFMQkd6NzVNaEVhZE1BRVV2dTBTQ2RJRnRhOUFxNEZVc2V1Tm5CMWw1Nk5vR3phRHJfTjhVMTJtOGt5Vkt4enNaSEZ1SkhGRmp1dms4?oc=5",
+   "type": null,
+   "time": "2027-01-01T12:27:28Z",
+   "countries": [
+    "Bangladesh",
+    "India",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russia-bookends-ceasefires-with-attacks-so-ukrai",
+   "country": "Russia",
+   "label": "روسيا",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "روسيا تنهي وقف إطلاق النار بالهجمات حتى لا تحصل أوكرانيا على أي راحة",
+   "summary": "وتقول السلطات الأوكرانية إن روسيا تختار أهدافها بشكل استراتيجي لضمان عدم حصول المدنيين والجنود على أي إغاثة.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "روسيا تنهي وقف إطلاق النار بالهجمات حتى لا تحصل أوكرانيا على أي راحة."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "هل هناك ضحايا؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "وتقول السلطات الأوكرانية إن روسيا تختار أهدافها بشكل استراتيجي لضمان عدم حصول المدنيين والجنود على أي إغاثة."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T12:52:59Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "from-dubai-to-mecca-iran-war-exposes-gulf-touris",
    "country": "United Arab Emirates",
    "label": "الإمارات العربية المتحدة",
    "lat": 25.2,
    "lon": 55.3,
    "flag": "🇦🇪",
-   "severity": "watch",
+   "severity": "critical",
    "category": "UAE",
-   "headline": "أتلانتا (ATL) إلى أبو ظبي (AUH) يناير 2028 جدول الرحلات",
-   "summary": "أتلانتا (ATL) إلى أبو ظبي (AUH) يناير 2028 جدول الرحلات",
+   "headline": "من دبي إلى مكة، حرب إيران تكشف الانقسام السياحي في الخليج - المونيتور",
+   "summary": "من دبي إلى مكة، حرب إيران تكشف الانقسام السياحي في الخليج - المونيتور",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "أتلانتا (ATL) إلى أبو ظبي (AUH) يناير 2028 جدول الرحلات."
+     "text": "من دبي إلى مكة، حرب إيران تكشف الانقسام السياحي في الخليج - المونيتور"
     }
    ],
-   "source": "FlyTeam",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USFpsZjd2UFJDek1RNjllVi1DM0Zzc3JsdHgwZDJ0cm1hMjU2dkZOZU9IUzg1LVFKWjVXTDRJdU95RnFxN052ejh0NENDeThTZWNhclhGaG9OY1BZYU1xWFFqYnBYVnJXV29DQ3l3Wms3bFpoYmc?oc=5",
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0xwTTUzZzhoLVNvcVdvNlExMlpCMW5kdVcxNm42YUdMb1dVekJJbEpYQXQ1N0FhRW5zakROTGNOUGxUbUZRNi1JbGF1OVNXVzJ4NFFfcDRyTWhhUVRWTjJuVmZlT29NeGVPN0d5WDhHdGNDUXFFdkZMYlN3SFdmRWhqVXBPMi1pbFI2U0lhRW04LWI4SDg5Sg?oc=5",
    "type": null,
-   "time": "2027-01-01T00:18:35Z",
+   "time": "2027-01-01T08:46:20Z",
    "countries": [
-    "United Arab Emirates"
+    "United Arab Emirates",
+    "Iran"
    ]
   },
   {
-   "id": "fo-slams-india-s-recurring-practice-of-implicati",
-   "country": "India",
-   "label": "الهند",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
+   "id": "cuba-ready-for-serious-us-talks-after-attack-wha",
+   "country": "United States of America",
+   "label": "الولايات المتحدة",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Business",
-   "headline": "وزارة الخارجية تنتقد \"ممارسة الهند المتكررة المتمثلة في توريط باكستان في كل حادث\"",
-   "summary": "رفضت وزارة الخارجية (FO) يوم الخميس \"الادعاءات التي لا أساس لها\" التي قدمتها وكالة التحقيقات الوطنية الهندية (NIA) في تقريرها لنهاية العام، وانتقدت \"ممارستها المتكررة المتمثلة في توريط باكستان في كل حادث\".",
+   "category": "World",
+   "headline": "كوبا مستعدة لمحادثات أمريكية \"جادة\" بعد الهجوم: ماذا يريد هافانا وترامب؟",
+   "summary": "وشددت كوبا على ضرورة احترام الولايات المتحدة لسيادة هافانا والقانون الدولي.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "تنتقد وزارة الخارجية \"ممارسة الهند المتكررة المتمثلة في توريط باكستان في كل حادث\"."
+     "text": "كوبا مستعدة لمحادثات أمريكية \"جادة\" بعد الهجوم: ماذا يريد هافانا وترامب؟."
     },
     {
      "role": "COMMANDER",
@@ -405,144 +515,40 @@
     },
     {
      "role": "ANALYST",
-     "text": "رفضت وزارة الخارجية (FO) يوم الخميس \"الادعاءات التي لا أساس لها\" التي قدمتها وكالة التحقيقات الوطنية الهندية (NIA) في تقريرها لنهاية العام، وانتقدت \"ممارستها المتكررة المتمثلة في توريط باكستان في كل حادث\"."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
-   "type": null,
-   "time": "2026-12-31T19:28:40Z",
-   "countries": [
-    "India",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "putin-hails-war-effort-as-russians-wish-for-peac",
-   "country": "Russia",
-   "label": "روسيا",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "بوتين يشيد بالمجهود الحربي بينما يرغب الروس في السلام",
-   "summary": "شكر الرئيس الروسي فلاديمير بوتين الشعب الروسي على دعمه للحرب في أوكرانيا، وتعهد بالنصر.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "بوتين يشيد بالمجهود الحربي بينما يرغب الروس في السلام."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ماذا نعرف حتى الآن؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "شكر الرئيس الروسي فلاديمير بوتين الشعب الروسي على دعمه للحرب في أوكرانيا، وتعهد بالنصر."
+     "text": "وشددت كوبا على ضرورة احترام الولايات المتحدة لسيادة هافانا والقانون الدولي."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T06:01:15Z",
+   "time": "2027-01-01T10:37:01Z",
    "countries": [
-    "Russia",
-    "Ukraine"
+    "United States of America"
    ]
   },
   {
-   "id": "ukraine-s-zelenskyy-urges-country-to-stand-stron",
-   "country": "Russia",
-   "label": "روسيا",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "الرئيس الأوكراني زيلينسكي يحث البلاد على الوقوف بقوة ضد روسيا",
-   "summary": "وحث الرئيس الأوكراني فولوديمير زيلينسكي الأوكرانيين على مواصلة القتال ضد الغزو الروسي.",
+   "id": "executions-in-saudi-arabia-said-to-drop-30-in-20",
+   "country": "Saudi Arabia",
+   "label": "المملكة العربية السعودية",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "توقعات بتراجع عمليات الإعدام في السعودية بنسبة 30% في عام 2026",
+   "summary": "توقعات بتراجع عمليات الإعدام في السعودية بنسبة 30% في عام 2026",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "الرئيس الأوكراني زيلينسكي يحث البلاد على الوقوف بقوة ضد روسيا."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "هل تم تأكيد ذلك؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "وحث الرئيس الأوكراني فولوديمير زيلينسكي الأوكرانيين على مواصلة القتال ضد الغزو الروسي."
+     "text": "توقعات بتراجع عمليات الإعدام في السعودية بنسبة 30% في عام 2026"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1A2UUVsMWRZRmM0UWNxdU16V21XdVF1dC1QS3ZvNlphUFJEY3FrM09wSHBsXzVQdUpmdmtKbEhnR3Q0b1dYMzJ2QlVwNEwxd2Q1SHJDenFLejFsZGJBSndkUmRhOFU1NkR5QlBLVXdEWG0tWnVwY0FZVmdsZUtveUlkTWx1ZHJqX2VwQUpPeHhVTEZBRDhjVjd6Y3c?oc=5",
    "type": null,
-   "time": "2027-01-01T05:54:42Z",
+   "time": "2027-01-01T09:51:31Z",
    "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "jump-in-oil-prices-serves-as-reminder-of-iran-wa",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "القفزة في أسعار النفط بمثابة تذكير بالخسائر الاقتصادية التي خلفتها الحرب الإيرانية",
-   "summary": "القفزة في أسعار النفط بمثابة تذكير بالخسائر الاقتصادية التي خلفتها الحرب الإيرانية",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "القفزة في أسعار النفط بمثابة تذكير بالخسائر الاقتصادية التي خلفتها الحرب الإيرانية."
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
-   "type": null,
-   "time": "2026-12-31T21:06:10Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "from-australia-to-kenya-to-south-korea-crowds-ri",
-   "country": "Australia",
-   "label": "أستراليا",
-   "lat": -25.3,
-   "lon": 133.8,
-   "flag": "🇦🇺",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "من أستراليا إلى كينيا إلى كوريا الجنوبية، تنطلق الحشود في عام 2027 بالألعاب النارية والآمال في السلام",
-   "summary": "لا يمكن أن يكون هناك نقص في قرارات العام الجديد في بلد يعاني من الأزمات. ومن الانقسامات السياسية والصراعات المالية إلى قوس الإرهاب المتصاعد، فإن المحن لا نهاية لها.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "من أستراليا إلى كينيا إلى كوريا الجنوبية، تنطلق الحشود في عام 2027 بالألعاب النارية والآمال في السلام."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ماذا يعني بالنسبة للأسعار؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "لا يمكن أن يكون هناك نقص في قرارات العام الجديد في بلد يعاني من الأزمات. ومن الانقسامات السياسية والصراعات المالية إلى قوس الإرهاب المتصاعد، فإن المحن لا نهاية لها."
-    }
-   ],
-   "source": "WESH",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXJKcVRZYm9QVmhNb1BhZFlMVmFUWmQ0R1VtRVNUU0JrMHVMdkxvQm1tMGMwQ3VVS01YNHhydDV2Z1NDRk9NWnNCOUxBaGJYbmJwODlMZktuU2RfQWJ5SHQ4d3BPVmhOMlhhZjJFWE4tV1BaeEZtTlJQM1JPM2dzN0tSZEtSNXJScmFNLVpuVUdXMHhKaGdBRWtNdjZkZ3M?oc=5",
-   "type": null,
-   "time": "2027-01-01T03:42:00Z",
-   "countries": [
-    "Australia",
-    "Kenya",
-    "South Korea"
+    "Saudi Arabia"
    ]
   }
  ]

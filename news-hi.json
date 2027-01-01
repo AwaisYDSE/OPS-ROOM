@@ -1,40 +1,74 @@
 {
- "updated": "2027-01-01T07:42:58.243230Z",
+ "updated": "2027-01-01T16:07:56.923601Z",
  "generator": "rss",
  "lang": "hi",
  "stories": [
   {
-   "id": "trump-says-nothing-imminent-on-iran-strikes-as-t",
-   "country": "United States of America",
-   "label": "संयुक्त राज्य अमेरिका",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "-nothing-imminent-planned-against-iran-trump-say",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
-   "category": "World",
-   "headline": "ट्रम्प का कहना है कि ईरान पर हमले पर 'कुछ भी आसन्न नहीं' है क्योंकि तेहरान क्षेत्रीय वार्ता चाहता है",
-   "summary": "अमेरिका और ईरान के बीच नए सिरे से शत्रुता की आशंका के बीच क्षेत्रीय राजनयिक प्रयास तेज हो रहे हैं।",
+   "category": "Middle East",
+   "headline": "उन रिपोर्टों के बाद कि वह हमले की योजना बना रहे हैं, ट्रंप ने कहा कि ईरान के खिलाफ 'कुछ भी आसन्न नहीं' योजना नहीं बनाई गई है",
+   "summary": "तेहरान के यह कहने के बाद कि किसी भी नई आक्रामकता का सामना करने के लिए उसे \"बंद कर दिया गया है\" राष्ट्रपति ट्रम्प ने ईरान पर \"दुर्व्यवहार\" करने का आरोप लगाया।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ट्रम्प का कहना है कि ईरान पर हमले पर 'कुछ भी आसन्न नहीं' है क्योंकि तेहरान क्षेत्रीय वार्ता चाहता है।"
+     "text": "उन रिपोर्टों के बाद कि वह हमले की योजना बना रहे हैं, ट्रंप ने कहा कि ईरान के खिलाफ 'कुछ भी आसन्न' योजना नहीं बनाई गई है।"
     },
     {
      "role": "COMMANDER",
-     "text": "कोई हताहत?"
+     "text": "हम अब तक क्या जानते हैं?"
     },
     {
      "role": "ANALYST",
-     "text": "अमेरिका और ईरान के बीच नए सिरे से शत्रुता की आशंका के बीच क्षेत्रीय राजनयिक प्रयास तेज हो रहे हैं।"
+     "text": "तेहरान के यह कहने के बाद कि किसी भी नई आक्रामकता का सामना करने के लिए उसे \"बंद कर दिया गया है\" राष्ट्रपति ट्रम्प ने ईरान पर \"दुर्व्यवहार\" करने का आरोप लगाया।"
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2027-01-01T02:59:49Z",
+   "time": "2027-01-01T06:13:43Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-india-exchange-lists-of-prisoners-nucle",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "high",
+   "category": "Pakistan",
+   "headline": "पाकिस्तान, भारत ने कैदियों, परमाणु सुविधाओं की सूची का आदान-प्रदान किया: एफओ",
+   "summary": "इस्लामाबाद और नई दिल्ली ने शुक्रवार को क्रमशः 1988 और 2008 में दोनों देशों के बीच हस्ताक्षरित समझौतों के तहत वार्षिक अभ्यास को जारी रखते हुए, अपने संबंधित परमाणु प्रतिष्ठानों के साथ-साथ हिरासत में कैदियों की सूची का आदान-प्रदान किया।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पाकिस्तान, भारत ने कैदियों, परमाणु सुविधाओं की सूची का आदान-प्रदान किया: एफओ।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "यह कितना गंभीर है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "इस्लामाबाद और नई दिल्ली ने शुक्रवार को क्रमशः 1988 और 2008 में दोनों देशों के बीच हस्ताक्षरित समझौतों के तहत वार्षिक अभ्यास को जारी रखते हुए, अपने संबंधित परमाणु प्रतिष्ठानों के साथ-साथ हिरासत में कैदियों की सूची का आदान-प्रदान किया।"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
+   "type": null,
+   "time": "2027-01-01T09:12:27Z",
+   "countries": [
+    "Pakistan",
+    "India"
    ]
   },
   {
@@ -72,56 +106,6 @@
    ]
   },
   {
-   "id": "new-year-s-day-pakistan",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "नए साल का दिन पाकिस्तान",
-   "summary": "नए साल का दिन पाकिस्तान",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "नए साल का दिन पाकिस्तान."
-    }
-   ],
-   "source": "chronicleonline.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUVQOEwySHRaWHhLZ2gwWTZhRklhZlNWa014VFNGSmYyTjlmWTVySEZCTjl4NE5qbWpER2JRSFdtQmU2djZfRmJ0emVPa0p5ZDE4SHpvY0xZUHB2MjN3VXVVbEtseUlDY1EtSTV2RXZxMUtteWFCV0JaaENSd0ZEV2RhRGk5U0FfU2xkMHhCTTJWSi1UU3NtT2ppaFpkaXhnd1ptc0EtYWZzYjRwV2FFeTRzQQ?oc=5",
-   "type": null,
-   "time": "2027-01-01T05:19:58Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "pakistan-says-23-soldiers-45-fighters-killed-in-",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "पाकिस्तान का कहना है कि दो प्रांतों में 23 सैनिक और 45 लड़ाके मारे गए",
-   "summary": "पाकिस्तान का कहना है कि दो प्रांतों में 23 सैनिक और 45 लड़ाके मारे गए",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पाकिस्तान का कहना है कि दो प्रांतों में 23 सैनिक और 45 लड़ाके मारे गए।"
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlpVMlU1LWh0NDF5MVRUQXU1Yy1UWWlJZVdFRWtlT0dSQmNHSnZ1WHV3Z3pOeC10aHV3YVE1MTB5dHp5d1RZZmItZjR6aXlhbUpqVmpWTEZrSE1JczJIVHZsQVNRWTBmUEJFN0tKQmJXRUpZb01kaFozUFhLR1BFb1B4QnFfNE9nTjRXWkhzZTVjQ2tkYUs0TXZ0V054Vlk0UjdZbjdR0gGrAUFVX3lxTE5XTktrejl5ZHo2LXlPUDFHZThzYTdBR2tkT3VicUkzMTdObWNnSHpkY3Y5U2l3VkVlQnBHdkNqYldMdkVORW0xRnctR2VnZDhsRkVyUzFxemExR1h2QnFsTGNXRmF3Q1JLNG1fWjltWGJUQ2NDOTR3eWFFaEtsTkthdDlZUGVmbDBuVXhfWk5DOFpqenhxLXk2TjNXajZ3clBNWWR4amQxMGVuWQ?oc=5",
-   "type": null,
-   "time": "2026-12-31T20:50:41Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
    "id": "russia-and-ukraine-exchange-more-prisoners-as-ne",
    "country": "Russia",
    "label": "रूस",
@@ -131,11 +115,11 @@
    "severity": "critical",
    "category": "World",
    "headline": "उल्लंघन के दावों के बावजूद नए साल पर संघर्ष विराम बरकरार रहने के कारण रूस और यूक्रेन ने अधिक कैदियों की अदला-बदली की",
-   "summary": "ऐसा प्रतीत होता है कि दोनों पक्षों के उल्लंघन के दावों के बावजूद 48 घंटे का संघर्ष विराम काफी हद तक कायम है, क्योंकि यूक्रेन का कहना है कि पहले दिन तीन लोग मारे गए थे।",
+   "summary": "ऐसा प्रतीत होता है कि दोनों पक्षों के उल्लंघन के दावों के बावजूद 48 घंटे का संघर्ष विराम काफी हद तक कायम है, क्योंकि यूक्रेन का कहना है कि पहले दिन में तीन लोग मारे गए थे।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "उल्लंघन के दावों के बावजूद नए साल पर संघर्ष विराम बरकरार रहने के कारण रूस और यूक्रेन ने अधिक कैदियों की अदला-बदली की।"
+     "text": "उल्लंघन के दावों के बावजूद नए साल पर युद्धविराम बरकरार रहने के कारण रूस और यूक्रेन ने अधिक कैदियों की अदला-बदली की।"
     },
     {
      "role": "COMMANDER",
@@ -143,7 +127,7 @@
     },
     {
      "role": "ANALYST",
-     "text": "ऐसा प्रतीत होता है कि दोनों पक्षों के उल्लंघन के दावों के बावजूद 48 घंटे का संघर्ष विराम काफी हद तक कायम है, क्योंकि यूक्रेन का कहना है कि पहले दिन तीन लोग मारे गए थे।"
+     "text": "ऐसा प्रतीत होता है कि दोनों पक्षों के उल्लंघन के दावों के बावजूद 48 घंटे का संघर्ष विराम काफी हद तक कायम है, क्योंकि यूक्रेन का कहना है कि पहले दिन में तीन लोग मारे गए थे।"
     }
    ],
    "source": "bbc.co.uk",
@@ -156,40 +140,7 @@
    ]
   },
   {
-   "id": "intervene-we-must",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "हमें हस्तक्षेप करना ही होगा",
-   "summary": "\"मैं जहां भी संभव हो सके शिक्षकों को स्वयं प्रशिक्षित करता हूं, जहां संभव हो मैं अपने वरिष्ठ शिक्षकों को सलाहकार और प्रशिक्षक के रूप में कार्य करने के लिए कहता हूं, लेकिन तथ्य यह है कि मेरे पास शिक्षकों को नियुक्त करते समय बहुत अधिक चयनात्मक होने के लिए संसाधन नहीं हैं, या शिक्षक प्रशिक्षण और समर्थन पर बहुत अधिक खर्च करना पड़ता है।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "हमें हस्तक्षेप करना ही होगा."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "यह कदम क्यों?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "\"मैं जहां भी संभव हो सके शिक्षकों को स्वयं प्रशिक्षित करता हूं, जहां संभव हो मैं अपने वरिष्ठ शिक्षकों को सलाहकार और प्रशिक्षक के रूप में कार्य करने के लिए कहता हूं, लेकिन तथ्य यह है कि मेरे पास शिक्षकों को नियुक्त करते समय बहुत अधिक चयनात्मक होने के लिए संसाधन नहीं हैं, या शिक्षक प्रशिक्षण और समर्थन पर बहुत अधिक खर्च करना पड़ता है।"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055128/intervene-we-must",
-   "type": null,
-   "time": "2027-01-01T03:36:24Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "trump-iran-strikes-no-decision-yet-oil-jumps-nea",
+   "id": "trump-to-axios-we-haven-t-made-a-decision-on-new",
    "country": "United States of America",
    "label": "संयुक्त राज्य अमेरिका",
    "lat": 39.0,
@@ -197,26 +148,214 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "ट्रम्प ईरान हमला: अभी तक कोई निर्णय नहीं, तेल लगभग 7% उछला - द पाकिस्तान डेली",
-   "summary": "ट्रम्प ईरान हमला: अभी तक कोई निर्णय नहीं, तेल लगभग 7% उछला - द पाकिस्तान डेली",
+   "headline": "ट्रम्प ने एक्सियोस से कहा: ईरान के नए हमलों पर \"हमने कोई निर्णय नहीं लिया है\"।",
+   "summary": "ट्रम्प ने एक्सियोस से कहा: ईरान के नए हमलों पर \"हमने कोई निर्णय नहीं लिया है\"।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ट्रम्प ईरान हमला: अभी तक कोई निर्णय नहीं, तेल लगभग 7% उछला - द पाकिस्तान डेली।"
+     "text": "ट्रम्प ने एक्सियोस से कहा: ईरान के नए हमलों पर \"हमने कोई निर्णय नहीं लिया है\"।"
     }
    ],
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55WDNNZnVpMnp3WHJnYmJOZFl0NXlDSkNqMTR2dXoxby1oeXM5STE1dC1JeWhoZjZlazNz?oc=5",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
    "type": null,
-   "time": "2027-01-01T05:42:24Z",
+   "time": "2027-01-01T08:08:00Z",
    "countries": [
     "United States of America",
-    "Iran",
-    "Pakistan"
+    "Iran"
    ]
   },
   {
-   "id": "dubai-s-iconic-new-year-show-the-burj-khalifa-il",
+   "id": "iran-to-host-meeting-with-five-regional-countrie",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "ईरान पांच क्षेत्रीय देशों के साथ बैठक की मेजबानी करेगा: यह क्यों मायने रखता है",
+   "summary": "कतर के अमीर ने गुरुवार को ट्रम्प से बात की क्योंकि वाशिंगटन ने ईरान पर नए सिरे से हमले के बारे में मिश्रित संदेश भेजे थे।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ईरान पांच क्षेत्रीय देशों के साथ बैठक की मेजबानी करेगा: यह क्यों मायने रखता है।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "क्या इसकी पुष्टि हो गई है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "कतर के अमीर ने गुरुवार को ट्रम्प से बात की क्योंकि वाशिंगटन ने ईरान पर नए सिरे से हमले के बारे में मिश्रित संदेश भेजे थे।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T13:20:02Z",
+   "countries": [
+    "Iran",
+    "Qatar",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "london-gatwick-lgw-to-dubai-dxb-january-2028-fli",
+   "country": "United Kingdom",
+   "label": "यूनाइटेड किंगडम",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
+   "severity": "watch",
+   "category": "World",
+   "headline": "लंदन/गैटविक (एलजीडब्ल्यू) से दुबई (डीएक्सबी) जनवरी 2028 उड़ान अनुसूची",
+   "summary": "लंदन/गैटविक (एलजीडब्ल्यू) से दुबई (डीएक्सबी) जनवरी 2028 उड़ान अनुसूची",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "लंदन/गैटविक (एलजीडब्ल्यू) से दुबई (डीएक्सबी) जनवरी 2028 उड़ान अनुसूची।"
+    }
+   ],
+   "source": "FlyTeam",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xWG0wcjAybmZWcFYxVnFlVy05RHQxWHB1QTBEcEl4V1B1cHRNMEJpenlBNzJhMXQ4T0VLUHdHdVB6R3JHbWhZeHNWakl4WHFfZlNPM2czeG9ybUlnc19jRlN0Q01taWJMSy1jX2RkNEZvOHBBQlE?oc=5",
+   "type": null,
+   "time": "2027-01-01T12:53:07Z",
+   "countries": [
+    "United Kingdom",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "ukraine-reports-six-civilians-killed-during-new-",
+   "country": "Ukraine",
+   "label": "यूक्रेन",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "यूक्रेन ने रूस के साथ नए साल के संघर्ष विराम के दौरान छह नागरिकों के मारे जाने की रिपोर्ट दी है",
+   "summary": "अग्रिम पंक्ति के कुछ हिस्सों में लड़ाई जारी रही, लेकिन संघर्ष विराम बड़े पैमाने पर यूक्रेनी और रूसी शहरों में नागरिकों के लिए बना रहा।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "यूक्रेन ने रूस के साथ नए साल के संघर्ष विराम के दौरान छह नागरिकों के मारे जाने की रिपोर्ट दी है।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "हम अब तक क्या जानते हैं?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "अग्रिम पंक्ति के कुछ हिस्सों में लड़ाई जारी रही, लेकिन संघर्ष विराम बड़े पैमाने पर यूक्रेनी और रूसी शहरों में नागरिकों के लिए बना रहा।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T10:43:59Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "pakistan-india-seek-release-of-281-prisoners-who",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "पाकिस्तान, भारत ने सजा पूरी कर चुके 281 कैदियों की रिहाई की मांग की",
+   "summary": "पाकिस्तान, भारत ने सजा पूरी कर चुके 281 कैदियों की रिहाई की मांग की",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पाकिस्तान, भारत ने सजा पूरी कर चुके 281 कैदियों की रिहाई की मांग की।"
+    }
+   ],
+   "source": "Arab News PK",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFExaFVrVmt0YUwyNFZfRlpUaHdQZk5feE9tSGJ4LTdXMlJtSERRVGtMMVlFZGVxNm9QbHNoeU83UUU1R3FJbl9lT2VCRmt5V1VmLTlnSTNuZzJWTnUtV01IS0NnWkFvTUJfRzAtcm53MWM5WkhvVmp6RzRWSVVSOUNlNlZQaGlUYm1TU1BINDBTUFRYTWtRbDNvaHViaFBiV01aUmxiTUE1czlUemFicHltY1M?oc=5",
+   "type": null,
+   "time": "2027-01-01T14:00:13Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "pakistan-rejects-indian-criticism-of-psl-s-spend",
+   "country": "Pakistan",
+   "label": "पाकिस्तान",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "पाकिस्तान ने पीएसएल के खर्च की भारतीय आलोचना को 'गलत और अनुचित' बताकर खारिज कर दिया",
+   "summary": "विदेश कार्यालय (एफओ) ने शुक्रवार को विदेशी खिलाड़ियों को आकर्षक अनुबंध देने के पाकिस्तान सुपर लीग (पीएसएल) के फैसले की भारतीय आलोचना को \"गलत और अनुचित\" बताया।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पाकिस्तान ने पीएसएल के खर्च की भारतीय आलोचना को 'गलत और अनुचित' बताकर खारिज कर दिया।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "हम अब तक क्या जानते हैं?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "विदेश कार्यालय (एफओ) ने शुक्रवार को विदेशी खिलाड़ियों को आकर्षक अनुबंध देने के पाकिस्तान सुपर लीग (पीएसएल) के फैसले की भारतीय आलोचना को \"गलत और अनुचित\" बताया।"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "type": null,
+   "time": "2027-01-01T14:52:15Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "israeli-attacks-kill-17-palestinians-in-deadly-s",
+   "country": "Palestine",
+   "label": "फ़िलिस्तीन",
+   "lat": 31.6,
+   "lon": 34.6,
+   "flag": "🇵🇸",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "गाजा में नए साल की घातक शुरुआत में इजरायली हमलों में 17 फिलिस्तीनियों की मौत हो गई",
+   "summary": "जब से इजरायली प्रधान मंत्री गादी ईसेनकोट ने हमास शासन को समाप्त करने का वादा करते हुए पदभार संभाला है तब से लगभग दैनिक हमले हो रहे हैं।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "गाजा में नए साल की घातक शुरुआत में इजरायली हमलों में 17 फिलिस्तीनियों की मौत हो गई।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "हम अब तक क्या जानते हैं?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "जब से इजरायली प्रधान मंत्री गादी ईसेनकोट ने हमास शासन को समाप्त करने का वादा करते हुए पदभार संभाला है तब से लगभग दैनिक हमले हो रहे हैं।"
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+   "type": null,
+   "time": "2027-01-01T14:36:07Z",
+   "countries": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "uae-national-guard-conducts-584-search-rescue-op",
    "country": "United Arab Emirates",
    "label": "संयुक्त अरब अमीरात",
    "lat": 25.2,
@@ -224,111 +363,20 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "दुबई का प्रतिष्ठित नए साल का शो 🎇🎆🎊 दुबई, संयुक्त अरब अमीरात में 1 जनवरी, 2027 को नए साल के जश्न के दौरान बुर्ज खलीफा आतिशबाजी से रोशन हुआ। सौजन्य: क्रिस्टोफर पाइक/रॉयटर्स अधिक अपडेट के लिए www.gmanetwork.com/news पर जाएं।",
-   "summary": "दुबई का प्रतिष्ठित नए साल का शो 🎇🎆🎊 दुबई, संयुक्त अरब अमीरात में 1 जनवरी, 2027 को नए साल के जश्न के दौरान बुर्ज खलीफा आतिशबाजी से रोशन हुआ। सौजन्य: क्रिस्टोफर पाइक/रॉयटर्स अधिक अपडेट के लिए www.gmanetwork.com/news पर जाएं।",
+   "headline": "यूएई नेशनल गार्ड ने 2026 में 584 खोज एवं बचाव अभियान चलाए",
+   "summary": "यूएई नेशनल गार्ड ने 2026 में 584 खोज एवं बचाव अभियान चलाए",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "दुबई का प्रतिष्ठित नए साल का शो 🎇🎆🎊 दुबई, संयुक्त अरब अमीरात में 1 जनवरी, 2027 को नए साल के जश्न के दौरान बुर्ज खलीफा आतिशबाजी से रोशन हुआ। सौजन्य: क्रिस्टोफर पाइक/रॉयटर्स अधिक अपडेट के लिए www.gmanetwork.com/news पर जाएं।"
+     "text": "यूएई नेशनल गार्ड ने 2026 में 584 खोज एवं बचाव अभियान चलाए।"
     }
    ],
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTm9WeUNiQ1l2TzBBUVE2SFNDRk1ES0UwUFdtTGI1dGM2UmprUUFiLVg1T21EUFltVGFHdklUNTlSRjFRMjR4NUZqTm1HSl8zVDNIVEgxNTJYcVg0cjVMR0ctT2hEOUhwd3Y3Wm5zODdtQkRROW5Edmw4WENBbUcyeVlsODZxQUU0bXBUNVI2Wk9hLXR5NWZtai1CR3BxbHdaVlBLM29iZXhxM0MxNm9TRExtVlhwOGp1dFRGOFBnWDFTRFlENkRvVlB0M1gwUXRUYTY0?oc=5",
+   "source": "Gulf Today",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzBmTGQxRTdtR2kzVEVtcDI4OXhlRGVEeXBWbF92R3VveXVTMld1TzNqaWVodDY2Vk5SeWtPWkpkdzZnVGJBVGM4LVJWZGlkeG1Fa2d1ajNPRnV6MUYtakpWeDFUWGxXNDl5MHZKaGZOQUZmMUx2LWdPSFF2Y0Y2dDJqaTNxMEt0c1ZvS0pEN2pFaEtmUEFPeE9lWXBvTE5WUE5CcWFrRmE?oc=5",
    "type": null,
-   "time": "2027-01-01T03:58:54Z",
+   "time": "2027-01-01T14:33:18Z",
    "countries": [
     "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "nigerian-capital-welcomes-2027-with-first-new-ye",
-   "country": "Nigeria",
-   "label": "नाइजीरिया",
-   "lat": 9.1,
-   "lon": 8.7,
-   "flag": "🇳🇬",
-   "severity": "info",
-   "category": "World",
-   "headline": "नाइजीरियाई राजधानी ने पहले नए साल की आतिशबाजी के साथ 2027 का स्वागत किया",
-   "summary": "नाइजीरिया की राजधानी अबूजा ने अपने पहले आधिकारिक नए साल के आतिशबाजी शो के साथ 2027 का स्वागत किया।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "नाइजीरियाई राजधानी ने पहले नए साल की आतिशबाजी के साथ 2027 का स्वागत किया।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ठीक है, और क्या?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "नाइजीरिया की राजधानी अबूजा ने अपने पहले आधिकारिक नए साल के आतिशबाजी शो के साथ 2027 का स्वागत किया।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T07:08:24Z",
-   "countries": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "uae-fuel-prices-fall-again-how-much-you-will-sav",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "यूएई में ईंधन की कीमतों में फिर गिरावट: जनवरी में पेट्रोल, डीजल पर आप कितनी करेंगे बचत?",
-   "summary": "यूएई में ईंधन की कीमतों में फिर गिरावट: जनवरी में पेट्रोल, डीजल पर आप कितनी करेंगे बचत?",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "यूएई में ईंधन की कीमतों में फिर गिरावट: जनवरी में पेट्रोल, डीजल पर आप कितनी करेंगे बचत?"
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXBwbkdidXUyRFlaZVh3dU1PTm1XVENhQmNGSUV5UnplMVlRamVGNHg0Tm1ld3N4amtvZzktX2dZQVk3ckp0QUhMbFNvMDRoLWFhZy0xWV9hdEptV1Q1b1UtY2U1N1ZUT29wVl8xbEExYXJ4RzR3UVF6Nlo1Nk1NNVBtYm9HOTJKMWpMTE5SQ2hDWHp4X2pyTnBkbUV0dGYwWnVxZXo0Z1JZRnFJcEZxd2xaNnUzZXdpNmY5b1ZxcEJxNWhUbHpzT21FNkhLNV80dXNYd1V30gHoAUFVX3lxTE1CT3pBY0o3aDVyek5UZEh5VXZIbGNiMmRpS3A2M0JjTVlyaXJjWV9xQVVoM2hCYXdBMmxtRVFoVXhGQzFkTC1rd0FWWmNYTnhPZG9NWjRWYUlPQ0VaM3hSMU1vZG1RWWdIQUFzbUU1d3JhSmJBS2dFcGFEX3k1V3RHRkNESGNtNHdVRENpNGxWWjlWS1hndVduVTNxOU9qZV9rYkprSGk5NWdicndMczZ6ZVA3T0taYUJKaGswNzRHejVrY3Q0MGtwWHZnYWpLU0FvazVXbDJuSW9ITnk1cHNqTHZzcUpPQi0?oc=5",
-   "type": null,
-   "time": "2027-01-01T03:55:56Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "defence-and-defiance",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "रक्षा और अवज्ञा",
-   "summary": "शिफ्टिंग गियर्स: तेहरान में एक बैनर ने संघर्ष के शुरुआती दिनों की मनोदशा को दर्शाया। ईरान ने शांति और प्रेम को प्राथमिकता दी, लेकिन, जब उकसाया गया, तो उसने अपना लचीला, उद्दंड पक्ष दिखाने में संकोच नहीं किया। जैसा कि कहा जाता है, 'ईश्वर जिस पर कृपा करता है उसके मूर्ख शत्रु होते हैं।'",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "रक्षा और अवज्ञा."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ठीक है, और क्या?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "शिफ्टिंग गियर्स: तेहरान में एक बैनर ने संघर्ष के शुरुआती दिनों की मनोदशा को दर्शाया। ईरान ने शांति और प्रेम को प्राथमिकता दी, लेकिन, जब उकसाया गया, तो उसने अपना लचीला, उद्दंड पक्ष दिखाने में संकोच नहीं किया। जैसा कि कहा जाता है, 'ईश्वर जिस पर कृपा करता है उसके मूर्ख शत्रु होते हैं।'"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055179/defence-and-defiance",
-   "type": null,
-   "time": "2027-01-01T04:01:47Z",
-   "countries": [
-    "Iran"
    ]
   },
   {
@@ -359,45 +407,107 @@
    ]
   },
   {
-   "id": "atlanta-atl-to-abu-dhabi-auh-january-2028-flight",
+   "id": "-we-reject-refute-and-condemn-india-slams-pakist",
+   "country": "Bangladesh",
+   "label": "बांग्लादेश",
+   "lat": 23.7,
+   "lon": 90.4,
+   "flag": "🇧🇩",
+   "severity": "info",
+   "category": "World",
+   "headline": "'हम अस्वीकार, खंडन और निंदा करते हैं': भारत ने बांग्लादेश में दखल देने, शह देने के आरोपों पर पाकिस्तान की आलोचना की",
+   "summary": "'हम अस्वीकार, खंडन और निंदा करते हैं': भारत ने बांग्लादेश में दखल देने, शह देने के आरोपों पर पाकिस्तान की आलोचना की",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "'हम अस्वीकार करते हैं, खंडन करते हैं और निंदा करते हैं': भारत ने बांग्लादेश में दखल देने, शह देने के आरोपों पर पाकिस्तान की आलोचना की।"
+    }
+   ],
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPb1BoemQtdXdoWjBwb2c0LURRNElrd0F2TEx3TEFBU1FlTWVmSWE1U0pxSkJ5anFyR3JMVU05LWh3aUVQemJWcE5xeXN5RUluOW9YelUtV1IzbW5IOVdhVE9kTW5VUC05V3dPU2NPV0ZtMXYyMEJvMV9jUGdqMXlnNWxDaVp0UE94WGRzMGpBbUNyZW9qcWdtQk5na29veWdiM2RwN3hOaDhOT2NuX2ZGZGlQVlh1RXc4ajZkOFg0bVVrRlBQcjY0Mmt1TUQxakFuZ3RRNWVjem1UY0ZwX0o3ejdnemp2NTRCQ3ZCcDVTRWJ6NF9jcUxTWDJKMVF1Rjk3eV9TV2R2ZjhJd9IBjwJBVV95cUxOOW45VXlpakhNMU9oQ1JGOFBJclE2bVFIV1JUNzNxdFpFWXRvZ0k4amFMOWhrQmJUdEpvSV9MSEl1Ri1CbHdYMDdudEU5Q1A1MDFucVRpcVpJWklmNjBMUC1sQzFrd253NjJCQ05nbTlqN2RHaFBuQTE4THJTSzJkQ3NvaldsU0stSW9NaUpsZUl6c3hRNklPV2hlc0ZOYVZrMEhqeEY2Y3Z2bmQwRnJIdjRCSGJMZHgwZFh1WnJObENXUUFMQkd6NzVNaEVhZE1BRVV2dTBTQ2RJRnRhOUFxNEZVc2V1Tm5CMWw1Nk5vR3phRHJfTjhVMTJtOGt5Vkt4enNaSEZ1SkhGRmp1dms4?oc=5",
+   "type": null,
+   "time": "2027-01-01T12:27:28Z",
+   "countries": [
+    "Bangladesh",
+    "India",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russia-bookends-ceasefires-with-attacks-so-ukrai",
+   "country": "Russia",
+   "label": "रूस",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "रूस ने हमलों के साथ युद्ध विराम की व्यवस्था कर दी ताकि यूक्रेन को कोई राहत न मिले",
+   "summary": "यूक्रेनी अधिकारियों का कहना है कि रूस अपने लक्ष्यों को रणनीतिक रूप से चुनता है ताकि यह सुनिश्चित किया जा सके कि नागरिकों और सैनिकों को कोई राहत न मिले।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "रूस ने हमलों के साथ युद्ध विराम की व्यवस्था कर दी ताकि यूक्रेन को कोई राहत न मिले।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "कोई हताहत?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "यूक्रेनी अधिकारियों का कहना है कि रूस अपने लक्ष्यों को रणनीतिक रूप से चुनता है ताकि यह सुनिश्चित किया जा सके कि नागरिकों और सैनिकों को कोई राहत न मिले।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T12:52:59Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "from-dubai-to-mecca-iran-war-exposes-gulf-touris",
    "country": "United Arab Emirates",
    "label": "संयुक्त अरब अमीरात",
    "lat": 25.2,
    "lon": 55.3,
    "flag": "🇦🇪",
-   "severity": "watch",
+   "severity": "critical",
    "category": "UAE",
-   "headline": "अटलांटा (एटीएल) से अबू धाबी (एयूएच) जनवरी 2028 उड़ान अनुसूची",
-   "summary": "अटलांटा (एटीएल) से अबू धाबी (एयूएच) जनवरी 2028 उड़ान अनुसूची",
+   "headline": "दुबई से मक्का तक, ईरान युद्ध ने खाड़ी पर्यटन विभाजन को उजागर किया - अल-मॉनिटर",
+   "summary": "दुबई से मक्का तक, ईरान युद्ध ने खाड़ी पर्यटन विभाजन को उजागर किया - अल-मॉनिटर",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "अटलांटा (एटीएल) से अबू धाबी (एयूएच) जनवरी 2028 उड़ान अनुसूची।"
+     "text": "दुबई से मक्का तक, ईरान युद्ध ने खाड़ी पर्यटन विभाजन को उजागर किया - अल-मॉनिटर।"
     }
    ],
-   "source": "FlyTeam",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USFpsZjd2UFJDek1RNjllVi1DM0Zzc3JsdHgwZDJ0cm1hMjU2dkZOZU9IUzg1LVFKWjVXTDRJdU95RnFxN052ejh0NENDeThTZWNhclhGaG9OY1BZYU1xWFFqYnBYVnJXV29DQ3l3Wms3bFpoYmc?oc=5",
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0xwTTUzZzhoLVNvcVdvNlExMlpCMW5kdVcxNm42YUdMb1dVekJJbEpYQXQ1N0FhRW5zakROTGNOUGxUbUZRNi1JbGF1OVNXVzJ4NFFfcDRyTWhhUVRWTjJuVmZlT29NeGVPN0d5WDhHdGNDUXFFdkZMYlN3SFdmRWhqVXBPMi1pbFI2U0lhRW04LWI4SDg5Sg?oc=5",
    "type": null,
-   "time": "2027-01-01T00:18:35Z",
+   "time": "2027-01-01T08:46:20Z",
    "countries": [
-    "United Arab Emirates"
+    "United Arab Emirates",
+    "Iran"
    ]
   },
   {
-   "id": "fo-slams-india-s-recurring-practice-of-implicati",
-   "country": "India",
-   "label": "भारत",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
+   "id": "cuba-ready-for-serious-us-talks-after-attack-wha",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Business",
-   "headline": "एफओ ने भारत की 'हर घटना में पाकिस्तान को फंसाने की बार-बार होने वाली प्रथा' की आलोचना की",
-   "summary": "विदेश कार्यालय (एफओ) ने गुरुवार को अपनी साल के अंत की रिपोर्ट में भारत की राष्ट्रीय जांच एजेंसी (एनआईए) द्वारा लगाए गए \"निराधार आरोपों\" को खारिज कर दिया, और \"हर घटना में पाकिस्तान को फंसाने की आवर्ती प्रथा\" की आलोचना की।",
+   "category": "World",
+   "headline": "हमले के बाद क्यूबा 'गंभीर' अमेरिकी वार्ता के लिए तैयार: हवाना, ट्रम्प क्या चाहते हैं?",
+   "summary": "क्यूबा ने इस बात पर जोर दिया है कि अमेरिका को हवाना की संप्रभुता और अंतरराष्ट्रीय कानून का सम्मान करना चाहिए।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "एफओ ने भारत की 'हर घटना में पाकिस्तान को फंसाने की बार-बार होने वाली प्रथा' की आलोचना की।"
+     "text": "हमले के बाद क्यूबा 'गंभीर' अमेरिकी वार्ता के लिए तैयार: हवाना, ट्रंप क्या चाहते हैं?"
     },
     {
      "role": "COMMANDER",
@@ -405,144 +515,40 @@
     },
     {
      "role": "ANALYST",
-     "text": "विदेश कार्यालय (एफओ) ने गुरुवार को अपनी साल के अंत की रिपोर्ट में भारत की राष्ट्रीय जांच एजेंसी (एनआईए) द्वारा लगाए गए \"निराधार आरोपों\" को खारिज कर दिया, और \"हर घटना में पाकिस्तान को फंसाने की आवर्ती प्रथा\" की आलोचना की।"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
-   "type": null,
-   "time": "2026-12-31T19:28:40Z",
-   "countries": [
-    "India",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "putin-hails-war-effort-as-russians-wish-for-peac",
-   "country": "Russia",
-   "label": "रूस",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "पुतिन ने युद्ध प्रयासों की सराहना की क्योंकि रूसी शांति की कामना करते हैं",
-   "summary": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने यूक्रेन में युद्ध का समर्थन करने के लिए जनता को धन्यवाद दिया है और जीत की कसम खाई है।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "पुतिन ने युद्ध प्रयासों की सराहना की क्योंकि रूसी शांति की कामना करते हैं।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "हम अब तक क्या जानते हैं?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने यूक्रेन में युद्ध का समर्थन करने के लिए जनता को धन्यवाद दिया है और जीत की कसम खाई है।"
+     "text": "क्यूबा ने इस बात पर जोर दिया है कि अमेरिका को हवाना की संप्रभुता और अंतरराष्ट्रीय कानून का सम्मान करना चाहिए।"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T06:01:15Z",
+   "time": "2027-01-01T10:37:01Z",
    "countries": [
-    "Russia",
-    "Ukraine"
+    "United States of America"
    ]
   },
   {
-   "id": "ukraine-s-zelenskyy-urges-country-to-stand-stron",
-   "country": "Russia",
-   "label": "रूस",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "यूक्रेन के ज़ेलेंस्की ने देश से रूस के खिलाफ मजबूती से खड़े होने का आग्रह किया",
-   "summary": "यूक्रेन के राष्ट्रपति वलोडिमिर ज़ेलेंस्की ने यूक्रेनवासियों से रूस के आक्रमण के खिलाफ लड़ाई जारी रखने का आग्रह किया।",
+   "id": "executions-in-saudi-arabia-said-to-drop-30-in-20",
+   "country": "Saudi Arabia",
+   "label": "सऊदी अरब",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "सऊदी अरब में 2026 में फांसी की सजा में 30% की कमी आने की बात कही गई है",
+   "summary": "सऊदी अरब में 2026 में फांसी की सजा में 30% की कमी आने की बात कही गई है",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "यूक्रेन के ज़ेलेंस्की ने देश से रूस के खिलाफ मजबूती से खड़े होने का आग्रह किया।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "क्या इसकी पुष्टि हो गई है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "यूक्रेन के राष्ट्रपति वलोडिमिर ज़ेलेंस्की ने यूक्रेनवासियों से रूस के आक्रमण के खिलाफ लड़ाई जारी रखने का आग्रह किया।"
+     "text": "सऊदी अरब में 2026 में फांसी की सजा में 30% की कमी आने की बात कही गई है।"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1A2UUVsMWRZRmM0UWNxdU16V21XdVF1dC1QS3ZvNlphUFJEY3FrM09wSHBsXzVQdUpmdmtKbEhnR3Q0b1dYMzJ2QlVwNEwxd2Q1SHJDenFLejFsZGJBSndkUmRhOFU1NkR5QlBLVXdEWG0tWnVwY0FZVmdsZUtveUlkTWx1ZHJqX2VwQUpPeHhVTEZBRDhjVjd6Y3c?oc=5",
    "type": null,
-   "time": "2027-01-01T05:54:42Z",
+   "time": "2027-01-01T09:51:31Z",
    "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "jump-in-oil-prices-serves-as-reminder-of-iran-wa",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "तेल की कीमतों में उछाल ईरान युद्ध के आर्थिक नुकसान की याद दिलाता है",
-   "summary": "तेल की कीमतों में उछाल ईरान युद्ध के आर्थिक नुकसान की याद दिलाता है",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "तेल की कीमतों में उछाल ईरान युद्ध के आर्थिक नुकसान की याद दिलाता है।"
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
-   "type": null,
-   "time": "2026-12-31T21:06:10Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "from-australia-to-kenya-to-south-korea-crowds-ri",
-   "country": "Australia",
-   "label": "ऑस्ट्रेलिया",
-   "lat": -25.3,
-   "lon": 133.8,
-   "flag": "🇦🇺",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "ऑस्ट्रेलिया से केन्या से लेकर दक्षिण कोरिया तक, 2027 में आतिशबाजी और शांति की आशा में भीड़ उमड़ रही है",
-   "summary": "संकटों से घिरे देश के लिए नए साल के संकल्पों की कोई कमी नहीं हो सकती। राजनीतिक विभाजन और वित्तीय संघर्ष से लेकर आतंकवाद के बढ़ते प्रकोप तक, प्रतिकूलताएँ अनंत हैं।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ऑस्ट्रेलिया से केन्या से लेकर दक्षिण कोरिया तक, 2027 में आतिशबाजी और शांति की आशा में भीड़ उमड़ रही है।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "कीमतों के लिए इसका क्या मतलब है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "संकटों से घिरे देश के लिए नए साल के संकल्पों की कोई कमी नहीं हो सकती। राजनीतिक विभाजन और वित्तीय संघर्ष से लेकर आतंकवाद के बढ़ते प्रकोप तक, प्रतिकूलताएँ अनंत हैं।"
-    }
-   ],
-   "source": "WESH",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXJKcVRZYm9QVmhNb1BhZFlMVmFUWmQ0R1VtRVNUU0JrMHVMdkxvQm1tMGMwQ3VVS01YNHhydDV2Z1NDRk9NWnNCOUxBaGJYbmJwODlMZktuU2RfQWJ5SHQ4d3BPVmhOMlhhZjJFWE4tV1BaeEZtTlJQM1JPM2dzN0tSZEtSNXJScmFNLVpuVUdXMHhKaGdBRWtNdjZkZ3M?oc=5",
-   "type": null,
-   "time": "2027-01-01T03:42:00Z",
-   "countries": [
-    "Australia",
-    "Kenya",
-    "South Korea"
+    "Saudi Arabia"
    ]
   }
  ]

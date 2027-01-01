@@ -1,39 +1,73 @@
 {
- "updated": "2027-01-01T07:42:58.243230Z",
+ "updated": "2027-01-01T16:07:56.923601Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "trump-says-nothing-imminent-on-iran-strikes-as-t",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "-nothing-imminent-planned-against-iran-trump-say",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
-   "category": "World",
-   "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-   "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+   "category": "Middle East",
+   "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks."
+     "text": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes."
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "What do we know so far?"
     },
     {
      "role": "ANALYST",
-     "text": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran."
+     "text": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2027-01-01T02:59:49Z",
+   "time": "2027-01-01T06:13:43Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "pakistan-india-exchange-lists-of-prisoners-nucle",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "high",
+   "category": "Pakistan",
+   "headline": "Pakistan, India exchange lists of prisoners, nuclear facilities: FO",
+   "summary": "Islamabad and New Delhi on Friday exchanged lists of their respective nuclear installations as well as prisoners in custody, continuing the annual practice under agreements signed between the two nations in 1988 and 2008, respectively.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan, India exchange lists of prisoners, nuclear facilities: FO."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "How serious is it?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Islamabad and New Delhi on Friday exchanged lists of their respective nuclear installations as well as prisoners in custody, continuing the annual practice under agreements signed between the two nations in 1988 and 2008, respectively."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
+   "type": null,
+   "time": "2027-01-01T09:12:27Z",
+   "countries": [
+    "Pakistan",
+    "India"
    ]
   },
   {
@@ -71,56 +105,6 @@
    ]
   },
   {
-   "id": "new-year-s-day-pakistan",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "New Year's Day Pakistan",
-   "summary": "New Year's Day Pakistan",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "New Year's Day Pakistan."
-    }
-   ],
-   "source": "chronicleonline.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUVQOEwySHRaWHhLZ2gwWTZhRklhZlNWa014VFNGSmYyTjlmWTVySEZCTjl4NE5qbWpER2JRSFdtQmU2djZfRmJ0emVPa0p5ZDE4SHpvY0xZUHB2MjN3VXVVbEtseUlDY1EtSTV2RXZxMUtteWFCV0JaaENSd0ZEV2RhRGk5U0FfU2xkMHhCTTJWSi1UU3NtT2ppaFpkaXhnd1ptc0EtYWZzYjRwV2FFeTRzQQ?oc=5",
-   "type": null,
-   "time": "2027-01-01T05:19:58Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "pakistan-says-23-soldiers-45-fighters-killed-in-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "summary": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan says 23 soldiers, 45 fighters killed in two provinces."
-    }
-   ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlpVMlU1LWh0NDF5MVRUQXU1Yy1UWWlJZVdFRWtlT0dSQmNHSnZ1WHV3Z3pOeC10aHV3YVE1MTB5dHp5d1RZZmItZjR6aXlhbUpqVmpWTEZrSE1JczJIVHZsQVNRWTBmUEJFN0tKQmJXRUpZb01kaFozUFhLR1BFb1B4QnFfNE9nTjRXWkhzZTVjQ2tkYUs0TXZ0V054Vlk0UjdZbjdR0gGrAUFVX3lxTE5XTktrejl5ZHo2LXlPUDFHZThzYTdBR2tkT3VicUkzMTdObWNnSHpkY3Y5U2l3VkVlQnBHdkNqYldMdkVORW0xRnctR2VnZDhsRkVyUzFxemExR1h2QnFsTGNXRmF3Q1JLNG1fWjltWGJUQ2NDOTR3eWFFaEtsTkthdDlZUGVmbDBuVXhfWk5DOFpqenhxLXk2TjNXajZ3clBNWWR4amQxMGVuWQ?oc=5",
-   "type": null,
-   "time": "2026-12-31T20:50:41Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
    "id": "russia-and-ukraine-exchange-more-prisoners-as-ne",
    "country": "Russia",
    "label": "RUSSIA",
@@ -155,40 +139,7 @@
    ]
   },
   {
-   "id": "intervene-we-must",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Intervene we must",
-   "summary": "“I TRAIN teachers myself where I can, I get my senior teachers to act as mentors and trainers where possible, but the fact remains that I just do not have the resources to be too selective when hiring teachers, or spend a lot on teacher training and support po",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Intervene we must."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Why the move?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "“I TRAIN teachers myself where I can, I get my senior teachers to act as mentors and trainers where possible, but the fact remains that I just do not have the resources to be too selective when hiring teachers, or spend a lot on teacher training and support po"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055128/intervene-we-must",
-   "type": null,
-   "time": "2027-01-01T03:36:24Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "trump-iran-strikes-no-decision-yet-oil-jumps-nea",
+   "id": "trump-to-axios-we-haven-t-made-a-decision-on-new",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
@@ -196,26 +147,214 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "Trump Iran Strikes: No Decision Yet, Oil Jumps Nearly 7% – The Pakistan Daily",
-   "summary": "Trump Iran Strikes: No Decision Yet, Oil Jumps Nearly 7% – The Pakistan Daily",
+   "headline": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+   "summary": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Trump Iran Strikes: No Decision Yet, Oil Jumps Nearly 7% – The Pakistan Daily."
+     "text": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes."
     }
    ],
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55WDNNZnVpMnp3WHJnYmJOZFl0NXlDSkNqMTR2dXoxby1oeXM5STE1dC1JeWhoZjZlazNz?oc=5",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
    "type": null,
-   "time": "2027-01-01T05:42:24Z",
+   "time": "2027-01-01T08:08:00Z",
    "countries": [
     "United States of America",
-    "Iran",
-    "Pakistan"
+    "Iran"
    ]
   },
   {
-   "id": "dubai-s-iconic-new-year-show-the-burj-khalifa-il",
+   "id": "iran-to-host-meeting-with-five-regional-countrie",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Iran to host meeting with five regional countries: Why it matters",
+   "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran to host meeting with five regional countries: Why it matters."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T13:20:02Z",
+   "countries": [
+    "Iran",
+    "Qatar",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "london-gatwick-lgw-to-dubai-dxb-january-2028-fli",
+   "country": "United Kingdom",
+   "label": "UNITED KINGDOM",
+   "lat": 52.5,
+   "lon": -1.5,
+   "flag": "🇬🇧",
+   "severity": "watch",
+   "category": "World",
+   "headline": "London/Gatwick (LGW) to Dubai (DXB) January 2028 Flight Schedule",
+   "summary": "London/Gatwick (LGW) to Dubai (DXB) January 2028 Flight Schedule",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "London/Gatwick (LGW) to Dubai (DXB) January 2028 Flight Schedule."
+    }
+   ],
+   "source": "FlyTeam",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xWG0wcjAybmZWcFYxVnFlVy05RHQxWHB1QTBEcEl4V1B1cHRNMEJpenlBNzJhMXQ4T0VLUHdHdVB6R3JHbWhZeHNWakl4WHFfZlNPM2czeG9ybUlnc19jRlN0Q01taWJMSy1jX2RkNEZvOHBBQlE?oc=5",
+   "type": null,
+   "time": "2027-01-01T12:53:07Z",
+   "countries": [
+    "United Kingdom",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "ukraine-reports-six-civilians-killed-during-new-",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Ukraine reports six civilians killed during new year truce with Russia",
+   "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Ukraine reports six civilians killed during new year truce with Russia."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T10:43:59Z",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "pakistan-india-seek-release-of-281-prisoners-who",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "Pakistan, India seek release of 281 prisoners who have completed sentences",
+   "summary": "Pakistan, India seek release of 281 prisoners who have completed sentences",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan, India seek release of 281 prisoners who have completed sentences."
+    }
+   ],
+   "source": "Arab News PK",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFExaFVrVmt0YUwyNFZfRlpUaHdQZk5feE9tSGJ4LTdXMlJtSERRVGtMMVlFZGVxNm9QbHNoeU83UUU1R3FJbl9lT2VCRmt5V1VmLTlnSTNuZzJWTnUtV01IS0NnWkFvTUJfRzAtcm53MWM5WkhvVmp6RzRWSVVSOUNlNlZQaGlUYm1TU1BINDBTUFRYTWtRbDNvaHViaFBiV01aUmxiTUE1czlUemFicHltY1M?oc=5",
+   "type": null,
+   "time": "2027-01-01T14:00:13Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "pakistan-rejects-indian-criticism-of-psl-s-spend",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
+   "summary": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "type": null,
+   "time": "2027-01-01T14:52:15Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "israeli-attacks-kill-17-palestinians-in-deadly-s",
+   "country": "Palestine",
+   "label": "PALESTINE",
+   "lat": 31.6,
+   "lon": 34.6,
+   "flag": "🇵🇸",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What do we know so far?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+    }
+   ],
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+   "type": null,
+   "time": "2027-01-01T14:36:07Z",
+   "countries": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "uae-national-guard-conducts-584-search-rescue-op",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
@@ -223,111 +362,20 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "DUBAI’S ICONIC NEW YEAR SHOW 🎇🎆🎊 The Burj Khalifa illuminates with fireworks during New Year's celebrations in Dubai, United Arab Emirates, Jan. 1, 2027. Courtesy: Christopher Pike/Reuters Visit www.gmanetwork.com/news for more updates.",
-   "summary": "DUBAI’S ICONIC NEW YEAR SHOW 🎇🎆🎊 The Burj Khalifa illuminates with fireworks during New Year's celebrations in Dubai, United Arab Emirates, Jan. 1, 2027. Courtesy: Christopher Pike/Reuters Visit www.gmanetwork.com/news for more updates.",
+   "headline": "UAE National Guard conducts 584 search & rescue operations in 2026",
+   "summary": "UAE National Guard conducts 584 search & rescue operations in 2026",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "DUBAI’S ICONIC NEW YEAR SHOW 🎇🎆🎊 The Burj Khalifa illuminates with fireworks during New Year's celebrations in Dubai, United Arab Emirates, Jan. 1, 2027. Courtesy: Christopher Pike/Reuters Visit www.gmanetwork.com/news for more updates.."
+     "text": "UAE National Guard conducts 584 search & rescue operations in 2026."
     }
    ],
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTm9WeUNiQ1l2TzBBUVE2SFNDRk1ES0UwUFdtTGI1dGM2UmprUUFiLVg1T21EUFltVGFHdklUNTlSRjFRMjR4NUZqTm1HSl8zVDNIVEgxNTJYcVg0cjVMR0ctT2hEOUhwd3Y3Wm5zODdtQkRROW5Edmw4WENBbUcyeVlsODZxQUU0bXBUNVI2Wk9hLXR5NWZtai1CR3BxbHdaVlBLM29iZXhxM0MxNm9TRExtVlhwOGp1dFRGOFBnWDFTRFlENkRvVlB0M1gwUXRUYTY0?oc=5",
+   "source": "Gulf Today",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzBmTGQxRTdtR2kzVEVtcDI4OXhlRGVEeXBWbF92R3VveXVTMld1TzNqaWVodDY2Vk5SeWtPWkpkdzZnVGJBVGM4LVJWZGlkeG1Fa2d1ajNPRnV6MUYtakpWeDFUWGxXNDl5MHZKaGZOQUZmMUx2LWdPSFF2Y0Y2dDJqaTNxMEt0c1ZvS0pEN2pFaEtmUEFPeE9lWXBvTE5WUE5CcWFrRmE?oc=5",
    "type": null,
-   "time": "2027-01-01T03:58:54Z",
+   "time": "2027-01-01T14:33:18Z",
    "countries": [
     "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "nigerian-capital-welcomes-2027-with-first-new-ye",
-   "country": "Nigeria",
-   "label": "NIGERIA",
-   "lat": 9.1,
-   "lon": 8.7,
-   "flag": "🇳🇬",
-   "severity": "info",
-   "category": "World",
-   "headline": "Nigerian capital welcomes 2027 with first New Year fireworks",
-   "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Nigerian capital welcomes 2027 with first New Year fireworks."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T07:08:24Z",
-   "countries": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "uae-fuel-prices-fall-again-how-much-you-will-sav",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "UAE fuel prices fall again: How much you will save on petrol, diesel in January",
-   "summary": "UAE fuel prices fall again: How much you will save on petrol, diesel in January",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE fuel prices fall again: How much you will save on petrol, diesel in January."
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXBwbkdidXUyRFlaZVh3dU1PTm1XVENhQmNGSUV5UnplMVlRamVGNHg0Tm1ld3N4amtvZzktX2dZQVk3ckp0QUhMbFNvMDRoLWFhZy0xWV9hdEptV1Q1b1UtY2U1N1ZUT29wVl8xbEExYXJ4RzR3UVF6Nlo1Nk1NNVBtYm9HOTJKMWpMTE5SQ2hDWHp4X2pyTnBkbUV0dGYwWnVxZXo0Z1JZRnFJcEZxd2xaNnUzZXdpNmY5b1ZxcEJxNWhUbHpzT21FNkhLNV80dXNYd1V30gHoAUFVX3lxTE1CT3pBY0o3aDVyek5UZEh5VXZIbGNiMmRpS3A2M0JjTVlyaXJjWV9xQVVoM2hCYXdBMmxtRVFoVXhGQzFkTC1rd0FWWmNYTnhPZG9NWjRWYUlPQ0VaM3hSMU1vZG1RWWdIQUFzbUU1d3JhSmJBS2dFcGFEX3k1V3RHRkNESGNtNHdVRENpNGxWWjlWS1hndVduVTNxOU9qZV9rYkprSGk5NWdicndMczZ6ZVA3T0taYUJKaGswNzRHejVrY3Q0MGtwWHZnYWpLU0FvazVXbDJuSW9ITnk1cHNqTHZzcUpPQi0?oc=5",
-   "type": null,
-   "time": "2027-01-01T03:55:56Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "defence-and-defiance",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "Defence And Defiance",
-   "summary": "SHIFTING GEARS: A banner in Tehran depicted the mood in the early days of the conflict. Iran preferred peace and love, but, when provoked, it did not hesitate in showing its resilient, defiant side. AS the saying goes, ‘he who God favours has foolish enemies’.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Defence And Defiance."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Okay, what else?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "SHIFTING GEARS: A banner in Tehran depicted the mood in the early days of the conflict. Iran preferred peace and love, but, when provoked, it did not hesitate in showing its resilient, defiant side. AS the saying goes, ‘he who God favours has foolish enemies’."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055179/defence-and-defiance",
-   "type": null,
-   "time": "2027-01-01T04:01:47Z",
-   "countries": [
-    "Iran"
    ]
   },
   {
@@ -358,45 +406,107 @@
    ]
   },
   {
-   "id": "atlanta-atl-to-abu-dhabi-auh-january-2028-flight",
+   "id": "-we-reject-refute-and-condemn-india-slams-pakist",
+   "country": "Bangladesh",
+   "label": "BANGLADESH",
+   "lat": 23.7,
+   "lon": 90.4,
+   "flag": "🇧🇩",
+   "severity": "info",
+   "category": "World",
+   "headline": "‘We reject, refute and condemn’: India slams Pakistan over allegations of meddling in Bangladesh, fuelling",
+   "summary": "‘We reject, refute and condemn’: India slams Pakistan over allegations of meddling in Bangladesh, fuelling",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "‘We reject, refute and condemn’: India slams Pakistan over allegations of meddling in Bangladesh, fuelling."
+    }
+   ],
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPb1BoemQtdXdoWjBwb2c0LURRNElrd0F2TEx3TEFBU1FlTWVmSWE1U0pxSkJ5anFyR3JMVU05LWh3aUVQemJWcE5xeXN5RUluOW9YelUtV1IzbW5IOVdhVE9kTW5VUC05V3dPU2NPV0ZtMXYyMEJvMV9jUGdqMXlnNWxDaVp0UE94WGRzMGpBbUNyZW9qcWdtQk5na29veWdiM2RwN3hOaDhOT2NuX2ZGZGlQVlh1RXc4ajZkOFg0bVVrRlBQcjY0Mmt1TUQxakFuZ3RRNWVjem1UY0ZwX0o3ejdnemp2NTRCQ3ZCcDVTRWJ6NF9jcUxTWDJKMVF1Rjk3eV9TV2R2ZjhJd9IBjwJBVV95cUxOOW45VXlpakhNMU9oQ1JGOFBJclE2bVFIV1JUNzNxdFpFWXRvZ0k4amFMOWhrQmJUdEpvSV9MSEl1Ri1CbHdYMDdudEU5Q1A1MDFucVRpcVpJWklmNjBMUC1sQzFrd253NjJCQ05nbTlqN2RHaFBuQTE4THJTSzJkQ3NvaldsU0stSW9NaUpsZUl6c3hRNklPV2hlc0ZOYVZrMEhqeEY2Y3Z2bmQwRnJIdjRCSGJMZHgwZFh1WnJObENXUUFMQkd6NzVNaEVhZE1BRVV2dTBTQ2RJRnRhOUFxNEZVc2V1Tm5CMWw1Nk5vR3phRHJfTjhVMTJtOGt5Vkt4enNaSEZ1SkhGRmp1dms4?oc=5",
+   "type": null,
+   "time": "2027-01-01T12:27:28Z",
+   "countries": [
+    "Bangladesh",
+    "India",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "russia-bookends-ceasefires-with-attacks-so-ukrai",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+   "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russia bookends ceasefires with attacks so Ukraine gets no respite."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T12:52:59Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "from-dubai-to-mecca-iran-war-exposes-gulf-touris",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
    "lon": 55.3,
    "flag": "🇦🇪",
-   "severity": "watch",
+   "severity": "critical",
    "category": "UAE",
-   "headline": "Atlanta (ATL) to Abu Dhabi (AUH) January 2028 Flight Schedule",
-   "summary": "Atlanta (ATL) to Abu Dhabi (AUH) January 2028 Flight Schedule",
+   "headline": "From Dubai to Mecca, Iran war exposes Gulf tourism divide - Al-Monitor",
+   "summary": "From Dubai to Mecca, Iran war exposes Gulf tourism divide - Al-Monitor",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Atlanta (ATL) to Abu Dhabi (AUH) January 2028 Flight Schedule."
+     "text": "From Dubai to Mecca, Iran war exposes Gulf tourism divide - Al-Monitor."
     }
    ],
-   "source": "FlyTeam",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USFpsZjd2UFJDek1RNjllVi1DM0Zzc3JsdHgwZDJ0cm1hMjU2dkZOZU9IUzg1LVFKWjVXTDRJdU95RnFxN052ejh0NENDeThTZWNhclhGaG9OY1BZYU1xWFFqYnBYVnJXV29DQ3l3Wms3bFpoYmc?oc=5",
+   "source": "Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0xwTTUzZzhoLVNvcVdvNlExMlpCMW5kdVcxNm42YUdMb1dVekJJbEpYQXQ1N0FhRW5zakROTGNOUGxUbUZRNi1JbGF1OVNXVzJ4NFFfcDRyTWhhUVRWTjJuVmZlT29NeGVPN0d5WDhHdGNDUXFFdkZMYlN3SFdmRWhqVXBPMi1pbFI2U0lhRW04LWI4SDg5Sg?oc=5",
    "type": null,
-   "time": "2027-01-01T00:18:35Z",
+   "time": "2027-01-01T08:46:20Z",
    "countries": [
-    "United Arab Emirates"
+    "United Arab Emirates",
+    "Iran"
    ]
   },
   {
-   "id": "fo-slams-india-s-recurring-practice-of-implicati",
-   "country": "India",
-   "label": "INDIA",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
+   "id": "cuba-ready-for-serious-us-talks-after-attack-wha",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Business",
-   "headline": "FO slams India's 'recurring practice of implicating Pakistan in every incident'",
-   "summary": "The Foreign Office (FO) on Thursday rejected “baseless allegations” made by India’s National Investigation Agency (NIA) in its year-end report, slamming its “recurring practice of implicating Pakistan in every incident”.",
+   "category": "World",
+   "headline": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+   "summary": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "FO slams India's 'recurring practice of implicating Pakistan in every incident'."
+     "text": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?."
     },
     {
      "role": "COMMANDER",
@@ -404,144 +514,40 @@
     },
     {
      "role": "ANALYST",
-     "text": "The Foreign Office (FO) on Thursday rejected “baseless allegations” made by India’s National Investigation Agency (NIA) in its year-end report, slamming its “recurring practice of implicating Pakistan in every incident”."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
-   "type": null,
-   "time": "2026-12-31T19:28:40Z",
-   "countries": [
-    "India",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "putin-hails-war-effort-as-russians-wish-for-peac",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Putin hails war effort as Russians wish for peace",
-   "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Putin hails war effort as Russians wish for peace."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory."
+     "text": "Cuba has stressed that the US should respect Havana's sovereignty and international law."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T06:01:15Z",
+   "time": "2027-01-01T10:37:01Z",
    "countries": [
-    "Russia",
-    "Ukraine"
+    "United States of America"
    ]
   },
   {
-   "id": "ukraine-s-zelenskyy-urges-country-to-stand-stron",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-   "summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+   "id": "executions-in-saudi-arabia-said-to-drop-30-in-20",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "info",
+   "category": "Middle East",
+   "headline": "Executions in Saudi Arabia said to drop 30% in 2026",
+   "summary": "Executions in Saudi Arabia said to drop 30% in 2026",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Ukraine’s Zelenskyy urges country to stand strong against Russia."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion."
+     "text": "Executions in Saudi Arabia said to drop 30% in 2026."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1A2UUVsMWRZRmM0UWNxdU16V21XdVF1dC1QS3ZvNlphUFJEY3FrM09wSHBsXzVQdUpmdmtKbEhnR3Q0b1dYMzJ2QlVwNEwxd2Q1SHJDenFLejFsZGJBSndkUmRhOFU1NkR5QlBLVXdEWG0tWnVwY0FZVmdsZUtveUlkTWx1ZHJqX2VwQUpPeHhVTEZBRDhjVjd6Y3c?oc=5",
    "type": null,
-   "time": "2027-01-01T05:54:42Z",
+   "time": "2027-01-01T09:51:31Z",
    "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "jump-in-oil-prices-serves-as-reminder-of-iran-wa",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-   "summary": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll."
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
-   "type": null,
-   "time": "2026-12-31T21:06:10Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "from-australia-to-kenya-to-south-korea-crowds-ri",
-   "country": "Australia",
-   "label": "AUSTRALIA",
-   "lat": -25.3,
-   "lon": 133.8,
-   "flag": "🇦🇺",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "From Australia to Kenya to South Korea, crowds ring in 2027 with fireworks and hopes for peace",
-   "summary": "THERE can be no dearth of New Year resolutions for a country beset with crises. From political divisions and financial struggles to the rising arc of terrorism, the adversities are endless.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "From Australia to Kenya to South Korea, crowds ring in 2027 with fireworks and hopes for peace."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What does it mean for prices?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "THERE can be no dearth of New Year resolutions for a country beset with crises. From political divisions and financial struggles to the rising arc of terrorism, the adversities are endless."
-    }
-   ],
-   "source": "WESH",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXJKcVRZYm9QVmhNb1BhZFlMVmFUWmQ0R1VtRVNUU0JrMHVMdkxvQm1tMGMwQ3VVS01YNHhydDV2Z1NDRk9NWnNCOUxBaGJYbmJwODlMZktuU2RfQWJ5SHQ4d3BPVmhOMlhhZjJFWE4tV1BaeEZtTlJQM1JPM2dzN0tSZEtSNXJScmFNLVpuVUdXMHhKaGdBRWtNdjZkZ3M?oc=5",
-   "type": null,
-   "time": "2027-01-01T03:42:00Z",
-   "countries": [
-    "Australia",
-    "Kenya",
-    "South Korea"
+    "Saudi Arabia"
    ]
   }
  ]
