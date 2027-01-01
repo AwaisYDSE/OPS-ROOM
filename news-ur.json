@@ -1,31 +1,40 @@
 {
- "updated": "2026-12-31T18:52:29.631159Z",
+ "updated": "2027-01-01T07:42:58.243230Z",
  "generator": "rss",
  "lang": "ur",
  "stories": [
   {
-   "id": "pakistan-says-45-militants-23-soldiers-killed-in",
-   "country": "Pakistan",
-   "label": "پاکستان",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "trump-says-nothing-imminent-on-iran-strikes-as-t",
+   "country": "United States of America",
+   "label": "ریاستہائے متحدہ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Pakistan",
-   "headline": "پاکستان کا کہنا ہے کہ دو مختلف جھڑپوں میں 45 عسکریت پسند، 23 فوجی مارے گئے۔",
-   "summary": "پاکستان کا کہنا ہے کہ دو مختلف جھڑپوں میں 45 عسکریت پسند، 23 فوجی مارے گئے۔",
+   "category": "World",
+   "headline": "ٹرمپ کا کہنا ہے کہ ایران کے حملوں پر 'کچھ بھی قریب نہیں' کیونکہ تہران علاقائی مذاکرات کا خواہاں ہے۔",
+   "summary": "امریکہ اور ایران کے درمیان نئے سرے سے دشمنی کے خدشات کے درمیان علاقائی سفارتی کوششیں تیز ہو رہی ہیں۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "پاکستان کا کہنا ہے کہ دو مختلف جھڑپوں میں 45 عسکریت پسند، 23 فوجی مارے گئے۔"
+     "text": "ٹرمپ کا کہنا ہے کہ ایران کے حملوں پر 'کچھ بھی قریب نہیں' کیونکہ تہران علاقائی مذاکرات کا خواہاں ہے۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "کوئی جانی نقصان؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "امریکہ اور ایران کے درمیان نئے سرے سے دشمنی کے خدشات کے درمیان علاقائی سفارتی کوششیں تیز ہو رہی ہیں۔"
     }
    ],
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
    "type": null,
-   "time": "2026-12-31T16:31:59Z",
+   "time": "2027-01-01T02:59:49Z",
    "countries": [
-    "Pakistan"
+    "United States of America",
+    "Iran"
    ]
   },
   {
@@ -63,210 +72,32 @@
    ]
   },
   {
-   "id": "america-s-newest-national-park-is-in-georgia",
-   "country": "United States of America",
-   "label": "ریاستہائے متحدہ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "new-year-s-day-pakistan",
+   "country": "Pakistan",
+   "label": "پاکستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "info",
-   "category": "World",
-   "headline": "امریکہ کا تازہ ترین نیشنل پارک جارجیا میں ہے۔",
-   "summary": "امریکہ کا تازہ ترین نیشنل پارک جارجیا میں ہے۔",
+   "category": "Pakistan",
+   "headline": "نئے سال کا دن پاکستان",
+   "summary": "نئے سال کا دن پاکستان",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "امریکہ کا تازہ ترین نیشنل پارک جارجیا میں ہے۔"
+     "text": "نئے سال کا دن پاکستان۔"
     }
    ],
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamN5ZlZlQW1BcE55Q1p1T0pFVXFscTA0YTRCU3ExRHRhZHlEZ2dVVDNxUGwtTlVwcmdsX1pWQ3NFU2U0NE5LbFpBeEcyX2QtN2VUTHpTQ3JiZ0VELUZNTndUbFlidk0yLVVTbHRVR3h6SWdRWEdmaUU1STdVWlFMRw?oc=5",
+   "source": "chronicleonline.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUVQOEwySHRaWHhLZ2gwWTZhRklhZlNWa014VFNGSmYyTjlmWTVySEZCTjl4NE5qbWpER2JRSFdtQmU2djZfRmJ0emVPa0p5ZDE4SHpvY0xZUHB2MjN3VXVVbEtseUlDY1EtSTV2RXZxMUtteWFCV0JaaENSd0ZEV2RhRGk5U0FfU2xkMHhCTTJWSi1UU3NtT2ppaFpkaXhnd1ptc0EtYWZzYjRwV2FFeTRzQQ?oc=5",
    "type": null,
-   "time": "2026-12-31T15:38:44Z",
+   "time": "2027-01-01T05:19:58Z",
    "countries": [
-    "United States of America"
+    "Pakistan"
    ]
   },
   {
-   "id": "russia-and-ukraine-swap-hundreds-more-prisoners-",
-   "country": "Russia",
-   "label": "روس",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "روس اور یوکرین نے نئے سال کی جنگ بندی کے تحت مزید سینکڑوں قیدیوں کا تبادلہ کیا ہے۔",
-   "summary": "میئر نے بتایا کہ 48 گھنٹے کی جنگ بندی کے پہلے دن یوکرین کے شہر کھارکیو میں ایک نوجوان روسی ڈرون سے مارا گیا۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "روس اور یوکرین نے نئے سال کی جنگ بندی کے تحت مزید سینکڑوں قیدیوں کا تبادلہ کیا ہے۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "اس کے پیچھے کون ہے؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "میئر نے بتایا کہ 48 گھنٹے کی جنگ بندی کے پہلے دن یوکرین کے شہر کھارکیو میں ایک نوجوان روسی ڈرون سے مارا گیا۔"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-31T14:55:56Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "iran-ready-for-war-foreign-minister-says-as-u-s-",
-   "country": "Iran",
-   "label": "ایران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "ایران 'جنگ کے لیے تیار ہے،' وزیر خارجہ کہتے ہیں، جیسا کہ امریکی حملے پر غور کر رہا ہے۔",
-   "summary": "ایران 'جنگ کے لیے تیار ہے،' وزیر خارجہ کہتے ہیں، جیسا کہ امریکی حملے پر غور کر رہا ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ایران 'جنگ کے لیے تیار ہے،' وزیر خارجہ کہتے ہیں، جیسا کہ امریکی حملے پر غور کر رہا ہے۔"
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHVTTFUyY3FmV2VqNDlmME9JeXNhUnFHYm4wZXpMNWxmM19sbjM2R0VIdnpUZVo5Q1JXaHVMSzRFVHl6MnBSd19qZkxBZHQzOFBqdUV4QWJNcUJmVVhwQXZGeXpobG5WRkVGV1VtcUFtemxtWVcycUtpT1JiVzVpdmVyVG8wUlgtMW92TVRTSkhoLWlDMVE?oc=5",
-   "type": null,
-   "time": "2026-12-31T15:08:32Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "oil-prices-rise-more-than-6-as-trump-weighs-iran",
-   "country": "United States of America",
-   "label": "ریاستہائے متحدہ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "تیل کی قیمتوں میں 6 فیصد سے زیادہ اضافہ ہوا ہے کیونکہ ٹرمپ نے ایران پر حملہ کیا ہے۔",
-   "summary": "تیل کی قیمتوں میں 6 فیصد سے زیادہ اضافہ ہوا ہے کیونکہ ٹرمپ نے ایران پر حملہ کیا ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "تیل کی قیمتوں میں 6 فیصد سے زیادہ اضافہ ہوا ہے کیونکہ ٹرمپ نے ایران پر حملہ کیا ہے۔"
-    }
-   ],
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
-   "type": null,
-   "time": "2026-12-31T11:34:00Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "dubai-fireworks-2027-live-uae-rings-in-the-new-y",
-   "country": "United Arab Emirates",
-   "label": "متحدہ عرب امارات",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "دبئی آتش بازی 2027 لائیو: یو اے ای میں نئے سال کی گھنٹی بجی۔",
-   "summary": "دبئی آتش بازی 2027 لائیو: یو اے ای میں نئے سال کی گھنٹی بجی۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "دبئی آتش بازی 2027 لائیو: یو اے ای میں نئے سال کی گھنٹی بجی۔"
-    }
-   ],
-   "source": "Daily Gate City",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUGFKSVBGZWQyREdSMy1mVGJEcHpNWXBrWm85eXhyTHhwVGl0NzNVa3dXN01BNEROTEY2VWdXYW9IN1kwcURqR0FDdFRxZDliWmdabGZxZ3JUWklWczV6ZWRoMUpOMmtWalVDd2Vva19YNXhTNTktbTJXX3hUaUQxNzZHRVN2cjM3bWQ3Q012a2p1NXdKT0FGQkVrY2x1RHdTUDVSUVRjVWFJT1RzOFR2X1FWY0RuWkhYUEpOeWF2VEJRQlJVVTY0T0FZRFZJeEhKMTVtT1otVUY5d1U?oc=5",
-   "type": null,
-   "time": "2026-12-31T08:07:06Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "on-the-ground-in-cuba-after-us-strikes",
-   "country": "United States of America",
-   "label": "ریاستہائے متحدہ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "امریکی حملوں کے بعد کیوبا میں زمین پر",
-   "summary": "بی بی سی کی ول گرانٹ اس جزیرے پر اتری ہے جب امریکہ نے ہوانا کی بندرگاہ کے ایک گودام پر حملہ کیا، اور دعویٰ کیا کہ یہ ایک ’اٹیک ڈرون‘ کی سہولت تھی۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "امریکی حملوں کے بعد کیوبا میں زمین پر۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "کوئی جانی نقصان؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "بی بی سی کی ول گرانٹ اس جزیرے پر اتری ہے جب امریکہ نے ہوانا کی بندرگاہ کے ایک گودام پر حملہ کیا، اور دعویٰ کیا کہ یہ ایک ’اٹیک ڈرون‘ کی سہولت تھی۔"
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-   "type": "VIDEO",
-   "time": "2026-12-30T19:59:03Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "russia-ukraine-accuse-each-other-of-truce-breach",
-   "country": "Russia",
-   "label": "روس",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "روس اور یوکرین نے ایک دوسرے پر جنگ بندی کی خلاف ورزی کا الزام لگاتے ہوئے 700 قیدیوں کا تبادلہ کیا۔",
-   "summary": "روس نے فرنٹ لائن پر لڑائی میں کمی کی اطلاع دی ہے لیکن جنگ کے خاتمے کی کوششیں تعطل کا شکار ہیں۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "روس اور یوکرین نے ایک دوسرے پر جنگ بندی کی خلاف ورزی کا الزام لگاتے ہوئے 700 قیدیوں کا تبادلہ کیا۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ہم اب تک کیا جانتے ہیں؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "روس نے فرنٹ لائن پر لڑائی میں کمی کی اطلاع دی ہے لیکن جنگ کے خاتمے کی کوششیں تعطل کا شکار ہیں۔"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-31T16:05:31Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "pakistan-says-over-4-800-militants-killed-in-pas",
+   "id": "pakistan-says-23-soldiers-45-fighters-killed-in-",
    "country": "Pakistan",
    "label": "پاکستان",
    "lat": 30.4,
@@ -274,105 +105,282 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "پاکستان کا کہنا ہے کہ گزشتہ سال 4,800 سے زیادہ عسکریت پسند مارے گئے، جن میں سے 22 حالیہ لڑائی میں مارے گئے۔",
-   "summary": "پاکستان کا کہنا ہے کہ گزشتہ سال 4,800 سے زیادہ عسکریت پسند مارے گئے، جن میں سے 22 حالیہ لڑائی میں مارے گئے۔",
+   "headline": "پاکستان کا کہنا ہے کہ دو صوبوں میں 23 فوجی، 45 جنگجو مارے گئے۔",
+   "summary": "پاکستان کا کہنا ہے کہ دو صوبوں میں 23 فوجی، 45 جنگجو مارے گئے۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "پاکستان کا کہنا ہے کہ گزشتہ سال 4,800 سے زیادہ عسکریت پسند مارے گئے، جن میں سے 22 حالیہ لڑائی میں مارے گئے۔"
+     "text": "پاکستان کا کہنا ہے کہ دو صوبوں میں 23 فوجی، 45 جنگجو مارے گئے۔"
     }
    ],
-   "source": "Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTRnVkNnRlR2dkxFUE9oS2lQU3RQLVNxY1RpY2I0UjU5TnVtWnpXZWl1dlJycTUtemdqRDZKNk83UkJTWkRLZ1VISWhCTTRnSmNYdk0zbm9uUFhPUDdMeXJMYy1HSUZqYzFGYXZvamN0UU5sTUhWV0psbUx4b0d3VzFVc3dEZW5aRDgydVVmRW9JdVZmMkQyc3dkdC1pMTd4akRSZ01TWFZsSGhOZy05OHlmN09HSHhkckgxd3p4UGhpUVBYSy1TenJiX2MxTVU3NlVJc1BIbFlBX3pyVXc?oc=5",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlpVMlU1LWh0NDF5MVRUQXU1Yy1UWWlJZVdFRWtlT0dSQmNHSnZ1WHV3Z3pOeC10aHV3YVE1MTB5dHp5d1RZZmItZjR6aXlhbUpqVmpWTEZrSE1JczJIVHZsQVNRWTBmUEJFN0tKQmJXRUpZb01kaFozUFhLR1BFb1B4QnFfNE9nTjRXWkhzZTVjQ2tkYUs0TXZ0V054Vlk0UjdZbjdR0gGrAUFVX3lxTE5XTktrejl5ZHo2LXlPUDFHZThzYTdBR2tkT3VicUkzMTdObWNnSHpkY3Y5U2l3VkVlQnBHdkNqYldMdkVORW0xRnctR2VnZDhsRkVyUzFxemExR1h2QnFsTGNXRmF3Q1JLNG1fWjltWGJUQ2NDOTR3eWFFaEtsTkthdDlZUGVmbDBuVXhfWk5DOFpqenhxLXk2TjNXajZ3clBNWWR4amQxMGVuWQ?oc=5",
    "type": null,
-   "time": "2026-12-31T17:23:18Z",
+   "time": "2026-12-31T20:50:41Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "18-soldiers-martyred-in-noshki-attack-5-in-kp-op",
+   "id": "russia-and-ukraine-exchange-more-prisoners-as-ne",
+   "country": "Russia",
+   "label": "روس",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "روس اور یوکرین نے خلاف ورزیوں کے دعووں کے باوجود نئے سال کی جنگ بندی کی وجہ سے مزید قیدیوں کا تبادلہ کیا۔",
+   "summary": "دونوں طرف سے خلاف ورزیوں کے دعووں کے باوجود 48 گھنٹے کی جنگ بندی بڑی حد تک برقرار دکھائی دیتی ہے، جیسا کہ یوکرین کا کہنا ہے کہ پہلے دن تین افراد مارے گئے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "روس اور یوکرین نے خلاف ورزیوں کے دعووں کے باوجود نئے سال کی جنگ بندی کی وجہ سے مزید قیدیوں کا تبادلہ کیا۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "کوئی جانی نقصان؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "دونوں طرف سے خلاف ورزیوں کے دعووں کے باوجود 48 گھنٹے کی جنگ بندی بڑی حد تک برقرار دکھائی دیتی ہے، جیسا کہ یوکرین کا کہنا ہے کہ پہلے دن تین افراد مارے گئے۔"
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-31T20:15:31Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "intervene-we-must",
    "country": "Pakistan",
    "label": "پاکستان",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Tech",
-   "headline": "نوشکی حملے میں 18 فوجی شہید، کے پی آپریشن میں 5۔ 45 دہشت گرد مارے گئے: آئی ایس پی آر",
-   "summary": "فوج کے میڈیا افیئرز ونگ نے جمعرات کو بتایا کہ بلوچستان کے ضلع نوشکی کے قریب ایک سیکیورٹی چوکی پر دہشت گردوں کے حملے کے نتیجے میں 18 جوان شہید ہوئے، جب کہ علاقے میں کل 23 دہشت گردوں کو ہلاک کر دیا گیا۔",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "ہمیں مداخلت کرنی چاہیے۔",
+   "summary": "\"میں اساتذہ کو خود تربیت دیتا ہوں جہاں میں کر سکتا ہوں، میں اپنے سینئر اساتذہ کو جہاں ممکن ہو، بطور سرپرست اور ٹرینر کام کرنے کے لیے کہتا ہوں، لیکن حقیقت یہ ہے کہ میرے پاس وسائل نہیں ہیں کہ اساتذہ کی خدمات حاصل کرتے وقت بہت زیادہ منتخب ہو سکوں، یا اساتذہ کی تربیت اور معاونت پر بہت زیادہ خرچ کروں۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "نوشکی حملے میں 18 فوجی شہید، کے پی آپریشن میں 5۔ 45 دہشت گرد مارے گئے: آئی ایس پی آر۔"
+     "text": "ہمیں مداخلت کرنی چاہیے۔"
     },
     {
      "role": "COMMANDER",
-     "text": "اس کے پیچھے کون ہے؟"
+     "text": "اقدام کیوں؟"
     },
     {
      "role": "ANALYST",
-     "text": "فوج کے میڈیا افیئرز ونگ نے جمعرات کو بتایا کہ بلوچستان کے ضلع نوشکی کے قریب ایک سیکیورٹی چوکی پر دہشت گردوں کے حملے کے نتیجے میں 18 جوان شہید ہوئے، جب کہ علاقے میں کل 23 دہشت گردوں کو ہلاک کر دیا گیا۔"
+     "text": "\"میں اساتذہ کو خود تربیت دیتا ہوں جہاں میں کر سکتا ہوں، میں اپنے سینئر اساتذہ کو جہاں ممکن ہو، بطور سرپرست اور ٹرینر کام کرنے کے لیے کہتا ہوں، لیکن حقیقت یہ ہے کہ میرے پاس وسائل نہیں ہیں کہ اساتذہ کی خدمات حاصل کرتے وقت بہت زیادہ منتخب ہو سکوں، یا اساتذہ کی تربیت اور معاونت پر بہت زیادہ خرچ کروں۔"
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+   "url": "https://www.dawn.com/news/2055128/intervene-we-must",
    "type": null,
-   "time": "2026-12-31T17:08:37Z",
+   "time": "2027-01-01T03:36:24Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "houthis-deploy-mines-at-oil-chokepoint-in-southe",
-   "country": "Yemen",
-   "label": "یمن",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
+   "id": "trump-iran-strikes-no-decision-yet-oil-jumps-nea",
+   "country": "United States of America",
+   "label": "ریاستہائے متحدہ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "سعودی فوج کا کہنا ہے کہ حوثی جنوبی بحیرہ احمر میں تیل کے چوکیوں پر بارودی سرنگیں نصب کر رہے ہیں۔",
-   "summary": "سعودی فوج کا کہنا ہے کہ حوثی جنوبی بحیرہ احمر میں تیل کے چوکیوں پر بارودی سرنگیں نصب کر رہے ہیں۔",
+   "category": "World",
+   "headline": "ٹرمپ کا ایران پر حملہ: ابھی کوئی فیصلہ نہیں، تیل میں تقریباً 7 فیصد اضافہ – روزنامہ پاکستان",
+   "summary": "ٹرمپ کا ایران پر حملہ: ابھی کوئی فیصلہ نہیں، تیل میں تقریباً 7 فیصد اضافہ – روزنامہ پاکستان",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "سعودی فوج کا کہنا ہے کہ حوثی جنوبی بحیرہ احمر میں تیل کے چوکیوں پر بارودی سرنگیں نصب کر رہے ہیں۔"
+     "text": "ٹرمپ کے ایران حملے: ابھی تک کوئی فیصلہ نہیں، تیل میں تقریباً 7 فیصد اضافہ – روزنامہ پاکستان۔"
     }
    ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55WDNNZnVpMnp3WHJnYmJOZFl0NXlDSkNqMTR2dXoxby1oeXM5STE1dC1JeWhoZjZlazNz?oc=5",
    "type": null,
-   "time": "2026-12-31T16:18:46Z",
+   "time": "2027-01-01T05:42:24Z",
    "countries": [
-    "Yemen",
-    "Saudi Arabia"
+    "United States of America",
+    "Iran",
+    "Pakistan"
    ]
   },
   {
-   "id": "pakistani-minister-condemns-attacks-on-saudi-ara",
-   "country": "Saudi Arabia",
-   "label": "سعودی عرب",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "پاکستانی وزیر کی سعودی عرب پر حملوں کی مذمت، علاقائی کشیدگی میں کمی کا مطالبہ",
-   "summary": "پاکستانی وزیر کی سعودی عرب پر حملوں کی مذمت، علاقائی کشیدگی میں کمی کا مطالبہ",
+   "id": "dubai-s-iconic-new-year-show-the-burj-khalifa-il",
+   "country": "United Arab Emirates",
+   "label": "متحدہ عرب امارات",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "دبئی کا مشہور نئے سال کا شو 🎇🎆🎊 دبئی، متحدہ عرب امارات میں یکم جنوری 2027 کو نئے سال کی تقریبات کے دوران برج خلیفہ آتش بازی سے روشن ہوا۔",
+   "summary": "دبئی کا مشہور نئے سال کا شو 🎇🎆🎊 دبئی، متحدہ عرب امارات میں یکم جنوری 2027 کو نئے سال کی تقریبات کے دوران برج خلیفہ آتش بازی سے روشن ہوا۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "پاکستانی وزیر کی سعودی عرب پر حملوں کی مذمت، علاقائی کشیدگی میں کمی کا مطالبہ۔"
+     "text": "دبئی کے مشہور نئے سال کا شو 🎇🎆🎊 دبئی، متحدہ عرب امارات، یکم جنوری 2027 کو نئے سال کی تقریبات کے دوران برج خلیفہ آتش بازی سے روشن ہو گیا۔"
     }
    ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1pYQnpvam04SmJpU21jcTVkQl9fd2EzQlZ4eVZLU3dwT2FlZFQ1M0JheVhtYVpJT2pQX0NzTWFMeVBoZi02bzhjVVVwUUZ2Z1Raclh3bW9DVXp0ajVRVENsMTBmN3VxRU1KSHQ5SDdodEM5cG5vYzJDajFFcG5PVTZheVl1Ukw1TXp0WGdZUnBxVGI4S1Z4d25XenY4aTNIQmptb1pqYjdQRk1qYTFRVlI1aHdTaFplSDU5bEgxTjBZdms?oc=5",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTm9WeUNiQ1l2TzBBUVE2SFNDRk1ES0UwUFdtTGI1dGM2UmprUUFiLVg1T21EUFltVGFHdklUNTlSRjFRMjR4NUZqTm1HSl8zVDNIVEgxNTJYcVg0cjVMR0ctT2hEOUhwd3Y3Wm5zODdtQkRROW5Edmw4WENBbUcyeVlsODZxQUU0bXBUNVI2Wk9hLXR5NWZtai1CR3BxbHdaVlBLM29iZXhxM0MxNm9TRExtVlhwOGp1dFRGOFBnWDFTRFlENkRvVlB0M1gwUXRUYTY0?oc=5",
    "type": null,
-   "time": "2026-12-31T18:27:12Z",
+   "time": "2027-01-01T03:58:54Z",
    "countries": [
-    "Saudi Arabia",
-    "Pakistan"
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "nigerian-capital-welcomes-2027-with-first-new-ye",
+   "country": "Nigeria",
+   "label": "نائیجیریا",
+   "lat": 9.1,
+   "lon": 8.7,
+   "flag": "🇳🇬",
+   "severity": "info",
+   "category": "World",
+   "headline": "نائجیریا کے دارالحکومت نے نئے سال کے پہلے آتش بازی کے ساتھ 2027 کا استقبال کیا۔",
+   "summary": "نائیجیریا کے دارالحکومت ابوجا نے اپنے نئے سال کے پہلے سرکاری آتش بازی کے شو کے ساتھ 2027 کا استقبال کیا۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "نائجیریا کے دارالحکومت نے نئے سال کے پہلے آتش بازی کے ساتھ 2027 کا استقبال کیا۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ٹھیک ہے، اور کیا؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "نائیجیریا کے دارالحکومت ابوجا نے اپنے نئے سال کے پہلے سرکاری آتش بازی کے شو کے ساتھ 2027 کا استقبال کیا۔"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T07:08:24Z",
+   "countries": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "uae-fuel-prices-fall-again-how-much-you-will-sav",
+   "country": "United Arab Emirates",
+   "label": "متحدہ عرب امارات",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "متحدہ عرب امارات کے ایندھن کی قیمتیں ایک بار پھر گر گئیں: جنوری میں آپ پٹرول اور ڈیزل پر کتنی بچت کریں گے؟",
+   "summary": "متحدہ عرب امارات کے ایندھن کی قیمتیں ایک بار پھر گر گئیں: جنوری میں آپ پٹرول اور ڈیزل پر کتنی بچت کریں گے؟",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "متحدہ عرب امارات کے ایندھن کی قیمتیں ایک بار پھر گر گئیں: جنوری میں آپ پٹرول اور ڈیزل پر کتنی بچت کریں گے؟"
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXBwbkdidXUyRFlaZVh3dU1PTm1XVENhQmNGSUV5UnplMVlRamVGNHg0Tm1ld3N4amtvZzktX2dZQVk3ckp0QUhMbFNvMDRoLWFhZy0xWV9hdEptV1Q1b1UtY2U1N1ZUT29wVl8xbEExYXJ4RzR3UVF6Nlo1Nk1NNVBtYm9HOTJKMWpMTE5SQ2hDWHp4X2pyTnBkbUV0dGYwWnVxZXo0Z1JZRnFJcEZxd2xaNnUzZXdpNmY5b1ZxcEJxNWhUbHpzT21FNkhLNV80dXNYd1V30gHoAUFVX3lxTE1CT3pBY0o3aDVyek5UZEh5VXZIbGNiMmRpS3A2M0JjTVlyaXJjWV9xQVVoM2hCYXdBMmxtRVFoVXhGQzFkTC1rd0FWWmNYTnhPZG9NWjRWYUlPQ0VaM3hSMU1vZG1RWWdIQUFzbUU1d3JhSmJBS2dFcGFEX3k1V3RHRkNESGNtNHdVRENpNGxWWjlWS1hndVduVTNxOU9qZV9rYkprSGk5NWdicndMczZ6ZVA3T0taYUJKaGswNzRHejVrY3Q0MGtwWHZnYWpLU0FvazVXbDJuSW9ITnk1cHNqTHZzcUpPQi0?oc=5",
+   "type": null,
+   "time": "2027-01-01T03:55:56Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "defence-and-defiance",
+   "country": "Iran",
+   "label": "ایران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "دفاع اور دفاع",
+   "summary": "بدلتے گیئرز: تہران میں ایک بینر نے تنازع کے ابتدائی دنوں کے مزاج کو دکھایا۔ ایران نے امن اور محبت کو ترجیح دی، لیکن جب اشتعال انگیزی کی گئی تو اس نے اپنا لچکدار، منحرف پہلو دکھانے میں کوئی ہچکچاہٹ محسوس نہیں کی۔ جیسا کہ کہاوت ہے، 'جس کو خدا پسند کرتا ہے اس کے احمق دشمن ہوتے ہیں'۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "دفاع اور دفاع۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ٹھیک ہے، اور کیا؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "بدلتے گیئرز: تہران میں ایک بینر نے تنازع کے ابتدائی دنوں کے مزاج کو دکھایا۔ ایران نے امن اور محبت کو ترجیح دی، لیکن جب اشتعال انگیزی کی گئی تو اس نے اپنا لچکدار، منحرف پہلو دکھانے میں کوئی ہچکچاہٹ محسوس نہیں کی۔ جیسا کہ کہاوت ہے، 'جس کو خدا پسند کرتا ہے اس کے احمق دشمن ہوتے ہیں'۔"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055179/defence-and-defiance",
+   "type": null,
+   "time": "2027-01-01T04:01:47Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "us-iran-war-7-things-uae-residents-need-to-know-",
+   "country": "United States of America",
+   "label": "ریاستہائے متحدہ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "امریکہ ایران جنگ: 7 چیزیں متحدہ عرب امارات کے باشندوں کو آج جاننے کی ضرورت ہے (1 جنوری 2027)",
+   "summary": "امریکہ ایران جنگ: 7 چیزیں متحدہ عرب امارات کے باشندوں کو آج جاننے کی ضرورت ہے (1 جنوری 2027)",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "امریکہ ایران جنگ: 7 چیزیں متحدہ عرب امارات کے باشندوں کو آج جاننے کی ضرورت ہے (1 جنوری 2027)۔"
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVBZcG94WEpHQ2EwUzd0TVJyRjVnLUx0SDN0M280XzJRcVNvU1JnbkZlbkp1ZGd2UkV0TjBzQlFhakNDWHdoTVgyNW54bkFId2Z2SGN5ejBUeFFodVRRS0pUb3EyOGNQUmVLc3loVVROMld0UllMNU1kNk80bEozSEtiVUVSMjMwSml1MkotUXhEaE5YbDkyWjB5by1BMHZSM0xIbXFRZXptYWdR0gG_AUFVX3lxTE1BbzNjZTUtUkZvVDVBaW9RLUc1RWRUVXpwWG84MUlodE5adnJINmdlUUQ5eXBXclVUSHN6cWYzaVVFOTBodWhBOENVNENNQlQ2LXFaZlV3SFRVemNPWUtFT0pNSGF5X29NdUZocmRFdW1qLTNvSmUzZi1aa1ZkUGxQc2ltb0J1VWVSaWItOW1hMDRLbF9QTzB3VGQ3UUV5SUV5bGxZV0xtdjZqM3NjeEtlaU9ISmIxVXZSeUNwQmNN?oc=5",
+   "type": null,
+   "time": "2027-01-01T04:55:58Z",
+   "countries": [
+    "United States of America",
+    "Iran",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "atlanta-atl-to-abu-dhabi-auh-january-2028-flight",
+   "country": "United Arab Emirates",
+   "label": "متحدہ عرب امارات",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "watch",
+   "category": "UAE",
+   "headline": "اٹلانٹا (ATL) سے ابوظہبی (AUH) جنوری 2028 فلائٹ شیڈول",
+   "summary": "اٹلانٹا (ATL) سے ابوظہبی (AUH) جنوری 2028 فلائٹ شیڈول",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "اٹلانٹا (ATL) سے ابوظہبی (AUH) جنوری 2028 فلائٹ شیڈول۔"
+    }
+   ],
+   "source": "FlyTeam",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USFpsZjd2UFJDek1RNjllVi1DM0Zzc3JsdHgwZDJ0cm1hMjU2dkZOZU9IUzg1LVFKWjVXTDRJdU95RnFxN052ejh0NENDeThTZWNhclhGaG9OY1BZYU1xWFFqYnBYVnJXV29DQ3l3Wms3bFpoYmc?oc=5",
+   "type": null,
+   "time": "2027-01-01T00:18:35Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -393,7 +401,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "کیا یہ تصدیق شدہ ہے؟"
+     "text": "اس کے پیچھے کون ہے؟"
     },
     {
      "role": "ANALYST",
@@ -403,136 +411,138 @@
    "source": "dawn.com",
    "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
    "type": null,
-   "time": "2026-12-31T18:31:06Z",
+   "time": "2026-12-31T19:28:40Z",
    "countries": [
     "India",
     "Pakistan"
    ]
   },
   {
-   "id": "trump-mulling-new-attacks-on-iran-us-media-repor",
+   "id": "putin-hails-war-effort-as-russians-wish-for-peac",
+   "country": "Russia",
+   "label": "روس",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "پیوٹن نے جنگی کوششوں کی تعریف کی کیونکہ روسی امن کے خواہاں ہیں۔",
+   "summary": "روسی صدر ولادی میر پیوٹن نے یوکرین میں جنگ کی حمایت کرنے پر عوام کا شکریہ ادا کیا ہے اور فتح کا عزم ظاہر کیا ہے۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "پیوٹن نے جنگی کوششوں کی تعریف کی کیونکہ روسی امن کے خواہاں ہیں۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ہم اب تک کیا جانتے ہیں؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "روس کے صدر ولادی میر پیوٹن نے یوکرین میں جنگ کی حمایت کرنے پر عوام کا شکریہ ادا کیا ہے اور فتح کا عزم ظاہر کیا ہے۔"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T06:01:15Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "ukraine-s-zelenskyy-urges-country-to-stand-stron",
+   "country": "Russia",
+   "label": "روس",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "یوکرین کے زیلنسکی نے ملک پر زور دیا کہ وہ روس کے خلاف مضبوط کھڑا ہو۔",
+   "summary": "یوکرین کے صدر ولادیمیر زیلنسکی نے یوکرین کے باشندوں پر زور دیا کہ وہ روس کے حملے کے خلاف جنگ جاری رکھیں۔",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "یوکرین کے زیلنسکی نے ملک پر زور دیا کہ وہ روس کے خلاف مضبوط کھڑا ہو۔"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "کیا یہ تصدیق شدہ ہے؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "یوکرین کے صدر ولادیمیر زیلنسکی نے یوکرین کے باشندوں پر زور دیا کہ وہ روس کے حملے کے خلاف جنگ جاری رکھیں۔"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T05:54:42Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "jump-in-oil-prices-serves-as-reminder-of-iran-wa",
    "country": "Iran",
    "label": "ایران",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "امریکی میڈیا رپورٹس کے مطابق ٹرمپ ایران پر نئے حملوں پر غور کر رہے ہیں۔",
-   "summary": "امریکی صدر ڈونلڈ ٹرمپ ایران کے خلاف نئے فوجی حملوں پر غور کر رہے ہیں، دو امریکی میڈیا اداروں نے بدھ کے روز رپورٹ کیا، جب انھوں نے کیوبا میں ایک فوجی تنصیب پر بمباری کا حکم دیا تھا۔",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "تیل کی قیمتوں میں اضافہ ایران جنگ کے معاشی نقصان کی یاد دہانی کا کام کرتا ہے۔",
+   "summary": "تیل کی قیمتوں میں اضافہ ایران جنگ کے معاشی نقصان کی یاد دہانی کا کام کرتا ہے۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "امریکی میڈیا رپورٹس کے مطابق ٹرمپ ایران پر نئے حملوں پر غور کر رہے ہیں۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "سمجھ گیا چلو۔"
-    },
-    {
-     "role": "ANALYST",
-     "text": "امریکی صدر ڈونلڈ ٹرمپ ایران کے خلاف نئے فوجی حملوں پر غور کر رہے ہیں، دو امریکی میڈیا اداروں نے بدھ کے روز رپورٹ کیا، جب انھوں نے کیوبا میں ایک فوجی تنصیب پر بمباری کا حکم دیا تھا۔"
+     "text": "تیل کی قیمتوں میں اضافہ ایران جنگ کے معاشی نقصان کی یاد دہانی کا کام کرتا ہے۔"
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054961/trump-mulling-new-attacks-on-iran-us-media-reports",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
    "type": null,
-   "time": "2026-12-31T05:20:43Z",
+   "time": "2026-12-31T21:06:10Z",
    "countries": [
-    "Iran",
-    "United States of America"
+    "Iran"
    ]
   },
   {
-   "id": "al-jazeera-cameraman-killed-in-drone-strike-on-h",
-   "country": "Sudan",
-   "label": "سوڈان",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
-   "severity": "critical",
-   "category": "World",
-   "headline": "سوڈان میں ہوٹل پر ڈرون حملے میں الجزیرہ کا کیمرہ مین ہلاک",
-   "summary": "الجزیرہ کا کہنا ہے کہ الطیب حسن ایک ہوٹل پر ہونے والے حملے میں مارا گیا، گیدریف شہر میں متعدد دھماکوں کی اطلاعات کے درمیان۔",
+   "id": "from-australia-to-kenya-to-south-korea-crowds-ri",
+   "country": "Australia",
+   "label": "آسٹریلیا",
+   "lat": -25.3,
+   "lon": 133.8,
+   "flag": "🇦🇺",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "آسٹریلیا سے کینیا تک جنوبی کوریا تک، ہجوم 2027 میں آتش بازی اور امن کی امیدوں کے ساتھ بج رہا ہے",
+   "summary": "بحرانوں میں گھرے ملک کے لیے نئے سال کی قراردادوں میں کوئی کمی نہیں ہو سکتی۔ سیاسی تقسیم اور مالی جدوجہد سے لے کر دہشت گردی کے بڑھتے ہوئے قوس تک، مشکلات لامتناہی ہیں۔",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "سوڈان میں ہوٹل پر ڈرون حملے میں الجزیرہ کا کیمرہ مین ہلاک۔"
+     "text": "آسٹریلیا سے کینیا سے لے کر جنوبی کوریا تک، 2027 میں آتش بازی اور امن کی امیدوں کے ساتھ ہجوم بجتا ہے۔"
     },
     {
      "role": "COMMANDER",
-     "text": "کوئی جانی نقصان؟"
+     "text": "قیمتوں کا کیا مطلب ہے؟"
     },
     {
      "role": "ANALYST",
-     "text": "الجزیرہ کا کہنا ہے کہ الطیب حسن ایک ہوٹل پر ہونے والے حملے میں مارا گیا، گیدریف شہر میں متعدد دھماکوں کی اطلاعات کے درمیان۔"
+     "text": "بحرانوں میں گھرے ملک کے لیے نئے سال کی قراردادوں میں کوئی کمی نہیں ہو سکتی۔ سیاسی تقسیم اور مالی جدوجہد سے لے کر دہشت گردی کے بڑھتے ہوئے قوس تک، مشکلات لامتناہی ہیں۔"
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "source": "WESH",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXJKcVRZYm9QVmhNb1BhZFlMVmFUWmQ0R1VtRVNUU0JrMHVMdkxvQm1tMGMwQ3VVS01YNHhydDV2Z1NDRk9NWnNCOUxBaGJYbmJwODlMZktuU2RfQWJ5SHQ4d3BPVmhOMlhhZjJFWE4tV1BaeEZtTlJQM1JPM2dzN0tSZEtSNXJScmFNLVpuVUdXMHhKaGdBRWtNdjZkZ3M?oc=5",
    "type": null,
-   "time": "2026-12-31T10:52:37Z",
+   "time": "2027-01-01T03:42:00Z",
    "countries": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "airstrikes-reported-across-yemen-and-saudi-arabi",
-   "country": "Yemen",
-   "label": "یمن",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "یمن اور سعودی عرب میں فضائی حملوں اور مشرق وسطی کی دیگر خبروں کی اطلاع ہے۔",
-   "summary": "یمن اور سعودی عرب میں فضائی حملوں اور مشرق وسطی کی دیگر خبروں کی اطلاع ہے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "یمن اور سعودی عرب میں فضائی حملوں اور مشرق وسطی کی دیگر خبروں کی اطلاع ہے۔"
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5",
-   "type": null,
-   "time": "2026-12-30T22:00:00Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "yemeni-parties-demand-un-action-after-houthi-att",
-   "country": "Yemen",
-   "label": "یمن",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "یمنی جماعتوں نے تعز میں حوثیوں کے حملے میں دو افراد کی ہلاکت کے بعد اقوام متحدہ سے کارروائی کا مطالبہ کیا ہے۔",
-   "summary": "سیاسی گروپ کا کہنا ہے کہ حوثیوں کے حملے نے محصور تائز میں رہائشی علاقوں کو نشانہ بنایا، جس میں دو افراد ہلاک اور کم از کم 47 زخمی ہوئے۔",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "یمنی جماعتوں نے تعز میں حوثیوں کے حملے میں دو افراد کی ہلاکت کے بعد اقوام متحدہ سے کارروائی کا مطالبہ کیا ہے۔"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "اس کے پیچھے کون ہے؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "سیاسی گروپ کا کہنا ہے کہ حوثیوں کے حملے نے محصور تائز میں رہائشی علاقوں کو نشانہ بنایا، جس میں دو افراد ہلاک اور کم از کم 47 زخمی ہوئے۔"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-31T12:59:41Z",
-   "countries": [
-    "Yemen"
+    "Australia",
+    "Kenya",
+    "South Korea"
    ]
   }
  ]

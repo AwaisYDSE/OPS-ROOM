@@ -1,39 +1,98 @@
 {
- "updated": "2027-01-01T00:47:10.699132Z",
+ "updated": "2027-01-01T07:42:58.243230Z",
  "generator": "rss",
  "stories": [
   {
-   "id": "oil-surges-7-as-trump-weighs-resuming-iran-strik",
+   "id": "trump-says-nothing-imminent-on-iran-strikes-as-t",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+   "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "type": null,
+   "time": "2027-01-01T02:59:49Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "iran-warns-it-is-locked-and-loaded-as-trump-repo",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "Oil surges 7% as Trump weighs resuming Iran strikes",
+   "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Oil surges 7% as Trump weighs resuming Iran strikes."
+     "text": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes."
     },
     {
      "role": "COMMANDER",
-     "text": "What does it mean for prices?"
+     "text": "Why the move?"
     },
     {
      "role": "ANALYST",
      "text": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
     }
    ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2026-12-31T20:03:15Z",
+   "time": "2026-12-31T12:33:17Z",
    "countries": [
-    "United States of America",
-    "Iran"
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "new-year-s-day-pakistan",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "info",
+   "category": "Pakistan",
+   "headline": "New Year's Day Pakistan",
+   "summary": "New Year's Day Pakistan",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "New Year's Day Pakistan."
+    }
+   ],
+   "source": "chronicleonline.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUVQOEwySHRaWHhLZ2gwWTZhRklhZlNWa014VFNGSmYyTjlmWTVySEZCTjl4NE5qbWpER2JRSFdtQmU2djZfRmJ0emVPa0p5ZDE4SHpvY0xZUHB2MjN3VXVVbEtseUlDY1EtSTV2RXZxMUtteWFCV0JaaENSd0ZEV2RhRGk5U0FfU2xkMHhCTTJWSi1UU3NtT2ppaFpkaXhnd1ptc0EtYWZzYjRwV2FFeTRzQQ?oc=5",
+   "type": null,
+   "time": "2027-01-01T05:19:58Z",
+   "countries": [
+    "Pakistan"
    ]
   },
   {
@@ -46,28 +105,19 @@
    "severity": "critical",
    "category": "Pakistan",
    "headline": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+   "summary": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
    "lines": [
     {
      "role": "OPERATOR",
      "text": "Pakistan says 23 soldiers, 45 fighters killed in two provinces."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlpVMlU1LWh0NDF5MVRUQXU1Yy1UWWlJZVdFRWtlT0dSQmNHSnZ1WHV3Z3pOeC10aHV3YVE1MTB5dHp5d1RZZmItZjR6aXlhbUpqVmpWTEZrSE1JczJIVHZsQVNRWTBmUEJFN0tKQmJXRUpZb01kaFozUFhLR1BFb1B4QnFfNE9nTjRXWkhzZTVjQ2tkYUs0TXZ0V054Vlk0UjdZbjdR0gGrAUFVX3lxTE5XTktrejl5ZHo2LXlPUDFHZThzYTdBR2tkT3VicUkzMTdObWNnSHpkY3Y5U2l3VkVlQnBHdkNqYldMdkVORW0xRnctR2VnZDhsRkVyUzFxemExR1h2QnFsTGNXRmF3Q1JLNG1fWjltWGJUQ2NDOTR3eWFFaEtsTkthdDlZUGVmbDBuVXhfWk5DOFpqenhxLXk2TjNXajZ3clBNWWR4amQxMGVuWQ?oc=5",
    "type": null,
-   "time": "2026-12-31T20:46:16Z",
+   "time": "2026-12-31T20:50:41Z",
    "countries": [
-    "Pakistan",
-    "Afghanistan"
+    "Pakistan"
    ]
   },
   {
@@ -88,7 +138,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Is it confirmed?"
+     "text": "Any casualties?"
     },
     {
      "role": "ANALYST",
@@ -105,32 +155,67 @@
    ]
   },
   {
-   "id": "byu-s-sitake-hoping-to-match-georgia-s-physicali",
-   "country": "Georgia",
-   "label": "GEORGIA",
-   "lat": 42.3,
-   "lon": 43.4,
-   "flag": "🇬🇪",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "BYU's Sitake hoping to match Georgia's physicality in Peach Bowl",
-   "summary": "BYU's Sitake hoping to match Georgia's physicality in Peach Bowl",
+   "id": "intervene-we-must",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Intervene we must",
+   "summary": "“I TRAIN teachers myself where I can, I get my senior teachers to act as mentors and trainers where possible, but the fact remains that I just do not have the resources to be too selective when hiring teachers, or spend a lot on teacher training and support po",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "BYU's Sitake hoping to match Georgia's physicality in Peach Bowl."
+     "text": "Intervene we must."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Why the move?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "“I TRAIN teachers myself where I can, I get my senior teachers to act as mentors and trainers where possible, but the fact remains that I just do not have the resources to be too selective when hiring teachers, or spend a lot on teacher training and support po"
     }
    ],
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSUNCcU1pVlpvNGc5STUzV0NUc0lMaHJFSEpTa2tQY1l4dUtLNEwxRUhlTklsbXhRT2N4RG9SaTh5cERQSUlfaWRRZjJDSjNxTk1PcW4xVlRObWtrYmhfbURGaGJwdW41VHJrd0xuQ25ZTUxXNVB6VHdFQlk2a2ZyUUxUa1RRZTRhVlJmRzVxWTdjbm5DeGctdDI1MVdRQ3ViSGRuRm1Zb3VlbmZjZ1pMeXpR?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055128/intervene-we-must",
    "type": null,
-   "time": "2026-12-31T19:43:00Z",
+   "time": "2027-01-01T03:36:24Z",
    "countries": [
-    "Georgia"
+    "Pakistan"
    ]
   },
   {
-   "id": "dubai-fireworks-2027-live-new-year-countdown-in-",
+   "id": "trump-iran-strikes-no-decision-yet-oil-jumps-nea",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Trump Iran Strikes: No Decision Yet, Oil Jumps Nearly 7% – The Pakistan Daily",
+   "summary": "Trump Iran Strikes: No Decision Yet, Oil Jumps Nearly 7% – The Pakistan Daily",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Trump Iran Strikes: No Decision Yet, Oil Jumps Nearly 7% – The Pakistan Daily."
+    }
+   ],
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55WDNNZnVpMnp3WHJnYmJOZFl0NXlDSkNqMTR2dXoxby1oeXM5STE1dC1JeWhoZjZlazNz?oc=5",
+   "type": null,
+   "time": "2027-01-01T05:42:24Z",
+   "countries": [
+    "United States of America",
+    "Iran",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "dubai-s-iconic-new-year-show-the-burj-khalifa-il",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
@@ -138,253 +223,142 @@
    "flag": "🇦🇪",
    "severity": "info",
    "category": "UAE",
-   "headline": "Dubai fireworks 2027: LIVE New Year countdown in the UAE",
-   "summary": "Dubai fireworks 2027: LIVE New Year countdown in the UAE",
+   "headline": "DUBAI’S ICONIC NEW YEAR SHOW 🎇🎆🎊 The Burj Khalifa illuminates with fireworks during New Year's celebrations in Dubai, United Arab Emirates, Jan. 1, 2027. Courtesy: Christopher Pike/Reuters Visit www.gmanetwork.com/news for more updates.",
+   "summary": "DUBAI’S ICONIC NEW YEAR SHOW 🎇🎆🎊 The Burj Khalifa illuminates with fireworks during New Year's celebrations in Dubai, United Arab Emirates, Jan. 1, 2027. Courtesy: Christopher Pike/Reuters Visit www.gmanetwork.com/news for more updates.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Dubai fireworks 2027: LIVE New Year countdown in the UAE."
+     "text": "DUBAI’S ICONIC NEW YEAR SHOW 🎇🎆🎊 The Burj Khalifa illuminates with fireworks during New Year's celebrations in Dubai, United Arab Emirates, Jan. 1, 2027. Courtesy: Christopher Pike/Reuters Visit www.gmanetwork.com/news for more updates.."
     }
    ],
-   "source": "livetube.tv",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYWZrSFVRX3hJT0kzRWVLYW9vS1FRMUdQcGZYMExIeG5uOHpKVlNfVDhZQURSOGhJRXFtMEZkXy1uUWVZdTZlaXMwc0RFVVdaRlNrREpYNGt3ZWNSZG4xeWR5bFRaMGhJb2dNbFNZZml5d2NjWFVLYmVpTnhMUlZmQVgyUE4yR3lqZkZya0ZJZEJIZXlK?oc=5",
-   "type": "VIDEO",
-   "time": "2026-12-31T19:33:14Z",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTm9WeUNiQ1l2TzBBUVE2SFNDRk1ES0UwUFdtTGI1dGM2UmprUUFiLVg1T21EUFltVGFHdklUNTlSRjFRMjR4NUZqTm1HSl8zVDNIVEgxNTJYcVg0cjVMR0ctT2hEOUhwd3Y3Wm5zODdtQkRROW5Edmw4WENBbUcyeVlsODZxQUU0bXBUNVI2Wk9hLXR5NWZtai1CR3BxbHdaVlBLM29iZXhxM0MxNm9TRExtVlhwOGp1dFRGOFBnWDFTRFlENkRvVlB0M1gwUXRUYTY0?oc=5",
+   "type": null,
+   "time": "2027-01-01T03:58:54Z",
    "countries": [
     "United Arab Emirates"
    ]
   },
   {
-   "id": "68-killed-in-counterterrorism-operations-clashes",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "68 killed in counterterrorism operations, clashes in Pakistan: Army",
-   "summary": "68 killed in counterterrorism operations, clashes in Pakistan: Army",
+   "id": "nigerian-capital-welcomes-2027-with-first-new-ye",
+   "country": "Nigeria",
+   "label": "NIGERIA",
+   "lat": 9.1,
+   "lon": 8.7,
+   "flag": "🇳🇬",
+   "severity": "info",
+   "category": "World",
+   "headline": "Nigerian capital welcomes 2027 with first New Year fireworks",
+   "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "68 killed in counterterrorism operations, clashes in Pakistan: Army."
+     "text": "Nigerian capital welcomes 2027 with first New Year fireworks."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Okay, what else?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show."
     }
    ],
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFk0SnRJcXJ6WV9ySzNtZGIyM0dyVkZhZWJHaV9hQjRDcExudElOeFh5cjR0Y2F2SHE3aFdjenp6c0NCZkZ0ZUctU0N6dXZmS1JwVUpLTmI2bmdrNS1ld3E5TURGZEdVaDROcjJNSVR2aVRCVmdOS2U1dUFwN014a1g2enZkZVRINzkteXVSSG85SVFUVUpPeWI0Zl9UODJwMGxKUlZ6LUVkSS1lNzRmdA?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
    "type": null,
-   "time": "2026-12-31T18:14:32Z",
+   "time": "2027-01-01T07:08:24Z",
    "countries": [
-    "Pakistan"
+    "Nigeria"
    ]
   },
   {
-   "id": "on-the-ground-in-cuba-after-us-strikes",
+   "id": "uae-fuel-prices-fall-again-how-much-you-will-sav",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "UAE fuel prices fall again: How much you will save on petrol, diesel in January",
+   "summary": "UAE fuel prices fall again: How much you will save on petrol, diesel in January",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE fuel prices fall again: How much you will save on petrol, diesel in January."
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXBwbkdidXUyRFlaZVh3dU1PTm1XVENhQmNGSUV5UnplMVlRamVGNHg0Tm1ld3N4amtvZzktX2dZQVk3ckp0QUhMbFNvMDRoLWFhZy0xWV9hdEptV1Q1b1UtY2U1N1ZUT29wVl8xbEExYXJ4RzR3UVF6Nlo1Nk1NNVBtYm9HOTJKMWpMTE5SQ2hDWHp4X2pyTnBkbUV0dGYwWnVxZXo0Z1JZRnFJcEZxd2xaNnUzZXdpNmY5b1ZxcEJxNWhUbHpzT21FNkhLNV80dXNYd1V30gHoAUFVX3lxTE1CT3pBY0o3aDVyek5UZEh5VXZIbGNiMmRpS3A2M0JjTVlyaXJjWV9xQVVoM2hCYXdBMmxtRVFoVXhGQzFkTC1rd0FWWmNYTnhPZG9NWjRWYUlPQ0VaM3hSMU1vZG1RWWdIQUFzbUU1d3JhSmJBS2dFcGFEX3k1V3RHRkNESGNtNHdVRENpNGxWWjlWS1hndVduVTNxOU9qZV9rYkprSGk5NWdicndMczZ6ZVA3T0taYUJKaGswNzRHejVrY3Q0MGtwWHZnYWpLU0FvazVXbDJuSW9ITnk1cHNqTHZzcUpPQi0?oc=5",
+   "type": null,
+   "time": "2027-01-01T03:55:56Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "defence-and-defiance",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "Defence And Defiance",
+   "summary": "SHIFTING GEARS: A banner in Tehran depicted the mood in the early days of the conflict. Iran preferred peace and love, but, when provoked, it did not hesitate in showing its resilient, defiant side. AS the saying goes, ‘he who God favours has foolish enemies’.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Defence And Defiance."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Okay, what else?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "SHIFTING GEARS: A banner in Tehran depicted the mood in the early days of the conflict. Iran preferred peace and love, but, when provoked, it did not hesitate in showing its resilient, defiant side. AS the saying goes, ‘he who God favours has foolish enemies’."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055179/defence-and-defiance",
+   "type": null,
+   "time": "2027-01-01T04:01:47Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "us-iran-war-7-things-uae-residents-need-to-know-",
    "country": "United States of America",
    "label": "UNITED STATES",
    "lat": 39.0,
    "lon": -98.0,
    "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Business",
-   "headline": "On the ground in Cuba after US strikes",
-   "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+   "category": "World",
+   "headline": "US-Iran war: 7 things UAE residents need to know today (Jan. 1, 2027)",
+   "summary": "US-Iran war: 7 things UAE residents need to know today (Jan. 1, 2027)",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "On the ground in Cuba after US strikes."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
+     "text": "US-Iran war: 7 things UAE residents need to know today (Jan. 1, 2027)."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-   "type": "VIDEO",
-   "time": "2026-12-30T19:59:03Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "iran-war-live-tehran-warns-of-immediate-response",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-   "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVBZcG94WEpHQ2EwUzd0TVJyRjVnLUx0SDN0M280XzJRcVNvU1JnbkZlbkp1ZGd2UkV0TjBzQlFhakNDWHdoTVgyNW54bkFId2Z2SGN5ejBUeFFodVRRS0pUb3EyOGNQUmVLc3loVVROMld0UllMNU1kNk80bEozSEtiVUVSMjMwSml1MkotUXhEaE5YbDkyWjB5by1BMHZSM0xIbXFRZXptYWdR0gG_AUFVX3lxTE1BbzNjZTUtUkZvVDVBaW9RLUc1RWRUVXpwWG84MUlodE5adnJINmdlUUQ5eXBXclVUSHN6cWYzaVVFOTBodWhBOENVNENNQlQ2LXFaZlV3SFRVemNPWUtFT0pNSGF5X29NdUZocmRFdW1qLTNvSmUzZi1aa1ZkUGxQc2ltb0J1VWVSaWItOW1hMDRLbF9QTzB3VGQ3UUV5SUV5bGxZV0xtdjZqM3NjeEtlaU9ISmIxVXZSeUNwQmNN?oc=5",
    "type": null,
-   "time": "2027-01-01T00:00:00Z",
+   "time": "2027-01-01T04:55:58Z",
    "countries": [
+    "United States of America",
     "Iran",
-    "United States of America"
+    "United Arab Emirates"
    ]
   },
   {
-   "id": "pakistan-says-over-4-800-militants-killed-in-pas",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Pakistan says over 4,800 militants killed in past year, including 22 in most recent fighting",
-   "summary": "Pakistan says over 4,800 militants killed in past year, including 22 in most recent fighting",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistan says over 4,800 militants killed in past year, including 22 in most recent fighting."
-    }
-   ],
-   "source": "Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTRnVkNnRlR2dkxFUE9oS2lQU3RQLVNxY1RpY2I0UjU5TnVtWnpXZWl1dlJycTUtemdqRDZKNk83UkJTWkRLZ1VISWhCTTRnSmNYdk0zbm9uUFhPUDdMeXJMYy1HSUZqYzFGYXZvamN0UU5sTUhWV0psbUx4b0d3VzFVc3dEZW5aRDgydVVmRW9JdVZmMkQyc3dkdC1pMTd4akRSZ01TWFZsSGhOZy05OHlmN09HSHhkckgxd3p4UGhpUVBYSy1TenJiX2MxTVU3NlVJc1BIbFlBX3pyVXc?oc=5",
-   "type": null,
-   "time": "2026-12-31T17:23:18Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "pakistani-minister-condemns-attacks-on-saudi-ara",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Pakistani minister condemns attacks on Saudi Arabia, calls for regional de-escalation",
-   "summary": "Pakistani minister condemns attacks on Saudi Arabia, calls for regional de-escalation",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Pakistani minister condemns attacks on Saudi Arabia, calls for regional de-escalation."
-    }
-   ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1pYQnpvam04SmJpU21jcTVkQl9fd2EzQlZ4eVZLU3dwT2FlZFQ1M0JheVhtYVpJT2pQX0NzTWFMeVBoZi02bzhjVVVwUUZ2Z1Raclh3bW9DVXp0ajVRVENsMTBmN3VxRU1KSHQ5SDdodEM5cG5vYzJDajFFcG5PVTZheVl1Ukw1TXp0WGdZUnBxVGI4S1Z4d25XenY4aTNIQmptb1pqYjdQRk1qYTFRVlI1aHdTaFplSDU5bEgxTjBZdms?oc=5",
-   "type": null,
-   "time": "2026-12-31T18:27:12Z",
-   "countries": [
-    "Saudi Arabia",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "iranian-foreign-minister-says-tehran-ready-for-w",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-   "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T00:16:17Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "oil-prices-surge-more-than-6-as-potential-u-s-st",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Oil Prices Surge More Than 6% as Potential U.S. Strikes on Iran Fuel Supply Fears on Final Trading Day of 2026",
-   "summary": "Oil Prices Surge More Than 6% as Potential U.S. Strikes on Iran Fuel Supply Fears on Final Trading Day of 2026",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Oil Prices Surge More Than 6% as Potential U.S. Strikes on Iran Fuel Supply Fears on Final Trading Day of 2026."
-    }
-   ],
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUhjdDk5VkV4SjRVaEtSVFV4X2xWbjdDV3lKUC1VSzVlelloS3BYLUtQdFVmVHhyX1BXZndTSzFrSW1NNjdkcTdCclVEb243em1UWTNTMEl2WGduMk1lcnBlM3dTdkdSbDhhWGNoQ0RFVlJTUGV6bGFPbGZyMm55OGZTWlJZUV93X3NTTExwTFlKYjRLQ05IRVVrUERZcnhmdVktNmp2djFIZFRGc2xhVWRGNmR5eVAzdFR0V2xoMGpuckxpdGNvUUU0MVdqc29uSlJQNHh3?oc=5",
-   "type": null,
-   "time": "2026-12-31T13:00:00Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "houthis-deploy-mines-at-oil-chokepoint-in-southe",
-   "country": "Yemen",
-   "label": "YEMEN",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says."
-    }
-   ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
-   "type": null,
-   "time": "2026-12-31T16:18:46Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "abu-dhabi-auh-to-atlanta-atl-january-2028-flight",
+   "id": "atlanta-atl-to-abu-dhabi-auh-january-2028-flight",
    "country": "United Arab Emirates",
    "label": "UNITED ARAB EMIRATES",
    "lat": 25.2,
@@ -392,18 +366,18 @@
    "flag": "🇦🇪",
    "severity": "watch",
    "category": "UAE",
-   "headline": "Abu Dhabi (AUH) to Atlanta (ATL) January 2028 Flight Schedule",
-   "summary": "Abu Dhabi (AUH) to Atlanta (ATL) January 2028 Flight Schedule",
+   "headline": "Atlanta (ATL) to Abu Dhabi (AUH) January 2028 Flight Schedule",
+   "summary": "Atlanta (ATL) to Abu Dhabi (AUH) January 2028 Flight Schedule",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Abu Dhabi (AUH) to Atlanta (ATL) January 2028 Flight Schedule."
+     "text": "Atlanta (ATL) to Abu Dhabi (AUH) January 2028 Flight Schedule."
     }
    ],
    "source": "FlyTeam",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wZmotWHA0MVJRMzZkUEVSMzNOYXpQR01CeERhYlFZSmFBek1sU2c3cUpFa0Y3UDJwU2REYXB6czF2dHJsU3VuV2xEdkRfNWZJbHR4VGxQaVhZV3F0ZTNzTlRHSDBzNWVLaXA3eGE5V2ZFblllekE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USFpsZjd2UFJDek1RNjllVi1DM0Zzc3JsdHgwZDJ0cm1hMjU2dkZOZU9IUzg1LVFKWjVXTDRJdU95RnFxN052ejh0NENDeThTZWNhclhGaG9OY1BZYU1xWFFqYnBYVnJXV29DQ3l3Wms3bFpoYmc?oc=5",
    "type": null,
-   "time": "2027-01-01T00:24:37Z",
+   "time": "2027-01-01T00:18:35Z",
    "countries": [
     "United Arab Emirates"
    ]
@@ -426,7 +400,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "What do we know so far?"
+     "text": "Who is behind it?"
     },
     {
      "role": "ANALYST",
@@ -443,79 +417,20 @@
    ]
   },
   {
-   "id": "jenna-bush-hager-says-the-children-of-america-ki",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Jenna Bush Hager Says the ‘Children of America’ Killed Dubai Chocolate",
-   "summary": "Jenna Bush Hager Says the ‘Children of America’ Killed Dubai Chocolate",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Jenna Bush Hager Says the ‘Children of America’ Killed Dubai Chocolate."
-    }
-   ],
-   "source": "People.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXdfWnFqanlmMjJPLTlHRWRrMTlpcXVoaUNZNlRTYVA0SldZVmJSLWtGM3RhR1ZqMDJKSUVRVnRISnNmWVlGMWNGdjZ2SEI5b0F0ZUl0MWxNajlXMjc5Ymp4Wk5zVC1lTWtWTU5qekN1MGZJTXlwYjR6bExNZldSaER5WFdDMjlGbUFkeU5QVW1jTlpwRjRz?oc=5",
-   "type": null,
-   "time": "2026-12-31T19:03:18Z",
-   "countries": [
-    "United Arab Emirates",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "al-jazeera-cameraman-killed-in-drone-strike-on-h",
-   "country": "Sudan",
-   "label": "SUDAN",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
+   "id": "putin-hails-war-effort-as-russians-wish-for-peac",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "headline": "Putin hails war effort as Russians wish for peace",
+   "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Al Jazeera cameraman killed in drone strike on hotel in Sudan."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-31T10:52:37Z",
-   "countries": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "trump-raises-us-auto-tariffs-on-canada-in-trade-",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Trump raises US auto tariffs on Canada in trade war escalation."
+     "text": "Putin hails war effort as Russians wish for peace."
     },
     {
      "role": "COMMANDER",
@@ -523,17 +438,110 @@
     },
     {
      "role": "ANALYST",
-     "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+     "text": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
    "type": null,
-   "time": "2026-12-31T23:49:15Z",
+   "time": "2027-01-01T06:01:15Z",
    "countries": [
-    "United States of America",
-    "Canada",
-    "China"
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "ukraine-s-zelenskyy-urges-country-to-stand-stron",
+   "country": "Russia",
+   "label": "RUSSIA",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Ukraine’s Zelenskyy urges country to stand strong against Russia."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Is it confirmed?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T05:54:42Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "jump-in-oil-prices-serves-as-reminder-of-iran-wa",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+   "summary": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll."
+    }
+   ],
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
+   "type": null,
+   "time": "2026-12-31T21:06:10Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "from-australia-to-kenya-to-south-korea-crowds-ri",
+   "country": "Australia",
+   "label": "AUSTRALIA",
+   "lat": -25.3,
+   "lon": 133.8,
+   "flag": "🇦🇺",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "From Australia to Kenya to South Korea, crowds ring in 2027 with fireworks and hopes for peace",
+   "summary": "THERE can be no dearth of New Year resolutions for a country beset with crises. From political divisions and financial struggles to the rising arc of terrorism, the adversities are endless.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "From Australia to Kenya to South Korea, crowds ring in 2027 with fireworks and hopes for peace."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "What does it mean for prices?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "THERE can be no dearth of New Year resolutions for a country beset with crises. From political divisions and financial struggles to the rising arc of terrorism, the adversities are endless."
+    }
+   ],
+   "source": "WESH",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXJKcVRZYm9QVmhNb1BhZFlMVmFUWmQ0R1VtRVNUU0JrMHVMdkxvQm1tMGMwQ3VVS01YNHhydDV2Z1NDRk9NWnNCOUxBaGJYbmJwODlMZktuU2RfQWJ5SHQ4d3BPVmhOMlhhZjJFWE4tV1BaeEZtTlJQM1JPM2dzN0tSZEtSNXJScmFNLVpuVUdXMHhKaGdBRWtNdjZkZ3M?oc=5",
+   "type": null,
+   "time": "2027-01-01T03:42:00Z",
+   "countries": [
+    "Australia",
+    "Kenya",
+    "South Korea"
    ]
   }
  ]

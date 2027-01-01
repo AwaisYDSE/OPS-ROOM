@@ -1,31 +1,40 @@
 {
- "updated": "2026-12-31T18:52:29.631159Z",
+ "updated": "2027-01-01T07:42:58.243230Z",
  "generator": "rss",
  "lang": "ru",
  "stories": [
   {
-   "id": "pakistan-says-45-militants-23-soldiers-killed-in",
-   "country": "Pakistan",
-   "label": "ПАКИСТАН",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "trump-says-nothing-imminent-on-iran-strikes-as-t",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Пакистан заявляет, что в двух отдельных столкновениях убиты 45 боевиков и 23 солдата",
-   "summary": "Пакистан заявляет, что в двух отдельных столкновениях убиты 45 боевиков и 23 солдата",
+   "category": "World",
+   "headline": "Трамп говорит, что «ничего неизбежного» по ударам по Ирану, поскольку Тегеран стремится к региональным переговорам",
+   "summary": "Региональные дипломатические усилия активизируются на фоне опасений возобновления военных действий между США и Ираном.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Пакистан заявляет, что в двух отдельных столкновениях убиты 45 боевиков и 23 солдата."
+     "text": "Трамп говорит, что «ничего неизбежного» по поводу ударов по Ирану, поскольку Тегеран стремится к региональным переговорам."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Есть жертвы?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Региональные дипломатические усилия активизируются на фоне опасений возобновления военных действий между США и Ираном."
     }
    ],
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
    "type": null,
-   "time": "2026-12-31T16:31:59Z",
+   "time": "2027-01-01T02:59:49Z",
    "countries": [
-    "Pakistan"
+    "United States of America",
+    "Iran"
    ]
   },
   {
@@ -38,7 +47,7 @@
    "severity": "markets",
    "category": "Markets",
    "headline": "Иран предупреждает, что он «заперт и загружен», поскольку Трамп, как сообщается, взвешивает крупные удары США",
-   "summary": "Цены на нефть подскочили более чем на 6% на сообщениях о том, что президент США обсудил возобновление крупных боевых операций на встрече в среду.",
+   "summary": "Цены на нефть подскочили более чем на 6% на сообщениях о том, что президент США обсудил возобновление крупных боевых действий на встрече в среду.",
    "lines": [
     {
      "role": "OPERATOR",
@@ -50,7 +59,7 @@
     },
     {
      "role": "ANALYST",
-     "text": "Цены на нефть подскочили более чем на 6% на сообщениях о том, что президент США обсудил возобновление крупных боевых операций на встрече в среду."
+     "text": "Цены на нефть подскочили более чем на 6% на сообщениях о том, что президент США обсудил возобновление крупных боевых действий на встрече в среду."
     }
    ],
    "source": "bbc.co.uk",
@@ -63,210 +72,32 @@
    ]
   },
   {
-   "id": "america-s-newest-national-park-is-in-georgia",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
+   "id": "new-year-s-day-pakistan",
+   "country": "Pakistan",
+   "label": "ПАКИСТАН",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
    "severity": "info",
-   "category": "World",
-   "headline": "Самый новый национальный парк Америки находится в Джорджии",
-   "summary": "Самый новый национальный парк Америки находится в Джорджии",
+   "category": "Pakistan",
+   "headline": "Новый год в Пакистане",
+   "summary": "Новый год в Пакистане",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Самый новый национальный парк Америки находится в Джорджии."
+     "text": "Новый год в Пакистане."
     }
    ],
-   "source": "CNN",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamN5ZlZlQW1BcE55Q1p1T0pFVXFscTA0YTRCU3ExRHRhZHlEZ2dVVDNxUGwtTlVwcmdsX1pWQ3NFU2U0NE5LbFpBeEcyX2QtN2VUTHpTQ3JiZ0VELUZNTndUbFlidk0yLVVTbHRVR3h6SWdRWEdmaUU1STdVWlFMRw?oc=5",
+   "source": "chronicleonline.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUVQOEwySHRaWHhLZ2gwWTZhRklhZlNWa014VFNGSmYyTjlmWTVySEZCTjl4NE5qbWpER2JRSFdtQmU2djZfRmJ0emVPa0p5ZDE4SHpvY0xZUHB2MjN3VXVVbEtseUlDY1EtSTV2RXZxMUtteWFCV0JaaENSd0ZEV2RhRGk5U0FfU2xkMHhCTTJWSi1UU3NtT2ppaFpkaXhnd1ptc0EtYWZzYjRwV2FFeTRzQQ?oc=5",
    "type": null,
-   "time": "2026-12-31T15:38:44Z",
+   "time": "2027-01-01T05:19:58Z",
    "countries": [
-    "United States of America"
+    "Pakistan"
    ]
   },
   {
-   "id": "russia-and-ukraine-swap-hundreds-more-prisoners-",
-   "country": "Russia",
-   "label": "РОССИЯ",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Россия и Украина обменялись еще сотнями пленных в рамках новогоднего перемирия",
-   "summary": "Подросток был убит российским беспилотником в украинском городе Харькове в первый день 48-часового перемирия, сообщил мэр.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Россия и Украина обменялись еще сотнями пленных в рамках новогоднего прекращения огня."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Кто стоит за этим?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Подросток был убит российским беспилотником в украинском городе Харькове в первый день 48-часового перемирия, сообщил мэр."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-31T14:55:56Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "iran-ready-for-war-foreign-minister-says-as-u-s-",
-   "country": "Iran",
-   "label": "ИРАН",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Иран «готов к войне», заявил министр иностранных дел, пока США рассматривают возможность нанесения ударов",
-   "summary": "Иран «готов к войне», заявил министр иностранных дел, пока США рассматривают возможность нанесения ударов",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Иран «готов к войне», заявил министр иностранных дел, пока США рассматривают возможность нанесения ударов."
-    }
-   ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHVTTFUyY3FmV2VqNDlmME9JeXNhUnFHYm4wZXpMNWxmM19sbjM2R0VIdnpUZVo5Q1JXaHVMSzRFVHl6MnBSd19qZkxBZHQzOFBqdUV4QWJNcUJmVVhwQXZGeXpobG5WRkVGV1VtcUFtemxtWVcycUtpT1JiVzVpdmVyVG8wUlgtMW92TVRTSkhoLWlDMVE?oc=5",
-   "type": null,
-   "time": "2026-12-31T15:08:32Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "oil-prices-rise-more-than-6-as-trump-weighs-iran",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Цены на нефть выросли более чем на 6%, поскольку Трамп взвешивает удары Ирана",
-   "summary": "Цены на нефть выросли более чем на 6%, поскольку Трамп взвешивает удары Ирана",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Цены на нефть выросли более чем на 6%, поскольку Трамп взвешивает удары по Ирану."
-    }
-   ],
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
-   "type": null,
-   "time": "2026-12-31T11:34:00Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "dubai-fireworks-2027-live-uae-rings-in-the-new-y",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "Фейерверк в Дубае 2027 в прямом эфире: ОАЭ встречают новый год",
-   "summary": "Фейерверк в Дубае 2027 в прямом эфире: ОАЭ встречают новый год",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Фейерверк в Дубае 2027 В прямом эфире: ОАЭ встречают новый год."
-    }
-   ],
-   "source": "Daily Gate City",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUGFKSVBGZWQyREdSMy1mVGJEcHpNWXBrWm85eXhyTHhwVGl0NzNVa3dXN01BNEROTEY2VWdXYW9IN1kwcURqR0FDdFRxZDliWmdabGZxZ3JUWklWczV6ZWRoMUpOMmtWalVDd2Vva19YNXhTNTktbTJXX3hUaUQxNzZHRVN2cjM3bWQ3Q012a2p1NXdKT0FGQkVrY2x1RHdTUDVSUVRjVWFJT1RzOFR2X1FWY0RuWkhYUEpOeWF2VEJRQlJVVTY0T0FZRFZJeEhKMTVtT1otVUY5d1U?oc=5",
-   "type": null,
-   "time": "2026-12-31T08:07:06Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "on-the-ground-in-cuba-after-us-strikes",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "На Кубе после ударов США",
-   "summary": "Корреспондент BBC Уилл Грант приземлился на острове всего через несколько дней после того, как США атаковали склад в порту Гаваны, заявив, что это был объект «штурмовых дронов».",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "На территории Кубы после ударов США."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Есть жертвы?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Корреспондент BBC Уилл Грант приземлился на острове всего через несколько дней после того, как США атаковали склад в порту Гаваны, заявив, что это был объект «штурмовых дронов»."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-   "type": "VIDEO",
-   "time": "2026-12-30T19:59:03Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "russia-ukraine-accuse-each-other-of-truce-breach",
-   "country": "Russia",
-   "label": "РОССИЯ",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Россия и Украина обвиняют друг друга в нарушении перемирия и обмениваются 700 пленными",
-   "summary": "Россия сообщает о сокращении боевых действий вдоль линии фронта, но усилия по прекращению войны по-прежнему зашли в тупик.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Россия и Украина обвиняют друг друга в нарушении перемирия и обмениваются 700 пленными."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Россия сообщает о сокращении боевых действий вдоль линии фронта, но усилия по прекращению войны по-прежнему зашли в тупик."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-31T16:05:31Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "pakistan-says-over-4-800-militants-killed-in-pas",
+   "id": "pakistan-says-23-soldiers-45-fighters-killed-in-",
    "country": "Pakistan",
    "label": "ПАКИСТАН",
    "lat": 30.4,
@@ -274,105 +105,282 @@
    "flag": "🇵🇰",
    "severity": "critical",
    "category": "Pakistan",
-   "headline": "Пакистан заявляет, что в прошлом году было убито более 4800 боевиков, в том числе 22 в последних боях",
-   "summary": "Пакистан заявляет, что в прошлом году было убито более 4800 боевиков, в том числе 22 в последних боях",
+   "headline": "Пакистан заявляет, что в двух провинциях убиты 23 солдата и 45 боевиков",
+   "summary": "Пакистан заявляет, что в двух провинциях убиты 23 солдата и 45 боевиков",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Пакистан заявляет, что в прошлом году было убито более 4800 боевиков, в том числе 22 в последних боях."
+     "text": "Пакистан заявляет, что в двух провинциях убиты 23 солдата и 45 боевиков."
     }
    ],
-   "source": "Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTRnVkNnRlR2dkxFUE9oS2lQU3RQLVNxY1RpY2I0UjU5TnVtWnpXZWl1dlJycTUtemdqRDZKNk83UkJTWkRLZ1VISWhCTTRnSmNYdk0zbm9uUFhPUDdMeXJMYy1HSUZqYzFGYXZvamN0UU5sTUhWV0psbUx4b0d3VzFVc3dEZW5aRDgydVVmRW9JdVZmMkQyc3dkdC1pMTd4akRSZ01TWFZsSGhOZy05OHlmN09HSHhkckgxd3p4UGhpUVBYSy1TenJiX2MxTVU3NlVJc1BIbFlBX3pyVXc?oc=5",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlpVMlU1LWh0NDF5MVRUQXU1Yy1UWWlJZVdFRWtlT0dSQmNHSnZ1WHV3Z3pOeC10aHV3YVE1MTB5dHp5d1RZZmItZjR6aXlhbUpqVmpWTEZrSE1JczJIVHZsQVNRWTBmUEJFN0tKQmJXRUpZb01kaFozUFhLR1BFb1B4QnFfNE9nTjRXWkhzZTVjQ2tkYUs0TXZ0V054Vlk0UjdZbjdR0gGrAUFVX3lxTE5XTktrejl5ZHo2LXlPUDFHZThzYTdBR2tkT3VicUkzMTdObWNnSHpkY3Y5U2l3VkVlQnBHdkNqYldMdkVORW0xRnctR2VnZDhsRkVyUzFxemExR1h2QnFsTGNXRmF3Q1JLNG1fWjltWGJUQ2NDOTR3eWFFaEtsTkthdDlZUGVmbDBuVXhfWk5DOFpqenhxLXk2TjNXajZ3clBNWWR4amQxMGVuWQ?oc=5",
    "type": null,
-   "time": "2026-12-31T17:23:18Z",
+   "time": "2026-12-31T20:50:41Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "18-soldiers-martyred-in-noshki-attack-5-in-kp-op",
+   "id": "russia-and-ukraine-exchange-more-prisoners-as-ne",
+   "country": "Russia",
+   "label": "РОССИЯ",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Россия и Украина обмениваются пленными, поскольку новогоднее прекращение огня сохраняется, несмотря на заявления о нарушениях",
+   "summary": "48-часовое перемирие, похоже, в основном сохраняется, несмотря на заявления о нарушениях с обеих сторон, поскольку Украина заявляет, что в первый день были убиты три человека.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Россия и Украина обмениваются пленными, поскольку новогоднее прекращение огня сохраняется, несмотря на заявления о нарушениях."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Есть жертвы?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "48-часовое перемирие, похоже, в основном сохраняется, несмотря на заявления о нарушениях с обеих сторон, поскольку Украина заявляет, что в первый день были убиты три человека."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2026-12-31T20:15:31Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "intervene-we-must",
    "country": "Pakistan",
    "label": "ПАКИСТАН",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Tech",
-   "headline": "18 солдат погибли в результате нападения на Ношки, 5 — в ходе операций КП; Убито 45 террористов: ISPR",
-   "summary": "Военное подразделение по связям со СМИ сообщило в четверг, что 18 солдат погибли после того, как террористы атаковали пост безопасности недалеко от района Ношки в Белуджистане, а в общей сложности 23 террориста были нейтрализованы в этом районе.",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Вмешаться мы должны",
+   "summary": "«Я сам ОБУЧАЮ учителей, где могу, я заставляю своих старших учителей выступать в качестве наставников и тренеров, где это возможно, но факт остается фактом: у меня просто нет ресурсов, чтобы быть слишком избирательным при найме учителей или тратить много средств на обучение и поддержку учителей.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "18 солдат погибли в результате нападения на Ношки, 5 — в ходе операций КП; Убито 45 террористов: ISPR."
+     "text": "Мы должны вмешаться."
     },
     {
      "role": "COMMANDER",
-     "text": "Кто стоит за этим?"
+     "text": "Почему этот шаг?"
     },
     {
      "role": "ANALYST",
-     "text": "Военное подразделение по связям со СМИ сообщило в четверг, что 18 солдат погибли после того, как террористы атаковали пост безопасности недалеко от района Ношки в Белуджистане, а в общей сложности 23 террориста были нейтрализованы в этом районе."
+     "text": "«Я сам ОБУЧАЮ учителей, где могу, я заставляю своих старших учителей выступать в качестве наставников и тренеров, где это возможно, но факт остается фактом: у меня просто нет ресурсов, чтобы быть слишком избирательным при найме учителей или тратить много средств на обучение и поддержку учителей."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+   "url": "https://www.dawn.com/news/2055128/intervene-we-must",
    "type": null,
-   "time": "2026-12-31T17:08:37Z",
+   "time": "2027-01-01T03:36:24Z",
    "countries": [
     "Pakistan"
    ]
   },
   {
-   "id": "houthis-deploy-mines-at-oil-chokepoint-in-southe",
-   "country": "Yemen",
-   "label": "ЙЕМЕН",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
+   "id": "trump-iran-strikes-no-decision-yet-oil-jumps-nea",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
-   "category": "Middle East",
-   "headline": "Хуситы заминировали нефтяной перевалочный пункт на юге Красного моря, заявляют саудовские военные",
-   "summary": "Хуситы заминировали нефтяной перевалочный пункт на юге Красного моря, заявляют саудовские военные",
+   "category": "World",
+   "headline": "Трамп наносит удар по Ирану: решения пока нет, нефть подскочила почти на 7% – The Пакистан Daily",
+   "summary": "Трамп наносит удар по Ирану: решения пока нет, нефть подскочила почти на 7% – The Пакистан Daily",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Хуситы устанавливают мины на нефтяном перевалочном пункте на юге Красного моря, заявляют саудовские военные."
+     "text": "Трамп наносит удар по Ирану: решения пока нет, нефть подскочила почти на 7% – The Пакистан Daily."
     }
    ],
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55WDNNZnVpMnp3WHJnYmJOZFl0NXlDSkNqMTR2dXoxby1oeXM5STE1dC1JeWhoZjZlazNz?oc=5",
    "type": null,
-   "time": "2026-12-31T16:18:46Z",
+   "time": "2027-01-01T05:42:24Z",
    "countries": [
-    "Yemen",
-    "Saudi Arabia"
+    "United States of America",
+    "Iran",
+    "Pakistan"
    ]
   },
   {
-   "id": "pakistani-minister-condemns-attacks-on-saudi-ara",
-   "country": "Saudi Arabia",
-   "label": "САУДОВСКАЯ АРАВИЯ",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Пакистанский министр осуждает нападения на Саудовскую Аравию и призывает к региональной деэскалации",
-   "summary": "Пакистанский министр осуждает нападения на Саудовскую Аравию и призывает к региональной деэскалации",
+   "id": "dubai-s-iconic-new-year-show-the-burj-khalifa-il",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "info",
+   "category": "UAE",
+   "headline": "ЗНАЧИТЕЛЬНОЕ НОВОГОДНЕЕ ШОУ ДУБАЯ 🎇🎆🎊 Бурдж-Халифа освещается фейерверком во время празднования Нового года в Дубае, Объединенные Арабские Эмираты, 1 января 2027 года. С разрешения: Кристофер Пайк/Reuters Посетите www.gmanetwork.com/news для получения дополнительных обновлений.",
+   "summary": "ЗНАЧИТЕЛЬНОЕ НОВОГОДНЕЕ ШОУ ДУБАЯ 🎇🎆🎊 Бурдж-Халифа освещается фейерверком во время празднования Нового года в Дубае, Объединенные Арабские Эмираты, 1 января 2027 года. С разрешения: Кристофер Пайк/Reuters Посетите www.gmanetwork.com/news для получения дополнительных обновлений.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Пакистанский министр осуждает нападения на Саудовскую Аравию и призывает к региональной деэскалации."
+     "text": "ЗНАЧИТЕЛЬНОЕ НОВОГОДНЕЕ ШОУ ДУБАЯ 🎇🎆🎊 Бурдж-Халифа освещается фейерверком во время празднования Нового года в Дубае, Объединенные Арабские Эмираты, 1 января 2027 года. С разрешения: Кристофер Пайк/Reuters Посетите www.gmanetwork.com/news, чтобы узнать больше новостей."
     }
    ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1pYQnpvam04SmJpU21jcTVkQl9fd2EzQlZ4eVZLU3dwT2FlZFQ1M0JheVhtYVpJT2pQX0NzTWFMeVBoZi02bzhjVVVwUUZ2Z1Raclh3bW9DVXp0ajVRVENsMTBmN3VxRU1KSHQ5SDdodEM5cG5vYzJDajFFcG5PVTZheVl1Ukw1TXp0WGdZUnBxVGI4S1Z4d25XenY4aTNIQmptb1pqYjdQRk1qYTFRVlI1aHdTaFplSDU5bEgxTjBZdms?oc=5",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTm9WeUNiQ1l2TzBBUVE2SFNDRk1ES0UwUFdtTGI1dGM2UmprUUFiLVg1T21EUFltVGFHdklUNTlSRjFRMjR4NUZqTm1HSl8zVDNIVEgxNTJYcVg0cjVMR0ctT2hEOUhwd3Y3Wm5zODdtQkRROW5Edmw4WENBbUcyeVlsODZxQUU0bXBUNVI2Wk9hLXR5NWZtai1CR3BxbHdaVlBLM29iZXhxM0MxNm9TRExtVlhwOGp1dFRGOFBnWDFTRFlENkRvVlB0M1gwUXRUYTY0?oc=5",
    "type": null,
-   "time": "2026-12-31T18:27:12Z",
+   "time": "2027-01-01T03:58:54Z",
    "countries": [
-    "Saudi Arabia",
-    "Pakistan"
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "nigerian-capital-welcomes-2027-with-first-new-ye",
+   "country": "Nigeria",
+   "label": "НИГЕРИЯ",
+   "lat": 9.1,
+   "lon": 8.7,
+   "flag": "🇳🇬",
+   "severity": "info",
+   "category": "World",
+   "headline": "Столица Нигерии встретила 2027 год первым новогодним фейерверком",
+   "summary": "Столица Нигерии Абуджа встретила 2027 год первым в истории официальным новогодним фейерверком.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Столица Нигерии встречает 2027 год первым новогодним фейерверком."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Хорошо, что еще?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Столица Нигерии Абуджа встретила 2027 год первым в истории официальным новогодним фейерверком."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T07:08:24Z",
+   "countries": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "uae-fuel-prices-fall-again-how-much-you-will-sav",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Цены на топливо в ОАЭ снова падают: Сколько сэкономите на бензине и дизтопливе в январе",
+   "summary": "Цены на топливо в ОАЭ снова падают: Сколько сэкономите на бензине и дизтопливе в январе",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Цены на топливо в ОАЭ снова падают: Сколько сэкономите на бензине и дизтопливе в январе."
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXBwbkdidXUyRFlaZVh3dU1PTm1XVENhQmNGSUV5UnplMVlRamVGNHg0Tm1ld3N4amtvZzktX2dZQVk3ckp0QUhMbFNvMDRoLWFhZy0xWV9hdEptV1Q1b1UtY2U1N1ZUT29wVl8xbEExYXJ4RzR3UVF6Nlo1Nk1NNVBtYm9HOTJKMWpMTE5SQ2hDWHp4X2pyTnBkbUV0dGYwWnVxZXo0Z1JZRnFJcEZxd2xaNnUzZXdpNmY5b1ZxcEJxNWhUbHpzT21FNkhLNV80dXNYd1V30gHoAUFVX3lxTE1CT3pBY0o3aDVyek5UZEh5VXZIbGNiMmRpS3A2M0JjTVlyaXJjWV9xQVVoM2hCYXdBMmxtRVFoVXhGQzFkTC1rd0FWWmNYTnhPZG9NWjRWYUlPQ0VaM3hSMU1vZG1RWWdIQUFzbUU1d3JhSmJBS2dFcGFEX3k1V3RHRkNESGNtNHdVRENpNGxWWjlWS1hndVduVTNxOU9qZV9rYkprSGk5NWdicndMczZ6ZVA3T0taYUJKaGswNzRHejVrY3Q0MGtwWHZnYWpLU0FvazVXbDJuSW9ITnk1cHNqTHZzcUpPQi0?oc=5",
+   "type": null,
+   "time": "2027-01-01T03:55:56Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "defence-and-defiance",
+   "country": "Iran",
+   "label": "ИРАН",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Sports",
+   "headline": "Защита и неповиновение",
+   "summary": "ПЕРЕКЛЮЧЕНИЕ МЕХАНИЗМА: Баннер в Тегеране отражал настроения в первые дни конфликта. Иран предпочитал мир и любовь, но, когда его провоцировали, он без колебаний демонстрировал свою стойкую и дерзкую сторону. Как говорится: «Кому благоволит Бог, у того глупые враги».",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Защита и неповиновение."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Хорошо, что еще?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ПЕРЕКЛЮЧЕНИЕ МЕХАНИЗМА: Баннер в Тегеране отражал настроения в первые дни конфликта. Иран предпочитал мир и любовь, но, когда его провоцировали, он без колебаний демонстрировал свою стойкую и дерзкую сторону. Как говорится: «Кому благоволит Бог, у того глупые враги»."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055179/defence-and-defiance",
+   "type": null,
+   "time": "2027-01-01T04:01:47Z",
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "us-iran-war-7-things-uae-residents-need-to-know-",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Война США и Ирана: 7 вещей, которые нужно знать жителям ОАЭ сегодня (1 января 2027 г.)",
+   "summary": "Война США и Ирана: 7 вещей, которые нужно знать жителям ОАЭ сегодня (1 января 2027 г.)",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Война США и Ирана: 7 вещей, которые нужно знать жителям ОАЭ сегодня (1 января 2027 г.)."
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVBZcG94WEpHQ2EwUzd0TVJyRjVnLUx0SDN0M280XzJRcVNvU1JnbkZlbkp1ZGd2UkV0TjBzQlFhakNDWHdoTVgyNW54bkFId2Z2SGN5ejBUeFFodVRRS0pUb3EyOGNQUmVLc3loVVROMld0UllMNU1kNk80bEozSEtiVUVSMjMwSml1MkotUXhEaE5YbDkyWjB5by1BMHZSM0xIbXFRZXptYWdR0gG_AUFVX3lxTE1BbzNjZTUtUkZvVDVBaW9RLUc1RWRUVXpwWG84MUlodE5adnJINmdlUUQ5eXBXclVUSHN6cWYzaVVFOTBodWhBOENVNENNQlQ2LXFaZlV3SFRVemNPWUtFT0pNSGF5X29NdUZocmRFdW1qLTNvSmUzZi1aa1ZkUGxQc2ltb0J1VWVSaWItOW1hMDRLbF9QTzB3VGQ3UUV5SUV5bGxZV0xtdjZqM3NjeEtlaU9ISmIxVXZSeUNwQmNN?oc=5",
+   "type": null,
+   "time": "2027-01-01T04:55:58Z",
+   "countries": [
+    "United States of America",
+    "Iran",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "atlanta-atl-to-abu-dhabi-auh-january-2028-flight",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "watch",
+   "category": "UAE",
+   "headline": "Расписание рейсов из Атланты (ATL) в Абу-Даби (AUH) на январь 2028 года",
+   "summary": "Расписание рейсов из Атланты (ATL) в Абу-Даби (AUH) на январь 2028 года",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Расписание рейсов из Атланты (ATL) в Абу-Даби (AUH) на январь 2028 года."
+    }
+   ],
+   "source": "FlyTeam",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USFpsZjd2UFJDek1RNjllVi1DM0Zzc3JsdHgwZDJ0cm1hMjU2dkZOZU9IUzg1LVFKWjVXTDRJdU95RnFxN052ejh0NENDeThTZWNhclhGaG9OY1BZYU1xWFFqYnBYVnJXV29DQ3l3Wms3bFpoYmc?oc=5",
+   "type": null,
+   "time": "2027-01-01T00:18:35Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -393,7 +401,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Это подтверждено?"
+     "text": "Кто стоит за этим?"
     },
     {
      "role": "ANALYST",
@@ -403,136 +411,138 @@
    "source": "dawn.com",
    "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
    "type": null,
-   "time": "2026-12-31T18:31:06Z",
+   "time": "2026-12-31T19:28:40Z",
    "countries": [
     "India",
     "Pakistan"
    ]
   },
   {
-   "id": "trump-mulling-new-attacks-on-iran-us-media-repor",
+   "id": "putin-hails-war-effort-as-russians-wish-for-peac",
+   "country": "Russia",
+   "label": "РОССИЯ",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Путин приветствует военные действия, поскольку россияне желают мира",
+   "summary": "Президент России Владимир Путин поблагодарил общественность за поддержку войны на Украине и поклялся в победе.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Путин приветствует военные действия, поскольку россияне желают мира."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Что мы знаем на данный момент?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Президент России Владимир Путин поблагодарил общественность за поддержку войны на Украине и поклялся в победе."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T06:01:15Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "ukraine-s-zelenskyy-urges-country-to-stand-stron",
+   "country": "Russia",
+   "label": "РОССИЯ",
+   "lat": 55.75,
+   "lon": 37.6,
+   "flag": "🇷🇺",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Зеленский призвал страну решительно противостоять России",
+   "summary": "Президент Украины Владимир Зеленский призвал украинцев продолжать борьбу с российским вторжением.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Зеленский призывает страну решительно противостоять России."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Это подтверждено?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Президент Украины Владимир Зеленский призвал украинцев продолжать борьбу с российским вторжением."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T05:54:42Z",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "jump-in-oil-prices-serves-as-reminder-of-iran-wa",
    "country": "Iran",
    "label": "ИРАН",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Tech",
-   "headline": "Трамп обдумывает новые атаки на Иран, сообщают американские СМИ",
-   "summary": "Президент США Дональд Трамп рассматривает возможность новых военных ударов по Ирану, сообщили в среду два американских СМИ, всего через несколько дней после того, как он приказал бомбардировать военный объект на Кубе.",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Скачок цен на нефть служит напоминанием об экономических последствиях войны в Иране",
+   "summary": "Скачок цен на нефть служит напоминанием об экономических последствиях войны в Иране",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Трамп обдумывает новые атаки на Иран, сообщают американские СМИ."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Понял. Продолжать."
-    },
-    {
-     "role": "ANALYST",
-     "text": "Президент США Дональд Трамп рассматривает возможность новых военных ударов по Ирану, сообщили в среду два американских СМИ, всего через несколько дней после того, как он приказал бомбардировать военный объект на Кубе."
+     "text": "Скачок цен на нефть служит напоминанием об экономических последствиях войны в Иране."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2054961/trump-mulling-new-attacks-on-iran-us-media-reports",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
    "type": null,
-   "time": "2026-12-31T05:20:43Z",
+   "time": "2026-12-31T21:06:10Z",
    "countries": [
-    "Iran",
-    "United States of America"
+    "Iran"
    ]
   },
   {
-   "id": "al-jazeera-cameraman-killed-in-drone-strike-on-h",
-   "country": "Sudan",
-   "label": "СУДАН",
-   "lat": 15.5,
-   "lon": 30.2,
-   "flag": "🇸🇩",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Оператор «Аль-Джазиры» погиб в результате удара беспилотника по отелю в Судане",
-   "summary": "Аль-Тайеб Хасан погиб в результате нападения на отель, сообщает «Аль-Джазира» на фоне сообщений о многочисленных взрывах в городе Гедареф.",
+   "id": "from-australia-to-kenya-to-south-korea-crowds-ri",
+   "country": "Australia",
+   "label": "АВСТРАЛИЯ",
+   "lat": -25.3,
+   "lon": 133.8,
+   "flag": "🇦🇺",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "От Австралии до Кении и Южной Кореи в 2027 году толпы людей будут звонить фейерверками и надеждами на мир.",
+   "summary": "В стране, охваченной кризисом, не может быть недостатка в новогодних резолюциях. От политических разногласий и финансовой борьбы до растущей дуги терроризма — невзгоды бесконечны.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Оператор «Аль-Джазиры» погиб в результате удара беспилотника по отелю в Судане."
+     "text": "От Австралии до Кении и Южной Кореи в 2027 году толпы людей будут звенеть фейерверками и надеждами на мир."
     },
     {
      "role": "COMMANDER",
-     "text": "Есть жертвы?"
+     "text": "Что это значит для цен?"
     },
     {
      "role": "ANALYST",
-     "text": "Аль-Тайеб Хасан погиб в результате нападения на отель, сообщает «Аль-Джазира» на фоне сообщений о многочисленных взрывах в городе Гедареф."
+     "text": "В стране, охваченной кризисом, не может быть недостатка в новогодних резолюциях. От политических разногласий и финансовой борьбы до растущей дуги терроризма — невзгоды бесконечны."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "source": "WESH",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXJKcVRZYm9QVmhNb1BhZFlMVmFUWmQ0R1VtRVNUU0JrMHVMdkxvQm1tMGMwQ3VVS01YNHhydDV2Z1NDRk9NWnNCOUxBaGJYbmJwODlMZktuU2RfQWJ5SHQ4d3BPVmhOMlhhZjJFWE4tV1BaeEZtTlJQM1JPM2dzN0tSZEtSNXJScmFNLVpuVUdXMHhKaGdBRWtNdjZkZ3M?oc=5",
    "type": null,
-   "time": "2026-12-31T10:52:37Z",
+   "time": "2027-01-01T03:42:00Z",
    "countries": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "airstrikes-reported-across-yemen-and-saudi-arabi",
-   "country": "Yemen",
-   "label": "ЙЕМЕН",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Сообщения об авиаударах по Йемену и Саудовской Аравии и другие новости Ближнего Востока",
-   "summary": "Сообщения об авиаударах по Йемену и Саудовской Аравии и другие новости Ближнего Востока",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Сообщалось об авиаударах по Йемену и Саудовской Аравии, а также в других новостях Ближнего Востока."
-    }
-   ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5",
-   "type": null,
-   "time": "2026-12-30T22:00:00Z",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "yemeni-parties-demand-un-action-after-houthi-att",
-   "country": "Yemen",
-   "label": "ЙЕМЕН",
-   "lat": 15.5,
-   "lon": 48.0,
-   "flag": "🇾🇪",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Йеменские партии требуют действий ООН после нападения хуситов, в результате которого погибли двое в Таизе",
-   "summary": "Политический блок заявляет, что атака хуситов поразила жилые районы осажденного Таиза, в результате чего двое погибли и по меньшей мере 47 были ранены.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Йеменские партии требуют действий ООН после того, как в результате нападения хуситов в Таизе погибли двое."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Кто стоит за этим?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Политический блок заявляет, что атака хуситов поразила жилые районы осажденного Таиза, в результате чего двое погибли и по меньшей мере 47 были ранены."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-   "type": null,
-   "time": "2026-12-31T12:59:41Z",
-   "countries": [
-    "Yemen"
+    "Australia",
+    "Kenya",
+    "South Korea"
    ]
   }
  ]
