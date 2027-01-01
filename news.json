@@ -1,41 +1,7 @@
 {
- "updated": "2027-01-01T16:07:56.923601Z",
+ "updated": "2027-01-01T22:19:13.230470Z",
  "generator": "rss",
  "stories": [
-  {
-   "id": "-nothing-imminent-planned-against-iran-trump-say",
-   "country": "Iran",
-   "label": "IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "What do we know so far?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2027-01-01T06:13:43Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
   {
    "id": "pakistan-india-exchange-lists-of-prisoners-nucle",
    "country": "Pakistan",
@@ -54,7 +20,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "How serious is it?"
+     "text": "What's the situation now?"
     },
     {
      "role": "ANALYST",
@@ -88,7 +54,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Why the move?"
+     "text": "What does it mean for prices?"
     },
     {
      "role": "ANALYST",
@@ -102,6 +68,32 @@
    "countries": [
     "Iran",
     "United States of America"
+   ]
+  },
+  {
+   "id": "trump-says-nothing-imminent-on-iran-strikes-as-t",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+   "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "type": null,
+   "time": "2027-01-01T19:55:02Z",
+   "countries": [
+    "United States of America",
+    "Iran"
    ]
   },
   {
@@ -122,7 +114,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Any casualties?"
+     "text": "Who is behind it?"
     },
     {
      "role": "ANALYST",
@@ -139,33 +131,7 @@
    ]
   },
   {
-   "id": "trump-to-axios-we-haven-t-made-a-decision-on-new",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
-   "summary": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes."
-    }
-   ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
-   "type": null,
-   "time": "2027-01-01T08:08:00Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-to-host-meeting-with-five-regional-countrie",
+   "id": "staff-temporarily-pulled-out-of-uk-embassy-in-ir",
    "country": "Iran",
    "label": "IRAN",
    "lat": 32.4,
@@ -173,73 +139,12 @@
    "flag": "🇮🇷",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Iran to host meeting with five regional countries: Why it matters",
-   "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+   "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Iran to host meeting with five regional countries: Why it matters."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Is it confirmed?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T13:20:02Z",
-   "countries": [
-    "Iran",
-    "Qatar",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "london-gatwick-lgw-to-dubai-dxb-january-2028-fli",
-   "country": "United Kingdom",
-   "label": "UNITED KINGDOM",
-   "lat": 52.5,
-   "lon": -1.5,
-   "flag": "🇬🇧",
-   "severity": "watch",
-   "category": "World",
-   "headline": "London/Gatwick (LGW) to Dubai (DXB) January 2028 Flight Schedule",
-   "summary": "London/Gatwick (LGW) to Dubai (DXB) January 2028 Flight Schedule",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "London/Gatwick (LGW) to Dubai (DXB) January 2028 Flight Schedule."
-    }
-   ],
-   "source": "FlyTeam",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xWG0wcjAybmZWcFYxVnFlVy05RHQxWHB1QTBEcEl4V1B1cHRNMEJpenlBNzJhMXQ4T0VLUHdHdVB6R3JHbWhZeHNWakl4WHFfZlNPM2czeG9ybUlnc19jRlN0Q01taWJMSy1jX2RkNEZvOHBBQlE?oc=5",
-   "type": null,
-   "time": "2027-01-01T12:53:07Z",
-   "countries": [
-    "United Kingdom",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "ukraine-reports-six-civilians-killed-during-new-",
-   "country": "Ukraine",
-   "label": "UKRAINE",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Ukraine reports six civilians killed during new year truce with Russia",
-   "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Ukraine reports six civilians killed during new year truce with Russia."
+     "text": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office."
     },
     {
      "role": "COMMANDER",
@@ -247,16 +152,120 @@
     },
     {
      "role": "ANALYST",
-     "text": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities."
+     "text": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2027-01-01T10:43:59Z",
+   "time": "2027-01-01T20:52:08Z",
+   "countries": [
+    "Iran",
+    "United Kingdom",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "saudi-arabia-approves-67-billion-borrowing-plan-",
+   "country": "Saudi Arabia",
+   "label": "SAUDI ARABIA",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+   "summary": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+   "type": null,
+   "time": "2027-01-01T16:08:07Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "russian-attacks-kill-six-in-ukraine-during-new-y",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+   "summary": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says."
+    }
+   ],
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5",
+   "type": null,
+   "time": "2027-01-01T14:22:43Z",
    "countries": [
     "Ukraine",
     "Russia"
+   ]
+  },
+  {
+   "id": "israel-said-on-maximal-alert-as-trump-poised-to-",
+   "country": "Israel",
+   "label": "ISRAEL",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Israel said on ‘maximal alert’ as Trump poised to greenlight new Iran strikes",
+   "summary": "Israel said on ‘maximal alert’ as Trump poised to greenlight new Iran strikes",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Israel said on ‘maximal alert’ as Trump poised to greenlight new Iran strikes."
+    }
+   ],
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGZUY0dVcVY1ZXZjLVF5dVV6VV9Yb0xFaGRoT3ZwaFZ5cExzamVVNjhxNExVQU1WQXMwY1BHeTJzcFlWQ0FfaFh4RjVzUVcyTHpXZUswQi0zZ0FUXzJNNjZjalJEdDJMNlBkYTBXUnBNSW4yOUNsM3pOamtHVWQ3QUs4aEhXbkpzd3Z5VnczbGJZaFd4c2RPT1czV1hzSjdhaXJvaV80N1hfUdIBrwFBVV95cUxOc1AzczhnU2w0OFUyeGpGMGVabDJOcDZmRU5rcW5hb2pkNVh0OVJvTUVHd1F4QlR3TmRxTHlGNTV2TFVXQ0FsY1VHcjg1ZGQya254SXB1NktITHFkTWZQOC12RUFXOEtVR2daZU9EcmYyRU1wNnlVSjFaLU5ad0U5bjlES1UwT3AyckFMSzhrMG96ZWI0M0paSUR6eEFYUHYxXzB1XzZyUi1weExxRUNZ?oc=5",
+   "type": null,
+   "time": "2027-01-01T21:37:49Z",
+   "countries": [
+    "Israel",
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "middle-east-war-6-things-uae-residents-need-to-k",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Middle East war: 6 things UAE residents need to know this evening, January 1, 2027",
+   "summary": "Middle East war: 6 things UAE residents need to know this evening, January 1, 2027",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Middle East war: 6 things UAE residents need to know this evening, January 1, 2027."
+    }
+   ],
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcUVRRVVRQW8zdFgzNXlibWtQMGJmNVR2c0E3WF9CcEZQeldWM09xWUwzUmNOQ1VmaUJkY1hUR2llU3F6eFA3ZlU1OFV2b3F1RHY1TmlDM2tiQUQ5RG9jcjIzeGIxREpqTVJoWXNVTGFxNXRTNFduTGpBTkY4TjVadTFtdWtueUstRXVsQWZrQk5ZdUd2WVN1QTdPakg5alZuTjlnbkt0MFNScFc1S09tM09ycXc0aFdMNUlPWVM0cUvSAdMBQVVfeXFMT0RFc180XzdEVUU4WTM5NFd0b2JscHdHOEVnN1o2ZUJGRG9BbE5GMTNVRncxNHJ3dUNJV1Z0eGU5VzVCZjZpeXc1TndSUExZdnVESDVKdmRjb2pCdEEyZ0t6ZXVvcnYySjZtYm5OV3VTS00wLTZIa00zNElPOVp0X0xNcEMzQUFIWHlEMDJ6b1VvXzA0R2hrZTdkWGV5emNzTTB0SVExQzB1dWNUQUFzNkFnTkRldnpaRTQwc0EwYzFBYURmN0RyYURHY20tQlAybldxbw?oc=5",
+   "type": null,
+   "time": "2027-01-01T15:34:32Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -279,27 +288,136 @@
    "source": "Arab News PK",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFExaFVrVmt0YUwyNFZfRlpUaHdQZk5feE9tSGJ4LTdXMlJtSERRVGtMMVlFZGVxNm9QbHNoeU83UUU1R3FJbl9lT2VCRmt5V1VmLTlnSTNuZzJWTnUtV01IS0NnWkFvTUJfRzAtcm53MWM5WkhvVmp6RzRWSVVSOUNlNlZQaGlUYm1TU1BINDBTUFRYTWtRbDNvaHViaFBiV01aUmxiTUE1czlUemFicHltY1M?oc=5",
    "type": null,
-   "time": "2027-01-01T14:00:13Z",
+   "time": "2027-01-01T19:52:30Z",
    "countries": [
     "Pakistan",
     "India"
    ]
   },
   {
-   "id": "pakistan-rejects-indian-criticism-of-psl-s-spend",
+   "id": "dar-directs-timely-fulfilment-of-commitments-to-",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "critical",
-   "category": "Sports",
-   "headline": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
-   "summary": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”.",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "Dar directs timely fulfilment of commitments to sustain GSP+ framework",
+   "summary": "Underscoring the importance of Pakistan’s Generalised Scheme of Preferences Plus (GSP+) status, Deputy Prime Minister and Foreign Minister Ishaq Dar on Friday directed that the requisite commitments be fulfilled within stipulated timelines to sustain the frame",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'."
+     "text": "Dar directs timely fulfilment of commitments to sustain GSP+ framework."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Understood. Go on."
+    },
+    {
+     "role": "ANALYST",
+     "text": "Underscoring the importance of Pakistan’s Generalised Scheme of Preferences Plus (GSP+) status, Deputy Prime Minister and Foreign Minister Ishaq Dar on Friday directed that the requisite commitments be fulfilled within stipulated timelines to sustain the frame"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055222/dar-directs-timely-fulfilment-of-commitments-to-sustain-gsp-framework",
+   "type": null,
+   "time": "2027-01-01T11:36:18Z",
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "dubai-dxb-to-athena-ath-january-2028-flight-sche",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "watch",
+   "category": "UAE",
+   "headline": "Dubai (DXB) to Athena (ATH) January 2028 Flight Schedule",
+   "summary": "Dubai (DXB) to Athena (ATH) January 2028 Flight Schedule",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Dubai (DXB) to Athena (ATH) January 2028 Flight Schedule."
+    }
+   ],
+   "source": "FlyTeam",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAycWdjbnF2c2ZUSVIySTVQWEgzWi1iYkRIcWhCNGtGSVYweW9SWWNqZDF3TmFjVWNGSzFYMjdkR3FteVhMUmU5R2FjRVlSU1R4LWdUUmJfM1l5UHIxeHExb1ZmMGpCcm9jM241UXd6R1h4aWl4NUE?oc=5",
+   "type": null,
+   "time": "2027-01-01T17:02:02Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "uae-e-invoicing-asp-appointment-deadline-extende",
+   "country": "United Arab Emirates",
+   "label": "UNITED ARAB EMIRATES",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "UAE e-invoicing: ASP appointment deadline extended, but go-live remains 1 January 2027",
+   "summary": "UAE e-invoicing: ASP appointment deadline extended, but go-live remains 1 January 2027",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "UAE e-invoicing: ASP appointment deadline extended, but go-live remains 1 January 2027."
+    }
+   ],
+   "source": "Deloitte",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTXV3NlVQdV9YOGRmRmM1LXhtSHZMdjdzY0RhMkRsWlhtWnJYNkVxOUhxR1VJdHJGM0JmM3MzUWNuREZjYmExZWpFWW1TV2FqQ0RNMXJ1M0Q1MVdRMS1xa0tFdk9GMUFwdXI2b3NuSlZ2SW0ydFI5bnZBdDRDM1hod1VLaFNyVURtbmJtNlc2U0E0Mi1TZ0ZRbnlueTc0Y2VmWXJhNVdfM3R5WktpbXRvWENCUG1sbU1fOHBadEFOck5CbUs2dDk5WURLVGhSdTdXRmUzWm1lUHpqRzQ2?oc=5",
+   "type": null,
+   "time": "2027-01-01T16:00:58Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "here-s-where-things-stand-as-us-iran-tensions-ri",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "info",
+   "category": "World",
+   "headline": "Here’s where things stand as US-Iran tensions rise again",
+   "summary": "Here’s where things stand as US-Iran tensions rise again",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Here’s where things stand as US-Iran tensions rise again."
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+   "type": null,
+   "time": "2027-01-01T19:57:00Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "deep-snow-bad-weather-hamper-rescue-efforts-at-i",
+   "country": "India",
+   "label": "INDIA",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+   "summary": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site."
     },
     {
      "role": "COMMANDER",
@@ -307,20 +425,79 @@
     },
     {
      "role": "ANALYST",
-     "text": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”."
+     "text": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
    "type": null,
-   "time": "2027-01-01T14:52:15Z",
+   "time": "2027-01-01T19:32:25Z",
    "countries": [
-    "Pakistan",
     "India"
    ]
   },
   {
-   "id": "israeli-attacks-kill-17-palestinians-in-deadly-s",
+   "id": "cuba-says-drones-targeted-in-us-strikes-were-for",
+   "country": "United States of America",
+   "label": "UNITED STATES",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Cuba says drones targeted in US strikes were for 'defensive' use."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Any casualties?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2027-01-01T18:18:02Z",
+   "countries": [
+    "United States of America"
+   ]
+  },
+  {
+   "id": "iran-to-hold-security-talks-with-pakistan-saudi-",
+   "country": "Iran",
+   "label": "IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "watch",
+   "category": "Middle East",
+   "headline": "Iran to hold security talks with Pakistan, Saudi Arabia, others",
+   "summary": "Iran to hold security talks with Pakistan, Saudi Arabia, others",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Iran to hold security talks with Pakistan, Saudi Arabia, others."
+    }
+   ],
+   "source": "The Siasat Daily",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYmVLZFlkUGJPd25VSnRwQ1F0d0hlekJ0Zkw3b2lYdDl4dmMtaUpmQ053RWFWRkhVdENVWkZsaWIyY3VRbU95SkZlc2Q3MlE5U2dhR2xHbkZxelpseV9jTGhUNUdsTDJOS2NzUTFfTTdWTnpDY3VLcnBoSXJYa1BYNUh3cnVsVWRvODJOMUlhcmJuU0Y5dlZpQQ?oc=5",
+   "type": null,
+   "time": "2027-01-01T13:54:07Z",
+   "countries": [
+    "Iran",
+    "Pakistan",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "israeli-attacks-kill-20-palestinians-in-deadly-s",
    "country": "Palestine",
    "label": "PALESTINE",
    "lat": 31.6,
@@ -328,16 +505,16 @@
    "flag": "🇵🇸",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza",
+   "headline": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza."
+     "text": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza."
     },
     {
      "role": "COMMANDER",
-     "text": "What do we know so far?"
+     "text": "Is it confirmed?"
     },
     {
      "role": "ANALYST",
@@ -347,207 +524,10 @@
    "source": "Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
    "type": null,
-   "time": "2027-01-01T14:36:07Z",
+   "time": "2027-01-01T17:47:29Z",
    "countries": [
     "Palestine",
     "Israel"
-   ]
-  },
-  {
-   "id": "uae-national-guard-conducts-584-search-rescue-op",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "UAE National Guard conducts 584 search & rescue operations in 2026",
-   "summary": "UAE National Guard conducts 584 search & rescue operations in 2026",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "UAE National Guard conducts 584 search & rescue operations in 2026."
-    }
-   ],
-   "source": "Gulf Today",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzBmTGQxRTdtR2kzVEVtcDI4OXhlRGVEeXBWbF92R3VveXVTMld1TzNqaWVodDY2Vk5SeWtPWkpkdzZnVGJBVGM4LVJWZGlkeG1Fa2d1ajNPRnV6MUYtakpWeDFUWGxXNDl5MHZKaGZOQUZmMUx2LWdPSFF2Y0Y2dDJqaTNxMEt0c1ZvS0pEN2pFaEtmUEFPeE9lWXBvTE5WUE5CcWFrRmE?oc=5",
-   "type": null,
-   "time": "2027-01-01T14:33:18Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "us-iran-war-7-things-uae-residents-need-to-know-",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "US-Iran war: 7 things UAE residents need to know today (Jan. 1, 2027)",
-   "summary": "US-Iran war: 7 things UAE residents need to know today (Jan. 1, 2027)",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "US-Iran war: 7 things UAE residents need to know today (Jan. 1, 2027)."
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVBZcG94WEpHQ2EwUzd0TVJyRjVnLUx0SDN0M280XzJRcVNvU1JnbkZlbkp1ZGd2UkV0TjBzQlFhakNDWHdoTVgyNW54bkFId2Z2SGN5ejBUeFFodVRRS0pUb3EyOGNQUmVLc3loVVROMld0UllMNU1kNk80bEozSEtiVUVSMjMwSml1MkotUXhEaE5YbDkyWjB5by1BMHZSM0xIbXFRZXptYWdR0gG_AUFVX3lxTE1BbzNjZTUtUkZvVDVBaW9RLUc1RWRUVXpwWG84MUlodE5adnJINmdlUUQ5eXBXclVUSHN6cWYzaVVFOTBodWhBOENVNENNQlQ2LXFaZlV3SFRVemNPWUtFT0pNSGF5X29NdUZocmRFdW1qLTNvSmUzZi1aa1ZkUGxQc2ltb0J1VWVSaWItOW1hMDRLbF9QTzB3VGQ3UUV5SUV5bGxZV0xtdjZqM3NjeEtlaU9ISmIxVXZSeUNwQmNN?oc=5",
-   "type": null,
-   "time": "2027-01-01T04:55:58Z",
-   "countries": [
-    "United States of America",
-    "Iran",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "-we-reject-refute-and-condemn-india-slams-pakist",
-   "country": "Bangladesh",
-   "label": "BANGLADESH",
-   "lat": 23.7,
-   "lon": 90.4,
-   "flag": "🇧🇩",
-   "severity": "info",
-   "category": "World",
-   "headline": "‘We reject, refute and condemn’: India slams Pakistan over allegations of meddling in Bangladesh, fuelling",
-   "summary": "‘We reject, refute and condemn’: India slams Pakistan over allegations of meddling in Bangladesh, fuelling",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "‘We reject, refute and condemn’: India slams Pakistan over allegations of meddling in Bangladesh, fuelling."
-    }
-   ],
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPb1BoemQtdXdoWjBwb2c0LURRNElrd0F2TEx3TEFBU1FlTWVmSWE1U0pxSkJ5anFyR3JMVU05LWh3aUVQemJWcE5xeXN5RUluOW9YelUtV1IzbW5IOVdhVE9kTW5VUC05V3dPU2NPV0ZtMXYyMEJvMV9jUGdqMXlnNWxDaVp0UE94WGRzMGpBbUNyZW9qcWdtQk5na29veWdiM2RwN3hOaDhOT2NuX2ZGZGlQVlh1RXc4ajZkOFg0bVVrRlBQcjY0Mmt1TUQxakFuZ3RRNWVjem1UY0ZwX0o3ejdnemp2NTRCQ3ZCcDVTRWJ6NF9jcUxTWDJKMVF1Rjk3eV9TV2R2ZjhJd9IBjwJBVV95cUxOOW45VXlpakhNMU9oQ1JGOFBJclE2bVFIV1JUNzNxdFpFWXRvZ0k4amFMOWhrQmJUdEpvSV9MSEl1Ri1CbHdYMDdudEU5Q1A1MDFucVRpcVpJWklmNjBMUC1sQzFrd253NjJCQ05nbTlqN2RHaFBuQTE4THJTSzJkQ3NvaldsU0stSW9NaUpsZUl6c3hRNklPV2hlc0ZOYVZrMEhqeEY2Y3Z2bmQwRnJIdjRCSGJMZHgwZFh1WnJObENXUUFMQkd6NzVNaEVhZE1BRVV2dTBTQ2RJRnRhOUFxNEZVc2V1Tm5CMWw1Nk5vR3phRHJfTjhVMTJtOGt5Vkt4enNaSEZ1SkhGRmp1dms4?oc=5",
-   "type": null,
-   "time": "2027-01-01T12:27:28Z",
-   "countries": [
-    "Bangladesh",
-    "India",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "russia-bookends-ceasefires-with-attacks-so-ukrai",
-   "country": "Russia",
-   "label": "RUSSIA",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-   "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Russia bookends ceasefires with attacks so Ukraine gets no respite."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Any casualties?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T12:52:59Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "from-dubai-to-mecca-iran-war-exposes-gulf-touris",
-   "country": "United Arab Emirates",
-   "label": "UNITED ARAB EMIRATES",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "From Dubai to Mecca, Iran war exposes Gulf tourism divide - Al-Monitor",
-   "summary": "From Dubai to Mecca, Iran war exposes Gulf tourism divide - Al-Monitor",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "From Dubai to Mecca, Iran war exposes Gulf tourism divide - Al-Monitor."
-    }
-   ],
-   "source": "Al-Monitor",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0xwTTUzZzhoLVNvcVdvNlExMlpCMW5kdVcxNm42YUdMb1dVekJJbEpYQXQ1N0FhRW5zakROTGNOUGxUbUZRNi1JbGF1OVNXVzJ4NFFfcDRyTWhhUVRWTjJuVmZlT29NeGVPN0d5WDhHdGNDUXFFdkZMYlN3SFdmRWhqVXBPMi1pbFI2U0lhRW04LWI4SDg5Sg?oc=5",
-   "type": null,
-   "time": "2027-01-01T08:46:20Z",
-   "countries": [
-    "United Arab Emirates",
-    "Iran"
-   ]
-  },
-  {
-   "id": "cuba-ready-for-serious-us-talks-after-attack-wha",
-   "country": "United States of America",
-   "label": "UNITED STATES",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-   "summary": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Who is behind it?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Cuba has stressed that the US should respect Havana's sovereignty and international law."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T10:37:01Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "executions-in-saudi-arabia-said-to-drop-30-in-20",
-   "country": "Saudi Arabia",
-   "label": "SAUDI ARABIA",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "Executions in Saudi Arabia said to drop 30% in 2026",
-   "summary": "Executions in Saudi Arabia said to drop 30% in 2026",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Executions in Saudi Arabia said to drop 30% in 2026."
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1A2UUVsMWRZRmM0UWNxdU16V21XdVF1dC1QS3ZvNlphUFJEY3FrM09wSHBsXzVQdUpmdmtKbEhnR3Q0b1dYMzJ2QlVwNEwxd2Q1SHJDenFLejFsZGJBSndkUmRhOFU1NkR5QlBLVXdEWG0tWnVwY0FZVmdsZUtveUlkTWx1ZHJqX2VwQUpPeHhVTEZBRDhjVjd6Y3c?oc=5",
-   "type": null,
-   "time": "2027-01-01T09:51:31Z",
-   "countries": [
-    "Saudi Arabia"
    ]
   }
  ]
