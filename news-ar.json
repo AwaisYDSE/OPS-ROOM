@@ -1,10 +1,79 @@
 {
- "updated": "2027-01-02T02:56:48.567926Z",
+ "updated": "2027-01-02T10:32:40.034921Z",
  "generator": "rss",
  "lang": "ar",
  "stories": [
   {
-   "id": "u-s-and-israel-launch-major-strikes-against-iran",
+   "id": "what-we-know-about-us-and-israel-s-latest-strike",
+   "country": "Iran",
+   "label": "إيران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "ما نعرفه عن الضربات الأمريكية والإسرائيلية الأخيرة على إيران",
+   "summary": "تقول الولايات المتحدة إنها أسقطت \"أم القنابل\" على إيران، والتي يُقال إنها أقوى ذخائرها غير النووية.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ما نعرفه عن الضربات الأمريكية والإسرائيلية الأخيرة على إيران."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "ماذا نعرف حتى الآن؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "تقول الولايات المتحدة إنها أسقطت \"أم القنابل\" على إيران، والتي يُقال إنها أقوى ذخائرها غير النووية."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2027-01-02T09:33:32Z",
+   "countries": [
+    "Iran",
+    "United States of America",
+    "Israel"
+   ]
+  },
+  {
+   "id": "us-issues-travel-warnings-for-iraq-uae-saudi-ara",
+   "country": "United States of America",
+   "label": "الولايات المتحدة",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "الولايات المتحدة تصدر تحذيرات سفر للعراق والإمارات العربية المتحدة والمملكة العربية السعودية والكويت وقطر والبحرين وعمان والأردن وسط الحرب الإيرانية",
+   "summary": "الولايات المتحدة تصدر تحذيرات سفر للعراق والإمارات العربية المتحدة والمملكة العربية السعودية والكويت وقطر والبحرين وعمان والأردن وسط الحرب الإيرانية",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "الولايات المتحدة تصدر تحذيرات سفر للعراق والإمارات العربية المتحدة والمملكة العربية السعودية والكويت وقطر والبحرين وعمان والأردن وسط الحرب الإيرانية."
+    }
+   ],
+   "source": "IraqiNews",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2pydldWYlRkYVU5UVd0OWJBOGN3WVFIUVNNQWpYY2gyc1ZJQUNnQjhRN1N3WmxiQ1FPOVJ4RXVDQzBQMlBsUzVBUnBsSjVrRFdSREt4YVNyQXVyLUdELVBsZVl3X0RTbmVRUG8zSEwtNUdqLWZFUnlSR0RRRFhOQWdzVkU0cDMzeXEzdXhjYWpRZEJxb0tzSHlFR3NqaEtBakVBOWRCbnd5ZElqSFZxWHRXMUxrdFZISXNjcU9ZTmlpWWxNUEhPX2VXam1WdUU?oc=5",
+   "type": null,
+   "time": "2027-01-02T05:40:12Z",
+   "countries": [
+    "United States of America",
+    "Iraq",
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Kuwait",
+    "Qatar",
+    "Bahrain",
+    "Oman",
+    "Jordan",
+    "Iran"
+   ]
+  },
+  {
+   "id": "renewed-attacks-on-iran-put-fresh-upward-pressur",
    "country": "Iran",
    "label": "إيران",
    "lat": 32.4,
@@ -12,34 +81,219 @@
    "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "الولايات المتحدة وإسرائيل تشنان ضربات كبيرة ضد إيران",
-   "summary": "أسعار النفط تقفز أكثر من 6% بفعل تقارير أفادت بأن الرئيس الأمريكي ناقش استئناف العمليات القتالية الكبرى في اجتماع يوم الأربعاء.",
+   "headline": "وتسبب تجدد الهجمات على إيران في فرض ضغوط تصاعدية جديدة على أسعار النفط",
+   "summary": "وتسبب تجدد الهجمات على إيران في فرض ضغوط تصاعدية جديدة على أسعار النفط",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "الولايات المتحدة وإسرائيل تشنان ضربات كبيرة ضد إيران."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ماذا يعني بالنسبة للأسعار؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "أسعار النفط تقفز أكثر من 6% بفعل تقارير أفادت بأن الرئيس الأمريكي ناقش استئناف العمليات القتالية الكبرى في اجتماع يوم الأربعاء."
+     "text": "وتسبب تجدد الهجمات على إيران في فرض ضغوط تصاعدية جديدة على أسعار النفط."
     }
    ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
    "type": null,
-   "time": "2027-01-02T01:31:31Z",
+   "time": "2027-01-02T08:31:56Z",
    "countries": [
-    "Iran",
-    "Israel",
-    "United States of America"
+    "Iran"
    ]
   },
   {
-   "id": "pakistan-india-exchange-lists-of-prisoners-nucle",
+   "id": "pakistan-after-iran-strikes-must-go-to-tehran-th",
+   "country": "Pakistan",
+   "label": "باكستان",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "باكستان بعد الضربات الإيرانية يجب أن تذهب إلى طهران",
+   "summary": "باكستان بعد الضربات الإيرانية يجب أن تذهب إلى طهران",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "باكستان بعد الضربات الإيرانية يجب أن تذهب إلى طهران"
+    }
+   ],
+   "source": "Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oZE5zdW5QVlZ0cWFCT0pIU1BzTkZWZHh3MHBMMmQ1ZE9WbW9vNGRPWnBFajhrZzdfbjRn?oc=5",
+   "type": "OPINION",
+   "time": "2027-01-02T06:24:46Z",
+   "countries": [
+    "Pakistan",
+    "Iran"
+   ]
+  },
+  {
+   "id": "oil-jumps-in-offshore-trading-bitcoin-slides-as-",
+   "country": "Iran",
+   "label": "إيران",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "النفط يقفز في التجارة الخارجية، وتنخفض عملة البيتكوين مع شن الولايات المتحدة وإسرائيل ضربات جديدة على إيران",
+   "summary": "النفط يقفز في التجارة الخارجية، وتنخفض عملة البيتكوين مع شن الولايات المتحدة وإسرائيل ضربات جديدة على إيران",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "النفط يقفز في التجارة الخارجية، وتنخفض عملة البيتكوين مع شن الولايات المتحدة وإسرائيل ضربات جديدة على إيران."
+    }
+   ],
+   "source": "MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+   "type": null,
+   "time": "2027-01-02T02:26:00Z",
+   "countries": [
+    "Iran",
+    "United States of America",
+    "Israel"
+   ]
+  },
+  {
+   "id": "one-killed-in-aerial-attack-on-dubai",
+   "country": "United Arab Emirates",
+   "label": "الإمارات العربية المتحدة",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "مقتل شخص في غارة جوية على دبي",
+   "summary": "مقتل شخص في غارة جوية على دبي",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "مقتل شخص في غارة جوية على دبي."
+    }
+   ],
+   "source": "Українська правда",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NRkhYay1MSmNZb3l2bWVYY2tQYjJXMk9xNERRZ1RUMnQwX25JaF9TcXBMMlkzVlhSVEJCbmlOeFlfSUhqdUlVWWNkWnpXYUlqR2UxajZxWE44X2V5TFJwTldHYTjSAXBBVV95cUxQT01XQmM4SDlEbUE4NHRzQWVON3JTdU0taklsSElxakNDeV9aSnFFNHFIRENnd0RyMWptdTdLeG1wOVQzR0tJSk1vdDN2Uk9fWlBzNllqNVA3eDhDYXZNM2xMT21qdlBta0M0RU1NdWd1?oc=5",
+   "type": "VIDEO",
+   "time": "2027-01-02T06:52:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "flights-across-the-middle-east-disrupted-after-u",
+   "country": "Israel",
+   "label": "إسرائيل",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "تعطلت الرحلات الجوية عبر الشرق الأوسط بعد استئناف الولايات المتحدة وإسرائيل الضربات الإيرانية",
+   "summary": "تعطلت الرحلات الجوية عبر الشرق الأوسط بعد استئناف الولايات المتحدة وإسرائيل الضربات الإيرانية",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "تعطلت الرحلات الجوية عبر الشرق الأوسط بعد استئناف الولايات المتحدة وإسرائيل الضربات الإيرانية."
+    }
+   ],
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWg4VUt6VjJnSjBLa3hTZWJaU3lYUHVYS1Z0ZU11cGVMMXRiQnljTDFvWkhEblZWT3plOGk5RE5pN2xSNEsxNE5KUTF2U01sbW5fZHhPMlJMV2V1TlVOV3dhcThNbklMdzBiQXh0RU9CSTRfQm5CUDhJdy1jVVdPZjEzZmMwU0hrdzBFd2FpaTJlQWdsSUo3SWhHeFpfN2VrUFVwLWpHSdIBrAFBVV95cUxOQllaSndoLTlNQWRxSGhOZkxQNWJKS1VTMlJuMDZHRDlQMTlJbUEySV9vNHpaSS1RUTk2b2xCYTkwUjN2Y1hhYVJySk4yTHp2MDZLeXlYYzJMRmFwd0NCM1B4M1dSSGhCRWJZMVFBdkdRdEY4V2U3UlFMNlB5all5UWtvSHdCNmRUMVplQzIyemwwTjd4WGtKd0EtVG1kYzQ3aUZPanJRNFFUMHJu?oc=5",
+   "type": null,
+   "time": "2027-01-02T08:56:20Z",
+   "countries": [
+    "Israel",
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "iran-fires-missiles-at-saudi-arabia-kuwait-israe",
+   "country": "Saudi Arabia",
+   "label": "المملكة العربية السعودية",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "إيران تطلق صواريخ على السعودية والكويت وإسرائيل؛ دبي تكتشف تهديداً جوياً",
+   "summary": "إيران تطلق صواريخ على السعودية والكويت وإسرائيل؛ دبي تكتشف تهديداً جوياً",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "إيران تطلق صواريخ على السعودية والكويت وإسرائيل؛ دبي تكتشف تهديداً جوياً"
+    }
+   ],
+   "source": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcU9uMS1tQ2I1ZmFiSHU1cFBHc3R1aGdvUUh5SURjX1BlRnJPMS1pY1hZd2VCODYzUUtZYmhGNklFUU9WV3NKLWVPMk9tUEdvMDlUQXVCbWpfT0FmalRZcVJmRWdfZTBXNklQdGdDMnp1eXd5LWltVXRyN2s4Qk41SzFvMno5Y0FjOGNWUko3TTlpdElYTUJFdXB5MFl3VXZ4dGRJYVVra0NEdGw3bmVVaVFsQzREb19mbnhsYnJlX1cxTThhTXZqVGU4UDHSAdMBQVVfeXFMUEF3c1pfSmUyQk5leTd5bjg1bG5BYVdBaWIzVzY4QkpXLUthNXpoSndwTXAzMlBDcWhzempVM0c4MW1zbU1wVW5UWnFhNjdFNWJ3QmlxVUhXU1c3VUw5ZDhaOGhJS3hQcW1Pb1BHVG5faUJLNkd1cEdKNkVyNU5iTHFHUW5hUy1Uc3c3UjM3bmd6MUJoNGpYU3ctZUx3WUFmaFY4SWUwZC1iel9YWm5Cakp5TkZSbU1fRDRzYnl1VExpazAwTUpZYUhoUXBmQkdXYzlHMA?oc=5",
+   "type": null,
+   "time": "2027-01-02T04:08:40Z",
+   "countries": [
+    "Saudi Arabia",
+    "Iran",
+    "Kuwait",
+    "Israel",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "three-reasons-the-us-used-the-mother-of-all-bomb",
+   "country": "United States of America",
+   "label": "الولايات المتحدة",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "ثلاثة أسباب دفعت الولايات المتحدة إلى استخدام \"أم القنابل\" ضد إيران",
+   "summary": "استخدمت الولايات المتحدة أكبر قنبلة غير نووية لها ضد جزيرة إيرانية في مضيق هرمز.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ثلاثة أسباب لاستخدام الولايات المتحدة \"أم القنابل\" ضد إيران"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "من يقف وراء ذلك؟"
+    },
+    {
+     "role": "ANALYST",
+     "text": "استخدمت الولايات المتحدة أكبر قنبلة غير نووية لها ضد جزيرة إيرانية في مضيق هرمز."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-02T08:48:47Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "indian-killed-in-dubai-as-debris-from-intercepte",
+   "country": "United Arab Emirates",
+   "label": "الإمارات العربية المتحدة",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "مقتل هندي في دبي بعد سقوط حطام صاروخ إيراني تم اعتراضه عليه",
+   "summary": "مقتل هندي في دبي بعد سقوط حطام صاروخ إيراني تم اعتراضه عليه",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "مقتل هندي في دبي بعد سقوط حطام صاروخ إيراني تم اعتراضه عليه."
+    }
+   ],
+   "source": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVhFd0NjSFBSc1VXQkEtVm9IME1tVUJDa0JCMHV5bDBwLU4xOWJQNkdPczRmVWxDUUJ1YkZ2bHNDRktUaDlRMEpsVGp2cm5kbFdCaXZFSGZRNGZKeVJhNUdYZTJZRHloanRxTXpObXBRX25ySEo5T1U4LS0tNFAyb29EZXVyTHBfaWlZLU5KUmNVV083aEo4ZEZ2UUloal9aMGJDdFJtc1VOWlQ0ejhZME1MYWNuMGZJZ2h3bXFFbEV0VWVPU3JES0VVWnA5b3NfOVlyOWJHN0VfUFZRenFlc3J5LV_SAewBQVVfeXFMUHRKLU41bFdMVXpIaVBZemZrYk9NZWxmM0xReGJUQ2pHcDdtcXZmMmdPQUJxTWhkdXdlSFpQZVFaNjZrTG54T1huQkJiV2N0NVhvSjE2U1JLbmNndVNCUC1rUTRFM1RrOWMyb0doUS1ZNU5XYThUTGJZMXhOakRTZlU0XzNwX1dNLUZwTW0xTVRON1FldVBwWV90RkRnbG9EOEp6THVrSmhTWXo2V2p2MjdyYzhBM0ZJWmd2UUc5WmFkdmY5Z2JMbUdQLWxjNEJXQl82SmQ3YUdlbE5LWWt0NlktU1dXYnREdFluVUc?oc=5",
+   "type": null,
+   "time": "2027-01-02T05:03:34Z",
+   "countries": [
+    "United Arab Emirates",
+    "India",
+    "Iran"
+   ]
+  },
+  {
+   "id": "india-pakistan-nuclear-pact-the-secret-site-list",
    "country": "Pakistan",
    "label": "باكستان",
    "lat": 30.4,
@@ -47,151 +301,25 @@
    "flag": "🇵🇰",
    "severity": "high",
    "category": "Pakistan",
-   "headline": "باكستان والهند تتبادلان قوائم السجناء والمنشآت النووية: FO",
-   "summary": "تبادلت إسلام أباد ونيودلهي يوم الجمعة قوائم بمنشآتهما النووية وكذلك السجناء المحتجزين، في استمرار للممارسة السنوية بموجب الاتفاقيات الموقعة بين البلدين في عامي 1988 و2008 على التوالي.",
+   "headline": "الاتفاق النووي بين الهند وباكستان: قوائم المواقع السرية التي نجت من صراع دام أربعة أيام",
+   "summary": "الاتفاق النووي بين الهند وباكستان: قوائم المواقع السرية التي نجت من صراع دام أربعة أيام",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "باكستان والهند تتبادلان قوائم السجناء والمنشآت النووية: FO."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ما مدى جدية الأمر؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "تبادلت إسلام أباد ونيودلهي يوم الجمعة قوائم بمنشآتهما النووية وكذلك السجناء المحتجزين، في استمرار للممارسة السنوية بموجب الاتفاقيات الموقعة بين البلدين في عامي 1988 و2008 على التوالي."
+     "text": "الاتفاق النووي بين الهند وباكستان: قوائم المواقع السرية التي نجت من صراع دام أربعة أيام."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
+   "source": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjlGT2FHajg4S2cxN0R6RG40UWIwUUtseC1jaFJGMFdwOWhQNXJNNHFsS3p6VDl4M282NC1Jam82NjJrc2stYlNfQ2RpSFdTZzJIZWhkdF9FR0RYQW5BZW5vT25EZG80NnNJRWpBel9UcENINUZXOWRPSjlzWXRIYlZUc3lmT2hzTFh0aHZkdVVYNS1UVExPbGc4WlB1NG1yVm9HbEg2SllKWXZTU1FyWHBZRlNDX1k1VnNfQkY5Zw?oc=5",
    "type": null,
-   "time": "2027-01-01T09:12:27Z",
+   "time": "2027-01-02T02:28:02Z",
    "countries": [
     "Pakistan",
     "India"
    ]
   },
   {
-   "id": "explosions-heard-in-uae-iraq-after-us-israeli-st",
-   "country": "United Arab Emirates",
-   "label": "الإمارات العربية المتحدة",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "سماع دوي انفجارات في الإمارات والعراق بعد الضربات الأمريكية الإسرائيلية على إيران",
-   "summary": "سماع دوي انفجارات في الإمارات والعراق بعد الضربات الأمريكية الإسرائيلية على إيران",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "سماع دوي انفجارات في الإمارات والعراق بعد الضربات الأمريكية الإسرائيلية على إيران."
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUc4SVN5RU9yc2IyQ1AxbDJCSzU0UnNVSENQTGxVZ3JYM2NyOUp1VlB2SUt1cWI1WndrVUZtRUdhWmFaY1dVYVl4VlVvdFVFMW1QY1dtbnBKTFBQeU1ONTZzbjJlS3h2UUNGcG5xWWkxQWwwck1Pc2g1SExNYmstQldHVlN0ZWUxWmY0UU5WRmc3ZVJNYzFUZ21scjJPZG9QMVlsMmlvTnpTQ1E?oc=5",
-   "type": null,
-   "time": "2027-01-02T01:01:39Z",
-   "countries": [
-    "United Arab Emirates",
-    "Iraq",
-    "United States of America",
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "saudi-arabia-uae-and-kuwait-deal-with-missile-th",
-   "country": "United Arab Emirates",
-   "label": "الإمارات العربية المتحدة",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "تتعامل المملكة العربية السعودية والإمارات العربية المتحدة والكويت مع التهديدات الصاروخية بعد مهاجمة الولايات المتحدة وإسرائيل لإيران",
-   "summary": "تتعامل المملكة العربية السعودية والإمارات العربية المتحدة والكويت مع التهديدات الصاروخية بعد مهاجمة الولايات المتحدة وإسرائيل لإيران",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "تتعامل المملكة العربية السعودية والإمارات العربية المتحدة والكويت مع التهديدات الصاروخية بعد مهاجمة الولايات المتحدة وإسرائيل لإيران."
-    }
-   ],
-   "source": "Arab News",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTdnLS13OUxyOTgwYUZYLVJUQ000ZkQybnA1Z1ZWeWFmT1ZlS1otT1l2d240V0VKcms5eDB2S3p3N3VWUzNJXzllbUJsajFsNVAwVHl4UEt1UUlhMDhIYUxKTDBiLVVOV2F5UnJtUGhWM0FQLTNpOEl4VHcxRzdCcURkbHRhODI5YUc3VWJiQm1Zam1iSVh0bmdhM1Q3ZGtIX1dscE9FTG51bEpzRFlYRVlRUmJVWlU4Q29JX3ZST1BleU5KS1E?oc=5",
-   "type": null,
-   "time": "2027-01-02T02:19:46Z",
-   "countries": [
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "Kuwait",
-    "United States of America",
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "uae-says-detected-missile-threat-targeting-its-t",
-   "country": "United Arab Emirates",
-   "label": "الإمارات العربية المتحدة",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "الإمارات تقول إنها رصدت \"تهديدا صاروخيا\" يستهدف أراضيها",
-   "summary": "الإمارات تقول إنها رصدت \"تهديدا صاروخيا\" يستهدف أراضيها",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "الإمارات تقول إنها رصدت \"تهديدا صاروخيا\" يستهدف أراضيها"
-    }
-   ],
-   "source": "Gulf Today",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRmwxcHdLbVBPNV9xdGRadWVmSUNOU3k2UTgzWnVPc0xJV0xBQUpfaEtQeEhyWnBONVhDVDVJWDZST0ZqRk1zTGY5dTh1Ml8yWmYycVFsQWFveVF0LS1IeEdseS1Qelh5Q0tUYl9wS1dqUmJPMUk3cV8tSC11dm51UWp2M2VQRTVIa3ZtRUxkcXdMZFBwV0JJaXhfVFVBZw?oc=5",
-   "type": null,
-   "time": "2027-01-02T00:58:02Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "russia-and-ukraine-exchange-more-prisoners-as-ne",
-   "country": "Russia",
-   "label": "روسيا",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "تتبادل روسيا وأوكرانيا المزيد من السجناء مع استمرار وقف إطلاق النار للعام الجديد على الرغم من مزاعم الانتهاكات",
-   "summary": "ويبدو أن الهدنة التي مدتها 48 ساعة صامدة إلى حد كبير على الرغم من مزاعم الانتهاكات من الجانبين، حيث تقول أوكرانيا إن ثلاثة أشخاص قتلوا في اليوم الأول.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "تتبادل روسيا وأوكرانيا المزيد من السجناء مع استمرار وقف إطلاق النار للعام الجديد على الرغم من مزاعم الانتهاكات."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "من يقف وراء ذلك؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "ويبدو أن الهدنة التي مدتها 48 ساعة صامدة إلى حد كبير على الرغم من مزاعم الانتهاكات من الجانبين، حيث تقول أوكرانيا إن ثلاثة أشخاص قتلوا في اليوم الأول."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-31T20:15:31Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "burnham-urged-alternative-to-iran-strikes-in-tru",
+   "id": "why-did-trump-attack-iran-now-",
    "country": "United States of America",
    "label": "الولايات المتحدة",
    "lat": 39.0,
@@ -199,82 +327,12 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "حث بورنهام على إيجاد بديل لضربات إيران في مكالمة ترامب، حسبما ذكر رقم 10",
-   "summary": "وعلمت بي بي سي نيوز أن القواعد البريطانية لم تستخدم في الضربات الأمريكية مساء الجمعة.",
+   "headline": "لماذا هاجم ترامب إيران الآن؟",
+   "summary": "يدرس جون هولمان من قناة الجزيرة الأسباب المحتملة وراء توقيت ضربات ترامب الأخيرة على إيران",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "حث بورنهام على إيجاد بديل لضربات إيران في مكالمة ترامب، حسبما ذكر رقم 10."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "هل هناك ضحايا؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "وعلمت بي بي سي نيوز أن القواعد البريطانية لم تستخدم في الضربات الأمريكية مساء الجمعة."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2027-01-01T23:42:46Z",
-   "countries": [
-    "United States of America",
-    "Iran",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "us-media-reports-israel-tried-to-assassinate-ira",
-   "country": "United States of America",
-   "label": "الولايات المتحدة",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "أفادت وسائل إعلام أمريكية أن إسرائيل حاولت اغتيال المرشد الأعلى الإيراني",
-   "summary": "أفادت فوكس نيوز وأكسيوس عن الهجمات الأخيرة التي شنتها إسرائيل على إيران أثناء محاولتها اغتيال المرشد الأعلى الإيراني.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "أفادت وسائل إعلام أمريكية أن إسرائيل حاولت اغتيال المرشد الأعلى الإيراني."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "ماذا نعرف حتى الآن؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "أفادت فوكس نيوز وأكسيوس عن الهجمات الأخيرة التي شنتها إسرائيل على إيران أثناء محاولتها اغتيال المرشد الأعلى الإيراني."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-02T01:30:16Z",
-   "countries": [
-    "United States of America",
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-fires-missiles-after-new-joint-us-israeli-a",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "إيران تطلق صواريخ بعد هجوم أمريكي إسرائيلي مشترك جديد",
-   "summary": "قال الرئيس الأمريكي دونالد ترامب إن \"الانتظار الطويل قد انتهى\" مع سماع دوي انفجارات في إيران والقدس وتل أبيب.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "إيران تطلق صواريخ بعد هجوم أمريكي إسرائيلي مشترك جديد."
+     "text": "لماذا هاجم ترامب إيران الآن؟."
     },
     {
      "role": "COMMANDER",
@@ -282,274 +340,149 @@
     },
     {
      "role": "ANALYST",
-     "text": "قال الرئيس الأمريكي دونالد ترامب إن \"الانتظار الطويل قد انتهى\" مع سماع دوي انفجارات في إيران والقدس وتل أبيب."
+     "text": "يدرس جون هولمان من قناة الجزيرة الأسباب المحتملة وراء توقيت ضربات ترامب الأخيرة على إيران"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T23:14:56Z",
+   "time": "2027-01-02T05:47:36Z",
    "countries": [
-    "Iran",
-    "United States of America",
-    "Israel"
-   ]
-  },
-  {
-   "id": "iran-ready-for-war-as-trump-weighs-fresh-strikes",
-   "country": "Iran",
-   "label": "إيران",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "إيران مستعدة للحرب بينما يدرس ترامب توجيه ضربات جديدة",
-   "summary": "• يقول عراقجي إن القوات المسلحة “جاهزة ومستعدة” للمواجهة، ويحذر من تداعيات إقليمية أوسع. • أفاد الجيش الإيراني عن ضربات على 13 سفينة في مضيق هرمز ميناب: حذر وزير الخارجية الإيراني يوم الخميس من أن طهران “مستعدة ومستعدة” بعد",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "إيران مستعدة للحرب بينما يدرس ترامب توجيه ضربات جديدة."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "من يقف وراء ذلك؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "• يقول عراقجي إن القوات المسلحة “جاهزة ومستعدة” للمواجهة، ويحذر من تداعيات إقليمية أوسع. • أفاد الجيش الإيراني عن ضربات على 13 سفينة في مضيق هرمز ميناب: حذر وزير الخارجية الإيراني يوم الخميس من أن طهران “مستعدة ومستعدة” بعد"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes",
-   "type": null,
-   "time": "2027-01-01T02:18:10Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "saudi-arabia-s-mohammed-bin-salman-discouraged-t",
-   "country": "Saudi Arabia",
-   "label": "المملكة العربية السعودية",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "يقول مصدر في وكالة أسوشييتد برس إن ولي العهد السعودي محمد بن سلمان ثبط ترامب عن توجيه ضربات جديدة لإيران",
-   "summary": "يقول مصدر في وكالة أسوشييتد برس إن ولي العهد السعودي محمد بن سلمان ثبط ترامب عن توجيه ضربات جديدة لإيران",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "يقول مصدر في وكالة أسوشييتد برس إن ولي العهد السعودي محمد بن سلمان ثبط ترامب عن توجيه ضربات جديدة لإيران."
-    }
-   ],
-   "source": "WHEC.com",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYnpDeXR0bV9yVmJ6OVlZMHFveEFITjVMSjE1eGhhZ1RwMU5yR2t6N3RJNEFWSjd3Z01KUzJ0cERxZjdmRGFFbGNtQlp0M0xTQ2JuU01iSGktcXZlTF9GR3NhajBkenFWT0NkM1lCaVFjLTEzZWwyT29PUXZCMXFpMWp2cUNRSXZ6VUNzSDU0bVB0U25sWGtSWVN2bGQwR1QweVNZNGNoUmdyeWRJU3psNHhvcWtDNjBSeWpDVUxUWEV3WEJ1ZE1DMi1kZThMdTFhVHlOTWdWY05QX3BS?oc=5",
-   "type": null,
-   "time": "2027-01-01T23:51:03Z",
-   "countries": [
-    "Saudi Arabia",
     "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "missile-alerts-issued-across-ukraine-after-new-y",
-   "country": "Ukraine",
-   "label": "أوكرانيا",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "is-it-safe-to-travel-to-dubai-latest-middle-east",
+   "country": "United Arab Emirates",
+   "label": "الإمارات العربية المتحدة",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "World",
-   "headline": "صدرت إنذارات صاروخية في جميع أنحاء أوكرانيا بعد انتهاء وقف إطلاق النار في العام الجديد",
-   "summary": "وتبادلت روسيا وأوكرانيا الاتهامات بارتكاب آلاف الانتهاكات لوقف إطلاق النار الذي توسطت فيه الولايات المتحدة.",
+   "category": "UAE",
+   "headline": "هل السفر إلى دبي آمن؟ آخر نصائح الشرق الأوسط بعد ضربة ترامب لإيران",
+   "summary": "هل السفر إلى دبي آمن؟ آخر نصائح الشرق الأوسط بعد ضربة ترامب لإيران",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "صدرت إنذارات صاروخية في جميع أنحاء أوكرانيا بعد انتهاء وقف إطلاق النار في العام الجديد."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "هل تم تأكيد ذلك؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "وتبادلت روسيا وأوكرانيا الاتهامات بارتكاب آلاف الانتهاكات لوقف إطلاق النار الذي توسطت فيه الولايات المتحدة."
+     "text": "هل السفر إلى دبي آمن؟ آخر نصائح الشرق الأوسط بعد ضربة ترامب لإيران."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "source": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjlDZ3htWFFOWjd5S1prYWp6VkU5VGVZQkdDMW84amJsWkt2ZDNSUFV3STFRVC16WTlYbnVQdEpLRjhUTHgwQ282SWE4YThZN1VGM3pyS253TVVVSEptbVNuNzdVd05WSE1pMGwtdUU4ZlZjQUd3RDNPM1lSVGFxYUNfeDJVdmZGX2ZSbko4bWJYU1ZubHpIRlZ5VTA3a3dKR2g4c2NzVklWZ3ZF?oc=5",
    "type": null,
-   "time": "2027-01-01T23:37:25Z",
+   "time": "2027-01-02T09:41:00Z",
    "countries": [
-    "Ukraine",
-    "Russia",
-    "United States of America"
+    "United Arab Emirates",
+    "United States of America",
+    "Iran"
    ]
   },
   {
-   "id": "saudi-arabia-approves-67-billion-borrowing-plan-",
-   "country": "Saudi Arabia",
-   "label": "المملكة العربية السعودية",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "السعودية توافق على خطة اقتراض بقيمة 67 مليار دولار لعام 2027 مع تعرض الاقتصاد لضغوط",
-   "summary": "السعودية توافق على خطة اقتراض بقيمة 67 مليار دولار لعام 2027 مع تعرض الاقتصاد لضغوط",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "السعودية توافق على خطة اقتراض بقيمة 67 مليار دولار لعام 2027 مع تعرض الاقتصاد لضغوط"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
-   "type": null,
-   "time": "2027-01-01T16:08:07Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "deep-snow-bad-weather-hamper-rescue-efforts-at-i",
-   "country": "India",
-   "label": "الهند",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "World",
-   "headline": "الثلوج الكثيفة والطقس السيئ يعيقان جهود الإنقاذ في موقع الانهيار الجليدي في كشمير الهندية",
-   "summary": "قال مسؤول بالجيش الهندي، اليوم الجمعة، إن الثلوج الكثيفة ودرجات الحرارة المتجمدة تعرقل جهود الإنقاذ في قرية نائية ضربها انهيار جليدي في كشمير التي تحتلها الهند، بينما تم انتشال المزيد من الجثث وإجلاء الناس من المناطق المجاورة.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "الثلوج الكثيفة والطقس السيئ يعيقان جهود الإنقاذ في موقع الانهيار الجليدي في كشمير الهندية."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "هل هناك ضحايا؟"
-    },
-    {
-     "role": "ANALYST",
-     "text": "قال مسؤول بالجيش الهندي، اليوم الجمعة، إن الثلوج الكثيفة ودرجات الحرارة المتجمدة تعرقل جهود الإنقاذ في قرية نائية ضربها انهيار جليدي في كشمير التي تحتلها الهند، بينما تم انتشال المزيد من الجثث وإجلاء الناس من المناطق المجاورة."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
-   "type": null,
-   "time": "2027-01-01T19:32:25Z",
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "pakistan-rejects-indian-criticism-of-psl-s-spend",
+   "id": "30-terrorists-killed-in-operations-in-khyber-pak",
    "country": "Pakistan",
    "label": "باكستان",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
    "severity": "critical",
-   "category": "Sports",
-   "headline": "باكستان ترفض الانتقادات الهندية لإسراف إنفاق شركة PSL ووصفتها بأنها \"في غير محلها وغير مبررة\"",
-   "summary": "رفضت وزارة الخارجية (FO) يوم الجمعة الانتقادات الهندية لقرار الدوري الباكستاني الممتاز (PSL) بتقديم عقود مربحة للاعبين الأجانب ووصفتها بأنها \"في غير محلها وغير مبررة\".",
+   "category": "Tech",
+   "headline": "مقتل 30 إرهابيا في عمليات بخيبر بختونخوا: ISPR",
+   "summary": "قال جناح الشؤون الإعلامية بالجيش يوم السبت إن 30 إرهابيًا ينتمون إلى الوكيل الذي ترعاه الهند فتنة الخوارج قتلوا في عمليات في خيبر بختونخوا.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ترفض باكستان الانتقادات الهندية لإسراف شركة PSL في الإنفاق ووصفتها بأنها \"في غير محلها وغير مبررة\"."
+     "text": "مقتل 30 إرهابيا في عمليات بخيبر بختونخوا: ISPR."
     },
     {
      "role": "COMMANDER",
-     "text": "ماذا نعرف حتى الآن؟"
+     "text": "هل هناك ضحايا؟"
     },
     {
      "role": "ANALYST",
-     "text": "رفضت وزارة الخارجية (FO) يوم الجمعة الانتقادات الهندية لقرار الدوري الباكستاني الممتاز (PSL) بتقديم عقود مربحة للاعبين الأجانب ووصفتها بأنها \"في غير محلها وغير مبررة\"."
+     "text": "قال جناح الشؤون الإعلامية بالجيش يوم السبت إن 30 إرهابيًا ينتمون إلى الوكيل الذي ترعاه الهند فتنة الخوارج قتلوا في عمليات في خيبر بختونخوا."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "url": "https://www.dawn.com/news/2055489/30-terrorists-killed-in-operations-in-khyber-pakhtunkhwa-ispr",
    "type": null,
-   "time": "2027-01-01T14:52:15Z",
+   "time": "2027-01-02T09:21:04Z",
    "countries": [
     "Pakistan",
     "India"
    ]
   },
   {
-   "id": "pakistan-says-it-carried-out-more-than-160-strik",
+   "id": "us-embassies-in-iraq-saudi-arabia-on-fire-after-",
+   "country": "Iraq",
+   "label": "العراق",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "السفارتان الأمريكيتان في العراق والمملكة العربية السعودية تحترقان بعد هجمات الطائرات بدون طيار الإيرانية",
+   "summary": "السفارتان الأمريكيتان في العراق والمملكة العربية السعودية تحترقان بعد هجمات الطائرات بدون طيار الإيرانية",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "السفارتان الأمريكيتان في العراق والمملكة العربية السعودية تحترقان بعد هجمات الطائرات بدون طيار الإيرانية."
+    }
+   ],
+   "source": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSkhoVVZOaHYtUllMTjZkSEQ1ZGJKaG1mcmNtSnQ3bDdsS3drV3BxMVI4enhuQXZWMnFZRV9xMGx3MG9PcUs1V3V3YWFiNlBVQklGcWNRejlKTDNNa19BZFNiRm45NUxWM2VnM2dHLXM1THVJWURUZ2VjNHdHckpvbTBOaDZHb1RIaGpWSzlkaFl6bHM3N285MmV4TDVvdWJMVGllM0pMZ3h1WVBVd2tpWmFIdEUwUlN0YVJERjZNLWVJeW5JY0HSAc4BQVVfeXFMT2tNdmZFQ2FLaWYxME5ONGY5c1FaQzUybVJvZlNvU1RsbUdkcXFUNjNKVV9HLVdvSWVMTGtuZG8zSkR1bmhXOEFaemF4N2swOHBRM0JYVmg1ci1CeEIxV3VlRzB5cGtOTHBaZWJfZW1JbHptbEhiZ0ZtbUU0d055S0h0RjM3c0YxbEVUZl9xWkRRVk9PeTJPOFpNYjdJY3JJS2RHRUNsX2h5ZTVWdGRUQXdZQnBPT2NJalluMlZqRHZSWVRyYXNLbFFwVXZVdmc?oc=5",
+   "type": null,
+   "time": "2027-01-02T08:26:32Z",
+   "countries": [
+    "Iraq",
+    "United States of America",
+    "Saudi Arabia",
+    "Iran"
+   ]
+  },
+  {
+   "id": "oil-prices-may-exceed-100-as-u-s-and-israel-stri",
+   "country": "Israel",
+   "label": "إسرائيل",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "أسعار النفط قد تتجاوز 100 دولار مع قيام الولايات المتحدة وإسرائيل بضرب إيران",
+   "summary": "أسعار النفط قد تتجاوز 100 دولار مع قيام الولايات المتحدة وإسرائيل بضرب إيران",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "أسعار النفط قد تتجاوز 100 دولار مع قيام الولايات المتحدة وإسرائيل بضرب إيران."
+    }
+   ],
+   "source": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTlnaXBFOE10R2hFcnhNODh2TkNwLXltRDVJQ2cxZkwzZkJNNHFiSXZlekpHLUdHbmhhTDlhZ3FjUTR0LTVMQzFGU19wTVNPclFoQ0Zqb1poeXlublVQck42RGhkZTZLS3Z2SnA0UGlSYjRsb2pkeG0zMzhCMzhvYURJNWJ1UUJx?oc=5",
+   "type": null,
+   "time": "2027-01-02T05:34:36Z",
+   "countries": [
+    "Israel",
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "rampant-terrorism",
    "country": "Afghanistan",
    "label": "أفغانستان",
    "lat": 33.9,
    "lon": 67.7,
    "flag": "🇦🇫",
    "severity": "critical",
-   "category": "World",
-   "headline": "باكستان تقول إنها نفذت أكثر من 160 ضربة في أفغانستان عام 2026 - إذاعة صوت أمريكا",
-   "summary": "باكستان تقول إنها نفذت أكثر من 160 ضربة في أفغانستان عام 2026 - إذاعة صوت أمريكا",
+   "category": "Business",
+   "headline": "الإرهاب المتفشي",
+   "summary": "لقد افتتح العام الجديد بنبرة مأساوية. وأعلن الجيش، الخميس، استشهاد 23 جنديا، 18 في نوشكي والبقية في جنوب وزيرستان.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "باكستان تقول إنها نفذت أكثر من 160 ضربة في أفغانستان عام 2026 - إذاعة صوت أمريكا."
-    }
-   ],
-   "source": "VOA - Voice of America English News",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3V0eWtzTzJtaUVfRHdtS2lkOXFiTVpxalVWWk5vS2NyaU9GM2VnVmk3UzBKUm40anJhc1JkcHplenpBQk9mYUROZGg3YWxVbHRHRTZfdm9iX0hHcWpQamJuVUVkN2t4VllyeTRiMXJHM1VxSHBPV2FfbERTR2hoQWg1ZFdZSVhrSlBLRFJwbHZ2WkFwUm5uVE0zNmNuQy13QlBNc1hnQ3JoYUdHQlB3Q0dR0gG0AUFVX3lxTFAzS0M2cVVqY2VsVXcyQ1Z3elpPRXJYZXozNjY3bU5SMFpTX0NtLXJwNWtRSDRVeEFoMjIyTzF3UFA1UlY4cTVuWXFQSTRWdVhxbHVxNUlnbER5S2xfVU5PX2lXNk10UWRuOFpYeWxraUtxVHpHbVB1MGJfdUFZalNDOUQzRGtPUlZFY0ItWXlqX3N3cWJfd1Z2MlNCQzFHbXdqS3R5SGtLRGdaMDd5S1NKaFdRaQ?oc=5",
-   "type": null,
-   "time": "2027-01-01T20:22:33Z",
-   "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "trump-attacks-iran-what-now-for-mortgage-rates-i",
-   "country": "United States of America",
-   "label": "الولايات المتحدة",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "ترامب يهاجم إيران: ماذا الآن بالنسبة لمعدلات الرهن العقاري والتضخم والنفط؟",
-   "summary": "ترامب يهاجم إيران: ماذا الآن بالنسبة لمعدلات الرهن العقاري والتضخم والنفط؟",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ترامب يهاجم إيران: ماذا الآن بالنسبة لمعدلات الرهن العقاري والتضخم والنفط؟"
-    }
-   ],
-   "source": "HousingWire",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84eDlyODVYbG9uSWFZeXdiSm5YTVNLaUFyVWtxd2dNcU1lR1RnaE1DTXpxMXFCYkNjQWR5QTFlS1lRX1Z0WEpsbFJZU21DWmtjSmR0Z1JxbmkyR1pEYkk3cFlndmtwVXZsT201T3ZQa1dWeHpO?oc=5",
-   "type": null,
-   "time": "2027-01-02T02:21:29Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "a-stark-new-year-for-palestinians-in-gaza-as-isr",
-   "country": "Palestine",
-   "label": "فلسطين",
-   "lat": 31.6,
-   "lon": 34.6,
-   "flag": "🇵🇸",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "عام جديد صارخ بالنسبة للفلسطينيين في غزة حيث تقتل الغارات الإسرائيلية ما لا يقل عن 18 شخصًا",
-   "summary": "وتقع هجمات شبه يومية منذ أن تولى رئيس الوزراء الإسرائيلي غادي آيزنكوت منصبه متعهدا بإنهاء حكم حماس.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "عام جديد صارخ بالنسبة للفلسطينيين في غزة حيث تقتل الغارات الإسرائيلية ما لا يقل عن 18 شخصًا."
+     "text": "الإرهاب المتفشي."
     },
     {
      "role": "COMMANDER",
@@ -557,16 +490,43 @@
     },
     {
      "role": "ANALYST",
-     "text": "وتقع هجمات شبه يومية منذ أن تولى رئيس الوزراء الإسرائيلي غادي آيزنكوت منصبه متعهدا بإنهاء حكم حماس."
+     "text": "لقد افتتح العام الجديد بنبرة مأساوية. وأعلن الجيش، الخميس، استشهاد 23 جنديا، 18 في نوشكي والبقية في جنوب وزيرستان."
     }
    ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055374/rampant-terrorism",
    "type": null,
-   "time": "2027-01-01T22:08:00Z",
+   "time": "2027-01-02T04:46:04Z",
    "countries": [
-    "Palestine",
-    "Israel"
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "jordan-says-seven-missiles-intercepted-as-irgc-h",
+   "country": "Saudi Arabia",
+   "label": "المملكة العربية السعودية",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "الأردن يقول إنه تم اعتراض سبعة صواريخ عندما ضرب الحرس الثوري الإيراني قواعد في السعودية والإمارات",
+   "summary": "الأردن يقول إنه تم اعتراض سبعة صواريخ عندما ضرب الحرس الثوري الإيراني قواعد في السعودية والإمارات",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "الأردن يقول إنه تم اعتراض سبعة صواريخ عندما ضرب الحرس الثوري الإيراني قواعد في السعودية والإمارات."
+    }
+   ],
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTFiZkhtMmZ2eVF2Y283bjh0OExZYlZWUFpKbll5VVFkdFdnRXZwZm9CTF9KTlJ3UGFfX2FnVnVNNGRBWHE5RmJJWThLdWhJZ2dWVTVBM19oNG43SnNtMVlNTFJWR01BY0puWG5MVW41b2VYRzVVZF9sTUllRUc4cE5abmRwdmhhT20tYm41N0Z5RnNZVDhYQVRrYkV2azNLenVkSDZYXy1aOWppMzRJYjhxcHZTTFNkNDZIQ3JB?oc=5",
+   "type": null,
+   "time": "2027-01-02T04:38:00Z",
+   "countries": [
+    "Saudi Arabia",
+    "Jordan",
+    "Iran",
+    "United Arab Emirates"
    ]
   }
  ]

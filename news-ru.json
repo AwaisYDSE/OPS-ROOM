@@ -1,10 +1,79 @@
 {
- "updated": "2027-01-02T02:56:48.567926Z",
+ "updated": "2027-01-02T10:32:40.034921Z",
  "generator": "rss",
  "lang": "ru",
  "stories": [
   {
-   "id": "u-s-and-israel-launch-major-strikes-against-iran",
+   "id": "what-we-know-about-us-and-israel-s-latest-strike",
+   "country": "Iran",
+   "label": "ИРАН",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Что мы знаем о последних ударах США и Израиля по Ирану",
+   "summary": "США заявляют, что сбросили на Иран «Мать всех бомб», которая считается их самым мощным неядерным боеприпасом.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Что мы знаем о последних ударах США и Израиля по Ирану."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Что мы знаем на данный момент?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "США заявляют, что сбросили на Иран «Мать всех бомб», которая считается их самым мощным неядерным боеприпасом."
+    }
+   ],
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "type": null,
+   "time": "2027-01-02T09:33:32Z",
+   "countries": [
+    "Iran",
+    "United States of America",
+    "Israel"
+   ]
+  },
+  {
+   "id": "us-issues-travel-warnings-for-iraq-uae-saudi-ara",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "США выпустили предупреждения о поездках в Ирак, ОАЭ, Саудовскую Аравию, Кувейт, Катар, Бахрейн, Оман и Иорданию на фоне войны с Ираном",
+   "summary": "США выпустили предупреждения о поездках в Ирак, ОАЭ, Саудовскую Аравию, Кувейт, Катар, Бахрейн, Оман и Иорданию на фоне войны с Ираном",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "США выпускают предупреждения о поездках в Ирак, ОАЭ, Саудовскую Аравию, Кувейт, Катар, Бахрейн, Оман и Иорданию на фоне войны с Ираном."
+    }
+   ],
+   "source": "IraqiNews",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2pydldWYlRkYVU5UVd0OWJBOGN3WVFIUVNNQWpYY2gyc1ZJQUNnQjhRN1N3WmxiQ1FPOVJ4RXVDQzBQMlBsUzVBUnBsSjVrRFdSREt4YVNyQXVyLUdELVBsZVl3X0RTbmVRUG8zSEwtNUdqLWZFUnlSR0RRRFhOQWdzVkU0cDMzeXEzdXhjYWpRZEJxb0tzSHlFR3NqaEtBakVBOWRCbnd5ZElqSFZxWHRXMUxrdFZISXNjcU9ZTmlpWWxNUEhPX2VXam1WdUU?oc=5",
+   "type": null,
+   "time": "2027-01-02T05:40:12Z",
+   "countries": [
+    "United States of America",
+    "Iraq",
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Kuwait",
+    "Qatar",
+    "Bahrain",
+    "Oman",
+    "Jordan",
+    "Iran"
+   ]
+  },
+  {
+   "id": "renewed-attacks-on-iran-put-fresh-upward-pressur",
    "country": "Iran",
    "label": "ИРАН",
    "lat": 32.4,
@@ -12,34 +81,219 @@
    "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "США и Израиль нанесли масштабные удары по Ирану",
-   "summary": "Цены на нефть подскочили более чем на 6% на сообщениях о том, что президент США обсудил возобновление крупных боевых действий на встрече в среду.",
+   "headline": "Возобновление атак на Иран оказало новое повышательное давление на цены на нефть",
+   "summary": "Возобновление атак на Иран оказало новое повышательное давление на цены на нефть",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "США и Израиль наносят крупные удары по Ирану."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что это значит для цен?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Цены на нефть подскочили более чем на 6% на сообщениях о том, что президент США обсудил возобновление крупных боевых действий на встрече в среду."
+     "text": "Возобновившиеся нападения на Иран оказали новое повышательное давление на цены на нефть."
     }
    ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
    "type": null,
-   "time": "2027-01-02T01:31:31Z",
+   "time": "2027-01-02T08:31:56Z",
    "countries": [
-    "Iran",
-    "Israel",
-    "United States of America"
+    "Iran"
    ]
   },
   {
-   "id": "pakistan-india-exchange-lists-of-prisoners-nucle",
+   "id": "pakistan-after-iran-strikes-must-go-to-tehran-th",
+   "country": "Pakistan",
+   "label": "ПАКИСТАН",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Pakistan",
+   "headline": "Пакистан после ударов Ирана должен направиться в Тегеран – The Пакистан Daily",
+   "summary": "Пакистан после ударов Ирана должен направиться в Тегеран – The Пакистан Daily",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Пакистан после ударов Ирана должен направиться на Тегеран – The Пакистан Daily."
+    }
+   ],
+   "source": "Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oZE5zdW5QVlZ0cWFCT0pIU1BzTkZWZHh3MHBMMmQ1ZE9WbW9vNGRPWnBFajhrZzdfbjRn?oc=5",
+   "type": "OPINION",
+   "time": "2027-01-02T06:24:46Z",
+   "countries": [
+    "Pakistan",
+    "Iran"
+   ]
+  },
+  {
+   "id": "oil-jumps-in-offshore-trading-bitcoin-slides-as-",
+   "country": "Iran",
+   "label": "ИРАН",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "info",
+   "category": "Tech",
+   "headline": "Нефть подскочила в офшорной торговле, биткойн падает, поскольку США и Израиль наносят новые удары по Ирану",
+   "summary": "Нефть подскочила в офшорной торговле, биткойн падает, поскольку США и Израиль наносят новые удары по Ирану",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Нефть растет в оффшорной торговле, биткойн падает, поскольку США и Израиль наносят новые удары по Ирану."
+    }
+   ],
+   "source": "MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+   "type": null,
+   "time": "2027-01-02T02:26:00Z",
+   "countries": [
+    "Iran",
+    "United States of America",
+    "Israel"
+   ]
+  },
+  {
+   "id": "one-killed-in-aerial-attack-on-dubai",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Один человек погиб при воздушной атаке на Дубай",
+   "summary": "Один человек погиб при воздушной атаке на Дубай",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Один человек погиб в результате воздушной атаки на Дубай."
+    }
+   ],
+   "source": "Українська правда",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NRkhYay1MSmNZb3l2bWVYY2tQYjJXMk9xNERRZ1RUMnQwX25JaF9TcXBMMlkzVlhSVEJCbmlOeFlfSUhqdUlVWWNkWnpXYUlqR2UxajZxWE44X2V5TFJwTldHYTjSAXBBVV95cUxQT01XQmM4SDlEbUE4NHRzQWVON3JTdU0taklsSElxakNDeV9aSnFFNHFIRENnd0RyMWptdTdLeG1wOVQzR0tJSk1vdDN2Uk9fWlBzNllqNVA3eDhDYXZNM2xMT21qdlBta0M0RU1NdWd1?oc=5",
+   "type": "VIDEO",
+   "time": "2027-01-02T06:52:00Z",
+   "countries": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "flights-across-the-middle-east-disrupted-after-u",
+   "country": "Israel",
+   "label": "ИЗРАИЛЬ",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Полеты через Ближний Восток прерваны после того, как США и Израиль возобновили удары по Ирану",
+   "summary": "Полеты через Ближний Восток прерваны после того, как США и Израиль возобновили удары по Ирану",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Полеты через Ближний Восток прерваны после того, как США и Израиль возобновили удары по Ирану."
+    }
+   ],
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWg4VUt6VjJnSjBLa3hTZWJaU3lYUHVYS1Z0ZU11cGVMMXRiQnljTDFvWkhEblZWT3plOGk5RE5pN2xSNEsxNE5KUTF2U01sbW5fZHhPMlJMV2V1TlVOV3dhcThNbklMdzBiQXh0RU9CSTRfQm5CUDhJdy1jVVdPZjEzZmMwU0hrdzBFd2FpaTJlQWdsSUo3SWhHeFpfN2VrUFVwLWpHSdIBrAFBVV95cUxOQllaSndoLTlNQWRxSGhOZkxQNWJKS1VTMlJuMDZHRDlQMTlJbUEySV9vNHpaSS1RUTk2b2xCYTkwUjN2Y1hhYVJySk4yTHp2MDZLeXlYYzJMRmFwd0NCM1B4M1dSSGhCRWJZMVFBdkdRdEY4V2U3UlFMNlB5all5UWtvSHdCNmRUMVplQzIyemwwTjd4WGtKd0EtVG1kYzQ3aUZPanJRNFFUMHJu?oc=5",
+   "type": null,
+   "time": "2027-01-02T08:56:20Z",
+   "countries": [
+    "Israel",
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "iran-fires-missiles-at-saudi-arabia-kuwait-israe",
+   "country": "Saudi Arabia",
+   "label": "САУДОВСКАЯ АРАВИЯ",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Иран запускает ракеты по Саудовской Аравии, Кувейту, Израилю; Дубай обнаружил воздушную угрозу",
+   "summary": "Иран запускает ракеты по Саудовской Аравии, Кувейту, Израилю; Дубай обнаружил воздушную угрозу",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Иран запускает ракеты по Саудовской Аравии, Кувейту, Израилю; Дубай обнаружил воздушную угрозу."
+    }
+   ],
+   "source": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcU9uMS1tQ2I1ZmFiSHU1cFBHc3R1aGdvUUh5SURjX1BlRnJPMS1pY1hZd2VCODYzUUtZYmhGNklFUU9WV3NKLWVPMk9tUEdvMDlUQXVCbWpfT0FmalRZcVJmRWdfZTBXNklQdGdDMnp1eXd5LWltVXRyN2s4Qk41SzFvMno5Y0FjOGNWUko3TTlpdElYTUJFdXB5MFl3VXZ4dGRJYVVra0NEdGw3bmVVaVFsQzREb19mbnhsYnJlX1cxTThhTXZqVGU4UDHSAdMBQVVfeXFMUEF3c1pfSmUyQk5leTd5bjg1bG5BYVdBaWIzVzY4QkpXLUthNXpoSndwTXAzMlBDcWhzempVM0c4MW1zbU1wVW5UWnFhNjdFNWJ3QmlxVUhXU1c3VUw5ZDhaOGhJS3hQcW1Pb1BHVG5faUJLNkd1cEdKNkVyNU5iTHFHUW5hUy1Uc3c3UjM3bmd6MUJoNGpYU3ctZUx3WUFmaFY4SWUwZC1iel9YWm5Cakp5TkZSbU1fRDRzYnl1VExpazAwTUpZYUhoUXBmQkdXYzlHMA?oc=5",
+   "type": null,
+   "time": "2027-01-02T04:08:40Z",
+   "countries": [
+    "Saudi Arabia",
+    "Iran",
+    "Kuwait",
+    "Israel",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "three-reasons-the-us-used-the-mother-of-all-bomb",
+   "country": "United States of America",
+   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Три причины, по которым США применили «мать всех бомб» против Ирана",
+   "summary": "США применили самую крупную неядерную бомбу против иранского острова в Ормузском проливе.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Три причины, по которым США применили «Мать всех бомб» против Ирана."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Кто стоит за этим?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "США применили самую крупную неядерную бомбу против иранского острова в Ормузском проливе."
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-02T08:48:47Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "indian-killed-in-dubai-as-debris-from-intercepte",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "В Дубае погиб индус, когда на него упали обломки перехваченной иранской ракеты",
+   "summary": "В Дубае погиб индус, когда на него упали обломки перехваченной иранской ракеты",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Индиец погиб в Дубае, когда на него упали обломки перехваченной иранской ракеты."
+    }
+   ],
+   "source": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVhFd0NjSFBSc1VXQkEtVm9IME1tVUJDa0JCMHV5bDBwLU4xOWJQNkdPczRmVWxDUUJ1YkZ2bHNDRktUaDlRMEpsVGp2cm5kbFdCaXZFSGZRNGZKeVJhNUdYZTJZRHloanRxTXpObXBRX25ySEo5T1U4LS0tNFAyb29EZXVyTHBfaWlZLU5KUmNVV083aEo4ZEZ2UUloal9aMGJDdFJtc1VOWlQ0ejhZME1MYWNuMGZJZ2h3bXFFbEV0VWVPU3JES0VVWnA5b3NfOVlyOWJHN0VfUFZRenFlc3J5LV_SAewBQVVfeXFMUHRKLU41bFdMVXpIaVBZemZrYk9NZWxmM0xReGJUQ2pHcDdtcXZmMmdPQUJxTWhkdXdlSFpQZVFaNjZrTG54T1huQkJiV2N0NVhvSjE2U1JLbmNndVNCUC1rUTRFM1RrOWMyb0doUS1ZNU5XYThUTGJZMXhOakRTZlU0XzNwX1dNLUZwTW0xTVRON1FldVBwWV90RkRnbG9EOEp6THVrSmhTWXo2V2p2MjdyYzhBM0ZJWmd2UUc5WmFkdmY5Z2JMbUdQLWxjNEJXQl82SmQ3YUdlbE5LWWt0NlktU1dXYnREdFluVUc?oc=5",
+   "type": null,
+   "time": "2027-01-02T05:03:34Z",
+   "countries": [
+    "United Arab Emirates",
+    "India",
+    "Iran"
+   ]
+  },
+  {
+   "id": "india-pakistan-nuclear-pact-the-secret-site-list",
    "country": "Pakistan",
    "label": "ПАКИСТАН",
    "lat": 30.4,
@@ -47,151 +301,25 @@
    "flag": "🇵🇰",
    "severity": "high",
    "category": "Pakistan",
-   "headline": "Пакистан и Индия обмениваются списками пленных и ядерных объектов - FO",
-   "summary": "Исламабад и Нью-Дели в пятницу обменялись списками своих ядерных объектов, а также списками заключенных, продолжив ежегодную практику в соответствии с соглашениями, подписанными между двумя странами в 1988 и 2008 годах соответственно.",
+   "headline": "Ядерный пакт между Индией и Пакистаном: списки секретных объектов, переживших четырехдневный конфликт",
+   "summary": "Ядерный пакт между Индией и Пакистаном: списки секретных объектов, переживших четырехдневный конфликт",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Пакистан и Индия обмениваются списками пленных, ядерные объекты: ФО."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Насколько это серьезно?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Исламабад и Нью-Дели в пятницу обменялись списками своих ядерных объектов, а также списками заключенных, продолжив ежегодную практику в соответствии с соглашениями, подписанными между двумя странами в 1988 и 2008 годах соответственно."
+     "text": "Ядерный пакт между Индией и Пакистаном: списки секретных объектов, переживших четырехдневный конфликт."
     }
    ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
+   "source": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjlGT2FHajg4S2cxN0R6RG40UWIwUUtseC1jaFJGMFdwOWhQNXJNNHFsS3p6VDl4M282NC1Jam82NjJrc2stYlNfQ2RpSFdTZzJIZWhkdF9FR0RYQW5BZW5vT25EZG80NnNJRWpBel9UcENINUZXOWRPSjlzWXRIYlZUc3lmT2hzTFh0aHZkdVVYNS1UVExPbGc4WlB1NG1yVm9HbEg2SllKWXZTU1FyWHBZRlNDX1k1VnNfQkY5Zw?oc=5",
    "type": null,
-   "time": "2027-01-01T09:12:27Z",
+   "time": "2027-01-02T02:28:02Z",
    "countries": [
     "Pakistan",
     "India"
    ]
   },
   {
-   "id": "explosions-heard-in-uae-iraq-after-us-israeli-st",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Взрывы прозвучали в ОАЭ и Ираке после американо-израильских ударов по Ирану",
-   "summary": "Взрывы прозвучали в ОАЭ и Ираке после американо-израильских ударов по Ирану",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Взрывы прозвучали в ОАЭ и Ираке после американо-израильских ударов по Ирану."
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUc4SVN5RU9yc2IyQ1AxbDJCSzU0UnNVSENQTGxVZ3JYM2NyOUp1VlB2SUt1cWI1WndrVUZtRUdhWmFaY1dVYVl4VlVvdFVFMW1QY1dtbnBKTFBQeU1ONTZzbjJlS3h2UUNGcG5xWWkxQWwwck1Pc2g1SExNYmstQldHVlN0ZWUxWmY0UU5WRmc3ZVJNYzFUZ21scjJPZG9QMVlsMmlvTnpTQ1E?oc=5",
-   "type": null,
-   "time": "2027-01-02T01:01:39Z",
-   "countries": [
-    "United Arab Emirates",
-    "Iraq",
-    "United States of America",
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "saudi-arabia-uae-and-kuwait-deal-with-missile-th",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "Саудовская Аравия, ОАЭ и Кувейт борются с ракетными угрозами после нападения США и Израиля на Иран",
-   "summary": "Саудовская Аравия, ОАЭ и Кувейт борются с ракетными угрозами после нападения США и Израиля на Иран",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Саудовская Аравия, ОАЭ и Кувейт столкнулись с ракетными угрозами после нападения США и Израиля на Иран."
-    }
-   ],
-   "source": "Arab News",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTdnLS13OUxyOTgwYUZYLVJUQ000ZkQybnA1Z1ZWeWFmT1ZlS1otT1l2d240V0VKcms5eDB2S3p3N3VWUzNJXzllbUJsajFsNVAwVHl4UEt1UUlhMDhIYUxKTDBiLVVOV2F5UnJtUGhWM0FQLTNpOEl4VHcxRzdCcURkbHRhODI5YUc3VWJiQm1Zam1iSVh0bmdhM1Q3ZGtIX1dscE9FTG51bEpzRFlYRVlRUmJVWlU4Q29JX3ZST1BleU5KS1E?oc=5",
-   "type": null,
-   "time": "2027-01-02T02:19:46Z",
-   "countries": [
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "Kuwait",
-    "United States of America",
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "uae-says-detected-missile-threat-targeting-its-t",
-   "country": "United Arab Emirates",
-   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "ОАЭ заявили об обнаружении «ракетной угрозы», нацеленной на их территорию",
-   "summary": "ОАЭ заявили об обнаружении «ракетной угрозы», нацеленной на их территорию",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ОАЭ заявили, что обнаружили «ракетную угрозу», нацеленную на их территорию."
-    }
-   ],
-   "source": "Gulf Today",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRmwxcHdLbVBPNV9xdGRadWVmSUNOU3k2UTgzWnVPc0xJV0xBQUpfaEtQeEhyWnBONVhDVDVJWDZST0ZqRk1zTGY5dTh1Ml8yWmYycVFsQWFveVF0LS1IeEdseS1Qelh5Q0tUYl9wS1dqUmJPMUk3cV8tSC11dm51UWp2M2VQRTVIa3ZtRUxkcXdMZFBwV0JJaXhfVFVBZw?oc=5",
-   "type": null,
-   "time": "2027-01-02T00:58:02Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "russia-and-ukraine-exchange-more-prisoners-as-ne",
-   "country": "Russia",
-   "label": "РОССИЯ",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Россия и Украина обмениваются пленными, поскольку новогоднее прекращение огня сохраняется, несмотря на заявления о нарушениях",
-   "summary": "48-часовое перемирие, похоже, в основном сохраняется, несмотря на заявления о нарушениях с обеих сторон, поскольку Украина заявляет, что в первый день были убиты три человека.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Россия и Украина обмениваются новыми заключенными, поскольку новогоднее прекращение огня сохраняется, несмотря на заявления о нарушениях."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Кто стоит за этим?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "48-часовое перемирие, похоже, в основном сохраняется, несмотря на заявления о нарушениях с обеих сторон, поскольку Украина заявляет, что в первый день были убиты три человека."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2026-12-31T20:15:31Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "burnham-urged-alternative-to-iran-strikes-in-tru",
+   "id": "why-did-trump-attack-iran-now-",
    "country": "United States of America",
    "label": "СОЕДИНЕННЫЕ ШТАТЫ",
    "lat": 39.0,
@@ -199,82 +327,12 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "Бернэм призвал Трампа использовать альтернативу ударам по Ирану, говорит номер 10",
-   "summary": "BBC News сообщили, что британские базы не использовались в ходе ударов США в пятницу вечером.",
+   "headline": "Почему Трамп напал на Иран именно сейчас?",
+   "summary": "Джон Холман из «Аль-Джазиры» исследует возможные причины выбора времени для последних ударов Трампа по Ирану",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Бернэм призвал Трампа использовать альтернативу ударам по Ирану, сообщает номер 10."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Есть жертвы?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "BBC News сообщили, что британские базы не использовались в ходе ударов США в пятницу вечером."
-    }
-   ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "type": null,
-   "time": "2027-01-01T23:42:46Z",
-   "countries": [
-    "United States of America",
-    "Iran",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "us-media-reports-israel-tried-to-assassinate-ira",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Американские СМИ сообщают, что Израиль пытался убить верховного лидера Ирана",
-   "summary": "Fox News и Axios сообщают о последних нападениях Израиля на Иран с попыткой убийства верховного лидера Ирана.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Американские СМИ сообщают, что Израиль пытался убить верховного лидера Ирана."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Fox News и Axios сообщают о последних нападениях Израиля на Иран с попыткой убийства верховного лидера Ирана."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-02T01:30:16Z",
-   "countries": [
-    "United States of America",
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-fires-missiles-after-new-joint-us-israeli-a",
-   "country": "Iran",
-   "label": "ИРАН",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Иран запустил ракеты после новой совместной американо-израильской атаки",
-   "summary": "Президент США Дональд Трамп заявил, что «долгое ожидание закончилось», поскольку взрывы слышны в Иране, Иерусалиме и Тель-Авиве.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Иран запускает ракеты после новой совместной американо-израильской атаки."
+     "text": "Почему Трамп напал на Иран именно сейчас?"
     },
     {
      "role": "COMMANDER",
@@ -282,274 +340,149 @@
     },
     {
      "role": "ANALYST",
-     "text": "Президент США Дональд Трамп заявил, что «долгое ожидание закончилось», поскольку взрывы слышны в Иране, Иерусалиме и Тель-Авиве."
+     "text": "Джон Холман из «Аль-Джазиры» исследует возможные причины выбора времени для последних ударов Трампа по Ирану"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T23:14:56Z",
+   "time": "2027-01-02T05:47:36Z",
    "countries": [
-    "Iran",
-    "United States of America",
-    "Israel"
-   ]
-  },
-  {
-   "id": "iran-ready-for-war-as-trump-weighs-fresh-strikes",
-   "country": "Iran",
-   "label": "ИРАН",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "Иран готов к войне, а Трамп обдумывает новые удары",
-   "summary": "• Аракчи говорит, что вооруженные силы «заряжены и заперты» для конфронтации, предупреждает о более масштабных региональных последствиях • Иранская армия сообщает об ударах по 13 судам в Ормузском проливе МИНАБ: министр иностранных дел Ирана в четверг предупредил, что Тегеран «загружен и заперт» после",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Иран готов к войне, а Трамп обдумывает новые удары."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Кто стоит за этим?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "• Аракчи говорит, что вооруженные силы «заряжены и заперты» для конфронтации, предупреждает о более масштабных региональных последствиях • Иранская армия сообщает об ударах по 13 судам в Ормузском проливе МИНАБ: министр иностранных дел Ирана в четверг предупредил, что Тегеран «загружен и заперт» после"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes",
-   "type": null,
-   "time": "2027-01-01T02:18:10Z",
-   "countries": [
-    "Iran",
-    "United States of America"
-   ]
-  },
-  {
-   "id": "saudi-arabia-s-mohammed-bin-salman-discouraged-t",
-   "country": "Saudi Arabia",
-   "label": "САУДОВСКАЯ АРАВИЯ",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Мухаммед бен Салман из Саудовской Аравии отговорил Трампа от новых ударов по Ирану, сообщает источник AP",
-   "summary": "Мухаммед бен Салман из Саудовской Аравии отговорил Трампа от новых ударов по Ирану, сообщает источник AP",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Мухаммед бен Салман из Саудовской Аравии отговорил Трампа от новых ударов по Ирану, сообщает источник AP."
-    }
-   ],
-   "source": "WHEC.com",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYnpDeXR0bV9yVmJ6OVlZMHFveEFITjVMSjE1eGhhZ1RwMU5yR2t6N3RJNEFWSjd3Z01KUzJ0cERxZjdmRGFFbGNtQlp0M0xTQ2JuU01iSGktcXZlTF9GR3NhajBkenFWT0NkM1lCaVFjLTEzZWwyT29PUXZCMXFpMWp2cUNRSXZ6VUNzSDU0bVB0U25sWGtSWVN2bGQwR1QweVNZNGNoUmdyeWRJU3psNHhvcWtDNjBSeWpDVUxUWEV3WEJ1ZE1DMi1kZThMdTFhVHlOTWdWY05QX3BS?oc=5",
-   "type": null,
-   "time": "2027-01-01T23:51:03Z",
-   "countries": [
-    "Saudi Arabia",
     "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "missile-alerts-issued-across-ukraine-after-new-y",
-   "country": "Ukraine",
-   "label": "УКРАИНА",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "is-it-safe-to-travel-to-dubai-latest-middle-east",
+   "country": "United Arab Emirates",
+   "label": "ОБЪЕДИНЕННЫЕ АРАБСКИЕ ЭМИРАТЫ",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "World",
-   "headline": "По всей Украине объявлены ракетные предупреждения после прекращения новогоднего перемирия",
-   "summary": "И Россия, и Украина обвинили друг друга в тысячах нарушений режима прекращения огня, достигнутого при посредничестве США.",
+   "category": "UAE",
+   "headline": "Безопасно ли ехать в Дубай? Последний совет по Ближнему Востоку после удара Трампа по Ирану",
+   "summary": "Безопасно ли ехать в Дубай? Последний совет по Ближнему Востоку после удара Трампа по Ирану",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "По всей Украине объявлены ракетные предупреждения после окончания новогоднего прекращения огня."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Это подтверждено?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "И Россия, и Украина обвинили друг друга в тысячах нарушений режима прекращения огня, достигнутого при посредничестве США."
+     "text": "Безопасно ли ехать в Дубай? Последний совет по Ближнему Востоку после удара Трампа по Ирану."
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "source": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjlDZ3htWFFOWjd5S1prYWp6VkU5VGVZQkdDMW84amJsWkt2ZDNSUFV3STFRVC16WTlYbnVQdEpLRjhUTHgwQ282SWE4YThZN1VGM3pyS253TVVVSEptbVNuNzdVd05WSE1pMGwtdUU4ZlZjQUd3RDNPM1lSVGFxYUNfeDJVdmZGX2ZSbko4bWJYU1ZubHpIRlZ5VTA3a3dKR2g4c2NzVklWZ3ZF?oc=5",
    "type": null,
-   "time": "2027-01-01T23:37:25Z",
+   "time": "2027-01-02T09:41:00Z",
    "countries": [
-    "Ukraine",
-    "Russia",
-    "United States of America"
+    "United Arab Emirates",
+    "United States of America",
+    "Iran"
    ]
   },
   {
-   "id": "saudi-arabia-approves-67-billion-borrowing-plan-",
-   "country": "Saudi Arabia",
-   "label": "САУДОВСКАЯ АРАВИЯ",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Саудовская Аравия утвердила план заимствований на 67 миллиардов долларов на 2027 год, поскольку экономика находится под давлением",
-   "summary": "Саудовская Аравия утвердила план заимствований на 67 миллиардов долларов на 2027 год, поскольку экономика находится под давлением",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Саудовская Аравия утвердила план заимствований на 67 миллиардов долларов на 2027 год, поскольку экономика находится под давлением."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
-   "type": null,
-   "time": "2027-01-01T16:08:07Z",
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "deep-snow-bad-weather-hamper-rescue-efforts-at-i",
-   "country": "India",
-   "label": "ИНДИЯ",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Глубокий снег и плохая погода затрудняют спасательные работы на месте схода лавины в Кашмире в Индии",
-   "summary": "Глубокий снег и низкие температуры затрудняют спасательные работы в отдаленной деревне, пострадавшей от лавины в оккупированном Индией Кашмире, заявил в пятницу представитель индийской армии, поскольку были обнаружены новые тела и эвакуированы люди из близлежащих районов.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Глубокий снег и плохая погода затрудняют спасательные работы на месте схода лавины в Кашмире в Индии."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Есть жертвы?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Глубокий снег и низкие температуры затрудняют спасательные работы в отдаленной деревне, пострадавшей от лавины в оккупированном Индией Кашмире, заявил в пятницу представитель индийской армии, поскольку были обнаружены новые тела и эвакуированы люди из близлежащих районов."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
-   "type": null,
-   "time": "2027-01-01T19:32:25Z",
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "pakistan-rejects-indian-criticism-of-psl-s-spend",
+   "id": "30-terrorists-killed-in-operations-in-khyber-pak",
    "country": "Pakistan",
    "label": "ПАКИСТАН",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
    "severity": "critical",
-   "category": "Sports",
-   "headline": "Пакистан отвергает критику Индии в отношении расходов PSL как «неуместную и неоправданную»",
-   "summary": "Министерство иностранных дел (FO) в пятницу отвергло критику Индии в адрес решения Пакистанской Суперлиги (PSL) предложить выгодные контракты зарубежным игрокам как «неуместную и необоснованную».",
+   "category": "Tech",
+   "headline": "В ходе операции в Хайбер-Пахтунхве убито 30 террористов: ISPR",
+   "summary": "Военное подразделение по связям со СМИ сообщило в субботу, что 30 террористов, принадлежащих спонсируемому Индией доверенному лицу Фитна аль-Хаваридж, были убиты в ходе операции в Хайбер-Пахтунхве.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Пакистан отвергает критику со стороны Индии по поводу расходов PSL как «неуместную и неоправданную»."
+     "text": "30 террористов убиты в ходе операции в Хайбер-Пахтунхве: ISPR."
     },
     {
      "role": "COMMANDER",
-     "text": "Что мы знаем на данный момент?"
+     "text": "Есть жертвы?"
     },
     {
      "role": "ANALYST",
-     "text": "Министерство иностранных дел (FO) в пятницу отвергло критику Индии в адрес решения Пакистанской Суперлиги (PSL) предложить выгодные контракты зарубежным игрокам как «неуместную и необоснованную»."
+     "text": "Военное подразделение по связям со СМИ сообщило в субботу, что 30 террористов, принадлежащих спонсируемому Индией доверенному лицу Фитна аль-Хаваридж, были убиты в ходе операции в Хайбер-Пахтунхве."
     }
    ],
    "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "url": "https://www.dawn.com/news/2055489/30-terrorists-killed-in-operations-in-khyber-pakhtunkhwa-ispr",
    "type": null,
-   "time": "2027-01-01T14:52:15Z",
+   "time": "2027-01-02T09:21:04Z",
    "countries": [
     "Pakistan",
     "India"
    ]
   },
   {
-   "id": "pakistan-says-it-carried-out-more-than-160-strik",
+   "id": "us-embassies-in-iraq-saudi-arabia-on-fire-after-",
+   "country": "Iraq",
+   "label": "ИРАК",
+   "lat": 33.2,
+   "lon": 43.7,
+   "flag": "🇮🇶",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Посольства США в Ираке и Саудовской Аравии подожжены после атак иранских дронов",
+   "summary": "Посольства США в Ираке и Саудовской Аравии подожжены после атак иранских дронов",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Посольства США в Ираке и Саудовской Аравии в огне после атак иранских дронов."
+    }
+   ],
+   "source": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSkhoVVZOaHYtUllMTjZkSEQ1ZGJKaG1mcmNtSnQ3bDdsS3drV3BxMVI4enhuQXZWMnFZRV9xMGx3MG9PcUs1V3V3YWFiNlBVQklGcWNRejlKTDNNa19BZFNiRm45NUxWM2VnM2dHLXM1THVJWURUZ2VjNHdHckpvbTBOaDZHb1RIaGpWSzlkaFl6bHM3N285MmV4TDVvdWJMVGllM0pMZ3h1WVBVd2tpWmFIdEUwUlN0YVJERjZNLWVJeW5JY0HSAc4BQVVfeXFMT2tNdmZFQ2FLaWYxME5ONGY5c1FaQzUybVJvZlNvU1RsbUdkcXFUNjNKVV9HLVdvSWVMTGtuZG8zSkR1bmhXOEFaemF4N2swOHBRM0JYVmg1ci1CeEIxV3VlRzB5cGtOTHBaZWJfZW1JbHptbEhiZ0ZtbUU0d055S0h0RjM3c0YxbEVUZl9xWkRRVk9PeTJPOFpNYjdJY3JJS2RHRUNsX2h5ZTVWdGRUQXdZQnBPT2NJalluMlZqRHZSWVRyYXNLbFFwVXZVdmc?oc=5",
+   "type": null,
+   "time": "2027-01-02T08:26:32Z",
+   "countries": [
+    "Iraq",
+    "United States of America",
+    "Saudi Arabia",
+    "Iran"
+   ]
+  },
+  {
+   "id": "oil-prices-may-exceed-100-as-u-s-and-israel-stri",
+   "country": "Israel",
+   "label": "ИЗРАИЛЬ",
+   "lat": 31.4,
+   "lon": 35.0,
+   "flag": "🇮🇱",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "Цены на нефть могут превысить 100 долларов из-за удара США и Израиля по Ирану",
+   "summary": "Цены на нефть могут превысить 100 долларов из-за удара США и Израиля по Ирану",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Цены на нефть могут превысить 100 долларов, поскольку США и Израиль нанесут удар по Ирану."
+    }
+   ],
+   "source": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTlnaXBFOE10R2hFcnhNODh2TkNwLXltRDVJQ2cxZkwzZkJNNHFiSXZlekpHLUdHbmhhTDlhZ3FjUTR0LTVMQzFGU19wTVNPclFoQ0Zqb1poeXlublVQck42RGhkZTZLS3Z2SnA0UGlSYjRsb2pkeG0zMzhCMzhvYURJNWJ1UUJx?oc=5",
+   "type": null,
+   "time": "2027-01-02T05:34:36Z",
+   "countries": [
+    "Israel",
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "rampant-terrorism",
    "country": "Afghanistan",
    "label": "АФГАНИСТАН",
    "lat": 33.9,
    "lon": 67.7,
    "flag": "🇦🇫",
    "severity": "critical",
-   "category": "World",
-   "headline": "Пакистан заявляет, что в 2026 году нанес более 160 ударов по Афганистану – «Голос Америки»",
-   "summary": "Пакистан заявляет, что в 2026 году нанес более 160 ударов по Афганистану – «Голос Америки»",
+   "category": "Business",
+   "headline": "Безудержный терроризм",
+   "summary": "Новый год начался трагически. В четверг военные объявили о мученической гибели 23 солдат — 18 в Ношках и остальных в Южном Вазиристане.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Пакистан заявляет, что в 2026 году нанес более 160 ударов по Афганистану – «Голос Америки»."
-    }
-   ],
-   "source": "VOA - Voice of America English News",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3V0eWtzTzJtaUVfRHdtS2lkOXFiTVpxalVWWk5vS2NyaU9GM2VnVmk3UzBKUm40anJhc1JkcHplenpBQk9mYUROZGg3YWxVbHRHRTZfdm9iX0hHcWpQamJuVUVkN2t4VllyeTRiMXJHM1VxSHBPV2FfbERTR2hoQWg1ZFdZSVhrSlBLRFJwbHZ2WkFwUm5uVE0zNmNuQy13QlBNc1hnQ3JoYUdHQlB3Q0dR0gG0AUFVX3lxTFAzS0M2cVVqY2VsVXcyQ1Z3elpPRXJYZXozNjY3bU5SMFpTX0NtLXJwNWtRSDRVeEFoMjIyTzF3UFA1UlY4cTVuWXFQSTRWdVhxbHVxNUlnbER5S2xfVU5PX2lXNk10UWRuOFpYeWxraUtxVHpHbVB1MGJfdUFZalNDOUQzRGtPUlZFY0ItWXlqX3N3cWJfd1Z2MlNCQzFHbXdqS3R5SGtLRGdaMDd5S1NKaFdRaQ?oc=5",
-   "type": null,
-   "time": "2027-01-01T20:22:33Z",
-   "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "trump-attacks-iran-what-now-for-mortgage-rates-i",
-   "country": "United States of America",
-   "label": "СОЕДИНЕННЫЕ ШТАТЫ",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Трамп нападает на Иран: что теперь со ставками по ипотечным кредитам, инфляцией и нефтью?",
-   "summary": "Трамп нападает на Иран: что теперь со ставками по ипотечным кредитам, инфляцией и нефтью?",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Трамп атакует Иран: что теперь со ставками по ипотечным кредитам, инфляцией и нефтью?"
-    }
-   ],
-   "source": "HousingWire",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84eDlyODVYbG9uSWFZeXdiSm5YTVNLaUFyVWtxd2dNcU1lR1RnaE1DTXpxMXFCYkNjQWR5QTFlS1lRX1Z0WEpsbFJZU21DWmtjSmR0Z1JxbmkyR1pEYkk3cFlndmtwVXZsT201T3ZQa1dWeHpO?oc=5",
-   "type": null,
-   "time": "2027-01-02T02:21:29Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "a-stark-new-year-for-palestinians-in-gaza-as-isr",
-   "country": "Palestine",
-   "label": "ПАЛЕСТИНА",
-   "lat": 31.6,
-   "lon": 34.6,
-   "flag": "🇵🇸",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "Суровый новый год для палестинцев в Газе: в результате израильских ударов погибли по меньшей мере 18 человек",
-   "summary": "С тех пор, как премьер-министр Израиля Гади Айзенкот вступил в должность, пообещав положить конец правлению ХАМАС, нападения происходили почти ежедневно.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Суровый новый год для палестинцев в секторе Газа: в результате израильских ударов погибло по меньшей мере 18 человек."
+     "text": "Безудержный терроризм."
     },
     {
      "role": "COMMANDER",
@@ -557,16 +490,43 @@
     },
     {
      "role": "ANALYST",
-     "text": "С тех пор, как премьер-министр Израиля Гади Айзенкот вступил в должность, пообещав положить конец правлению ХАМАС, нападения происходили почти ежедневно."
+     "text": "Новый год начался трагически. В четверг военные объявили о мученической гибели 23 солдат — 18 в Ношках и остальных в Южном Вазиристане."
     }
    ],
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055374/rampant-terrorism",
    "type": null,
-   "time": "2027-01-01T22:08:00Z",
+   "time": "2027-01-02T04:46:04Z",
    "countries": [
-    "Palestine",
-    "Israel"
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "jordan-says-seven-missiles-intercepted-as-irgc-h",
+   "country": "Saudi Arabia",
+   "label": "САУДОВСКАЯ АРАВИЯ",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Иордания заявляет, что семь ракет были перехвачены при ударе КСИР по базам в Саудовской Аравии и ОАЭ",
+   "summary": "Иордания заявляет, что семь ракет были перехвачены при ударе КСИР по базам в Саудовской Аравии и ОАЭ",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Иордания сообщает, что семь ракет были перехвачены, когда КСИР поразил базы в Саудовской Аравии, ОАЭ."
+    }
+   ],
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTFiZkhtMmZ2eVF2Y283bjh0OExZYlZWUFpKbll5VVFkdFdnRXZwZm9CTF9KTlJ3UGFfX2FnVnVNNGRBWHE5RmJJWThLdWhJZ2dWVTVBM19oNG43SnNtMVlNTFJWR01BY0puWG5MVW41b2VYRzVVZF9sTUllRUc4cE5abmRwdmhhT20tYm41N0Z5RnNZVDhYQVRrYkV2azNLenVkSDZYXy1aOWppMzRJYjhxcHZTTFNkNDZIQ3JB?oc=5",
+   "type": null,
+   "time": "2027-01-02T04:38:00Z",
+   "countries": [
+    "Saudi Arabia",
+    "Jordan",
+    "Iran",
+    "United Arab Emirates"
    ]
   }
  ]
