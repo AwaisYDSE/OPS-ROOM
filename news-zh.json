@@ -1,44 +1,10 @@
 {
- "updated": "2027-01-01T07:42:58.243230Z",
+ "updated": "2027-01-02T02:56:48.567926Z",
  "generator": "rss",
  "lang": "zh",
  "stories": [
   {
-   "id": "trump-says-nothing-imminent-on-iran-strikes-as-t",
-   "country": "United States of America",
-   "label": "美国",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "特朗普表示德黑兰寻求地区谈判之际，伊朗袭击“没有迫在眉睫”的事情",
-   "summary": "由于担心美国和伊朗之间重新爆发敌对行动，地区外交努力正在加强。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "特朗普表示，在德黑兰寻求地区谈判之际，伊朗袭击“不会立即发生”。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "由于担心美国和伊朗之间重新爆发敌对行动，地区外交努力正在加强。"
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-   "type": null,
-   "time": "2027-01-01T02:59:49Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-warns-it-is-locked-and-loaded-as-trump-repo",
+   "id": "u-s-and-israel-launch-major-strikes-against-iran",
    "country": "Iran",
    "label": "伊朗",
    "lat": 32.4,
@@ -46,79 +12,148 @@
    "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "据报道，特朗普正在权衡美国的重大打击，伊朗警告称其已“上膛”",
+   "headline": "美国和以色列对伊朗发动大规模打击",
    "summary": "据报道，美国总统在周三的一次会议上讨论恢复重大作战行动，油价上涨逾 6%。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "据报道，特朗普正在考虑美国的重大打击，伊朗警告称其已“上膛”。"
+     "text": "美国和以色列对伊朗发动大规模打击。"
     },
     {
      "role": "COMMANDER",
-     "text": "为什么要搬家？"
+     "text": "这对价格意味着什么？"
     },
     {
      "role": "ANALYST",
      "text": "据报道，美国总统在周三的一次会议上讨论恢复重大作战行动，油价上涨逾 6%。"
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
    "type": null,
-   "time": "2026-12-31T12:33:17Z",
+   "time": "2027-01-02T01:31:31Z",
    "countries": [
     "Iran",
+    "Israel",
     "United States of America"
    ]
   },
   {
-   "id": "new-year-s-day-pakistan",
+   "id": "pakistan-india-exchange-lists-of-prisoners-nucle",
    "country": "Pakistan",
    "label": "巴基斯坦",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "info",
+   "severity": "high",
    "category": "Pakistan",
-   "headline": "巴基斯坦元旦",
-   "summary": "巴基斯坦元旦",
+   "headline": "巴基斯坦和印度交换囚犯和核设施名单：FO",
+   "summary": "伊斯兰堡和新德里周五交换了各自核设施和在押囚犯名单，继续根据两国分别于 1988 年和 2008 年签署的协议进行年度惯例。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "巴基斯坦元旦。"
+     "text": "巴基斯坦、印度交换囚犯和核设施名单：FO。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有多严重？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "伊斯兰堡和新德里周五交换了各自核设施和在押囚犯名单，继续根据两国分别于 1988 年和 2008 年签署的协议进行年度惯例。"
     }
    ],
-   "source": "chronicleonline.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUVQOEwySHRaWHhLZ2gwWTZhRklhZlNWa014VFNGSmYyTjlmWTVySEZCTjl4NE5qbWpER2JRSFdtQmU2djZfRmJ0emVPa0p5ZDE4SHpvY0xZUHB2MjN3VXVVbEtseUlDY1EtSTV2RXZxMUtteWFCV0JaaENSd0ZEV2RhRGk5U0FfU2xkMHhCTTJWSi1UU3NtT2ppaFpkaXhnd1ptc0EtYWZzYjRwV2FFeTRzQQ?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
    "type": null,
-   "time": "2027-01-01T05:19:58Z",
+   "time": "2027-01-01T09:12:27Z",
    "countries": [
-    "Pakistan"
+    "Pakistan",
+    "India"
    ]
   },
   {
-   "id": "pakistan-says-23-soldiers-45-fighters-killed-in-",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "explosions-heard-in-uae-iraq-after-us-israeli-st",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "Pakistan",
-   "headline": "巴基斯坦称23名士兵、45名武装分子在两个省份丧生",
-   "summary": "巴基斯坦称23名士兵、45名武装分子在两个省份丧生",
+   "category": "UAE",
+   "headline": "美国和以色列袭击伊朗后，阿联酋和伊拉克听到爆炸声",
+   "summary": "美国和以色列袭击伊朗后，阿联酋和伊拉克听到爆炸声",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "巴基斯坦称，有 23 名士兵、45 名武装分子在两个省份丧生。"
+     "text": "美国和以色列对伊朗发动袭击后，阿联酋和伊拉克都听到爆炸声。"
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlpVMlU1LWh0NDF5MVRUQXU1Yy1UWWlJZVdFRWtlT0dSQmNHSnZ1WHV3Z3pOeC10aHV3YVE1MTB5dHp5d1RZZmItZjR6aXlhbUpqVmpWTEZrSE1JczJIVHZsQVNRWTBmUEJFN0tKQmJXRUpZb01kaFozUFhLR1BFb1B4QnFfNE9nTjRXWkhzZTVjQ2tkYUs0TXZ0V054Vlk0UjdZbjdR0gGrAUFVX3lxTE5XTktrejl5ZHo2LXlPUDFHZThzYTdBR2tkT3VicUkzMTdObWNnSHpkY3Y5U2l3VkVlQnBHdkNqYldMdkVORW0xRnctR2VnZDhsRkVyUzFxemExR1h2QnFsTGNXRmF3Q1JLNG1fWjltWGJUQ2NDOTR3eWFFaEtsTkthdDlZUGVmbDBuVXhfWk5DOFpqenhxLXk2TjNXajZ3clBNWWR4amQxMGVuWQ?oc=5",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUc4SVN5RU9yc2IyQ1AxbDJCSzU0UnNVSENQTGxVZ3JYM2NyOUp1VlB2SUt1cWI1WndrVUZtRUdhWmFaY1dVYVl4VlVvdFVFMW1QY1dtbnBKTFBQeU1ONTZzbjJlS3h2UUNGcG5xWWkxQWwwck1Pc2g1SExNYmstQldHVlN0ZWUxWmY0UU5WRmc3ZVJNYzFUZ21scjJPZG9QMVlsMmlvTnpTQ1E?oc=5",
    "type": null,
-   "time": "2026-12-31T20:50:41Z",
+   "time": "2027-01-02T01:01:39Z",
    "countries": [
-    "Pakistan"
+    "United Arab Emirates",
+    "Iraq",
+    "United States of America",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "saudi-arabia-uae-and-kuwait-deal-with-missile-th",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "美国、以色列袭击伊朗后，沙特阿拉伯、阿联酋和科威特应对导弹威胁",
+   "summary": "美国、以色列袭击伊朗后，沙特阿拉伯、阿联酋和科威特应对导弹威胁",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "美国、以色列袭击伊朗后，沙特阿拉伯、阿联酋和科威特应对导弹威胁。"
+    }
+   ],
+   "source": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTdnLS13OUxyOTgwYUZYLVJUQ000ZkQybnA1Z1ZWeWFmT1ZlS1otT1l2d240V0VKcms5eDB2S3p3N3VWUzNJXzllbUJsajFsNVAwVHl4UEt1UUlhMDhIYUxKTDBiLVVOV2F5UnJtUGhWM0FQLTNpOEl4VHcxRzdCcURkbHRhODI5YUc3VWJiQm1Zam1iSVh0bmdhM1Q3ZGtIX1dscE9FTG51bEpzRFlYRVlRUmJVWlU4Q29JX3ZST1BleU5KS1E?oc=5",
+   "type": null,
+   "time": "2027-01-02T02:19:46Z",
+   "countries": [
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Kuwait",
+    "United States of America",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "uae-says-detected-missile-threat-targeting-its-t",
+   "country": "United Arab Emirates",
+   "label": "阿拉伯联合酋长国",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "阿联酋称检测到针对其领土的“导弹威胁”",
+   "summary": "阿联酋称检测到针对其领土的“导弹威胁”",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "阿联酋表示检测到针对其领土的“导弹威胁”。"
+    }
+   ],
+   "source": "Gulf Today",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRmwxcHdLbVBPNV9xdGRadWVmSUNOU3k2UTgzWnVPc0xJV0xBQUpfaEtQeEhyWnBONVhDVDVJWDZST0ZqRk1zTGY5dTh1Ml8yWmYycVFsQWFveVF0LS1IeEdseS1Qelh5Q0tUYl9wS1dqUmJPMUk3cV8tSC11dm51UWp2M2VQRTVIa3ZtRUxkcXdMZFBwV0JJaXhfVFVBZw?oc=5",
+   "type": null,
+   "time": "2027-01-02T00:58:02Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -139,7 +174,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "有人员伤亡吗？"
+     "text": "背后是谁？"
     },
     {
      "role": "ANALYST",
@@ -156,40 +191,7 @@
    ]
   },
   {
-   "id": "intervene-we-must",
-   "country": "Pakistan",
-   "label": "巴基斯坦",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "我们必须干预",
-   "summary": "“我会尽可能地亲自培训教师，尽可能让高级教师担任导师和培训师，但事实是，我在聘用教师时没有足够的资源来过于挑剔，或者在教师培训和支持方面花费大量资金。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "我们必须干预。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "为什么要搬家？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "“我会尽可能地亲自培训教师，尽可能让高级教师担任导师和培训师，但事实是，我在聘用教师时没有足够的资源来过于挑剔，或者在教师培训和支持方面花费大量资金。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055128/intervene-we-must",
-   "type": null,
-   "time": "2027-01-01T03:36:24Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "trump-iran-strikes-no-decision-yet-oil-jumps-nea",
+   "id": "burnham-urged-alternative-to-iran-strikes-in-tru",
    "country": "United States of America",
    "label": "美国",
    "lat": 39.0,
@@ -197,142 +199,34 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "特朗普打击伊朗：尚未做出决定，油价上涨近 7% – 巴基斯坦日报",
-   "summary": "特朗普打击伊朗：尚未做出决定，油价上涨近 7% – 巴基斯坦日报",
+   "headline": "第十号称伯纳姆在特朗普通话中敦促替代伊朗袭击",
+   "summary": "英国广播公司新闻获悉，周五晚上美国的空袭并未使用英国基地。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "特朗普对伊朗发动打击：尚未做出决定，油价上涨近 7% – 巴基斯坦日报。"
+     "text": "《No 10》称，伯纳姆在特朗普的呼吁中敦促采取替代打击伊朗的行动。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有人员伤亡吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "英国广播公司新闻获悉，周五晚上美国的空袭并未使用英国基地。"
     }
    ],
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55WDNNZnVpMnp3WHJnYmJOZFl0NXlDSkNqMTR2dXoxby1oeXM5STE1dC1JeWhoZjZlazNz?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2027-01-01T05:42:24Z",
+   "time": "2027-01-01T23:42:46Z",
    "countries": [
     "United States of America",
     "Iran",
-    "Pakistan"
+    "United Kingdom"
    ]
   },
   {
-   "id": "dubai-s-iconic-new-year-show-the-burj-khalifa-il",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "迪拜标志性的新年秀🎇🎆🎊 2027 年 1 月 1 日，阿拉伯联合酋长国迪拜的新年庆祝活动期间，哈利法塔燃放烟花。图片来源：Christopher Pike/Reuters 请访问 www.gmanetwork.com/news 了解更多更新。",
-   "summary": "迪拜标志性的新年秀🎇🎆🎊 2027 年 1 月 1 日，阿拉伯联合酋长国迪拜的新年庆祝活动期间，哈利法塔燃放烟花。图片来源：Christopher Pike/Reuters 请访问 www.gmanetwork.com/news 了解更多更新。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "迪拜标志性的新年秀🎇🎆🎊 2027 年 1 月 1 日，阿拉伯联合酋长国迪拜的新年庆祝活动期间，哈利法塔燃放烟花。图片来源：Christopher Pike/Reuters 请访问 www.gmanetwork.com/news 了解更多更新。"
-    }
-   ],
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTm9WeUNiQ1l2TzBBUVE2SFNDRk1ES0UwUFdtTGI1dGM2UmprUUFiLVg1T21EUFltVGFHdklUNTlSRjFRMjR4NUZqTm1HSl8zVDNIVEgxNTJYcVg0cjVMR0ctT2hEOUhwd3Y3Wm5zODdtQkRROW5Edmw4WENBbUcyeVlsODZxQUU0bXBUNVI2Wk9hLXR5NWZtai1CR3BxbHdaVlBLM29iZXhxM0MxNm9TRExtVlhwOGp1dFRGOFBnWDFTRFlENkRvVlB0M1gwUXRUYTY0?oc=5",
-   "type": null,
-   "time": "2027-01-01T03:58:54Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "nigerian-capital-welcomes-2027-with-first-new-ye",
-   "country": "Nigeria",
-   "label": "尼日利亚",
-   "lat": 9.1,
-   "lon": 8.7,
-   "flag": "🇳🇬",
-   "severity": "info",
-   "category": "World",
-   "headline": "尼日利亚首都首次燃放新年烟花迎接2027年",
-   "summary": "尼日利亚首都阿布贾以首次官方新年烟花表演迎接 2027 年。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "尼日利亚首都以第一场新年烟花迎接 2027 年。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "好吧，还有什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "尼日利亚首都阿布贾以首次官方新年烟花表演迎接 2027 年。"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T07:08:24Z",
-   "countries": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "uae-fuel-prices-fall-again-how-much-you-will-sav",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "阿联酋燃油价格再次下跌：一月份汽油、柴油可节省多少",
-   "summary": "阿联酋燃油价格再次下跌：一月份汽油、柴油可节省多少",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "阿联酋燃油价格再次下跌：一月份您将节省多少汽油、柴油。"
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXBwbkdidXUyRFlaZVh3dU1PTm1XVENhQmNGSUV5UnplMVlRamVGNHg0Tm1ld3N4amtvZzktX2dZQVk3ckp0QUhMbFNvMDRoLWFhZy0xWV9hdEptV1Q1b1UtY2U1N1ZUT29wVl8xbEExYXJ4RzR3UVF6Nlo1Nk1NNVBtYm9HOTJKMWpMTE5SQ2hDWHp4X2pyTnBkbUV0dGYwWnVxZXo0Z1JZRnFJcEZxd2xaNnUzZXdpNmY5b1ZxcEJxNWhUbHpzT21FNkhLNV80dXNYd1V30gHoAUFVX3lxTE1CT3pBY0o3aDVyek5UZEh5VXZIbGNiMmRpS3A2M0JjTVlyaXJjWV9xQVVoM2hCYXdBMmxtRVFoVXhGQzFkTC1rd0FWWmNYTnhPZG9NWjRWYUlPQ0VaM3hSMU1vZG1RWWdIQUFzbUU1d3JhSmJBS2dFcGFEX3k1V3RHRkNESGNtNHdVRENpNGxWWjlWS1hndVduVTNxOU9qZV9rYkprSGk5NWdicndMczZ6ZVA3T0taYUJKaGswNzRHejVrY3Q0MGtwWHZnYWpLU0FvazVXbDJuSW9ITnk1cHNqTHZzcUpPQi0?oc=5",
-   "type": null,
-   "time": "2027-01-01T03:55:56Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "defence-and-defiance",
-   "country": "Iran",
-   "label": "伊朗",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "防御与反抗",
-   "summary": "换档：德黑兰的一面横幅描绘了冲突初期的气氛。伊朗更喜欢和平与爱，但当受到挑衅时，它会毫不犹豫地表现出坚韧、挑衅的一面。俗话说：“上帝所眷顾的人，都有愚蠢的敌人”。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "防御与反抗。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "好吧，还有什么？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "换档：德黑兰的一面横幅描绘了冲突初期的气氛。伊朗更喜欢和平与爱，但当受到挑衅时，它会毫不犹豫地表现出坚韧、挑衅的一面。俗话说：“上帝所眷顾的人，都有愚蠢的敌人”。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055179/defence-and-defiance",
-   "type": null,
-   "time": "2027-01-01T04:01:47Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "us-iran-war-7-things-uae-residents-need-to-know-",
+   "id": "us-media-reports-israel-tried-to-assassinate-ira",
    "country": "United States of America",
    "label": "美国",
    "lat": 39.0,
@@ -340,98 +234,12 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "美伊战争：阿联酋居民今天需要了解的 7 件事 (2027 年 1 月 1 日)",
-   "summary": "美伊战争：阿联酋居民今天需要了解的 7 件事 (2027 年 1 月 1 日)",
+   "headline": "美国媒体报道以色列试图暗杀伊朗最高领袖",
+   "summary": "福克斯新闻和 Axios 正在报道以色列对伊朗企图暗杀伊朗最高领袖的最新袭击。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "美伊战争：阿联酋居民今天需要了解的 7 件事（2027 年 1 月 1 日）。"
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVBZcG94WEpHQ2EwUzd0TVJyRjVnLUx0SDN0M280XzJRcVNvU1JnbkZlbkp1ZGd2UkV0TjBzQlFhakNDWHdoTVgyNW54bkFId2Z2SGN5ejBUeFFodVRRS0pUb3EyOGNQUmVLc3loVVROMld0UllMNU1kNk80bEozSEtiVUVSMjMwSml1MkotUXhEaE5YbDkyWjB5by1BMHZSM0xIbXFRZXptYWdR0gG_AUFVX3lxTE1BbzNjZTUtUkZvVDVBaW9RLUc1RWRUVXpwWG84MUlodE5adnJINmdlUUQ5eXBXclVUSHN6cWYzaVVFOTBodWhBOENVNENNQlQ2LXFaZlV3SFRVemNPWUtFT0pNSGF5X29NdUZocmRFdW1qLTNvSmUzZi1aa1ZkUGxQc2ltb0J1VWVSaWItOW1hMDRLbF9QTzB3VGQ3UUV5SUV5bGxZV0xtdjZqM3NjeEtlaU9ISmIxVXZSeUNwQmNN?oc=5",
-   "type": null,
-   "time": "2027-01-01T04:55:58Z",
-   "countries": [
-    "United States of America",
-    "Iran",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "atlanta-atl-to-abu-dhabi-auh-january-2028-flight",
-   "country": "United Arab Emirates",
-   "label": "阿拉伯联合酋长国",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "watch",
-   "category": "UAE",
-   "headline": "亚特兰大 (ATL) 至 阿布扎比 (AUH) 2028 年 1 月 航班时刻表",
-   "summary": "亚特兰大 (ATL) 至 阿布扎比 (AUH) 2028 年 1 月 航班时刻表",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "亚特兰大 (ATL) 至 阿布扎比 (AUH) 2028 年 1 月航班时刻表。"
-    }
-   ],
-   "source": "FlyTeam",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USFpsZjd2UFJDek1RNjllVi1DM0Zzc3JsdHgwZDJ0cm1hMjU2dkZOZU9IUzg1LVFKWjVXTDRJdU95RnFxN052ejh0NENDeThTZWNhclhGaG9OY1BZYU1xWFFqYnBYVnJXV29DQ3l3Wms3bFpoYmc?oc=5",
-   "type": null,
-   "time": "2027-01-01T00:18:35Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "fo-slams-india-s-recurring-practice-of-implicati",
-   "country": "India",
-   "label": "印度",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "《FO》猛烈抨击印度“一再将巴基斯坦卷入每一起事件的做法”",
-   "summary": "英国外交部周四驳斥了印度国家调查局在年终报告中提出的“毫无根据的指控”，并抨击其“一再将巴基斯坦卷入每起事件的做法”。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "《FO》谴责印度“一再将巴基斯坦卷入每一起事件的做法”。"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "背后是谁？"
-    },
-    {
-     "role": "ANALYST",
-     "text": "英国外交部周四驳斥了印度国家调查局在年终报告中提出的“毫无根据的指控”，并抨击其“一再将巴基斯坦卷入每起事件的做法”。"
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
-   "type": null,
-   "time": "2026-12-31T19:28:40Z",
-   "countries": [
-    "India",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "putin-hails-war-effort-as-russians-wish-for-peac",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "普京赞扬战争努力，因为俄罗斯人希望和平",
-   "summary": "俄罗斯总统弗拉基米尔·普京感谢公众支持乌克兰战争，并誓言胜利。",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "普京赞扬战争努力，因为俄罗斯人希望和平。"
+     "text": "美国媒体报道以色列试图暗杀伊朗最高领袖。"
     },
     {
      "role": "COMMANDER",
@@ -439,33 +247,34 @@
     },
     {
      "role": "ANALYST",
-     "text": "俄罗斯总统弗拉基米尔·普京感谢公众支持乌克兰战争，并誓言胜利。"
+     "text": "福克斯新闻和 Axios 正在报道以色列对伊朗企图暗杀伊朗最高领袖的最新袭击。"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T06:01:15Z",
+   "time": "2027-01-02T01:30:16Z",
    "countries": [
-    "Russia",
-    "Ukraine"
+    "United States of America",
+    "Israel",
+    "Iran"
    ]
   },
   {
-   "id": "ukraine-s-zelenskyy-urges-country-to-stand-stron",
-   "country": "Russia",
-   "label": "俄罗斯",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
+   "id": "iran-fires-missiles-after-new-joint-us-israeli-a",
+   "country": "Iran",
+   "label": "伊朗",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
-   "category": "World",
-   "headline": "乌克兰总统泽伦斯基敦促该国对俄罗斯采取强硬立场",
-   "summary": "乌克兰总统泽伦斯基敦促乌克兰人继续对抗俄罗斯的入侵。",
+   "category": "Middle East",
+   "headline": "伊朗在美以新的联合袭击后发射导弹",
+   "summary": "当伊朗、耶路撒冷和特拉维夫传来爆炸声时，美国总统唐纳德·特朗普表示“漫长的等待已经结束”。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "乌克兰总统泽伦斯基敦促该国坚决反对俄罗斯。"
+     "text": "伊朗在美以新的联合袭击后发射导弹。"
     },
     {
      "role": "COMMANDER",
@@ -473,76 +282,291 @@
     },
     {
      "role": "ANALYST",
-     "text": "乌克兰总统泽伦斯基敦促乌克兰人继续对抗俄罗斯的入侵。"
+     "text": "当伊朗、耶路撒冷和特拉维夫传来爆炸声时，美国总统唐纳德·特朗普表示“漫长的等待已经结束”。"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T05:54:42Z",
+   "time": "2027-01-01T23:14:56Z",
    "countries": [
-    "Russia",
-    "Ukraine"
+    "Iran",
+    "United States of America",
+    "Israel"
    ]
   },
   {
-   "id": "jump-in-oil-prices-serves-as-reminder-of-iran-wa",
+   "id": "iran-ready-for-war-as-trump-weighs-fresh-strikes",
    "country": "Iran",
    "label": "伊朗",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "油价上涨提醒人们伊朗战争造成的经济损失",
-   "summary": "油价上涨提醒人们伊朗战争造成的经济损失",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "特朗普考虑新的打击，伊朗已做好战争准备",
+   "summary": "• 阿拉格奇表示，武装部队已“装载并锁定”以进行对抗，并警告可能会造成更广泛的地区影响 • 伊朗军队报告称，霍尔木兹海峡的 13 艘船只遭到袭击 MINAB：伊朗外交部长周四警告称，德黑兰已“装载并锁定”",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "油价上涨提醒人们伊朗战争造成的经济损失。"
+     "text": "随着特朗普考虑新的打击，伊朗已做好战争准备。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "背后是谁？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "• 阿拉格奇表示，武装部队已“装载并锁定”以进行对抗，并警告可能会造成更广泛的地区影响 • 伊朗军队报告称，霍尔木兹海峡的 13 艘船只遭到袭击 MINAB：伊朗外交部长周四警告称，德黑兰已“装载并锁定”"
     }
    ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes",
    "type": null,
-   "time": "2026-12-31T21:06:10Z",
+   "time": "2027-01-01T02:18:10Z",
    "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "saudi-arabia-s-mohammed-bin-salman-discouraged-t",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "美联社消息人士称，沙特阿拉伯的穆罕默德·本·萨勒曼劝阻特朗普不要对伊朗发动新的袭击",
+   "summary": "美联社消息人士称，沙特阿拉伯的穆罕默德·本·萨勒曼劝阻特朗普不要对伊朗发动新的袭击",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "美联社消息人士称，沙特阿拉伯的穆罕默德·本·萨勒曼劝阻特朗普不要对伊朗发动新的袭击。"
+    }
+   ],
+   "source": "WHEC.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYnpDeXR0bV9yVmJ6OVlZMHFveEFITjVMSjE1eGhhZ1RwMU5yR2t6N3RJNEFWSjd3Z01KUzJ0cERxZjdmRGFFbGNtQlp0M0xTQ2JuU01iSGktcXZlTF9GR3NhajBkenFWT0NkM1lCaVFjLTEzZWwyT29PUXZCMXFpMWp2cUNRSXZ6VUNzSDU0bVB0U25sWGtSWVN2bGQwR1QweVNZNGNoUmdyeWRJU3psNHhvcWtDNjBSeWpDVUxUWEV3WEJ1ZE1DMi1kZThMdTFhVHlOTWdWY05QX3BS?oc=5",
+   "type": null,
+   "time": "2027-01-01T23:51:03Z",
+   "countries": [
+    "Saudi Arabia",
+    "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "from-australia-to-kenya-to-south-korea-crowds-ri",
-   "country": "Australia",
-   "label": "澳大利亚",
-   "lat": -25.3,
-   "lon": 133.8,
-   "flag": "🇦🇺",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "从澳大利亚到肯尼亚再到韩国，人们用烟花迎接 2027 年，祈求和平",
-   "summary": "对于一个饱受危机困扰的国家来说，新年决心并不缺乏。从政治分歧和金融斗争到恐怖主义的崛起，逆境无穷无尽。",
+   "id": "missile-alerts-issued-across-ukraine-after-new-y",
+   "country": "Ukraine",
+   "label": "乌克兰",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "新年停火结束后乌克兰各地发布导弹警报",
+   "summary": "俄罗斯和乌克兰都互相指责对方数千次违反美国斡旋的停火协议。",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "从澳大利亚到肯尼亚再到韩国，人们用烟花和对和平的希望迎接 2027 年。"
+     "text": "新年停火结束后，乌克兰各地发布导弹警报。"
     },
     {
      "role": "COMMANDER",
-     "text": "这对价格意味着什么？"
+     "text": "确认了吗？"
     },
     {
      "role": "ANALYST",
-     "text": "对于一个饱受危机困扰的国家来说，新年决心并不缺乏。从政治分歧和金融斗争到恐怖主义的崛起，逆境无穷无尽。"
+     "text": "俄罗斯和乌克兰都互相指责对方数千次违反美国斡旋的停火协议。"
     }
    ],
-   "source": "WESH",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXJKcVRZYm9QVmhNb1BhZFlMVmFUWmQ0R1VtRVNUU0JrMHVMdkxvQm1tMGMwQ3VVS01YNHhydDV2Z1NDRk9NWnNCOUxBaGJYbmJwODlMZktuU2RfQWJ5SHQ4d3BPVmhOMlhhZjJFWE4tV1BaeEZtTlJQM1JPM2dzN0tSZEtSNXJScmFNLVpuVUdXMHhKaGdBRWtNdjZkZ3M?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T03:42:00Z",
+   "time": "2027-01-01T23:37:25Z",
    "countries": [
-    "Australia",
-    "Kenya",
-    "South Korea"
+    "Ukraine",
+    "Russia",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "saudi-arabia-approves-67-billion-borrowing-plan-",
+   "country": "Saudi Arabia",
+   "label": "沙特阿拉伯",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "经济面临压力，沙特阿拉伯批准2027年670亿美元借款计划",
+   "summary": "经济面临压力，沙特阿拉伯批准2027年670亿美元借款计划",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "由于经济面临压力，沙特阿拉伯批准了 2027 年 670 亿美元的借款计划。"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+   "type": null,
+   "time": "2027-01-01T16:08:07Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "deep-snow-bad-weather-hamper-rescue-efforts-at-i",
+   "country": "India",
+   "label": "印度",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "critical",
+   "category": "World",
+   "headline": "厚厚的积雪和恶劣的天气阻碍了印度克什米尔雪崩现场的救援工作",
+   "summary": "印度军方官员周五表示，厚厚的积雪和寒冷的气温阻碍了印度占领的克什米尔一个遭受雪崩袭击的偏远村庄的救援工作，更多的尸体已被找到，附近地区的人们也被疏散。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "厚厚的积雪和恶劣的天气阻碍了印度克什米尔雪崩现场的救援工作。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "有人员伤亡吗？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "印度军方官员周五表示，厚厚的积雪和寒冷的气温阻碍了印度占领的克什米尔一个遭受雪崩袭击的偏远村庄的救援工作，更多的尸体已被找到，附近地区的人们也被疏散。"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+   "type": null,
+   "time": "2027-01-01T19:32:25Z",
+   "countries": [
+    "India"
+   ]
+  },
+  {
+   "id": "pakistan-rejects-indian-criticism-of-psl-s-spend",
+   "country": "Pakistan",
+   "label": "巴基斯坦",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "巴基斯坦拒绝印度对PSL大举支出的批评，称其“不合时宜且毫无根据”",
+   "summary": "印度外交部 (FO) 周五驳回了印度对巴基斯坦超级联赛 (PSL) 决定向海外球员提供利润丰厚的合同的批评，认为这是“错误且毫无根据的”。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "巴基斯坦拒绝接受印度对PSL大举支出的批评，称其“不合时宜且毫无根据”。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "印度外交部 (FO) 周五驳回了印度对巴基斯坦超级联赛 (PSL) 决定向海外球员提供利润丰厚的合同的批评，认为这是“错误且毫无根据的”。"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "type": null,
+   "time": "2027-01-01T14:52:15Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "pakistan-says-it-carried-out-more-than-160-strik",
+   "country": "Afghanistan",
+   "label": "阿富汗",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "critical",
+   "category": "World",
+   "headline": "巴基斯坦称2026年在阿富汗发动了超过160次袭击 - 美国之音",
+   "summary": "巴基斯坦称2026年在阿富汗发动了超过160次袭击 - 美国之音",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "据美国之音报道，巴基斯坦称 2026 年在阿富汗发动了 160 多次袭击。"
+    }
+   ],
+   "source": "VOA - Voice of America English News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3V0eWtzTzJtaUVfRHdtS2lkOXFiTVpxalVWWk5vS2NyaU9GM2VnVmk3UzBKUm40anJhc1JkcHplenpBQk9mYUROZGg3YWxVbHRHRTZfdm9iX0hHcWpQamJuVUVkN2t4VllyeTRiMXJHM1VxSHBPV2FfbERTR2hoQWg1ZFdZSVhrSlBLRFJwbHZ2WkFwUm5uVE0zNmNuQy13QlBNc1hnQ3JoYUdHQlB3Q0dR0gG0AUFVX3lxTFAzS0M2cVVqY2VsVXcyQ1Z3elpPRXJYZXozNjY3bU5SMFpTX0NtLXJwNWtRSDRVeEFoMjIyTzF3UFA1UlY4cTVuWXFQSTRWdVhxbHVxNUlnbER5S2xfVU5PX2lXNk10UWRuOFpYeWxraUtxVHpHbVB1MGJfdUFZalNDOUQzRGtPUlZFY0ItWXlqX3N3cWJfd1Z2MlNCQzFHbXdqS3R5SGtLRGdaMDd5S1NKaFdRaQ?oc=5",
+   "type": null,
+   "time": "2027-01-01T20:22:33Z",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "trump-attacks-iran-what-now-for-mortgage-rates-i",
+   "country": "United States of America",
+   "label": "美国",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "特朗普攻击伊朗：抵押贷款利率、通胀和石油现在怎么样？",
+   "summary": "特朗普攻击伊朗：抵押贷款利率、通胀和石油现在怎么样？",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "特朗普攻击伊朗：抵押贷款利率、通胀和石油现在怎么样？"
+    }
+   ],
+   "source": "HousingWire",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84eDlyODVYbG9uSWFZeXdiSm5YTVNLaUFyVWtxd2dNcU1lR1RnaE1DTXpxMXFCYkNjQWR5QTFlS1lRX1Z0WEpsbFJZU21DWmtjSmR0Z1JxbmkyR1pEYkk3cFlndmtwVXZsT201T3ZQa1dWeHpO?oc=5",
+   "type": null,
+   "time": "2027-01-02T02:21:29Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "a-stark-new-year-for-palestinians-in-gaza-as-isr",
+   "country": "Palestine",
+   "label": "巴勒斯坦",
+   "lat": 31.6,
+   "lon": 34.6,
+   "flag": "🇵🇸",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "以色列空袭造成至少 18 人死亡，加沙巴勒斯坦人迎来了严峻的一年",
+   "summary": "自从以色列总理加迪·艾森科特就任誓言结束哈马斯统治以来，几乎每天都会发生袭击事件。",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "以色列的袭击造成至少 18 人死亡，对加沙的巴勒斯坦人来说这是严峻的一年。"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "到目前为止我们知道什么？"
+    },
+    {
+     "role": "ANALYST",
+     "text": "自从以色列总理加迪·艾森科特就任誓言结束哈马斯统治以来，几乎每天都会发生袭击事件。"
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+   "type": null,
+   "time": "2027-01-01T22:08:00Z",
+   "countries": [
+    "Palestine",
+    "Israel"
    ]
   }
  ]

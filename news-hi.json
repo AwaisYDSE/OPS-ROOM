@@ -1,39 +1,40 @@
 {
- "updated": "2027-01-01T16:07:56.923601Z",
+ "updated": "2027-01-02T02:56:48.567926Z",
  "generator": "rss",
  "lang": "hi",
  "stories": [
   {
-   "id": "-nothing-imminent-planned-against-iran-trump-say",
+   "id": "u-s-and-israel-launch-major-strikes-against-iran",
    "country": "Iran",
    "label": "ईरान",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "उन रिपोर्टों के बाद कि वह हमले की योजना बना रहे हैं, ट्रंप ने कहा कि ईरान के खिलाफ 'कुछ भी आसन्न नहीं' योजना नहीं बनाई गई है",
-   "summary": "तेहरान के यह कहने के बाद कि किसी भी नई आक्रामकता का सामना करने के लिए उसे \"बंद कर दिया गया है\" राष्ट्रपति ट्रम्प ने ईरान पर \"दुर्व्यवहार\" करने का आरोप लगाया।",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "अमेरिका और इजराइल ने ईरान के खिलाफ बड़े हमले शुरू किये",
+   "summary": "अमेरिकी राष्ट्रपति द्वारा बुधवार को एक बैठक में प्रमुख युद्ध अभियानों को फिर से शुरू करने पर चर्चा की रिपोर्टों पर तेल की कीमतों में 6% से अधिक की वृद्धि हुई है।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "उन रिपोर्टों के बाद कि वह हमले की योजना बना रहे हैं, ट्रंप ने कहा कि ईरान के खिलाफ 'कुछ भी आसन्न' योजना नहीं बनाई गई है।"
+     "text": "अमेरिका और इजराइल ने ईरान के खिलाफ बड़े हमले शुरू किये।"
     },
     {
      "role": "COMMANDER",
-     "text": "हम अब तक क्या जानते हैं?"
+     "text": "कीमतों के लिए इसका क्या मतलब है?"
     },
     {
      "role": "ANALYST",
-     "text": "तेहरान के यह कहने के बाद कि किसी भी नई आक्रामकता का सामना करने के लिए उसे \"बंद कर दिया गया है\" राष्ट्रपति ट्रम्प ने ईरान पर \"दुर्व्यवहार\" करने का आरोप लगाया।"
+     "text": "अमेरिकी राष्ट्रपति द्वारा बुधवार को एक बैठक में प्रमुख युद्ध अभियानों को फिर से शुरू करने पर चर्चा की रिपोर्टों पर तेल की कीमतों में 6% से अधिक की वृद्धि हुई है।"
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
    "type": null,
-   "time": "2027-01-01T06:13:43Z",
+   "time": "2027-01-02T01:31:31Z",
    "countries": [
     "Iran",
+    "Israel",
     "United States of America"
    ]
   },
@@ -72,37 +73,87 @@
    ]
   },
   {
-   "id": "iran-warns-it-is-locked-and-loaded-as-trump-repo",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "ईरान ने चेतावनी दी है कि वह 'बंद और भरा हुआ' है, क्योंकि ट्रम्प कथित तौर पर बड़े अमेरिकी हमलों का अनुमान लगा रहे हैं",
-   "summary": "अमेरिकी राष्ट्रपति द्वारा बुधवार को एक बैठक में प्रमुख युद्ध अभियानों को फिर से शुरू करने पर चर्चा की रिपोर्टों पर तेल की कीमतों में 6% से अधिक की वृद्धि हुई है।",
+   "id": "explosions-heard-in-uae-iraq-after-us-israeli-st",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "ईरान पर अमेरिकी-इजरायली हमले के बाद यूएई, इराक में धमाके सुने गए",
+   "summary": "ईरान पर अमेरिकी-इजरायली हमले के बाद यूएई, इराक में धमाके सुने गए",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ईरान ने चेतावनी दी है कि वह 'बंद और भरा हुआ' है, क्योंकि ट्रम्प कथित तौर पर बड़े अमेरिकी हमलों का अनुमान लगा रहे हैं।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "यह कदम क्यों?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "अमेरिकी राष्ट्रपति द्वारा बुधवार को एक बैठक में प्रमुख युद्ध अभियानों को फिर से शुरू करने पर चर्चा की रिपोर्टों पर तेल की कीमतों में 6% से अधिक की वृद्धि हुई है।"
+     "text": "ईरान पर अमेरिकी-इजरायली हमले के बाद यूएई, इराक में धमाके सुने गए।"
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUc4SVN5RU9yc2IyQ1AxbDJCSzU0UnNVSENQTGxVZ3JYM2NyOUp1VlB2SUt1cWI1WndrVUZtRUdhWmFaY1dVYVl4VlVvdFVFMW1QY1dtbnBKTFBQeU1ONTZzbjJlS3h2UUNGcG5xWWkxQWwwck1Pc2g1SExNYmstQldHVlN0ZWUxWmY0UU5WRmc3ZVJNYzFUZ21scjJPZG9QMVlsMmlvTnpTQ1E?oc=5",
    "type": null,
-   "time": "2026-12-31T12:33:17Z",
+   "time": "2027-01-02T01:01:39Z",
    "countries": [
-    "Iran",
-    "United States of America"
+    "United Arab Emirates",
+    "Iraq",
+    "United States of America",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "saudi-arabia-uae-and-kuwait-deal-with-missile-th",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "अमेरिका, इजराइल के ईरान पर हमले के बाद सऊदी अरब, यूएई और कुवैत मिसाइल खतरों से निपट रहे हैं",
+   "summary": "अमेरिका, इजराइल के ईरान पर हमले के बाद सऊदी अरब, यूएई और कुवैत मिसाइल खतरों से निपट रहे हैं",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "अमेरिका, इजराइल के ईरान पर हमले के बाद सऊदी अरब, यूएई और कुवैत मिसाइल खतरों से निपट रहे हैं।"
+    }
+   ],
+   "source": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTdnLS13OUxyOTgwYUZYLVJUQ000ZkQybnA1Z1ZWeWFmT1ZlS1otT1l2d240V0VKcms5eDB2S3p3N3VWUzNJXzllbUJsajFsNVAwVHl4UEt1UUlhMDhIYUxKTDBiLVVOV2F5UnJtUGhWM0FQLTNpOEl4VHcxRzdCcURkbHRhODI5YUc3VWJiQm1Zam1iSVh0bmdhM1Q3ZGtIX1dscE9FTG51bEpzRFlYRVlRUmJVWlU4Q29JX3ZST1BleU5KS1E?oc=5",
+   "type": null,
+   "time": "2027-01-02T02:19:46Z",
+   "countries": [
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Kuwait",
+    "United States of America",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "uae-says-detected-missile-threat-targeting-its-t",
+   "country": "United Arab Emirates",
+   "label": "संयुक्त अरब अमीरात",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "यूएई का कहना है कि उसके क्षेत्र को निशाना बनाने वाले 'मिसाइल खतरे' का पता चला है",
+   "summary": "यूएई का कहना है कि उसके क्षेत्र को निशाना बनाने वाले 'मिसाइल खतरे' का पता चला है",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "यूएई का कहना है कि उसके क्षेत्र को निशाना बनाने वाले 'मिसाइल खतरे' का पता चला है।"
+    }
+   ],
+   "source": "Gulf Today",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRmwxcHdLbVBPNV9xdGRadWVmSUNOU3k2UTgzWnVPc0xJV0xBQUpfaEtQeEhyWnBONVhDVDVJWDZST0ZqRk1zTGY5dTh1Ml8yWmYycVFsQWFveVF0LS1IeEdseS1Qelh5Q0tUYl9wS1dqUmJPMUk3cV8tSC11dm51UWp2M2VQRTVIa3ZtRUxkcXdMZFBwV0JJaXhfVFVBZw?oc=5",
+   "type": null,
+   "time": "2027-01-02T00:58:02Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -114,7 +165,7 @@
    "flag": "🇷🇺",
    "severity": "critical",
    "category": "World",
-   "headline": "उल्लंघन के दावों के बावजूद नए साल पर संघर्ष विराम बरकरार रहने के कारण रूस और यूक्रेन ने अधिक कैदियों की अदला-बदली की",
+   "headline": "उल्लंघन के दावों के बावजूद नए साल पर युद्धविराम बरकरार रहने के कारण रूस और यूक्रेन ने अधिक कैदियों की अदला-बदली की",
    "summary": "ऐसा प्रतीत होता है कि दोनों पक्षों के उल्लंघन के दावों के बावजूद 48 घंटे का संघर्ष विराम काफी हद तक कायम है, क्योंकि यूक्रेन का कहना है कि पहले दिन में तीन लोग मारे गए थे।",
    "lines": [
     {
@@ -123,7 +174,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "कोई हताहत?"
+     "text": "इसके पीछे कौन है?"
     },
     {
      "role": "ANALYST",
@@ -140,7 +191,7 @@
    ]
   },
   {
-   "id": "trump-to-axios-we-haven-t-made-a-decision-on-new",
+   "id": "burnham-urged-alternative-to-iran-strikes-in-tru",
    "country": "United States of America",
    "label": "संयुक्त राज्य अमेरिका",
    "lat": 39.0,
@@ -148,99 +199,47 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "ट्रम्प ने एक्सियोस से कहा: ईरान के नए हमलों पर \"हमने कोई निर्णय नहीं लिया है\"।",
-   "summary": "ट्रम्प ने एक्सियोस से कहा: ईरान के नए हमलों पर \"हमने कोई निर्णय नहीं लिया है\"।",
+   "headline": "बर्नहैम ने ट्रम्प कॉल में ईरान हमलों के विकल्प का आग्रह किया, नंबर 10 का कहना है",
+   "summary": "बीबीसी न्यूज़ को बताया गया है कि शुक्रवार शाम को हुए अमेरिकी हमलों में ब्रिटिश ठिकानों का इस्तेमाल नहीं किया गया।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "ट्रम्प ने एक्सियोस से कहा: ईरान के नए हमलों पर \"हमने कोई निर्णय नहीं लिया है\"।"
-    }
-   ],
-   "source": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
-   "type": null,
-   "time": "2027-01-01T08:08:00Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-to-host-meeting-with-five-regional-countrie",
-   "country": "Iran",
-   "label": "ईरान",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "critical",
-   "category": "Middle East",
-   "headline": "ईरान पांच क्षेत्रीय देशों के साथ बैठक की मेजबानी करेगा: यह क्यों मायने रखता है",
-   "summary": "कतर के अमीर ने गुरुवार को ट्रम्प से बात की क्योंकि वाशिंगटन ने ईरान पर नए सिरे से हमले के बारे में मिश्रित संदेश भेजे थे।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "ईरान पांच क्षेत्रीय देशों के साथ बैठक की मेजबानी करेगा: यह क्यों मायने रखता है।"
+     "text": "बर्नहैम ने ट्रम्प कॉल में ईरान हमलों के विकल्प का आग्रह किया, नंबर 10 का कहना है।"
     },
     {
      "role": "COMMANDER",
-     "text": "क्या इसकी पुष्टि हो गई है?"
+     "text": "कोई हताहत?"
     },
     {
      "role": "ANALYST",
-     "text": "कतर के अमीर ने गुरुवार को ट्रम्प से बात की क्योंकि वाशिंगटन ने ईरान पर नए सिरे से हमले के बारे में मिश्रित संदेश भेजे थे।"
+     "text": "बीबीसी न्यूज़ को बताया गया है कि शुक्रवार शाम को हुए अमेरिकी हमलों में ब्रिटिश ठिकानों का इस्तेमाल नहीं किया गया।"
     }
    ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2027-01-01T13:20:02Z",
+   "time": "2027-01-01T23:42:46Z",
    "countries": [
+    "United States of America",
     "Iran",
-    "Qatar",
-    "United States of America"
+    "United Kingdom"
    ]
   },
   {
-   "id": "london-gatwick-lgw-to-dubai-dxb-january-2028-fli",
-   "country": "United Kingdom",
-   "label": "यूनाइटेड किंगडम",
-   "lat": 52.5,
-   "lon": -1.5,
-   "flag": "🇬🇧",
-   "severity": "watch",
-   "category": "World",
-   "headline": "लंदन/गैटविक (एलजीडब्ल्यू) से दुबई (डीएक्सबी) जनवरी 2028 उड़ान अनुसूची",
-   "summary": "लंदन/गैटविक (एलजीडब्ल्यू) से दुबई (डीएक्सबी) जनवरी 2028 उड़ान अनुसूची",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "लंदन/गैटविक (एलजीडब्ल्यू) से दुबई (डीएक्सबी) जनवरी 2028 उड़ान अनुसूची।"
-    }
-   ],
-   "source": "FlyTeam",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xWG0wcjAybmZWcFYxVnFlVy05RHQxWHB1QTBEcEl4V1B1cHRNMEJpenlBNzJhMXQ4T0VLUHdHdVB6R3JHbWhZeHNWakl4WHFfZlNPM2czeG9ybUlnc19jRlN0Q01taWJMSy1jX2RkNEZvOHBBQlE?oc=5",
-   "type": null,
-   "time": "2027-01-01T12:53:07Z",
-   "countries": [
-    "United Kingdom",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "ukraine-reports-six-civilians-killed-during-new-",
-   "country": "Ukraine",
-   "label": "यूक्रेन",
-   "lat": 49.0,
-   "lon": 31.4,
-   "flag": "🇺🇦",
+   "id": "us-media-reports-israel-tried-to-assassinate-ira",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "यूक्रेन ने रूस के साथ नए साल के संघर्ष विराम के दौरान छह नागरिकों के मारे जाने की रिपोर्ट दी है",
-   "summary": "अग्रिम पंक्ति के कुछ हिस्सों में लड़ाई जारी रही, लेकिन संघर्ष विराम बड़े पैमाने पर यूक्रेनी और रूसी शहरों में नागरिकों के लिए बना रहा।",
+   "headline": "अमेरिकी मीडिया की रिपोर्ट है कि इज़राइल ने ईरान के सर्वोच्च नेता की हत्या की कोशिश की",
+   "summary": "फ़ॉक्स न्यूज़ और एक्सियोस ईरान पर इज़राइल के नवीनतम हमलों की रिपोर्ट कर रहे हैं, जिसमें ईरान के सर्वोच्च नेता की हत्या का प्रयास किया गया है।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "यूक्रेन ने रूस के साथ नए साल के संघर्ष विराम के दौरान छह नागरिकों के मारे जाने की रिपोर्ट दी है।"
+     "text": "अमेरिकी मीडिया की रिपोर्ट है कि इज़राइल ने ईरान के सर्वोच्च नेता की हत्या की कोशिश की।"
     },
     {
      "role": "COMMANDER",
@@ -248,41 +247,205 @@
     },
     {
      "role": "ANALYST",
-     "text": "अग्रिम पंक्ति के कुछ हिस्सों में लड़ाई जारी रही, लेकिन संघर्ष विराम बड़े पैमाने पर यूक्रेनी और रूसी शहरों में नागरिकों के लिए बना रहा।"
+     "text": "फ़ॉक्स न्यूज़ और एक्सियोस ईरान पर इज़राइल के नवीनतम हमलों की रिपोर्ट कर रहे हैं, जिसमें ईरान के सर्वोच्च नेता की हत्या का प्रयास किया गया है।"
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T10:43:59Z",
+   "time": "2027-01-02T01:30:16Z",
    "countries": [
-    "Ukraine",
-    "Russia"
+    "United States of America",
+    "Israel",
+    "Iran"
    ]
   },
   {
-   "id": "pakistan-india-seek-release-of-281-prisoners-who",
-   "country": "Pakistan",
-   "label": "पाकिस्तान",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "info",
-   "category": "Pakistan",
-   "headline": "पाकिस्तान, भारत ने सजा पूरी कर चुके 281 कैदियों की रिहाई की मांग की",
-   "summary": "पाकिस्तान, भारत ने सजा पूरी कर चुके 281 कैदियों की रिहाई की मांग की",
+   "id": "iran-fires-missiles-after-new-joint-us-israeli-a",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "अमेरिका-इजरायल के नए संयुक्त हमले के बाद ईरान ने दागी मिसाइलें",
+   "summary": "ईरान, जेरूसलम और तेल अवीव में विस्फोटों की आवाज सुनने के बाद अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप का कहना है कि 'लंबा इंतजार खत्म हुआ'।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "पाकिस्तान, भारत ने सजा पूरी कर चुके 281 कैदियों की रिहाई की मांग की।"
+     "text": "अमेरिका-इजरायल के नए संयुक्त हमले के बाद ईरान ने दागी मिसाइलें."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "क्या इसकी पुष्टि हो गई है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "ईरान, जेरूसलम और तेल अवीव में विस्फोटों की आवाज सुनने के बाद अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप का कहना है कि 'लंबा इंतजार खत्म हुआ'।"
     }
    ],
-   "source": "Arab News PK",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFExaFVrVmt0YUwyNFZfRlpUaHdQZk5feE9tSGJ4LTdXMlJtSERRVGtMMVlFZGVxNm9QbHNoeU83UUU1R3FJbl9lT2VCRmt5V1VmLTlnSTNuZzJWTnUtV01IS0NnWkFvTUJfRzAtcm53MWM5WkhvVmp6RzRWSVVSOUNlNlZQaGlUYm1TU1BINDBTUFRYTWtRbDNvaHViaFBiV01aUmxiTUE1czlUemFicHltY1M?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T14:00:13Z",
+   "time": "2027-01-01T23:14:56Z",
    "countries": [
-    "Pakistan",
+    "Iran",
+    "United States of America",
+    "Israel"
+   ]
+  },
+  {
+   "id": "iran-ready-for-war-as-trump-weighs-fresh-strikes",
+   "country": "Iran",
+   "label": "ईरान",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "ईरान युद्ध के लिए तैयार है क्योंकि ट्रम्प नए हमले कर रहे हैं",
+   "summary": "• अराघची का कहना है कि सशस्त्र बल टकराव के लिए 'भरे और बंद' हैं, व्यापक क्षेत्रीय परिणामों की चेतावनी देते हैं। • ईरानी सेना ने होर्मुज जलडमरूमध्य में 13 जहाजों पर हमले की रिपोर्ट दी है। मिनब: ईरान के विदेश मंत्री ने गुरुवार को चेतावनी दी कि तेहरान को 'भरे और बंद' कर दिया गया है।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ईरान युद्ध के लिए तैयार है क्योंकि ट्रम्प नए हमले कर रहे हैं।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "इसके पीछे कौन है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "• अराघची का कहना है कि सशस्त्र बल टकराव के लिए 'भरे और बंद' हैं, व्यापक क्षेत्रीय परिणामों की चेतावनी देते हैं। • ईरानी सेना ने होर्मुज जलडमरूमध्य में 13 जहाजों पर हमले की रिपोर्ट दी है। मिनब: ईरान के विदेश मंत्री ने गुरुवार को चेतावनी दी कि तेहरान को 'भरे और बंद' कर दिया गया है।"
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes",
+   "type": null,
+   "time": "2027-01-01T02:18:10Z",
+   "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "saudi-arabia-s-mohammed-bin-salman-discouraged-t",
+   "country": "Saudi Arabia",
+   "label": "सऊदी अरब",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "एपी सूत्र का कहना है कि सऊदी अरब के मोहम्मद बिन सलमान ने ईरान के नए हमलों से ट्रम्प को हतोत्साहित किया",
+   "summary": "एपी सूत्र का कहना है कि सऊदी अरब के मोहम्मद बिन सलमान ने ईरान के नए हमलों से ट्रम्प को हतोत्साहित किया",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "एपी सूत्र का कहना है कि सऊदी अरब के मोहम्मद बिन सलमान ने ईरान के नए हमलों से ट्रम्प को हतोत्साहित किया।"
+    }
+   ],
+   "source": "WHEC.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYnpDeXR0bV9yVmJ6OVlZMHFveEFITjVMSjE1eGhhZ1RwMU5yR2t6N3RJNEFWSjd3Z01KUzJ0cERxZjdmRGFFbGNtQlp0M0xTQ2JuU01iSGktcXZlTF9GR3NhajBkenFWT0NkM1lCaVFjLTEzZWwyT29PUXZCMXFpMWp2cUNRSXZ6VUNzSDU0bVB0U25sWGtSWVN2bGQwR1QweVNZNGNoUmdyeWRJU3psNHhvcWtDNjBSeWpDVUxUWEV3WEJ1ZE1DMi1kZThMdTFhVHlOTWdWY05QX3BS?oc=5",
+   "type": null,
+   "time": "2027-01-01T23:51:03Z",
+   "countries": [
+    "Saudi Arabia",
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "missile-alerts-issued-across-ukraine-after-new-y",
+   "country": "Ukraine",
+   "label": "यूक्रेन",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "नए साल पर युद्धविराम ख़त्म होने के बाद पूरे यूक्रेन में मिसाइल अलर्ट जारी किया गया",
+   "summary": "रूस और यूक्रेन दोनों ने एक-दूसरे पर अमेरिकी मध्यस्थता वाले युद्धविराम के हजारों उल्लंघनों का आरोप लगाया है।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "नए साल पर युद्धविराम ख़त्म होने के बाद पूरे यूक्रेन में मिसाइल अलर्ट जारी किया गया।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "क्या इसकी पुष्टि हो गई है?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "रूस और यूक्रेन दोनों ने एक-दूसरे पर अमेरिकी मध्यस्थता वाले युद्धविराम के हजारों उल्लंघनों का आरोप लगाया है।"
+    }
+   ],
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "type": null,
+   "time": "2027-01-01T23:37:25Z",
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "saudi-arabia-approves-67-billion-borrowing-plan-",
+   "country": "Saudi Arabia",
+   "label": "सऊदी अरब",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "अर्थव्यवस्था के दबाव में आने के कारण सऊदी अरब ने 2027 के लिए 67 बिलियन डॉलर की उधार योजना को मंजूरी दी",
+   "summary": "अर्थव्यवस्था के दबाव में आने के कारण सऊदी अरब ने 2027 के लिए 67 बिलियन डॉलर की उधार योजना को मंजूरी दी",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "अर्थव्यवस्था के दबाव में आने के कारण सऊदी अरब ने 2027 के लिए 67 बिलियन डॉलर की उधार योजना को मंजूरी दी।"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+   "type": null,
+   "time": "2027-01-01T16:08:07Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "deep-snow-bad-weather-hamper-rescue-efforts-at-i",
+   "country": "India",
+   "label": "भारत",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "critical",
+   "category": "World",
+   "headline": "गहरी बर्फबारी, खराब मौसम के कारण भारतीय कश्मीर में हिमस्खलन स्थल पर बचाव कार्य बाधित हो रहे हैं",
+   "summary": "भारतीय सेना के एक अधिकारी ने शुक्रवार को कहा कि गहरी बर्फबारी और जमा देने वाला तापमान भारत के कब्जे वाले कश्मीर के एक दूरदराज के हिमस्खलन प्रभावित गांव में बचाव प्रयासों में बाधा डाल रहा है, क्योंकि अधिक शव बरामद किए गए हैं और आसपास के इलाकों से लोगों को निकाला गया है।",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "गहरी बर्फबारी, खराब मौसम के कारण भारतीय कश्मीर में हिमस्खलन स्थल पर बचाव कार्य बाधित हो रहे हैं।"
+    },
+    {
+     "role": "COMMANDER",
+     "text": "कोई हताहत?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "भारतीय सेना के एक अधिकारी ने शुक्रवार को कहा कि गहरी बर्फबारी और जमा देने वाला तापमान भारत के कब्जे वाले कश्मीर के एक दूरदराज के हिमस्खलन प्रभावित गांव में बचाव प्रयासों में बाधा डाल रहा है, क्योंकि अधिक शव बरामद किए गए हैं और आसपास के इलाकों से लोगों को निकाला गया है।"
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+   "type": null,
+   "time": "2027-01-01T19:32:25Z",
+   "countries": [
     "India"
    ]
   },
@@ -321,7 +484,59 @@
    ]
   },
   {
-   "id": "israeli-attacks-kill-17-palestinians-in-deadly-s",
+   "id": "pakistan-says-it-carried-out-more-than-160-strik",
+   "country": "Afghanistan",
+   "label": "अफ़ग़ानिस्तान",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "critical",
+   "category": "World",
+   "headline": "पाकिस्तान का कहना है कि उसने 2026 में अफगानिस्तान में 160 से अधिक हमले किए - वीओए",
+   "summary": "पाकिस्तान का कहना है कि उसने 2026 में अफगानिस्तान में 160 से अधिक हमले किए - वीओए",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "पाकिस्तान का कहना है कि उसने 2026 में अफगानिस्तान में 160 से अधिक हमले किए - वीओए।"
+    }
+   ],
+   "source": "VOA - Voice of America English News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3V0eWtzTzJtaUVfRHdtS2lkOXFiTVpxalVWWk5vS2NyaU9GM2VnVmk3UzBKUm40anJhc1JkcHplenpBQk9mYUROZGg3YWxVbHRHRTZfdm9iX0hHcWpQamJuVUVkN2t4VllyeTRiMXJHM1VxSHBPV2FfbERTR2hoQWg1ZFdZSVhrSlBLRFJwbHZ2WkFwUm5uVE0zNmNuQy13QlBNc1hnQ3JoYUdHQlB3Q0dR0gG0AUFVX3lxTFAzS0M2cVVqY2VsVXcyQ1Z3elpPRXJYZXozNjY3bU5SMFpTX0NtLXJwNWtRSDRVeEFoMjIyTzF3UFA1UlY4cTVuWXFQSTRWdVhxbHVxNUlnbER5S2xfVU5PX2lXNk10UWRuOFpYeWxraUtxVHpHbVB1MGJfdUFZalNDOUQzRGtPUlZFY0ItWXlqX3N3cWJfd1Z2MlNCQzFHbXdqS3R5SGtLRGdaMDd5S1NKaFdRaQ?oc=5",
+   "type": null,
+   "time": "2027-01-01T20:22:33Z",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "trump-attacks-iran-what-now-for-mortgage-rates-i",
+   "country": "United States of America",
+   "label": "संयुक्त राज्य अमेरिका",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "ट्रम्प ने ईरान पर हमला किया: बंधक दरों, मुद्रास्फीति और तेल के लिए अब क्या?",
+   "summary": "ट्रम्प ने ईरान पर हमला किया: बंधक दरों, मुद्रास्फीति और तेल के लिए अब क्या?",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "ट्रम्प ने ईरान पर हमला किया: बंधक दरों, मुद्रास्फीति और तेल के लिए अब क्या?"
+    }
+   ],
+   "source": "HousingWire",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84eDlyODVYbG9uSWFZeXdiSm5YTVNLaUFyVWtxd2dNcU1lR1RnaE1DTXpxMXFCYkNjQWR5QTFlS1lRX1Z0WEpsbFJZU21DWmtjSmR0Z1JxbmkyR1pEYkk3cFlndmtwVXZsT201T3ZQa1dWeHpO?oc=5",
+   "type": null,
+   "time": "2027-01-02T02:21:29Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "a-stark-new-year-for-palestinians-in-gaza-as-isr",
    "country": "Palestine",
    "label": "फ़िलिस्तीन",
    "lat": 31.6,
@@ -329,12 +544,12 @@
    "flag": "🇵🇸",
    "severity": "critical",
    "category": "Middle East",
-   "headline": "गाजा में नए साल की घातक शुरुआत में इजरायली हमलों में 17 फिलिस्तीनियों की मौत हो गई",
+   "headline": "गाजा में फिलिस्तीनियों के लिए नया साल बेहद निराशाजनक रहा क्योंकि इजरायली हमलों में कम से कम 18 लोग मारे गए",
    "summary": "जब से इजरायली प्रधान मंत्री गादी ईसेनकोट ने हमास शासन को समाप्त करने का वादा करते हुए पदभार संभाला है तब से लगभग दैनिक हमले हो रहे हैं।",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "गाजा में नए साल की घातक शुरुआत में इजरायली हमलों में 17 फिलिस्तीनियों की मौत हो गई।"
+     "text": "गाजा में फिलिस्तीनियों के लिए नया साल बेहद निराशाजनक रहा क्योंकि इजरायली हमलों में कम से कम 18 लोग मारे गए।"
     },
     {
      "role": "COMMANDER",
@@ -345,210 +560,13 @@
      "text": "जब से इजरायली प्रधान मंत्री गादी ईसेनकोट ने हमास शासन को समाप्त करने का वादा करते हुए पदभार संभाला है तब से लगभग दैनिक हमले हो रहे हैं।"
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
    "type": null,
-   "time": "2027-01-01T14:36:07Z",
+   "time": "2027-01-01T22:08:00Z",
    "countries": [
     "Palestine",
     "Israel"
-   ]
-  },
-  {
-   "id": "uae-national-guard-conducts-584-search-rescue-op",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "यूएई नेशनल गार्ड ने 2026 में 584 खोज एवं बचाव अभियान चलाए",
-   "summary": "यूएई नेशनल गार्ड ने 2026 में 584 खोज एवं बचाव अभियान चलाए",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "यूएई नेशनल गार्ड ने 2026 में 584 खोज एवं बचाव अभियान चलाए।"
-    }
-   ],
-   "source": "Gulf Today",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzBmTGQxRTdtR2kzVEVtcDI4OXhlRGVEeXBWbF92R3VveXVTMld1TzNqaWVodDY2Vk5SeWtPWkpkdzZnVGJBVGM4LVJWZGlkeG1Fa2d1ajNPRnV6MUYtakpWeDFUWGxXNDl5MHZKaGZOQUZmMUx2LWdPSFF2Y0Y2dDJqaTNxMEt0c1ZvS0pEN2pFaEtmUEFPeE9lWXBvTE5WUE5CcWFrRmE?oc=5",
-   "type": null,
-   "time": "2027-01-01T14:33:18Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "us-iran-war-7-things-uae-residents-need-to-know-",
-   "country": "United States of America",
-   "label": "संयुक्त राज्य अमेरिका",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "अमेरिका-ईरान युद्ध: 7 बातें जो संयुक्त अरब अमीरात के निवासियों को आज जानने की जरूरत है (1 जनवरी, 2027)",
-   "summary": "अमेरिका-ईरान युद्ध: 7 बातें जो संयुक्त अरब अमीरात के निवासियों को आज जानने की जरूरत है (1 जनवरी, 2027)",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "यूएस-ईरान युद्ध: 7 बातें जो यूएई के निवासियों को आज (1 जनवरी, 2027) जानने की जरूरत है।"
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVBZcG94WEpHQ2EwUzd0TVJyRjVnLUx0SDN0M280XzJRcVNvU1JnbkZlbkp1ZGd2UkV0TjBzQlFhakNDWHdoTVgyNW54bkFId2Z2SGN5ejBUeFFodVRRS0pUb3EyOGNQUmVLc3loVVROMld0UllMNU1kNk80bEozSEtiVUVSMjMwSml1MkotUXhEaE5YbDkyWjB5by1BMHZSM0xIbXFRZXptYWdR0gG_AUFVX3lxTE1BbzNjZTUtUkZvVDVBaW9RLUc1RWRUVXpwWG84MUlodE5adnJINmdlUUQ5eXBXclVUSHN6cWYzaVVFOTBodWhBOENVNENNQlQ2LXFaZlV3SFRVemNPWUtFT0pNSGF5X29NdUZocmRFdW1qLTNvSmUzZi1aa1ZkUGxQc2ltb0J1VWVSaWItOW1hMDRLbF9QTzB3VGQ3UUV5SUV5bGxZV0xtdjZqM3NjeEtlaU9ISmIxVXZSeUNwQmNN?oc=5",
-   "type": null,
-   "time": "2027-01-01T04:55:58Z",
-   "countries": [
-    "United States of America",
-    "Iran",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "-we-reject-refute-and-condemn-india-slams-pakist",
-   "country": "Bangladesh",
-   "label": "बांग्लादेश",
-   "lat": 23.7,
-   "lon": 90.4,
-   "flag": "🇧🇩",
-   "severity": "info",
-   "category": "World",
-   "headline": "'हम अस्वीकार, खंडन और निंदा करते हैं': भारत ने बांग्लादेश में दखल देने, शह देने के आरोपों पर पाकिस्तान की आलोचना की",
-   "summary": "'हम अस्वीकार, खंडन और निंदा करते हैं': भारत ने बांग्लादेश में दखल देने, शह देने के आरोपों पर पाकिस्तान की आलोचना की",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "'हम अस्वीकार करते हैं, खंडन करते हैं और निंदा करते हैं': भारत ने बांग्लादेश में दखल देने, शह देने के आरोपों पर पाकिस्तान की आलोचना की।"
-    }
-   ],
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPb1BoemQtdXdoWjBwb2c0LURRNElrd0F2TEx3TEFBU1FlTWVmSWE1U0pxSkJ5anFyR3JMVU05LWh3aUVQemJWcE5xeXN5RUluOW9YelUtV1IzbW5IOVdhVE9kTW5VUC05V3dPU2NPV0ZtMXYyMEJvMV9jUGdqMXlnNWxDaVp0UE94WGRzMGpBbUNyZW9qcWdtQk5na29veWdiM2RwN3hOaDhOT2NuX2ZGZGlQVlh1RXc4ajZkOFg0bVVrRlBQcjY0Mmt1TUQxakFuZ3RRNWVjem1UY0ZwX0o3ejdnemp2NTRCQ3ZCcDVTRWJ6NF9jcUxTWDJKMVF1Rjk3eV9TV2R2ZjhJd9IBjwJBVV95cUxOOW45VXlpakhNMU9oQ1JGOFBJclE2bVFIV1JUNzNxdFpFWXRvZ0k4amFMOWhrQmJUdEpvSV9MSEl1Ri1CbHdYMDdudEU5Q1A1MDFucVRpcVpJWklmNjBMUC1sQzFrd253NjJCQ05nbTlqN2RHaFBuQTE4THJTSzJkQ3NvaldsU0stSW9NaUpsZUl6c3hRNklPV2hlc0ZOYVZrMEhqeEY2Y3Z2bmQwRnJIdjRCSGJMZHgwZFh1WnJObENXUUFMQkd6NzVNaEVhZE1BRVV2dTBTQ2RJRnRhOUFxNEZVc2V1Tm5CMWw1Nk5vR3phRHJfTjhVMTJtOGt5Vkt4enNaSEZ1SkhGRmp1dms4?oc=5",
-   "type": null,
-   "time": "2027-01-01T12:27:28Z",
-   "countries": [
-    "Bangladesh",
-    "India",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "russia-bookends-ceasefires-with-attacks-so-ukrai",
-   "country": "Russia",
-   "label": "रूस",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "रूस ने हमलों के साथ युद्ध विराम की व्यवस्था कर दी ताकि यूक्रेन को कोई राहत न मिले",
-   "summary": "यूक्रेनी अधिकारियों का कहना है कि रूस अपने लक्ष्यों को रणनीतिक रूप से चुनता है ताकि यह सुनिश्चित किया जा सके कि नागरिकों और सैनिकों को कोई राहत न मिले।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "रूस ने हमलों के साथ युद्ध विराम की व्यवस्था कर दी ताकि यूक्रेन को कोई राहत न मिले।"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "कोई हताहत?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "यूक्रेनी अधिकारियों का कहना है कि रूस अपने लक्ष्यों को रणनीतिक रूप से चुनता है ताकि यह सुनिश्चित किया जा सके कि नागरिकों और सैनिकों को कोई राहत न मिले।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T12:52:59Z",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "from-dubai-to-mecca-iran-war-exposes-gulf-touris",
-   "country": "United Arab Emirates",
-   "label": "संयुक्त अरब अमीरात",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "critical",
-   "category": "UAE",
-   "headline": "दुबई से मक्का तक, ईरान युद्ध ने खाड़ी पर्यटन विभाजन को उजागर किया - अल-मॉनिटर",
-   "summary": "दुबई से मक्का तक, ईरान युद्ध ने खाड़ी पर्यटन विभाजन को उजागर किया - अल-मॉनिटर",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "दुबई से मक्का तक, ईरान युद्ध ने खाड़ी पर्यटन विभाजन को उजागर किया - अल-मॉनिटर।"
-    }
-   ],
-   "source": "Al-Monitor",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0xwTTUzZzhoLVNvcVdvNlExMlpCMW5kdVcxNm42YUdMb1dVekJJbEpYQXQ1N0FhRW5zakROTGNOUGxUbUZRNi1JbGF1OVNXVzJ4NFFfcDRyTWhhUVRWTjJuVmZlT29NeGVPN0d5WDhHdGNDUXFFdkZMYlN3SFdmRWhqVXBPMi1pbFI2U0lhRW04LWI4SDg5Sg?oc=5",
-   "type": null,
-   "time": "2027-01-01T08:46:20Z",
-   "countries": [
-    "United Arab Emirates",
-    "Iran"
-   ]
-  },
-  {
-   "id": "cuba-ready-for-serious-us-talks-after-attack-wha",
-   "country": "United States of America",
-   "label": "संयुक्त राज्य अमेरिका",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "हमले के बाद क्यूबा 'गंभीर' अमेरिकी वार्ता के लिए तैयार: हवाना, ट्रम्प क्या चाहते हैं?",
-   "summary": "क्यूबा ने इस बात पर जोर दिया है कि अमेरिका को हवाना की संप्रभुता और अंतरराष्ट्रीय कानून का सम्मान करना चाहिए।",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "हमले के बाद क्यूबा 'गंभीर' अमेरिकी वार्ता के लिए तैयार: हवाना, ट्रंप क्या चाहते हैं?"
-    },
-    {
-     "role": "COMMANDER",
-     "text": "इसके पीछे कौन है?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "क्यूबा ने इस बात पर जोर दिया है कि अमेरिका को हवाना की संप्रभुता और अंतरराष्ट्रीय कानून का सम्मान करना चाहिए।"
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T10:37:01Z",
-   "countries": [
-    "United States of America"
-   ]
-  },
-  {
-   "id": "executions-in-saudi-arabia-said-to-drop-30-in-20",
-   "country": "Saudi Arabia",
-   "label": "सऊदी अरब",
-   "lat": 24.7,
-   "lon": 46.7,
-   "flag": "🇸🇦",
-   "severity": "info",
-   "category": "Middle East",
-   "headline": "सऊदी अरब में 2026 में फांसी की सजा में 30% की कमी आने की बात कही गई है",
-   "summary": "सऊदी अरब में 2026 में फांसी की सजा में 30% की कमी आने की बात कही गई है",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "सऊदी अरब में 2026 में फांसी की सजा में 30% की कमी आने की बात कही गई है।"
-    }
-   ],
-   "source": "The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1A2UUVsMWRZRmM0UWNxdU16V21XdVF1dC1QS3ZvNlphUFJEY3FrM09wSHBsXzVQdUpmdmtKbEhnR3Q0b1dYMzJ2QlVwNEwxd2Q1SHJDenFLejFsZGJBSndkUmRhOFU1NkR5QlBLVXdEWG0tWnVwY0FZVmdsZUtveUlkTWx1ZHJqX2VwQUpPeHhVTEZBRDhjVjd6Y3c?oc=5",
-   "type": null,
-   "time": "2027-01-01T09:51:31Z",
-   "countries": [
-    "Saudi Arabia"
    ]
   }
  ]

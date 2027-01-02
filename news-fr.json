@@ -1,44 +1,10 @@
 {
- "updated": "2027-01-01T07:42:58.243230Z",
+ "updated": "2027-01-02T02:56:48.567926Z",
  "generator": "rss",
  "lang": "fr",
  "stories": [
   {
-   "id": "trump-says-nothing-imminent-on-iran-strikes-as-t",
-   "country": "United States of America",
-   "label": "ÉTATS-UNIS",
-   "lat": 39.0,
-   "lon": -98.0,
-   "flag": "🇺🇸",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Trump dit « rien d’imminent » sur les frappes contre l’Iran alors que Téhéran cherche des négociations régionales",
-   "summary": "Les efforts diplomatiques régionaux s’intensifient face aux craintes d’une reprise des hostilités entre les États-Unis et l’Iran.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Trump affirme qu'il n'y a « rien d'imminent » concernant les frappes iraniennes alors que Téhéran cherche à négocier des négociations régionales."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Des victimes ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Les efforts diplomatiques régionaux s’intensifient face aux craintes d’une reprise des hostilités entre les États-Unis et l’Iran."
-    }
-   ],
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-   "type": null,
-   "time": "2027-01-01T02:59:49Z",
-   "countries": [
-    "United States of America",
-    "Iran"
-   ]
-  },
-  {
-   "id": "iran-warns-it-is-locked-and-loaded-as-trump-repo",
+   "id": "u-s-and-israel-launch-major-strikes-against-iran",
    "country": "Iran",
    "label": "L'IRAN",
    "lat": 32.4,
@@ -46,79 +12,148 @@
    "flag": "🇮🇷",
    "severity": "markets",
    "category": "Markets",
-   "headline": "L'Iran prévient qu'il est « verrouillé et chargé », alors que Trump envisagerait des frappes américaines majeures",
+   "headline": "Les États-Unis et Israël lancent des frappes majeures contre l’Iran",
    "summary": "Les prix du pétrole ont bondi de plus de 6% suite aux informations selon lesquelles le président américain aurait discuté de la reprise des opérations de combat majeures lors d'une réunion mercredi.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L'Iran prévient qu'il est « verrouillé et chargé », alors que Trump envisagerait des frappes américaines majeures."
+     "text": "Les États-Unis et Israël lancent des frappes majeures contre l’Iran."
     },
     {
      "role": "COMMANDER",
-     "text": "Pourquoi ce déménagement ?"
+     "text": "Qu'est-ce que cela signifie pour les prix ?"
     },
     {
      "role": "ANALYST",
      "text": "Les prix du pétrole ont bondi de plus de 6% suite aux informations selon lesquelles le président américain aurait discuté de la reprise des opérations de combat majeures lors d'une réunion mercredi."
     }
    ],
-   "source": "bbc.co.uk",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
    "type": null,
-   "time": "2026-12-31T12:33:17Z",
+   "time": "2027-01-02T01:31:31Z",
    "countries": [
     "Iran",
+    "Israel",
     "United States of America"
    ]
   },
   {
-   "id": "new-year-s-day-pakistan",
+   "id": "pakistan-india-exchange-lists-of-prisoners-nucle",
    "country": "Pakistan",
    "label": "PAKISTAN",
    "lat": 30.4,
    "lon": 69.3,
    "flag": "🇵🇰",
-   "severity": "info",
+   "severity": "high",
    "category": "Pakistan",
-   "headline": "Jour de l'An au Pakistan",
-   "summary": "Jour de l'An au Pakistan",
+   "headline": "Le Pakistan et l'Inde échangent des listes de prisonniers et d'installations nucléaires (FO)",
+   "summary": "Islamabad et New Delhi ont échangé vendredi les listes de leurs installations nucléaires respectives ainsi que des prisonniers en détention, poursuivant ainsi la pratique annuelle prévue par les accords signés entre les deux pays en 1988 et 2008 respectivement.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Jour de l'An au Pakistan."
+     "text": "Le Pakistan et l'Inde échangent des listes de prisonniers et d'installations nucléaires : FO."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Est-ce grave ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Islamabad et New Delhi ont échangé vendredi les listes de leurs installations nucléaires respectives ainsi que des prisonniers en détention, poursuivant ainsi la pratique annuelle prévue par les accords signés entre les deux pays en 1988 et 2008 respectivement."
     }
    ],
-   "source": "chronicleonline.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUVQOEwySHRaWHhLZ2gwWTZhRklhZlNWa014VFNGSmYyTjlmWTVySEZCTjl4NE5qbWpER2JRSFdtQmU2djZfRmJ0emVPa0p5ZDE4SHpvY0xZUHB2MjN3VXVVbEtseUlDY1EtSTV2RXZxMUtteWFCV0JaaENSd0ZEV2RhRGk5U0FfU2xkMHhCTTJWSi1UU3NtT2ppaFpkaXhnd1ptc0EtYWZzYjRwV2FFeTRzQQ?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
    "type": null,
-   "time": "2027-01-01T05:19:58Z",
+   "time": "2027-01-01T09:12:27Z",
    "countries": [
-    "Pakistan"
+    "Pakistan",
+    "India"
    ]
   },
   {
-   "id": "pakistan-says-23-soldiers-45-fighters-killed-in-",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
+   "id": "explosions-heard-in-uae-iraq-after-us-israeli-st",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
    "severity": "critical",
-   "category": "Pakistan",
-   "headline": "Le Pakistan déclare que 23 soldats et 45 combattants ont été tués dans deux provinces",
-   "summary": "Le Pakistan déclare que 23 soldats et 45 combattants ont été tués dans deux provinces",
+   "category": "UAE",
+   "headline": "Explosions entendues aux Émirats arabes unis et en Irak après les frappes américano-israéliennes contre l'Iran",
+   "summary": "Explosions entendues aux Émirats arabes unis et en Irak après les frappes américano-israéliennes contre l'Iran",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Le Pakistan fait état de 23 soldats et 45 combattants tués dans deux provinces."
+     "text": "Explosions entendues aux Émirats arabes unis et en Irak après les frappes américano-israéliennes contre l’Iran."
     }
    ],
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlpVMlU1LWh0NDF5MVRUQXU1Yy1UWWlJZVdFRWtlT0dSQmNHSnZ1WHV3Z3pOeC10aHV3YVE1MTB5dHp5d1RZZmItZjR6aXlhbUpqVmpWTEZrSE1JczJIVHZsQVNRWTBmUEJFN0tKQmJXRUpZb01kaFozUFhLR1BFb1B4QnFfNE9nTjRXWkhzZTVjQ2tkYUs0TXZ0V054Vlk0UjdZbjdR0gGrAUFVX3lxTE5XTktrejl5ZHo2LXlPUDFHZThzYTdBR2tkT3VicUkzMTdObWNnSHpkY3Y5U2l3VkVlQnBHdkNqYldMdkVORW0xRnctR2VnZDhsRkVyUzFxemExR1h2QnFsTGNXRmF3Q1JLNG1fWjltWGJUQ2NDOTR3eWFFaEtsTkthdDlZUGVmbDBuVXhfWk5DOFpqenhxLXk2TjNXajZ3clBNWWR4amQxMGVuWQ?oc=5",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUc4SVN5RU9yc2IyQ1AxbDJCSzU0UnNVSENQTGxVZ3JYM2NyOUp1VlB2SUt1cWI1WndrVUZtRUdhWmFaY1dVYVl4VlVvdFVFMW1QY1dtbnBKTFBQeU1ONTZzbjJlS3h2UUNGcG5xWWkxQWwwck1Pc2g1SExNYmstQldHVlN0ZWUxWmY0UU5WRmc3ZVJNYzFUZ21scjJPZG9QMVlsMmlvTnpTQ1E?oc=5",
    "type": null,
-   "time": "2026-12-31T20:50:41Z",
+   "time": "2027-01-02T01:01:39Z",
    "countries": [
-    "Pakistan"
+    "United Arab Emirates",
+    "Iraq",
+    "United States of America",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "saudi-arabia-uae-and-kuwait-deal-with-missile-th",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "L’Arabie saoudite, les Émirats arabes unis et le Koweït font face aux menaces de missiles après l’attaque contre l’Iran par les États-Unis et Israël",
+   "summary": "L’Arabie saoudite, les Émirats arabes unis et le Koweït font face aux menaces de missiles après l’attaque contre l’Iran par les États-Unis et Israël",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L’Arabie saoudite, les Émirats arabes unis et le Koweït font face à des menaces de missiles après l’attaque de l’Iran par les États-Unis et Israël."
+    }
+   ],
+   "source": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTdnLS13OUxyOTgwYUZYLVJUQ000ZkQybnA1Z1ZWeWFmT1ZlS1otT1l2d240V0VKcms5eDB2S3p3N3VWUzNJXzllbUJsajFsNVAwVHl4UEt1UUlhMDhIYUxKTDBiLVVOV2F5UnJtUGhWM0FQLTNpOEl4VHcxRzdCcURkbHRhODI5YUc3VWJiQm1Zam1iSVh0bmdhM1Q3ZGtIX1dscE9FTG51bEpzRFlYRVlRUmJVWlU4Q29JX3ZST1BleU5KS1E?oc=5",
+   "type": null,
+   "time": "2027-01-02T02:19:46Z",
+   "countries": [
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Kuwait",
+    "United States of America",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "uae-says-detected-missile-threat-targeting-its-t",
+   "country": "United Arab Emirates",
+   "label": "ÉMIRATS ARABES UNIS",
+   "lat": 25.2,
+   "lon": 55.3,
+   "flag": "🇦🇪",
+   "severity": "critical",
+   "category": "UAE",
+   "headline": "Les Émirats arabes unis déclarent avoir détecté une « menace de missile » ciblant leur territoire",
+   "summary": "Les Émirats arabes unis déclarent avoir détecté une « menace de missile » ciblant leur territoire",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Les Émirats arabes unis affirment avoir détecté une « menace de missiles » ciblant leur territoire."
+    }
+   ],
+   "source": "Gulf Today",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRmwxcHdLbVBPNV9xdGRadWVmSUNOU3k2UTgzWnVPc0xJV0xBQUpfaEtQeEhyWnBONVhDVDVJWDZST0ZqRk1zTGY5dTh1Ml8yWmYycVFsQWFveVF0LS1IeEdseS1Qelh5Q0tUYl9wS1dqUmJPMUk3cV8tSC11dm51UWp2M2VQRTVIa3ZtRUxkcXdMZFBwV0JJaXhfVFVBZw?oc=5",
+   "type": null,
+   "time": "2027-01-02T00:58:02Z",
+   "countries": [
+    "United Arab Emirates"
    ]
   },
   {
@@ -139,7 +174,7 @@
     },
     {
      "role": "COMMANDER",
-     "text": "Des victimes ?"
+     "text": "Qui est derrière tout ça ?"
     },
     {
      "role": "ANALYST",
@@ -156,40 +191,7 @@
    ]
   },
   {
-   "id": "intervene-we-must",
-   "country": "Pakistan",
-   "label": "PAKISTAN",
-   "lat": 30.4,
-   "lon": 69.3,
-   "flag": "🇵🇰",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Intervenir, nous devons",
-   "summary": "«Je FORME moi-même les enseignants là où je peux, je demande à mes enseignants seniors d'agir comme mentors et formateurs lorsque cela est possible, mais il n'en demeure pas moins que je n'ai tout simplement pas les ressources nécessaires pour être trop sélectif lors du recrutement des enseignants, ou dépenser beaucoup d'argent en formation et en soutien des enseignants.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Il faut intervenir."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Pourquoi ce déménagement ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "«Je FORME moi-même les enseignants là où je peux, je demande à mes enseignants seniors d'agir comme mentors et formateurs lorsque cela est possible, mais il n'en demeure pas moins que je n'ai tout simplement pas les ressources nécessaires pour être trop sélectif lors du recrutement des enseignants, ou dépenser beaucoup d'argent en formation et en soutien des enseignants."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055128/intervene-we-must",
-   "type": null,
-   "time": "2027-01-01T03:36:24Z",
-   "countries": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "trump-iran-strikes-no-decision-yet-oil-jumps-nea",
+   "id": "burnham-urged-alternative-to-iran-strikes-in-tru",
    "country": "United States of America",
    "label": "ÉTATS-UNIS",
    "lat": 39.0,
@@ -197,142 +199,34 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "Trump frappe l’Iran : aucune décision pour l’instant, le pétrole bondit de près de 7 % – The Pakistan Daily",
-   "summary": "Trump frappe l’Iran : aucune décision pour l’instant, le pétrole bondit de près de 7 % – The Pakistan Daily",
+   "headline": "Burnham a appelé à une alternative aux frappes contre l'Iran lors de l'appel de Trump, selon le numéro 10",
+   "summary": "BBC News a appris que les bases britanniques n'avaient pas été utilisées lors des frappes américaines de vendredi soir.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Trump frappe l’Iran : aucune décision pour l’instant, le pétrole bondit de près de 7 % – The Pakistan Daily."
+     "text": "Burnham a appelé à une alternative aux frappes contre l’Iran dans l’appel de Trump, dit le numéro 10."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Des victimes ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "BBC News a appris que les bases britanniques n'avaient pas été utilisées lors des frappes américaines de vendredi soir."
     }
    ],
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55WDNNZnVpMnp3WHJnYmJOZFl0NXlDSkNqMTR2dXoxby1oeXM5STE1dC1JeWhoZjZlazNz?oc=5",
+   "source": "bbc.co.uk",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "type": null,
-   "time": "2027-01-01T05:42:24Z",
+   "time": "2027-01-01T23:42:46Z",
    "countries": [
     "United States of America",
     "Iran",
-    "Pakistan"
+    "United Kingdom"
    ]
   },
   {
-   "id": "dubai-s-iconic-new-year-show-the-burj-khalifa-il",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "info",
-   "category": "UAE",
-   "headline": "LE SPECTACLE ICONIQUE DU NOUVEL AN DE DUBAÏ 🎇🎆🎊 Le Burj Khalifa s'illumine de feux d'artifice lors des célébrations du Nouvel An à Dubaï, aux Émirats arabes unis, le 1er janvier 2027. Avec l'aimable autorisation de Christopher Pike/Reuters Visitez www.gmanetwork.com/news pour plus de mises à jour.",
-   "summary": "LE SPECTACLE ICONIQUE DU NOUVEL AN DE DUBAÏ 🎇🎆🎊 Le Burj Khalifa s'illumine de feux d'artifice lors des célébrations du Nouvel An à Dubaï, aux Émirats arabes unis, le 1er janvier 2027. Avec l'aimable autorisation de Christopher Pike/Reuters Visitez www.gmanetwork.com/news pour plus de mises à jour.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "LE SPECTACLE ICONIQUE DU NOUVEL AN DE DUBAÏ 🎇🎆🎊 Le Burj Khalifa s'illumine de feux d'artifice lors des célébrations du Nouvel An à Dubaï, aux Émirats arabes unis, le 1er janvier 2027. Avec l'aimable autorisation de Christopher Pike/Reuters Visitez www.gmanetwork.com/news pour plus de mises à jour."
-    }
-   ],
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTm9WeUNiQ1l2TzBBUVE2SFNDRk1ES0UwUFdtTGI1dGM2UmprUUFiLVg1T21EUFltVGFHdklUNTlSRjFRMjR4NUZqTm1HSl8zVDNIVEgxNTJYcVg0cjVMR0ctT2hEOUhwd3Y3Wm5zODdtQkRROW5Edmw4WENBbUcyeVlsODZxQUU0bXBUNVI2Wk9hLXR5NWZtai1CR3BxbHdaVlBLM29iZXhxM0MxNm9TRExtVlhwOGp1dFRGOFBnWDFTRFlENkRvVlB0M1gwUXRUYTY0?oc=5",
-   "type": null,
-   "time": "2027-01-01T03:58:54Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "nigerian-capital-welcomes-2027-with-first-new-ye",
-   "country": "Nigeria",
-   "label": "NIGÉRIA",
-   "lat": 9.1,
-   "lon": 8.7,
-   "flag": "🇳🇬",
-   "severity": "info",
-   "category": "World",
-   "headline": "La capitale nigériane accueille 2027 avec les premiers feux d'artifice du Nouvel An",
-   "summary": "Abuja, la capitale du Nigeria, a accueilli 2027 avec son tout premier feu d'artifice officiel du Nouvel An.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "La capitale nigériane accueille 2027 avec les premiers feux d'artifice du Nouvel An."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "D'accord, quoi d'autre ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Abuja, la capitale du Nigeria, a accueilli 2027 avec son tout premier feu d'artifice officiel du Nouvel An."
-    }
-   ],
-   "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-   "type": null,
-   "time": "2027-01-01T07:08:24Z",
-   "countries": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "uae-fuel-prices-fall-again-how-much-you-will-sav",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "Les prix du carburant aux EAU baissent à nouveau : combien vous économiserez sur l'essence et le diesel en janvier",
-   "summary": "Les prix du carburant aux EAU baissent à nouveau : combien vous économiserez sur l'essence et le diesel en janvier",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Les prix du carburant aux Émirats arabes unis baissent à nouveau : combien vous économiserez sur l'essence et le diesel en janvier."
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXBwbkdidXUyRFlaZVh3dU1PTm1XVENhQmNGSUV5UnplMVlRamVGNHg0Tm1ld3N4amtvZzktX2dZQVk3ckp0QUhMbFNvMDRoLWFhZy0xWV9hdEptV1Q1b1UtY2U1N1ZUT29wVl8xbEExYXJ4RzR3UVF6Nlo1Nk1NNVBtYm9HOTJKMWpMTE5SQ2hDWHp4X2pyTnBkbUV0dGYwWnVxZXo0Z1JZRnFJcEZxd2xaNnUzZXdpNmY5b1ZxcEJxNWhUbHpzT21FNkhLNV80dXNYd1V30gHoAUFVX3lxTE1CT3pBY0o3aDVyek5UZEh5VXZIbGNiMmRpS3A2M0JjTVlyaXJjWV9xQVVoM2hCYXdBMmxtRVFoVXhGQzFkTC1rd0FWWmNYTnhPZG9NWjRWYUlPQ0VaM3hSMU1vZG1RWWdIQUFzbUU1d3JhSmJBS2dFcGFEX3k1V3RHRkNESGNtNHdVRENpNGxWWjlWS1hndVduVTNxOU9qZV9rYkprSGk5NWdicndMczZ6ZVA3T0taYUJKaGswNzRHejVrY3Q0MGtwWHZnYWpLU0FvazVXbDJuSW9ITnk1cHNqTHZzcUpPQi0?oc=5",
-   "type": null,
-   "time": "2027-01-01T03:55:56Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "defence-and-defiance",
-   "country": "Iran",
-   "label": "L'IRAN",
-   "lat": 32.4,
-   "lon": 53.7,
-   "flag": "🇮🇷",
-   "severity": "info",
-   "category": "Sports",
-   "headline": "Défense et défi",
-   "summary": "CHANGEMENT DE VITESSE : Une banderole à Téhéran représentait l’ambiance des premiers jours du conflit. L’Iran préférait la paix et l’amour, mais, lorsqu’il était provoqué, il n’hésitait pas à montrer son côté résilient et provocateur. Comme le dit le proverbe, « celui que Dieu favorise a des ennemis insensés ».",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Défense et défi."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "D'accord, quoi d'autre ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "CHANGEMENT DE VITESSE : Une banderole à Téhéran représentait l’ambiance des premiers jours du conflit. L’Iran préférait la paix et l’amour, mais, lorsqu’il était provoqué, il n’hésitait pas à montrer son côté résilient et provocateur. Comme le dit le proverbe, « celui que Dieu favorise a des ennemis insensés »."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055179/defence-and-defiance",
-   "type": null,
-   "time": "2027-01-01T04:01:47Z",
-   "countries": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "us-iran-war-7-things-uae-residents-need-to-know-",
+   "id": "us-media-reports-israel-tried-to-assassinate-ira",
    "country": "United States of America",
    "label": "ÉTATS-UNIS",
    "lat": 39.0,
@@ -340,98 +234,12 @@
    "flag": "🇺🇸",
    "severity": "critical",
    "category": "World",
-   "headline": "Guerre américano-iranienne : 7 choses que les résidents des Émirats arabes unis doivent savoir aujourd'hui (1er janvier 2027)",
-   "summary": "Guerre américano-iranienne : 7 choses que les résidents des Émirats arabes unis doivent savoir aujourd'hui (1er janvier 2027)",
+   "headline": "Les médias américains rapportent qu’Israël a tenté d’assassiner le guide suprême iranien",
+   "summary": "Fox News et Axios rapportent les dernières attaques d’Israël contre l’Iran visant à assassiner le guide suprême iranien.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "Guerre américano-iranienne : 7 choses que les résidents des Émirats arabes unis doivent savoir aujourd'hui (1er janvier 2027)."
-    }
-   ],
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVBZcG94WEpHQ2EwUzd0TVJyRjVnLUx0SDN0M280XzJRcVNvU1JnbkZlbkp1ZGd2UkV0TjBzQlFhakNDWHdoTVgyNW54bkFId2Z2SGN5ejBUeFFodVRRS0pUb3EyOGNQUmVLc3loVVROMld0UllMNU1kNk80bEozSEtiVUVSMjMwSml1MkotUXhEaE5YbDkyWjB5by1BMHZSM0xIbXFRZXptYWdR0gG_AUFVX3lxTE1BbzNjZTUtUkZvVDVBaW9RLUc1RWRUVXpwWG84MUlodE5adnJINmdlUUQ5eXBXclVUSHN6cWYzaVVFOTBodWhBOENVNENNQlQ2LXFaZlV3SFRVemNPWUtFT0pNSGF5X29NdUZocmRFdW1qLTNvSmUzZi1aa1ZkUGxQc2ltb0J1VWVSaWItOW1hMDRLbF9QTzB3VGQ3UUV5SUV5bGxZV0xtdjZqM3NjeEtlaU9ISmIxVXZSeUNwQmNN?oc=5",
-   "type": null,
-   "time": "2027-01-01T04:55:58Z",
-   "countries": [
-    "United States of America",
-    "Iran",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "atlanta-atl-to-abu-dhabi-auh-january-2028-flight",
-   "country": "United Arab Emirates",
-   "label": "ÉMIRATS ARABES UNIS",
-   "lat": 25.2,
-   "lon": 55.3,
-   "flag": "🇦🇪",
-   "severity": "watch",
-   "category": "UAE",
-   "headline": "Horaire des vols de Atlanta (ATL) à Abu Dhabi (AUH) pour janvier 2028",
-   "summary": "Horaire des vols de Atlanta (ATL) à Abu Dhabi (AUH) pour janvier 2028",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Horaire des vols d’Atlanta (ATL) à Abu Dhabi (AUH) pour janvier 2028."
-    }
-   ],
-   "source": "FlyTeam",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USFpsZjd2UFJDek1RNjllVi1DM0Zzc3JsdHgwZDJ0cm1hMjU2dkZOZU9IUzg1LVFKWjVXTDRJdU95RnFxN052ejh0NENDeThTZWNhclhGaG9OY1BZYU1xWFFqYnBYVnJXV29DQ3l3Wms3bFpoYmc?oc=5",
-   "type": null,
-   "time": "2027-01-01T00:18:35Z",
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "fo-slams-india-s-recurring-practice-of-implicati",
-   "country": "India",
-   "label": "INDE",
-   "lat": 22.0,
-   "lon": 79.0,
-   "flag": "🇮🇳",
-   "severity": "critical",
-   "category": "Business",
-   "headline": "FO dénonce la « pratique récurrente de l'Inde consistant à impliquer le Pakistan dans chaque incident »",
-   "summary": "Le ministère des Affaires étrangères (FO) a rejeté jeudi les « allégations sans fondement » formulées par l’Agence nationale d’enquête indienne (NIA) dans son rapport de fin d’année, fustigeant sa « pratique récurrente consistant à impliquer le Pakistan dans chaque incident ».",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "FO dénonce la « pratique récurrente de l'Inde consistant à impliquer le Pakistan dans chaque incident »."
-    },
-    {
-     "role": "COMMANDER",
-     "text": "Qui est derrière tout ça ?"
-    },
-    {
-     "role": "ANALYST",
-     "text": "Le ministère des Affaires étrangères (FO) a rejeté jeudi les « allégations sans fondement » formulées par l’Agence nationale d’enquête indienne (NIA) dans son rapport de fin d’année, fustigeant sa « pratique récurrente consistant à impliquer le Pakistan dans chaque incident »."
-    }
-   ],
-   "source": "dawn.com",
-   "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
-   "type": null,
-   "time": "2026-12-31T19:28:40Z",
-   "countries": [
-    "India",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "putin-hails-war-effort-as-russians-wish-for-peac",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
-   "severity": "critical",
-   "category": "World",
-   "headline": "Poutine salue l'effort de guerre alors que les Russes souhaitent la paix",
-   "summary": "Le président russe Vladimir Poutine a remercié le public pour son soutien à la guerre en Ukraine et a promis la victoire.",
-   "lines": [
-    {
-     "role": "OPERATOR",
-     "text": "Poutine salue l’effort de guerre alors que les Russes souhaitent la paix."
+     "text": "Les médias américains rapportent qu’Israël a tenté d’assassiner le guide suprême iranien."
     },
     {
      "role": "COMMANDER",
@@ -439,33 +247,34 @@
     },
     {
      "role": "ANALYST",
-     "text": "Le président russe Vladimir Poutine a remercié le public pour son soutien à la guerre en Ukraine et a promis la victoire."
+     "text": "Fox News et Axios rapportent les dernières attaques d’Israël contre l’Iran visant à assassiner le guide suprême iranien."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T06:01:15Z",
+   "time": "2027-01-02T01:30:16Z",
    "countries": [
-    "Russia",
-    "Ukraine"
+    "United States of America",
+    "Israel",
+    "Iran"
    ]
   },
   {
-   "id": "ukraine-s-zelenskyy-urges-country-to-stand-stron",
-   "country": "Russia",
-   "label": "RUSSIE",
-   "lat": 55.75,
-   "lon": 37.6,
-   "flag": "🇷🇺",
+   "id": "iran-fires-missiles-after-new-joint-us-israeli-a",
+   "country": "Iran",
+   "label": "L'IRAN",
+   "lat": 32.4,
+   "lon": 53.7,
+   "flag": "🇮🇷",
    "severity": "critical",
-   "category": "World",
-   "headline": "Zelensky d’Ukraine exhorte le pays à rester fort face à la Russie",
-   "summary": "Le président ukrainien Volodymyr Zelenskyy a exhorté les Ukrainiens à poursuivre la lutte contre l'invasion russe.",
+   "category": "Middle East",
+   "headline": "L’Iran tire des missiles après une nouvelle attaque conjointe américano-israélienne",
+   "summary": "Le président américain Donald Trump a déclaré que « la longue attente était terminée » alors que des explosions se faisaient entendre en Iran, à Jérusalem et à Tel Aviv.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "L’Ukraine Zelenskyy exhorte le pays à se montrer fort face à la Russie."
+     "text": "L’Iran tire des missiles après une nouvelle attaque conjointe américano-israélienne."
     },
     {
      "role": "COMMANDER",
@@ -473,76 +282,291 @@
     },
     {
      "role": "ANALYST",
-     "text": "Le président ukrainien Volodymyr Zelenskyy a exhorté les Ukrainiens à poursuivre la lutte contre l'invasion russe."
+     "text": "Le président américain Donald Trump a déclaré que « la longue attente était terminée » alors que des explosions se faisaient entendre en Iran, à Jérusalem et à Tel Aviv."
     }
    ],
    "source": "aljazeera.com",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T05:54:42Z",
+   "time": "2027-01-01T23:14:56Z",
    "countries": [
-    "Russia",
-    "Ukraine"
+    "Iran",
+    "United States of America",
+    "Israel"
    ]
   },
   {
-   "id": "jump-in-oil-prices-serves-as-reminder-of-iran-wa",
+   "id": "iran-ready-for-war-as-trump-weighs-fresh-strikes",
    "country": "Iran",
    "label": "L'IRAN",
    "lat": 32.4,
    "lon": 53.7,
    "flag": "🇮🇷",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "La hausse des prix du pétrole rappelle les conséquences économiques de la guerre en Iran",
-   "summary": "La hausse des prix du pétrole rappelle les conséquences économiques de la guerre en Iran",
+   "severity": "critical",
+   "category": "Business",
+   "headline": "L’Iran est prêt à la guerre alors que Trump envisage de nouvelles frappes",
+   "summary": "• Araghchi affirme que les forces armées sont « chargées et verrouillées » en vue d'une confrontation et met en garde contre des retombées régionales plus larges. • L'armée iranienne rapporte des frappes sur 13 navires dans le détroit d'Ormuz. MINAB : le ministre iranien des Affaires étrangères a averti jeudi que Téhéran était « chargé et verrouillé » après",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "La hausse des prix du pétrole rappelle les conséquences économiques de la guerre en Iran."
+     "text": "L’Iran est prêt à la guerre alors que Trump envisage de nouvelles frappes."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Qui est derrière tout ça ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "• Araghchi affirme que les forces armées sont « chargées et verrouillées » en vue d'une confrontation et met en garde contre des retombées régionales plus larges. • L'armée iranienne rapporte des frappes sur 13 navires dans le détroit d'Ormuz. MINAB : le ministre iranien des Affaires étrangères a averti jeudi que Téhéran était « chargé et verrouillé » après"
     }
    ],
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes",
    "type": null,
-   "time": "2026-12-31T21:06:10Z",
+   "time": "2027-01-01T02:18:10Z",
    "countries": [
+    "Iran",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "saudi-arabia-s-mohammed-bin-salman-discouraged-t",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Mohammed ben Salmane d’Arabie Saoudite a découragé Trump de nouvelles frappes contre l’Iran, selon une source de l’AP",
+   "summary": "Mohammed ben Salmane d’Arabie Saoudite a découragé Trump de nouvelles frappes contre l’Iran, selon une source de l’AP",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Mohammed ben Salmane d’Arabie Saoudite a découragé Trump de nouvelles frappes contre l’Iran, selon une source de l’AP."
+    }
+   ],
+   "source": "WHEC.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYnpDeXR0bV9yVmJ6OVlZMHFveEFITjVMSjE1eGhhZ1RwMU5yR2t6N3RJNEFWSjd3Z01KUzJ0cERxZjdmRGFFbGNtQlp0M0xTQ2JuU01iSGktcXZlTF9GR3NhajBkenFWT0NkM1lCaVFjLTEzZWwyT29PUXZCMXFpMWp2cUNRSXZ6VUNzSDU0bVB0U25sWGtSWVN2bGQwR1QweVNZNGNoUmdyeWRJU3psNHhvcWtDNjBSeWpDVUxUWEV3WEJ1ZE1DMi1kZThMdTFhVHlOTWdWY05QX3BS?oc=5",
+   "type": null,
+   "time": "2027-01-01T23:51:03Z",
+   "countries": [
+    "Saudi Arabia",
+    "United States of America",
     "Iran"
    ]
   },
   {
-   "id": "from-australia-to-kenya-to-south-korea-crowds-ri",
-   "country": "Australia",
-   "label": "AUSTRALIE",
-   "lat": -25.3,
-   "lon": 133.8,
-   "flag": "🇦🇺",
-   "severity": "markets",
-   "category": "Markets",
-   "headline": "De l’Australie au Kenya en passant par la Corée du Sud, les foules sonnent en 2027 avec des feux d’artifice et des espoirs de paix",
-   "summary": "Les résolutions du Nouvel An ne manquent pas dans un pays en proie à des crises. Des divisions politiques et luttes financières à la montée du terrorisme, les adversités sont infinies.",
+   "id": "missile-alerts-issued-across-ukraine-after-new-y",
+   "country": "Ukraine",
+   "label": "UKRAINE",
+   "lat": 49.0,
+   "lon": 31.4,
+   "flag": "🇺🇦",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Alertes aux missiles émises dans toute l'Ukraine après la fin du cessez-le-feu du Nouvel An",
+   "summary": "La Russie et l’Ukraine s’accusent mutuellement de milliers de violations du cessez-le-feu négocié par les États-Unis.",
    "lines": [
     {
      "role": "OPERATOR",
-     "text": "De l’Australie au Kenya en passant par la Corée du Sud, les foules sonnent en 2027 avec des feux d’artifice et des espoirs de paix."
+     "text": "Alertes aux missiles émises dans toute l’Ukraine après la fin du cessez-le-feu du Nouvel An."
     },
     {
      "role": "COMMANDER",
-     "text": "Qu'est-ce que cela signifie pour les prix ?"
+     "text": "Est-ce confirmé ?"
     },
     {
      "role": "ANALYST",
-     "text": "Les résolutions du Nouvel An ne manquent pas dans un pays en proie à des crises. Des divisions politiques et luttes financières à la montée du terrorisme, les adversités sont infinies."
+     "text": "La Russie et l’Ukraine s’accusent mutuellement de milliers de violations du cessez-le-feu négocié par les États-Unis."
     }
    ],
-   "source": "WESH",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXJKcVRZYm9QVmhNb1BhZFlMVmFUWmQ0R1VtRVNUU0JrMHVMdkxvQm1tMGMwQ3VVS01YNHhydDV2Z1NDRk9NWnNCOUxBaGJYbmJwODlMZktuU2RfQWJ5SHQ4d3BPVmhOMlhhZjJFWE4tV1BaeEZtTlJQM1JPM2dzN0tSZEtSNXJScmFNLVpuVUdXMHhKaGdBRWtNdjZkZ3M?oc=5",
+   "source": "aljazeera.com",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
    "type": null,
-   "time": "2027-01-01T03:42:00Z",
+   "time": "2027-01-01T23:37:25Z",
    "countries": [
-    "Australia",
-    "Kenya",
-    "South Korea"
+    "Ukraine",
+    "Russia",
+    "United States of America"
+   ]
+  },
+  {
+   "id": "saudi-arabia-approves-67-billion-borrowing-plan-",
+   "country": "Saudi Arabia",
+   "label": "ARABIE SAOUDITE",
+   "lat": 24.7,
+   "lon": 46.7,
+   "flag": "🇸🇦",
+   "severity": "markets",
+   "category": "Markets",
+   "headline": "L'Arabie saoudite approuve un plan d'emprunt de 67 milliards de dollars pour 2027 alors que l'économie est sous pression",
+   "summary": "L'Arabie saoudite approuve un plan d'emprunt de 67 milliards de dollars pour 2027 alors que l'économie est sous pression",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "L'Arabie saoudite approuve un plan d'emprunt de 67 milliards de dollars pour 2027 alors que l'économie est sous pression."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+   "type": null,
+   "time": "2027-01-01T16:08:07Z",
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "deep-snow-bad-weather-hamper-rescue-efforts-at-i",
+   "country": "India",
+   "label": "INDE",
+   "lat": 22.0,
+   "lon": 79.0,
+   "flag": "🇮🇳",
+   "severity": "critical",
+   "category": "World",
+   "headline": "La neige profonde et le mauvais temps entravent les efforts de secours sur le site d'avalanche du Cachemire indien",
+   "summary": "La neige épaisse et les températures glaciales entravent les efforts de secours dans un village reculé du Cachemire occupé par l'Inde, touché par une avalanche, a déclaré vendredi un responsable de l'armée indienne, alors que d'autres corps ont été retrouvés et que des habitants des zones voisines ont été évacués.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "La neige épaisse et le mauvais temps entravent les efforts de secours sur le site d'avalanche du Cachemire indien."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Des victimes ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "La neige épaisse et les températures glaciales entravent les efforts de secours dans un village reculé du Cachemire occupé par l'Inde, touché par une avalanche, a déclaré vendredi un responsable de l'armée indienne, alors que d'autres corps ont été retrouvés et que des habitants des zones voisines ont été évacués."
+    }
+   ],
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+   "type": null,
+   "time": "2027-01-01T19:32:25Z",
+   "countries": [
+    "India"
+   ]
+  },
+  {
+   "id": "pakistan-rejects-indian-criticism-of-psl-s-spend",
+   "country": "Pakistan",
+   "label": "PAKISTAN",
+   "lat": 30.4,
+   "lon": 69.3,
+   "flag": "🇵🇰",
+   "severity": "critical",
+   "category": "Sports",
+   "headline": "Le Pakistan rejette les critiques indiennes sur la frénésie de dépenses de PSL, les qualifiant de « déplacées et injustifiées »",
+   "summary": "Le ministère des Affaires étrangères (FO) a rejeté vendredi les critiques indiennes concernant la décision de la Super League pakistanaise (PSL) d'offrir des contrats lucratifs aux joueurs étrangers, les qualifiant de « déplacées et injustifiées ».",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Pakistan rejette les critiques indiennes sur la frénésie de dépenses de PSL, les qualifiant de « déplacées et injustifiées »."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Que savons-nous jusqu’à présent ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Le ministère des Affaires étrangères (FO) a rejeté vendredi les critiques indiennes concernant la décision de la Super League pakistanaise (PSL) d'offrir des contrats lucratifs aux joueurs étrangers, les qualifiant de « déplacées et injustifiées »."
+    }
+   ],
+   "source": "dawn.com",
+   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "type": null,
+   "time": "2027-01-01T14:52:15Z",
+   "countries": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "pakistan-says-it-carried-out-more-than-160-strik",
+   "country": "Afghanistan",
+   "label": "AFGHANISTAN",
+   "lat": 33.9,
+   "lon": 67.7,
+   "flag": "🇦🇫",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Le Pakistan affirme avoir mené plus de 160 frappes en Afghanistan en 2026 – VOA",
+   "summary": "Le Pakistan affirme avoir mené plus de 160 frappes en Afghanistan en 2026 – VOA",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Le Pakistan affirme avoir mené plus de 160 frappes en Afghanistan en 2026 (VOA)."
+    }
+   ],
+   "source": "VOA - Voice of America English News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3V0eWtzTzJtaUVfRHdtS2lkOXFiTVpxalVWWk5vS2NyaU9GM2VnVmk3UzBKUm40anJhc1JkcHplenpBQk9mYUROZGg3YWxVbHRHRTZfdm9iX0hHcWpQamJuVUVkN2t4VllyeTRiMXJHM1VxSHBPV2FfbERTR2hoQWg1ZFdZSVhrSlBLRFJwbHZ2WkFwUm5uVE0zNmNuQy13QlBNc1hnQ3JoYUdHQlB3Q0dR0gG0AUFVX3lxTFAzS0M2cVVqY2VsVXcyQ1Z3elpPRXJYZXozNjY3bU5SMFpTX0NtLXJwNWtRSDRVeEFoMjIyTzF3UFA1UlY4cTVuWXFQSTRWdVhxbHVxNUlnbER5S2xfVU5PX2lXNk10UWRuOFpYeWxraUtxVHpHbVB1MGJfdUFZalNDOUQzRGtPUlZFY0ItWXlqX3N3cWJfd1Z2MlNCQzFHbXdqS3R5SGtLRGdaMDd5S1NKaFdRaQ?oc=5",
+   "type": null,
+   "time": "2027-01-01T20:22:33Z",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "trump-attacks-iran-what-now-for-mortgage-rates-i",
+   "country": "United States of America",
+   "label": "ÉTATS-UNIS",
+   "lat": 39.0,
+   "lon": -98.0,
+   "flag": "🇺🇸",
+   "severity": "critical",
+   "category": "World",
+   "headline": "Trump attaque l’Iran : que faire maintenant pour les taux hypothécaires, l’inflation et le pétrole ?",
+   "summary": "Trump attaque l’Iran : que faire maintenant pour les taux hypothécaires, l’inflation et le pétrole ?",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Trump attaque l’Iran : que faire maintenant pour les taux hypothécaires, l’inflation et le pétrole ?"
+    }
+   ],
+   "source": "HousingWire",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84eDlyODVYbG9uSWFZeXdiSm5YTVNLaUFyVWtxd2dNcU1lR1RnaE1DTXpxMXFCYkNjQWR5QTFlS1lRX1Z0WEpsbFJZU21DWmtjSmR0Z1JxbmkyR1pEYkk3cFlndmtwVXZsT201T3ZQa1dWeHpO?oc=5",
+   "type": null,
+   "time": "2027-01-02T02:21:29Z",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ]
+  },
+  {
+   "id": "a-stark-new-year-for-palestinians-in-gaza-as-isr",
+   "country": "Palestine",
+   "label": "PALESTINE",
+   "lat": 31.6,
+   "lon": 34.6,
+   "flag": "🇵🇸",
+   "severity": "critical",
+   "category": "Middle East",
+   "headline": "Une nouvelle année difficile pour les Palestiniens à Gaza alors que les frappes israéliennes font au moins 18 morts",
+   "summary": "Il y a eu des attaques quasi quotidiennes depuis que le Premier ministre israélien Gadi Eizenkot a pris ses fonctions, promettant de mettre fin au règne du Hamas.",
+   "lines": [
+    {
+     "role": "OPERATOR",
+     "text": "Une nouvelle année difficile pour les Palestiniens de Gaza alors que les frappes israéliennes font au moins 18 morts."
+    },
+    {
+     "role": "COMMANDER",
+     "text": "Que savons-nous jusqu’à présent ?"
+    },
+    {
+     "role": "ANALYST",
+     "text": "Il y a eu des attaques quasi quotidiennes depuis que le Premier ministre israélien Gadi Eizenkot a pris ses fonctions, promettant de mettre fin au règne du Hamas."
+    }
+   ],
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+   "type": null,
+   "time": "2027-01-01T22:08:00Z",
+   "countries": [
+    "Palestine",
+    "Israel"
    ]
   }
  ]
